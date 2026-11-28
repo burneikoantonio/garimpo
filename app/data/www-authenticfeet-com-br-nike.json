@@ -2,7 +2,7 @@
   "marca": "Nike",
   "loja": "Authentic Feet",
   "site": "www.authenticfeet.com.br",
-  "atualizado": "2026-11-28T19:52:33Z",
+  "atualizado": "2026-11-28T23:38:44Z",
   "produtos": [
     {
       "id": "17458",
@@ -1069,8 +1069,8 @@
         },
         {
           "t": "44",
-          "p": 214.99,
-          "c": 1299.99,
+          "p": 1300.0,
+          "c": 1300.0,
           "x": null,
           "a": false
         },
@@ -1111,8 +1111,8 @@
         },
         {
           "t": "43.5",
-          "p": 1300.0,
-          "c": 1300.0,
+          "p": 214.99,
+          "c": 1299.99,
           "x": null,
           "a": false
         },
@@ -2456,8 +2456,8 @@
       "variantes": [
         {
           "t": "PP",
-          "p": 79.99,
-          "c": 309.99,
+          "p": 310.0,
+          "c": 310.0,
           "x": null,
           "a": false
         },
@@ -2484,8 +2484,8 @@
         },
         {
           "t": "GG",
-          "p": 310.0,
-          "c": 310.0,
+          "p": 79.99,
+          "c": 309.99,
           "x": null,
           "a": false
         },
@@ -2498,8 +2498,8 @@
         },
         {
           "t": "GGGG",
-          "p": 310.0,
-          "c": 310.0,
+          "p": 79.99,
+          "c": 309.99,
           "x": null,
           "a": false
         }
@@ -2963,8 +2963,8 @@
         },
         {
           "t": "39",
-          "p": 1000.0,
-          "c": 1000.0,
+          "p": 549.99,
+          "c": 999.99,
           "x": null,
           "a": false
         },
@@ -2991,8 +2991,8 @@
         },
         {
           "t": "43",
-          "p": 549.99,
-          "c": 999.99,
+          "p": 1000.0,
+          "c": 1000.0,
           "x": null,
           "a": false
         },
@@ -3019,15 +3019,15 @@
         },
         {
           "t": "47",
-          "p": 1000.0,
-          "c": 1000.0,
+          "p": 549.99,
+          "c": 999.99,
           "x": null,
           "a": false
         },
         {
           "t": "48",
-          "p": 1000.0,
-          "c": 1000.0,
+          "p": 549.99,
+          "c": 999.99,
           "x": null,
           "a": false
         }
@@ -3995,6 +3995,107 @@
       ]
     },
     {
+      "id": "37974",
+      "titulo": "Tênis Nike Air Max 90 SE Masculino",
+      "url": "https://www.authenticfeet.com.br/tenis-nike-air-max-90-se-masculino-db063-6-400/p",
+      "ref": "DB063-6-400",
+      "tipo": "/Tênis/Masculino/Nike/ Tênis",
+      "tags": [],
+      "publicado": "2021-06-29T03:00:00Z",
+      "imagens": [
+        "https://authenticfeet.vteximg.com.br/arquivos/ids/243969/Tenis-Nike-Air-Max-90-Se-Masculino-Azul.jpg?v=637625622376370000",
+        "https://authenticfeet.vteximg.com.br/arquivos/ids/243970/Tenis-Nike-Air-Max-90-Se-Masculino-Azul-2.jpg?v=637625622688070000",
+        "https://authenticfeet.vteximg.com.br/arquivos/ids/243971/Tenis-Nike-Air-Max-90-Se-Masculino-Azul-3.jpg?v=637625622824570000",
+        "https://authenticfeet.vteximg.com.br/arquivos/ids/243972/Tenis-Nike-Air-Max-90-Se-Masculino-Azul-4.jpg?v=637625622920470000"
+      ],
+      "variantes": [
+        {
+          "t": "37",
+          "p": 479.99,
+          "c": 799.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "38",
+          "p": 479.99,
+          "c": 799.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "39",
+          "p": 479.99,
+          "c": 799.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "40",
+          "p": 479.99,
+          "c": 799.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "41",
+          "p": 479.99,
+          "c": 799.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "42",
+          "p": 479.99,
+          "c": 799.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "43",
+          "p": 479.99,
+          "c": 799.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "44",
+          "p": 479.99,
+          "c": 799.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "45",
+          "p": 479.99,
+          "c": 799.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "46",
+          "p": 479.99,
+          "c": 799.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "47",
+          "p": 479.99,
+          "c": 799.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "48",
+          "p": 479.99,
+          "c": 799.99,
+          "x": null,
+          "a": false
+        }
+      ]
+    },
+    {
       "id": "37990",
       "titulo": "Mochila Nike Elemental",
       "url": "https://www.authenticfeet.com.br/mochila-nike-elemental-dj737-0-010/p",
@@ -4213,6 +4314,107 @@
           "t": "48",
           "p": 479.99,
           "c": 729.99,
+          "x": null,
+          "a": false
+        }
+      ]
+    },
+    {
+      "id": "38001",
+      "titulo": "Tênis Nike Air Max 95 Masculino",
+      "url": "https://www.authenticfeet.com.br/tenis-nike-air-max-95-masculino-dh825-6-100/p",
+      "ref": "DH825-6-100",
+      "tipo": "/Tênis/Masculino/Nike/ Tênis",
+      "tags": [],
+      "publicado": "2021-06-30T00:00:00Z",
+      "imagens": [
+        "https://authenticfeet.vteximg.com.br/arquivos/ids/244408/Tenis-Nike-Air-Max-95-Masculino-Cinza.jpg?v=637636052504730000",
+        "https://authenticfeet.vteximg.com.br/arquivos/ids/244409/Tenis-Nike-Air-Max-95-Masculino-Cinza-2.jpg?v=637636052597630000",
+        "https://authenticfeet.vteximg.com.br/arquivos/ids/244410/Tenis-Nike-Air-Max-95-Masculino-Cinza-3.jpg?v=637636052707300000",
+        "https://authenticfeet.vteximg.com.br/arquivos/ids/244411/Tenis-Nike-Air-Max-95-Masculino-Cinza-4.jpg?v=637636052801700000"
+      ],
+      "variantes": [
+        {
+          "t": "37",
+          "p": 509.99,
+          "c": 599.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "38",
+          "p": 509.99,
+          "c": 599.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "39",
+          "p": 509.99,
+          "c": 599.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "40",
+          "p": 509.99,
+          "c": 599.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "41",
+          "p": 509.99,
+          "c": 599.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "42",
+          "p": 509.99,
+          "c": 599.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "43",
+          "p": 509.99,
+          "c": 599.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "44",
+          "p": 509.99,
+          "c": 599.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "45",
+          "p": 509.99,
+          "c": 599.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "46",
+          "p": 509.99,
+          "c": 599.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "47",
+          "p": 509.99,
+          "c": 599.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "48",
+          "p": 509.99,
+          "c": 599.99,
           "x": null,
           "a": false
         }
@@ -4522,24 +4724,101 @@
       ]
     },
     {
-      "id": "38048",
-      "titulo": "Pochete Nike Sportswear Essentials",
-      "url": "https://www.authenticfeet.com.br/bolsa-nike-sportswear-essentials-cv106-4-011/p",
-      "ref": "CV106-4-011",
-      "tipo": "/Acessorios/Masculino/Bolsas e Mochilas/ Pochetes",
+      "id": "38024",
+      "titulo": "Tênis Nike Air Max 2021 Masculino",
+      "url": "https://www.authenticfeet.com.br/tenis-nike-air-max-2021-masculino-da192-5-003/p",
+      "ref": "DA192-5-003",
+      "tipo": "/Tênis/Masculino/Nike/ Tênis",
       "tags": [],
-      "publicado": "2021-04-06T00:00:00Z",
+      "publicado": "2021-06-30T00:00:00Z",
       "imagens": [
-        "https://authenticfeet.vteximg.com.br/arquivos/ids/244298/Bolsa-Nike-Sportswear-Essentials-Preto.jpg?v=637632728024530000",
-        "https://authenticfeet.vteximg.com.br/arquivos/ids/244299/Bolsa-Nike-Sportswear-Essentials-Preto-2.jpg?v=637632728304500000",
-        "https://authenticfeet.vteximg.com.br/arquivos/ids/244300/Bolsa-Nike-Sportswear-Essentials-Preto-3.jpg?v=637632728530470000",
-        "https://authenticfeet.vteximg.com.br/arquivos/ids/244301/Bolsa-Nike-Sportswear-Essentials-Preto-4.jpg?v=637632728748000000"
+        "https://authenticfeet.vteximg.com.br/arquivos/ids/245162/Tenis-Nike-Air-Max-2021-Masculino-Cinza.jpg?v=637667090544730000",
+        "https://authenticfeet.vteximg.com.br/arquivos/ids/245163/Tenis-Nike-Air-Max-2021-Masculino-Cinza-2.jpg?v=637667090637100000",
+        "https://authenticfeet.vteximg.com.br/arquivos/ids/245164/Tenis-Nike-Air-Max-2021-Masculino-Cinza-3.jpg?v=637667090741770000",
+        "https://authenticfeet.vteximg.com.br/arquivos/ids/245165/Tenis-Nike-Air-Max-2021-Masculino-Cinza-4.jpg?v=637667090846130000"
       ],
       "variantes": [
         {
-          "t": "ÚNICO",
-          "p": 29.99,
-          "c": 219.99,
+          "t": "37",
+          "p": 659.99,
+          "c": 1099.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "38",
+          "p": 659.99,
+          "c": 1099.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "39",
+          "p": 659.99,
+          "c": 1099.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "40",
+          "p": 659.99,
+          "c": 1099.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "41",
+          "p": 659.99,
+          "c": 1099.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "42",
+          "p": 659.99,
+          "c": 1099.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "43",
+          "p": 659.99,
+          "c": 1099.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "44",
+          "p": 659.99,
+          "c": 1099.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "45",
+          "p": 659.99,
+          "c": 1099.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "46",
+          "p": 659.99,
+          "c": 1099.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "47",
+          "p": 659.99,
+          "c": 1099.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "48",
+          "p": 659.99,
+          "c": 1099.99,
           "x": null,
           "a": false
         }
@@ -4741,15 +5020,15 @@
         },
         {
           "t": "GGG",
-          "p": 79.99,
-          "c": 399.99,
+          "p": 400.0,
+          "c": 400.0,
           "x": null,
           "a": false
         },
         {
           "t": "GGGG",
-          "p": 79.99,
-          "c": 399.99,
+          "p": 400.0,
+          "c": 400.0,
           "x": null,
           "a": false
         },
@@ -5032,6 +5311,107 @@
           "t": "48",
           "p": 509.99,
           "c": 729.99,
+          "x": null,
+          "a": false
+        }
+      ]
+    },
+    {
+      "id": "38395",
+      "titulo": "Tênis Nike Air Max 90 Masculino",
+      "url": "https://www.authenticfeet.com.br/tenis-nike-air-max-90-masculino-dj925-0-001/p",
+      "ref": "DJ925-0-001",
+      "tipo": "/Tênis/Masculino/Nike/ Tênis",
+      "tags": [],
+      "publicado": "2021-09-20T00:00:00Z",
+      "imagens": [
+        "https://authenticfeet.vteximg.com.br/arquivos/ids/248395/Tenis-Nike-Air-Max-90-Masculino-Preto.jpg?v=637745813903230000",
+        "https://authenticfeet.vteximg.com.br/arquivos/ids/248396/Tenis-Nike-Air-Max-90-Masculino-Preto-2.jpg?v=637745813990130000",
+        "https://authenticfeet.vteximg.com.br/arquivos/ids/248397/Tenis-Nike-Air-Max-90-Masculino-Preto-3.jpg?v=637745814078900000",
+        "https://authenticfeet.vteximg.com.br/arquivos/ids/248398/Tenis-Nike-Air-Max-90-Masculino-Preto-4.jpg?v=637745814177100000"
+      ],
+      "variantes": [
+        {
+          "t": "37",
+          "p": 730.0,
+          "c": 730.0,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "38",
+          "p": 730.0,
+          "c": 730.0,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "39",
+          "p": 730.0,
+          "c": 730.0,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "40",
+          "p": 730.0,
+          "c": 730.0,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "41",
+          "p": 730.0,
+          "c": 730.0,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "42",
+          "p": 730.0,
+          "c": 730.0,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "43",
+          "p": 730.0,
+          "c": 730.0,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "44",
+          "p": 730.0,
+          "c": 730.0,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "45",
+          "p": 730.0,
+          "c": 730.0,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "46",
+          "p": 730.0,
+          "c": 730.0,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "47",
+          "p": 730.0,
+          "c": 730.0,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "48",
+          "p": 730.0,
+          "c": 730.0,
           "x": null,
           "a": false
         }
@@ -5335,6 +5715,142 @@
           "t": "48",
           "p": 969.99,
           "c": 1299.99,
+          "x": null,
+          "a": false
+        }
+      ]
+    },
+    {
+      "id": "38424",
+      "titulo": "Tênis Nike Air Max Dawn Masculino",
+      "url": "https://www.authenticfeet.com.br/tenis-nike-air-max-dawn-masculino-dj362-4-001/p",
+      "ref": "DJ362-4-001",
+      "tipo": "/Tênis/Masculino/Nike/ Tênis",
+      "tags": [],
+      "publicado": "2021-09-20T00:00:00Z",
+      "imagens": [
+        "https://authenticfeet.vteximg.com.br/arquivos/ids/248383/Tenis-Nike-Air-Max-Dawn-Masculino-Preto.jpg?v=637745804668500000",
+        "https://authenticfeet.vteximg.com.br/arquivos/ids/248384/Tenis-Nike-Air-Max-Dawn-Masculino-Preto-2.jpg?v=637745804750230000",
+        "https://authenticfeet.vteximg.com.br/arquivos/ids/248385/Tenis-Nike-Air-Max-Dawn-Masculino-Preto-3.jpg?v=637745804839700000",
+        "https://authenticfeet.vteximg.com.br/arquivos/ids/248386/Tenis-Nike-Air-Max-Dawn-Masculino-Preto-4.jpg?v=637745804929600000"
+      ],
+      "variantes": [
+        {
+          "t": "37",
+          "p": 279.99,
+          "c": 799.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "38",
+          "p": 279.99,
+          "c": 799.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "39",
+          "p": 279.99,
+          "c": 799.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "40",
+          "p": 279.99,
+          "c": 799.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "41",
+          "p": 279.99,
+          "c": 799.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "42",
+          "p": 279.99,
+          "c": 799.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "43",
+          "p": 279.99,
+          "c": 799.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "44",
+          "p": 279.99,
+          "c": 799.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "45",
+          "p": 279.99,
+          "c": 799.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "46",
+          "p": 279.99,
+          "c": 799.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "47",
+          "p": 279.99,
+          "c": 799.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "48",
+          "p": 279.99,
+          "c": 799.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "37.5",
+          "p": 279.99,
+          "c": 799.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "39.5",
+          "p": 279.99,
+          "c": 799.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "40.5",
+          "p": 279.99,
+          "c": 799.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "42.5",
+          "p": 279.99,
+          "c": 799.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "43.5",
+          "p": 279.99,
+          "c": 799.99,
           "x": null,
           "a": false
         }
@@ -6216,77 +6732,6 @@
       ]
     },
     {
-      "id": "38809",
-      "titulo": "Regata Nike Sportswear Masculina",
-      "url": "https://www.authenticfeet.com.br/regata-nike-sportswear-masculina-ar499-1-101/p",
-      "ref": "AR499-1-101",
-      "tipo": "/Roupas/Masculino/Regatas/ Regatas",
-      "tags": [],
-      "publicado": "2018-12-18T00:00:00Z",
-      "imagens": [
-        "https://authenticfeet.vteximg.com.br/arquivos/ids/453682/AR499-1-101-1-AF-800x1000.jpg?v=638586595494370000",
-        "https://authenticfeet.vteximg.com.br/arquivos/ids/455346/AR499-1-101-2-AF-800x1000.jpg?v=638890436042700000"
-      ],
-      "variantes": [
-        {
-          "t": "PP",
-          "p": 59.99,
-          "c": 149.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "P",
-          "p": 59.99,
-          "c": 149.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "M",
-          "p": 59.99,
-          "c": 149.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "G",
-          "p": 59.99,
-          "c": 149.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "GG",
-          "p": 59.99,
-          "c": 149.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "GGG",
-          "p": 59.99,
-          "c": 149.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "GGGG",
-          "p": 59.99,
-          "c": 149.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "GGGGG",
-          "p": 59.99,
-          "c": 149.99,
-          "x": null,
-          "a": false
-        }
-      ]
-    },
-    {
       "id": "38950",
       "titulo": "Tênis Nike Air Max INTRLK Masculino",
       "url": "https://www.authenticfeet.com.br/tenis-nike-air-max-intrlk-masculino-dc542-1-001/p",
@@ -6590,6 +7035,107 @@
       ]
     },
     {
+      "id": "38990",
+      "titulo": "Tênis Nike Air Max 97 SE Masculino",
+      "url": "https://www.authenticfeet.com.br/tenis-nike-air-max-97-se-masculino-dh475-9-001/p",
+      "ref": "DH475-9-001",
+      "tipo": "/Tênis/Masculino/Nike/ Tênis",
+      "tags": [],
+      "publicado": "2021-12-13T00:00:00Z",
+      "imagens": [
+        "https://authenticfeet.vteximg.com.br/arquivos/ids/298087/DH475-9-001-1.jpg?v=638150900143070000",
+        "https://authenticfeet.vteximg.com.br/arquivos/ids/299188/DH475-9-001-2.jpg?v=638150908247100000",
+        "https://authenticfeet.vteximg.com.br/arquivos/ids/301039/DH475-9-001-3.jpg?v=638150914393700000",
+        "https://authenticfeet.vteximg.com.br/arquivos/ids/302784/DH475-9-001-4.jpg?v=638150919256430000"
+      ],
+      "variantes": [
+        {
+          "t": "37",
+          "p": 399.99,
+          "c": 1399.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "38",
+          "p": 399.99,
+          "c": 1399.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "39",
+          "p": 399.99,
+          "c": 1399.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "40",
+          "p": 399.99,
+          "c": 1399.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "41",
+          "p": 399.99,
+          "c": 1399.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "42",
+          "p": 399.99,
+          "c": 1399.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "43",
+          "p": 399.99,
+          "c": 1399.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "44",
+          "p": 399.99,
+          "c": 1399.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "45",
+          "p": 399.99,
+          "c": 1399.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "46",
+          "p": 399.99,
+          "c": 1399.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "47",
+          "p": 399.99,
+          "c": 1399.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "48",
+          "p": 399.99,
+          "c": 1399.99,
+          "x": null,
+          "a": false
+        }
+      ]
+    },
+    {
       "id": "39034",
       "titulo": "Shorts Nike Sport Essentials Masculino",
       "url": "https://www.authenticfeet.com.br/shorts-nike-sport-essentials-masculino-dm682-9-010/p",
@@ -6606,8 +7152,8 @@
       "variantes": [
         {
           "t": "PP",
-          "p": 279.99,
-          "c": 279.99,
+          "p": 280.0,
+          "c": 280.0,
           "x": null,
           "a": false
         },
@@ -7542,6 +8088,142 @@
       ]
     },
     {
+      "id": "40973",
+      "titulo": "Tênis Nike Air Max 90 SE Masculino",
+      "url": "https://www.authenticfeet.com.br/tenis-nike-air-max-90-se-masculino-dm003-6-400/p",
+      "ref": "DM003-6-400",
+      "tipo": "/Tênis/Masculino/Nike/ Tênis",
+      "tags": [],
+      "publicado": "2022-03-17T00:00:00Z",
+      "imagens": [
+        "https://authenticfeet.vteximg.com.br/arquivos/ids/268182/DM003-6-400-1.jpg?v=637934896511900000",
+        "https://authenticfeet.vteximg.com.br/arquivos/ids/268225/DM003-6-400-2.jpg?v=637934896766870000",
+        "https://authenticfeet.vteximg.com.br/arquivos/ids/268268/DM003-6-400-3.jpg?v=637934897114400000",
+        "https://authenticfeet.vteximg.com.br/arquivos/ids/268311/DM003-6-400-4.jpg?v=637934897350400000"
+      ],
+      "variantes": [
+        {
+          "t": "42",
+          "p": 269.99,
+          "c": 949.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "42.5",
+          "p": 269.99,
+          "c": 949.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "43",
+          "p": 269.99,
+          "c": 949.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "43.5",
+          "p": 269.99,
+          "c": 949.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "44",
+          "p": 269.99,
+          "c": 949.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "45",
+          "p": 269.99,
+          "c": 949.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "46",
+          "p": 269.99,
+          "c": 949.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "47",
+          "p": 269.99,
+          "c": 949.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "48",
+          "p": 269.99,
+          "c": 949.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "37",
+          "p": 269.99,
+          "c": 949.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "37.5",
+          "p": 269.99,
+          "c": 949.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "38",
+          "p": 269.99,
+          "c": 949.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "39",
+          "p": 269.99,
+          "c": 949.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "39.5",
+          "p": 269.99,
+          "c": 949.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "40",
+          "p": 269.99,
+          "c": 949.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "40.5",
+          "p": 269.99,
+          "c": 949.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "41",
+          "p": 269.99,
+          "c": 949.99,
+          "x": null,
+          "a": false
+        }
+      ]
+    },
+    {
       "id": "40974",
       "titulo": "Tênis Nike Air Max Pre-Day SE Masculino",
       "url": "https://www.authenticfeet.com.br/tenis-nike-air-max-pre-day-se-masculino-dm003-7-001/p",
@@ -7962,6 +8644,72 @@
       ]
     },
     {
+      "id": "41109",
+      "titulo": "Camiseta Nike KD Masculina",
+      "url": "https://www.authenticfeet.com.br/camiseta-nike-kd-masculina-dq187-7-379/p",
+      "ref": "DQ187-7-379",
+      "tipo": "/Roupas/Masculino/Camisetas/ Camisetas",
+      "tags": [],
+      "publicado": "2022-03-17T00:00:00Z",
+      "imagens": [
+        "https://authenticfeet.vteximg.com.br/arquivos/ids/335054/DQ187-7-379-1.jpg?v=638210575453130000",
+        "https://authenticfeet.vteximg.com.br/arquivos/ids/338710/DQ187-7-379-2.jpg?v=638210631088530000",
+        "https://authenticfeet.vteximg.com.br/arquivos/ids/341872/DQ187-7-379-3.jpg?v=638210645772800000",
+        "https://authenticfeet.vteximg.com.br/arquivos/ids/343927/DQ187-7-379-4.jpg?v=638210652877130000"
+      ],
+      "variantes": [
+        {
+          "t": "GGG",
+          "p": 139.99,
+          "c": 279.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "GGGG",
+          "p": 139.99,
+          "c": 279.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "GGGGG",
+          "p": 139.99,
+          "c": 279.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "G",
+          "p": 139.99,
+          "c": 279.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "M",
+          "p": 139.99,
+          "c": 279.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "P",
+          "p": 139.99,
+          "c": 279.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "GG",
+          "p": 139.99,
+          "c": 279.99,
+          "x": null,
+          "a": false
+        }
+      ]
+    },
+    {
       "id": "41124",
       "titulo": "Camiseta Nike DNA Masculina",
       "url": "https://www.authenticfeet.com.br/camiseta-nike-dna-masculina-dq102-1-355/p",
@@ -8165,6 +8913,142 @@
           "t": "41",
           "p": 799.99,
           "c": 1299.99,
+          "x": null,
+          "a": false
+        }
+      ]
+    },
+    {
+      "id": "41154",
+      "titulo": "Tênis Nike Air Max 90 Masculino",
+      "url": "https://www.authenticfeet.com.br/tenis-nike-air-max-90-masculino-do890-2-001/p",
+      "ref": "DO890-2-001",
+      "tipo": "/Tênis/Masculino/Nike/ Tênis",
+      "tags": [],
+      "publicado": "2022-03-17T00:00:00Z",
+      "imagens": [
+        "https://authenticfeet.vteximg.com.br/arquivos/ids/317411/DO890-2-001-1.jpg?v=638161567455070000",
+        "https://authenticfeet.vteximg.com.br/arquivos/ids/317556/DO890-2-001-2.jpg?v=638161568076000000",
+        "https://authenticfeet.vteximg.com.br/arquivos/ids/317768/DO890-2-001-3.jpg?v=638161568663470000",
+        "https://authenticfeet.vteximg.com.br/arquivos/ids/318013/DO890-2-001-4.jpg?v=638161569316170000"
+      ],
+      "variantes": [
+        {
+          "t": "42",
+          "p": 379.99,
+          "c": 899.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "42.5",
+          "p": 379.99,
+          "c": 899.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "43",
+          "p": 379.99,
+          "c": 899.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "43.5",
+          "p": 379.99,
+          "c": 899.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "44",
+          "p": 379.99,
+          "c": 899.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "45",
+          "p": 379.99,
+          "c": 899.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "46",
+          "p": 379.99,
+          "c": 899.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "47",
+          "p": 379.99,
+          "c": 899.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "48",
+          "p": 379.99,
+          "c": 899.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "37",
+          "p": 379.99,
+          "c": 899.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "37.5",
+          "p": 379.99,
+          "c": 899.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "38",
+          "p": 379.99,
+          "c": 899.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "39",
+          "p": 379.99,
+          "c": 899.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "39.5",
+          "p": 379.99,
+          "c": 899.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "40",
+          "p": 379.99,
+          "c": 899.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "40.5",
+          "p": 379.99,
+          "c": 899.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "41",
+          "p": 379.99,
+          "c": 899.99,
           "x": null,
           "a": false
         }
@@ -8570,6 +9454,142 @@
           "t": "ÚNICO",
           "p": 89.99,
           "c": 199.99,
+          "x": null,
+          "a": false
+        }
+      ]
+    },
+    {
+      "id": "43791",
+      "titulo": "TÊNIS NIKE AIR MAX 90 M",
+      "url": "https://www.authenticfeet.com.br/tenis-nike-air-max-90-m-dm002-9-101/p",
+      "ref": "DM002-9-101",
+      "tipo": "/Tênis/Masculino/Nike/ Tênis",
+      "tags": [],
+      "publicado": "2022-05-23T00:00:00Z",
+      "imagens": [
+        "https://authenticfeet.vteximg.com.br/arquivos/ids/299242/DM002-9-101-1.jpg?v=638150908356530000",
+        "https://authenticfeet.vteximg.com.br/arquivos/ids/300080/DM002-9-101-2.jpg?v=638150910651670000",
+        "https://authenticfeet.vteximg.com.br/arquivos/ids/301073/DM002-9-101-3.jpg?v=638150914442070000",
+        "https://authenticfeet.vteximg.com.br/arquivos/ids/301590/DM002-9-101-4.jpg?v=638150915532970000"
+      ],
+      "variantes": [
+        {
+          "t": "37",
+          "p": 1000.0,
+          "c": 1000.0,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "37.5",
+          "p": 1000.0,
+          "c": 1000.0,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "38",
+          "p": 1000.0,
+          "c": 1000.0,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "39",
+          "p": 1000.0,
+          "c": 1000.0,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "39.5",
+          "p": 1000.0,
+          "c": 1000.0,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "40",
+          "p": 1000.0,
+          "c": 1000.0,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "40.5",
+          "p": 1000.0,
+          "c": 1000.0,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "41",
+          "p": 1000.0,
+          "c": 1000.0,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "42",
+          "p": 399.99,
+          "c": 999.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "42.5",
+          "p": 1000.0,
+          "c": 1000.0,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "43",
+          "p": 1000.0,
+          "c": 1000.0,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "43.5",
+          "p": 1000.0,
+          "c": 1000.0,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "44",
+          "p": 1000.0,
+          "c": 1000.0,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "45",
+          "p": 1000.0,
+          "c": 1000.0,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "46",
+          "p": 1000.0,
+          "c": 1000.0,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "47",
+          "p": 1000.0,
+          "c": 1000.0,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "48",
+          "p": 1000.0,
+          "c": 1000.0,
           "x": null,
           "a": false
         }
@@ -9318,6 +10338,79 @@
       ]
     },
     {
+      "id": "46923",
+      "titulo": "Camiseta Nike M90 Masculina",
+      "url": "https://www.authenticfeet.com.br/camiseta-nike-m90-masculina-dx104-9-010/p",
+      "ref": "DX104-9-010",
+      "tipo": "/Roupas/Masculino/Camisetas/ Camisetas",
+      "tags": [],
+      "publicado": "2022-09-20T00:00:00Z",
+      "imagens": [
+        "https://authenticfeet.vteximg.com.br/arquivos/ids/282669/DX104-9-010-1.jpg?v=638036026487130000",
+        "https://authenticfeet.vteximg.com.br/arquivos/ids/283014/DX104-9-010-2.jpg?v=638036027133830000",
+        "https://authenticfeet.vteximg.com.br/arquivos/ids/283445/DX104-9-010-3.jpg?v=638036027857500000",
+        "https://authenticfeet.vteximg.com.br/arquivos/ids/283839/DX104-9-010-4.jpg?v=638036028489070000"
+      ],
+      "variantes": [
+        {
+          "t": "PP",
+          "p": 149.99,
+          "c": 249.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "P",
+          "p": 149.99,
+          "c": 249.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "M",
+          "p": 149.99,
+          "c": 249.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "G",
+          "p": 149.99,
+          "c": 249.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "GG",
+          "p": 149.99,
+          "c": 249.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "GGG",
+          "p": 149.99,
+          "c": 249.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "GGGG",
+          "p": 149.99,
+          "c": 249.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "GGGGG",
+          "p": 149.99,
+          "c": 249.99,
+          "x": null,
+          "a": false
+        }
+      ]
+    },
+    {
       "id": "46928",
       "titulo": "Camiseta Nike AF1 Masculino",
       "url": "https://www.authenticfeet.com.br/camiseta-nike-af1-masculino-dx107-9-252/p",
@@ -9715,8 +10808,8 @@
         },
         {
           "t": "40",
-          "p": 599.99,
-          "c": 1299.99,
+          "p": 1300.0,
+          "c": 1300.0,
           "x": null,
           "a": false
         },
@@ -9757,8 +10850,8 @@
         },
         {
           "t": "43.5",
-          "p": 1300.0,
-          "c": 1300.0,
+          "p": 599.99,
+          "c": 1299.99,
           "x": null,
           "a": false
         },
@@ -9771,8 +10864,8 @@
         },
         {
           "t": "45",
-          "p": 599.99,
-          "c": 1299.99,
+          "p": 1300.0,
+          "c": 1300.0,
           "x": null,
           "a": false
         },
@@ -11872,8 +12965,8 @@
         },
         {
           "t": "GGGG",
-          "p": 600.0,
-          "c": 600.0,
+          "p": 349.99,
+          "c": 599.99,
           "x": null,
           "a": false
         },
@@ -12158,6 +13251,71 @@
           "t": "GGGG",
           "p": 79.99,
           "c": 79.99,
+          "x": null,
+          "a": false
+        }
+      ]
+    },
+    {
+      "id": "48279",
+      "titulo": "Camiseta Nike Club Masculina",
+      "url": "https://www.authenticfeet.com.br/camiseta-nike-club-masculina-dz298-5-309/p",
+      "ref": "DZ298-5-309",
+      "tipo": "/Roupas/Masculino/Camisetas/ Camisetas",
+      "tags": [],
+      "publicado": "2022-12-09T00:00:00Z",
+      "imagens": [
+        "https://authenticfeet.vteximg.com.br/arquivos/ids/452405/DZ298-5-309-1-AF-800x1000.jpg?v=638586591139100000",
+        "https://authenticfeet.vteximg.com.br/arquivos/ids/454069/DZ298-5-309-2-AF-800x1000.jpg?v=638586611899700000",
+        "https://authenticfeet.vteximg.com.br/arquivos/ids/455674/DZ298-5-309-3-AF-800x1000.jpg?v=638586617736300000"
+      ],
+      "variantes": [
+        {
+          "t": "GG",
+          "p": 89.99,
+          "c": 249.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "G",
+          "p": 89.99,
+          "c": 249.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "M",
+          "p": 89.99,
+          "c": 249.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "P",
+          "p": 89.99,
+          "c": 249.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "GGG",
+          "p": 89.99,
+          "c": 249.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "PP",
+          "p": 89.99,
+          "c": 249.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "GGGG",
+          "p": 89.99,
+          "c": 249.99,
           "x": null,
           "a": false
         }
@@ -14554,6 +15712,142 @@
       ]
     },
     {
+      "id": "49217",
+      "titulo": "Tênis Nike Air Max Plus Masculino",
+      "url": "https://www.authenticfeet.com.br/tenis-nike-air-max-plus-masculino-dv766-5-002/p",
+      "ref": "DV766-5-002",
+      "tipo": "/Tênis/Masculino/Nike/ Tênis",
+      "tags": [],
+      "publicado": "2023-04-03T00:00:00Z",
+      "imagens": [
+        "https://authenticfeet.vteximg.com.br/arquivos/ids/329863/DV766-5-002-1.jpg?v=638200368265800000",
+        "https://authenticfeet.vteximg.com.br/arquivos/ids/330062/DV766-5-002-2.jpg?v=638200368929800000",
+        "https://authenticfeet.vteximg.com.br/arquivos/ids/330302/DV766-5-002-3.jpg?v=638200369824330000",
+        "https://authenticfeet.vteximg.com.br/arquivos/ids/330453/DV766-5-002-4.jpg?v=638200370174530000"
+      ],
+      "variantes": [
+        {
+          "t": "37",
+          "p": 709.99,
+          "c": 1199.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "37.5",
+          "p": 709.99,
+          "c": 1199.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "38",
+          "p": 709.99,
+          "c": 1199.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "39",
+          "p": 709.99,
+          "c": 1199.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "39.5",
+          "p": 709.99,
+          "c": 1199.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "40",
+          "p": 709.99,
+          "c": 1199.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "40.5",
+          "p": 709.99,
+          "c": 1199.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "41",
+          "p": 709.99,
+          "c": 1199.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "42",
+          "p": 709.99,
+          "c": 1199.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "42.5",
+          "p": 709.99,
+          "c": 1199.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "43",
+          "p": 709.99,
+          "c": 1199.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "43.5",
+          "p": 709.99,
+          "c": 1199.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "44",
+          "p": 709.99,
+          "c": 1199.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "45",
+          "p": 709.99,
+          "c": 1199.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "46",
+          "p": 709.99,
+          "c": 1199.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "47",
+          "p": 709.99,
+          "c": 1199.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "48",
+          "p": 709.99,
+          "c": 1199.99,
+          "x": null,
+          "a": false
+        }
+      ]
+    },
+    {
       "id": "49218",
       "titulo": "Tênis Nike Air Max TW Masculino",
       "url": "https://www.authenticfeet.com.br/tenis-nike-air-max-tw-masculino-dv772-1-001/p",
@@ -14684,6 +15978,208 @@
           "t": "48",
           "p": 479.99,
           "c": 1299.99,
+          "x": null,
+          "a": false
+        }
+      ]
+    },
+    {
+      "id": "49219",
+      "titulo": "Tênis Nike Air Max TW Masculino",
+      "url": "https://www.authenticfeet.com.br/tenis-nike-air-max-tw-masculino-dv772-1-100/p",
+      "ref": "DV772-1-100",
+      "tipo": "/Tênis/Masculino/Nike/ Tênis",
+      "tags": [],
+      "publicado": "2023-04-03T00:00:00Z",
+      "imagens": [
+        "https://authenticfeet.vteximg.com.br/arquivos/ids/329897/DV772-1-100-1.jpg?v=638200368393530000",
+        "https://authenticfeet.vteximg.com.br/arquivos/ids/330097/DV772-1-100-2.jpg?v=638200369053500000",
+        "https://authenticfeet.vteximg.com.br/arquivos/ids/330383/DV772-1-100-3.jpg?v=638200370017500000",
+        "https://authenticfeet.vteximg.com.br/arquivos/ids/330487/DV772-1-100-4.jpg?v=638200370308330000"
+      ],
+      "variantes": [
+        {
+          "t": "37",
+          "p": 1300.0,
+          "c": 1300.0,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "37.5",
+          "p": 649.99,
+          "c": 1299.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "38",
+          "p": 1300.0,
+          "c": 1300.0,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "39",
+          "p": 1300.0,
+          "c": 1300.0,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "39.5",
+          "p": 1300.0,
+          "c": 1300.0,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "40",
+          "p": 1300.0,
+          "c": 1300.0,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "40.5",
+          "p": 1300.0,
+          "c": 1300.0,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "41",
+          "p": 1300.0,
+          "c": 1300.0,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "42",
+          "p": 1300.0,
+          "c": 1300.0,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "42.5",
+          "p": 1300.0,
+          "c": 1300.0,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "43",
+          "p": 1300.0,
+          "c": 1300.0,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "43.5",
+          "p": 1300.0,
+          "c": 1300.0,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "44",
+          "p": 1300.0,
+          "c": 1300.0,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "45",
+          "p": 1300.0,
+          "c": 1300.0,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "46",
+          "p": 1300.0,
+          "c": 1300.0,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "47",
+          "p": 649.99,
+          "c": 1299.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "48",
+          "p": 1300.0,
+          "c": 1300.0,
+          "x": null,
+          "a": false
+        }
+      ]
+    },
+    {
+      "id": "49250",
+      "titulo": "Camiseta Nike Club Masculina",
+      "url": "https://www.authenticfeet.com.br/camiseta-nike-club-masculina-dz298-5-386/p",
+      "ref": "DZ298-5-386",
+      "tipo": "/Roupas/Masculino/Camisetas/ Camisetas",
+      "tags": [],
+      "publicado": "2022-12-09T00:00:00Z",
+      "imagens": [
+        "https://authenticfeet.vteximg.com.br/arquivos/ids/452508/DZ298-5-386-1-AF-800x1000.jpg?v=638586591494830000",
+        "https://authenticfeet.vteximg.com.br/arquivos/ids/454172/DZ298-5-386-2-AF-800x1000.jpg?v=638586612255530000",
+        "https://authenticfeet.vteximg.com.br/arquivos/ids/455765/DZ298-5-386-3-AF-800x1000.jpg?v=638586618103600000",
+        "https://authenticfeet.vteximg.com.br/arquivos/ids/456750/DZ298-5-386-4-AF-800x1000.jpg?v=638586623405270000"
+      ],
+      "variantes": [
+        {
+          "t": "GG",
+          "p": 99.99,
+          "c": 249.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "G",
+          "p": 99.99,
+          "c": 249.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "M",
+          "p": 99.99,
+          "c": 249.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "P",
+          "p": 99.99,
+          "c": 249.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "GGG",
+          "p": 99.99,
+          "c": 249.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "PP",
+          "p": 99.99,
+          "c": 249.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "GGGG",
+          "p": 99.99,
+          "c": 249.99,
           "x": null,
           "a": false
         }
@@ -14826,72 +16322,6 @@
       ]
     },
     {
-      "id": "49268",
-      "titulo": "Camiseta Nike Sportswear Club Masculina",
-      "url": "https://www.authenticfeet.com.br/camiseta-nike-sportswear-club-masculina-ar499-7-363/p",
-      "ref": "AR499-7-363",
-      "tipo": "/Roupas/Masculino/Camisetas/ Camisetas",
-      "tags": [],
-      "publicado": "2020-06-29T00:00:00Z",
-      "imagens": [
-        "https://authenticfeet.vteximg.com.br/arquivos/ids/452534/AR499-7-363-1-AF-800x1000.jpg?v=638586591580000000",
-        "https://authenticfeet.vteximg.com.br/arquivos/ids/454198/AR499-7-363-2-AF-800x1000.jpg?v=638586612341100000",
-        "https://authenticfeet.vteximg.com.br/arquivos/ids/455791/AR499-7-363-3-AF-800x1000.jpg?v=638586618199430000",
-        "https://authenticfeet.vteximg.com.br/arquivos/ids/456769/AR499-7-363-4-AF-800x1000.jpg?v=638586623493230000"
-      ],
-      "variantes": [
-        {
-          "t": "PP",
-          "p": 59.99,
-          "c": 119.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "P",
-          "p": 59.99,
-          "c": 119.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "M",
-          "p": 59.99,
-          "c": 119.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "G",
-          "p": 59.99,
-          "c": 119.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "GG",
-          "p": 59.99,
-          "c": 119.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "GGG",
-          "p": 59.99,
-          "c": 119.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "GGGG",
-          "p": 59.99,
-          "c": 119.99,
-          "x": null,
-          "a": false
-        }
-      ]
-    },
-    {
       "id": "49269",
       "titulo": "Camiseta Nike Sportswear Club Masculina",
       "url": "https://www.authenticfeet.com.br/camiseta-nike-club-masculina-ar499-7-493/p",
@@ -14951,71 +16381,6 @@
           "t": "GGGG",
           "p": 120.0,
           "c": 120.0,
-          "x": null,
-          "a": false
-        }
-      ]
-    },
-    {
-      "id": "49270",
-      "titulo": "Camiseta Nike Sportswear Club Masculina",
-      "url": "https://www.authenticfeet.com.br/camiseta-nike-club-masculina-ar499-7-686/p",
-      "ref": "AR499-7-686",
-      "tipo": "/Roupas/Masculino/Camisetas/ Camisetas",
-      "tags": [],
-      "publicado": "2020-06-29T00:00:00Z",
-      "imagens": [
-        "https://authenticfeet.vteximg.com.br/arquivos/ids/452548/AR499-7-686-1-AF-800x1000.jpg?v=638586591626870000",
-        "https://authenticfeet.vteximg.com.br/arquivos/ids/454212/AR499-7-686-2-AF-800x1000.jpg?v=638586612387800000",
-        "https://authenticfeet.vteximg.com.br/arquivos/ids/455805/AR499-7-686-3-AF-800x1000.jpg?v=638586618251170000"
-      ],
-      "variantes": [
-        {
-          "t": "PP",
-          "p": 119.99,
-          "c": 119.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "P",
-          "p": 119.99,
-          "c": 119.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "M",
-          "p": 119.99,
-          "c": 119.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "G",
-          "p": 119.99,
-          "c": 119.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "GG",
-          "p": 119.99,
-          "c": 119.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "GGG",
-          "p": 119.99,
-          "c": 119.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "GGGG",
-          "p": 119.99,
-          "c": 119.99,
           "x": null,
           "a": false
         }
@@ -16351,6 +17716,142 @@
       ]
     },
     {
+      "id": "49899",
+      "titulo": "Tênis Nike Air Max Pulse Masculino",
+      "url": "https://www.authenticfeet.com.br/tenis-nike-air-max-pulse-masculino-dr045-3-001/p",
+      "ref": "DR045-3-001",
+      "tipo": "/Tênis/Masculino/Nike/ Tênis",
+      "tags": [],
+      "publicado": "2023-04-29T00:00:00Z",
+      "imagens": [
+        "https://authenticfeet.vteximg.com.br/arquivos/ids/330922/DR045-3-001-1.jpg?v=638200372221200000",
+        "https://authenticfeet.vteximg.com.br/arquivos/ids/331115/DR045-3-001-2.jpg?v=638957124164400000",
+        "https://authenticfeet.vteximg.com.br/arquivos/ids/331308/DR045-3-001-3.jpg?v=638957124164730000",
+        "https://authenticfeet.vteximg.com.br/arquivos/ids/331501/DR045-3-001-4.jpg?v=638957124164730000"
+      ],
+      "variantes": [
+        {
+          "t": "37",
+          "p": 699.99,
+          "c": 1399.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "37.5",
+          "p": 699.99,
+          "c": 1399.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "38",
+          "p": 699.99,
+          "c": 1399.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "39",
+          "p": 699.99,
+          "c": 1399.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "39.5",
+          "p": 699.99,
+          "c": 1399.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "40",
+          "p": 699.99,
+          "c": 1399.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "40.5",
+          "p": 699.99,
+          "c": 1399.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "41",
+          "p": 699.99,
+          "c": 1399.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "42",
+          "p": 699.99,
+          "c": 1399.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "42.5",
+          "p": 699.99,
+          "c": 1399.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "43",
+          "p": 699.99,
+          "c": 1399.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "43.5",
+          "p": 699.99,
+          "c": 1399.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "44",
+          "p": 699.99,
+          "c": 1399.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "45",
+          "p": 699.99,
+          "c": 1399.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "46",
+          "p": 699.99,
+          "c": 1399.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "47",
+          "p": 699.99,
+          "c": 1399.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "48",
+          "p": 699.99,
+          "c": 1399.99,
+          "x": null,
+          "a": false
+        }
+      ]
+    },
+    {
       "id": "50360",
       "titulo": "Tênis Nike Dunk Low Retrô Masculino",
       "url": "https://www.authenticfeet.com.br/tenis-nike-dunk-low-retro-masculino-dj618-8-101/p",
@@ -16481,6 +17982,142 @@
           "t": "43.5",
           "p": 399.99,
           "c": 799.99,
+          "x": null,
+          "a": false
+        }
+      ]
+    },
+    {
+      "id": "50366",
+      "titulo": "Tênis Nike Air Max Plus Masculino",
+      "url": "https://www.authenticfeet.com.br/tenis-nike-air-max-plus-masculino-dm003-2-006/p",
+      "ref": "DM003-2-006",
+      "tipo": "/Tênis/Masculino/Nike/ Tênis",
+      "tags": [],
+      "publicado": "2022-05-25T00:00:00Z",
+      "imagens": [
+        "https://authenticfeet.vteximg.com.br/arquivos/ids/394608/DM003-2-006-1.jpg?v=638404010030270000",
+        "https://authenticfeet.vteximg.com.br/arquivos/ids/398262/DM003-2-006-2.jpg?v=638404170658430000",
+        "https://authenticfeet.vteximg.com.br/arquivos/ids/398263/DM003-2-006-3.jpg?v=638404170782800000",
+        "https://authenticfeet.vteximg.com.br/arquivos/ids/398264/DM003-2-006-4.jpg?v=638404170894070000"
+      ],
+      "variantes": [
+        {
+          "t": "37",
+          "p": 649.99,
+          "c": 1299.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "37.5",
+          "p": 649.99,
+          "c": 1299.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "38",
+          "p": 649.99,
+          "c": 1299.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "39",
+          "p": 649.99,
+          "c": 1299.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "39.5",
+          "p": 649.99,
+          "c": 1299.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "40",
+          "p": 649.99,
+          "c": 1299.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "40.5",
+          "p": 649.99,
+          "c": 1299.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "41",
+          "p": 649.99,
+          "c": 1299.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "42",
+          "p": 649.99,
+          "c": 1299.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "42.5",
+          "p": 649.99,
+          "c": 1299.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "43",
+          "p": 649.99,
+          "c": 1299.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "43.5",
+          "p": 649.99,
+          "c": 1299.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "44",
+          "p": 649.99,
+          "c": 1299.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "45",
+          "p": 649.99,
+          "c": 1299.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "46",
+          "p": 649.99,
+          "c": 1299.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "47",
+          "p": 649.99,
+          "c": 1299.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "48",
+          "p": 649.99,
+          "c": 1299.99,
           "x": null,
           "a": false
         }
@@ -18867,6 +20504,229 @@
       ]
     },
     {
+      "id": "50475",
+      "titulo": "Tênis Nike Air Max 1 Masculino",
+      "url": "https://www.authenticfeet.com.br/tenis-nike-air-max-1-masculino-fd908-2-100/p",
+      "ref": "FD908-2-100",
+      "tipo": "/Tênis/Masculino/Nike/ Tênis",
+      "tags": [],
+      "publicado": "2023-06-29T00:00:00Z",
+      "imagens": [
+        "https://authenticfeet.vteximg.com.br/arquivos/ids/383838/FD908-2-100-1.jpg?v=638310052531900000",
+        "https://authenticfeet.vteximg.com.br/arquivos/ids/383954/FD908-2-100-2.jpg?v=638310053406100000",
+        "https://authenticfeet.vteximg.com.br/arquivos/ids/384070/FD908-2-100-3.jpg?v=638310054112800000",
+        "https://authenticfeet.vteximg.com.br/arquivos/ids/384179/FD908-2-100-4.jpg?v=638310054939830000"
+      ],
+      "variantes": [
+        {
+          "t": "37",
+          "p": 429.99,
+          "c": 1099.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "37.5",
+          "p": 429.99,
+          "c": 1099.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "38",
+          "p": 429.99,
+          "c": 1099.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "39",
+          "p": 429.99,
+          "c": 1099.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "39.5",
+          "p": 429.99,
+          "c": 1099.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "40",
+          "p": 429.99,
+          "c": 1099.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "40.5",
+          "p": 429.99,
+          "c": 1099.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "41",
+          "p": 429.99,
+          "c": 1099.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "42",
+          "p": 429.99,
+          "c": 1099.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "42.5",
+          "p": 429.99,
+          "c": 1099.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "43",
+          "p": 429.99,
+          "c": 1099.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "43.5",
+          "p": 429.99,
+          "c": 1099.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "44",
+          "p": 429.99,
+          "c": 1099.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "45",
+          "p": 429.99,
+          "c": 1099.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "46",
+          "p": 429.99,
+          "c": 1099.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "47",
+          "p": 429.99,
+          "c": 1099.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "48",
+          "p": 429.99,
+          "c": 1099.99,
+          "x": null,
+          "a": false
+        }
+      ]
+    },
+    {
+      "id": "50476",
+      "titulo": "Tênis Nike Air Max 1 Masculino",
+      "url": "https://www.authenticfeet.com.br/tenis-nike-air-max-1-masculino-fd908-2-101/p",
+      "ref": "FD908-2-101",
+      "tipo": "/Tênis/Masculino/Nike/ Tênis",
+      "tags": [],
+      "publicado": "2023-06-29T00:00:00Z",
+      "imagens": [
+        "https://authenticfeet.vteximg.com.br/arquivos/ids/381265/FD908-2-101-1.jpg?v=638297972811770000",
+        "https://authenticfeet.vteximg.com.br/arquivos/ids/381266/FD908-2-101-2.jpg?v=638297972920370000",
+        "https://authenticfeet.vteximg.com.br/arquivos/ids/381267/FD908-2-101-3.jpg?v=638297973026130000",
+        "https://authenticfeet.vteximg.com.br/arquivos/ids/381268/FD908-2-101-4.jpg?v=638297973179600000"
+      ],
+      "variantes": [
+        {
+          "t": "37",
+          "p": 439.99,
+          "c": 1099.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "38",
+          "p": 439.99,
+          "c": 1099.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "39",
+          "p": 439.99,
+          "c": 1099.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "40",
+          "p": 439.99,
+          "c": 1099.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "41",
+          "p": 439.99,
+          "c": 1099.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "42",
+          "p": 439.99,
+          "c": 1099.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "43",
+          "p": 439.99,
+          "c": 1099.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "44",
+          "p": 439.99,
+          "c": 1099.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "45",
+          "p": 439.99,
+          "c": 1099.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "46",
+          "p": 439.99,
+          "c": 1099.99,
+          "x": null,
+          "a": false
+        }
+      ]
+    },
+    {
       "id": "50477",
       "titulo": "Tênis Nike Tech Hera Masculino",
       "url": "https://www.authenticfeet.com.br/tenis-nike-tech-hera-masculino-fj953-2-110/p",
@@ -19649,6 +21509,71 @@
       ]
     },
     {
+      "id": "50511",
+      "titulo": "Camiseta Nike Club Masculina",
+      "url": "https://www.authenticfeet.com.br/camiseta-nike-club-masculina-fd135-8-100/p",
+      "ref": "FD135-8-100",
+      "tipo": "/Roupas/Masculino/Camisetas/ Camisetas",
+      "tags": [],
+      "publicado": "2023-06-29T00:00:00Z",
+      "imagens": [
+        "https://authenticfeet.vteximg.com.br/arquivos/ids/452818/FD135-8-100-1-AF-800x1000.jpg?v=638586592570630000",
+        "https://authenticfeet.vteximg.com.br/arquivos/ids/454482/FD135-8-100-2-AF-800x1000.jpg?v=638586613301100000",
+        "https://authenticfeet.vteximg.com.br/arquivos/ids/455973/FD135-8-100-3-AF-800x1000.jpg?v=638586619045370000"
+      ],
+      "variantes": [
+        {
+          "t": "G",
+          "p": 109.99,
+          "c": 229.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "GG",
+          "p": 109.99,
+          "c": 229.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "GGG",
+          "p": 109.99,
+          "c": 229.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "GGGG",
+          "p": 109.99,
+          "c": 229.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "M",
+          "p": 109.99,
+          "c": 229.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "P",
+          "p": 109.99,
+          "c": 229.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "PP",
+          "p": 109.99,
+          "c": 229.99,
+          "x": null,
+          "a": false
+        }
+      ]
+    },
+    {
       "id": "50514",
       "titulo": "Tênis Nike Dunk Low Retro Masculino",
       "url": "https://www.authenticfeet.com.br/tenis-nike-dunk-low-retro-masculino-fd692-3-001/p",
@@ -19919,8 +21844,8 @@
         },
         {
           "t": "GGG",
-          "p": 280.0,
-          "c": 280.0,
+          "p": 279.99,
+          "c": 279.99,
           "x": null,
           "a": false
         },
@@ -20272,6 +22197,79 @@
           "t": "45",
           "p": 649.99,
           "c": 999.99,
+          "x": null,
+          "a": false
+        }
+      ]
+    },
+    {
+      "id": "51631",
+      "titulo": "Tênis Nike Air Max TW Masculino",
+      "url": "https://www.authenticfeet.com.br/tenis-nike-air-max-tw-masculino-fb915-0-001/p",
+      "ref": "FB915-0-001",
+      "tipo": "/Tênis/Masculino/Nike/ Tênis",
+      "tags": [],
+      "publicado": "2023-09-11T00:00:00Z",
+      "imagens": [
+        "https://authenticfeet.vteximg.com.br/arquivos/ids/391554/FB915-0-001-1.jpg?v=638380013717570000",
+        "https://authenticfeet.vteximg.com.br/arquivos/ids/391633/FB915-0-001-2.jpg?v=638380015172170000",
+        "https://authenticfeet.vteximg.com.br/arquivos/ids/391712/FB915-0-001-3.jpg?v=638380016999330000",
+        "https://authenticfeet.vteximg.com.br/arquivos/ids/391791/FB915-0-001-4.jpg?v=638380017529900000"
+      ],
+      "variantes": [
+        {
+          "t": "38",
+          "p": 599.99,
+          "c": 1299.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "39",
+          "p": 599.99,
+          "c": 1299.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "40",
+          "p": 599.99,
+          "c": 1299.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "41",
+          "p": 599.99,
+          "c": 1299.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "42",
+          "p": 599.99,
+          "c": 1299.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "43",
+          "p": 599.99,
+          "c": 1299.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "44",
+          "p": 599.99,
+          "c": 1299.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "45",
+          "p": 599.99,
+          "c": 1299.99,
           "x": null,
           "a": false
         }
@@ -20907,90 +22905,73 @@
       ]
     },
     {
-      "id": "51672",
-      "titulo": "Camiseta Nike NSW Masculina",
-      "url": "https://www.authenticfeet.com.br/camiseta-nike-nsw-masculina-fv141-4-010/p",
-      "ref": "FV141-4-010",
-      "tipo": "/Roupas/Masculino/Camisetas/ Camisetas",
+      "id": "51669",
+      "titulo": "Tênis Nike Air Max Plus Masculino",
+      "url": "https://www.authenticfeet.com.br/tenis-nike-air-max-plus-masculino-fb972-2-001/p",
+      "ref": "FB972-2-001",
+      "tipo": "/Tênis/Masculino/Nike/ Tênis",
       "tags": [],
       "publicado": "2023-09-11T00:00:00Z",
       "imagens": [
-        "https://authenticfeet.vteximg.com.br/arquivos/ids/453018/FV141-4-010-1-AF-800x1000.jpg?v=638586593245500000",
-        "https://authenticfeet.vteximg.com.br/arquivos/ids/454682/FV141-4-010-2-AF-800x1000.jpg?v=638586613959330000",
-        "https://authenticfeet.vteximg.com.br/arquivos/ids/456126/FV141-4-010-3-AF-800x1000.jpg?v=638586619715170000",
-        "https://authenticfeet.vteximg.com.br/arquivos/ids/456898/FV141-4-010-4-AF-800x1000.jpg?v=638586624511300000"
+        "https://authenticfeet.vteximg.com.br/arquivos/ids/391467/FB972-2-001-1.jpg?v=638375572755900000",
+        "https://authenticfeet.vteximg.com.br/arquivos/ids/391468/FB972-2-001-2.jpg?v=638375572851070000",
+        "https://authenticfeet.vteximg.com.br/arquivos/ids/391469/FB972-2-001-3.jpg?v=638375572940570000",
+        "https://authenticfeet.vteximg.com.br/arquivos/ids/391470/FB972-2-001-4.jpg?v=638375573035770000"
       ],
       "variantes": [
         {
-          "t": "G",
-          "p": 129.99,
-          "c": 299.99,
+          "t": "38",
+          "p": 899.99,
+          "c": 1299.99,
           "x": null,
           "a": false
         },
         {
-          "t": "GG",
-          "p": 129.99,
-          "c": 299.99,
+          "t": "39",
+          "p": 899.99,
+          "c": 1299.99,
           "x": null,
           "a": false
         },
         {
-          "t": "M",
-          "p": 129.99,
-          "c": 299.99,
+          "t": "40",
+          "p": 899.99,
+          "c": 1299.99,
           "x": null,
           "a": false
         },
         {
-          "t": "P",
-          "p": 129.99,
-          "c": 299.99,
-          "x": null,
-          "a": false
-        }
-      ]
-    },
-    {
-      "id": "51673",
-      "titulo": "Camiseta Nike NSW Masculina",
-      "url": "https://www.authenticfeet.com.br/camiseta-nike-nsw-masculina-fv141-4-386/p",
-      "ref": "FV141-4-386",
-      "tipo": "/Roupas/Masculino/Camisetas/ Camisetas",
-      "tags": [],
-      "publicado": "2023-09-11T00:00:00Z",
-      "imagens": [
-        "https://authenticfeet.vteximg.com.br/arquivos/ids/453014/FV141-4-386-1-AF-800x1000.jpg?v=638586593232400000",
-        "https://authenticfeet.vteximg.com.br/arquivos/ids/454678/FV141-4-386-2-AF-800x1000.jpg?v=639034177124100000",
-        "https://authenticfeet.vteximg.com.br/arquivos/ids/456122/FV141-4-386-3-AF-800x1000.jpg?v=639034177124270000",
-        "https://authenticfeet.vteximg.com.br/arquivos/ids/456894/FV141-4-386-4-AF-800x1000.jpg?v=639034177124270000"
-      ],
-      "variantes": [
-        {
-          "t": "G",
-          "p": 129.99,
-          "c": 299.99,
+          "t": "41",
+          "p": 899.99,
+          "c": 1299.99,
           "x": null,
           "a": false
         },
         {
-          "t": "GG",
-          "p": 129.99,
-          "c": 299.99,
+          "t": "42",
+          "p": 899.99,
+          "c": 1299.99,
           "x": null,
           "a": false
         },
         {
-          "t": "M",
-          "p": 129.99,
-          "c": 299.99,
+          "t": "43",
+          "p": 899.99,
+          "c": 1299.99,
           "x": null,
           "a": false
         },
         {
-          "t": "P",
-          "p": 129.99,
-          "c": 299.99,
+          "t": "44",
+          "p": 899.99,
+          "c": 1299.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "45",
+          "p": 899.99,
+          "c": 1299.99,
           "x": null,
           "a": false
         }
@@ -21274,8 +23255,8 @@
       "variantes": [
         {
           "t": "M",
-          "p": 450.0,
-          "c": 450.0,
+          "p": 224.99,
+          "c": 449.99,
           "x": null,
           "a": false
         },
@@ -21993,51 +23974,6 @@
       ]
     },
     {
-      "id": "52214",
-      "titulo": "Jaqueta Nike Sportswear Windrunner Masculina",
-      "url": "https://www.authenticfeet.com.br/jaqueta-nike-sportswear-windrunner-masculina-da000-1-134/p",
-      "ref": "DA000-1-134",
-      "tipo": "/Roupas/Masculino/Jaquetas/ Jaquetas",
-      "tags": [],
-      "publicado": "2020-12-16T00:00:00Z",
-      "imagens": [
-        "https://authenticfeet.vteximg.com.br/arquivos/ids/458311/DA000-1-134-1-AF-800x1000.jpg?v=638587226870500000",
-        "https://authenticfeet.vteximg.com.br/arquivos/ids/459924/DA000-1-134-2-AF-800x1000.jpg?v=638587251906600000",
-        "https://authenticfeet.vteximg.com.br/arquivos/ids/461427/DA000-1-134-3-AF-800x1000.jpg?v=638587259292600000",
-        "https://authenticfeet.vteximg.com.br/arquivos/ids/462509/DA000-1-134-4-AF-800x1000.jpg?v=638587266904930000"
-      ],
-      "variantes": [
-        {
-          "t": "G",
-          "p": 449.99,
-          "c": 599.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "GG",
-          "p": 449.99,
-          "c": 599.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "M",
-          "p": 449.99,
-          "c": 599.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "P",
-          "p": 449.99,
-          "c": 599.99,
-          "x": null,
-          "a": false
-        }
-      ]
-    },
-    {
       "id": "52225",
       "titulo": "Tênis Nike Air Max 1 Ncps Masculino",
       "url": "https://www.authenticfeet.com.br/tenis-nike-air-max-1-ncps-masculino-fz359-0-259/p",
@@ -22685,6 +24621,51 @@
           "t": "P",
           "p": 199.99,
           "c": 279.99,
+          "x": null,
+          "a": false
+        }
+      ]
+    },
+    {
+      "id": "52260",
+      "titulo": "Calça Nike Sportswear Tech Fleece Masculina",
+      "url": "https://www.authenticfeet.com.br/calca-nike--sportswear-tech-fleece-masculina-fb800-2-276/p",
+      "ref": "FB800-2-276",
+      "tipo": "/Roupas/Masculino/Calças/ Calças",
+      "tags": [],
+      "publicado": "2023-06-29T00:00:00Z",
+      "imagens": [
+        "https://authenticfeet.vteximg.com.br/arquivos/ids/446774/FB800-2-276-1-AF-800x1000.jpg?v=638586412751470000",
+        "https://authenticfeet.vteximg.com.br/arquivos/ids/448459/FB800-2-276-2-AF-800x1000.jpg?v=638895637303500000",
+        "https://authenticfeet.vteximg.com.br/arquivos/ids/450038/FB800-2-276-3-AF-800x1000.jpg?v=638895637303670000",
+        "https://authenticfeet.vteximg.com.br/arquivos/ids/451378/FB800-2-276-4-AF-800x1000.jpg?v=638895637303670000"
+      ],
+      "variantes": [
+        {
+          "t": "G",
+          "p": 479.99,
+          "c": 679.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "GG",
+          "p": 479.99,
+          "c": 679.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "M",
+          "p": 479.99,
+          "c": 679.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "P",
+          "p": 479.99,
+          "c": 679.99,
           "x": null,
           "a": false
         }
@@ -23409,8 +25390,8 @@
         },
         {
           "t": "47",
-          "p": 2000.0,
-          "c": 2000.0,
+          "p": 1399.99,
+          "c": 1999.99,
           "x": null,
           "a": false
         },
@@ -23430,8 +25411,8 @@
         },
         {
           "t": "42",
-          "p": 1399.99,
-          "c": 1999.99,
+          "p": 2000.0,
+          "c": 2000.0,
           "x": null,
           "a": false
         },
@@ -23458,15 +25439,15 @@
         },
         {
           "t": "40",
-          "p": 2000.0,
-          "c": 2000.0,
+          "p": 1399.99,
+          "c": 1999.99,
           "x": null,
           "a": false
         },
         {
           "t": "45",
-          "p": 2000.0,
-          "c": 2000.0,
+          "p": 1399.99,
+          "c": 1999.99,
           "x": null,
           "a": false
         },
@@ -23502,6 +25483,72 @@
           "t": "40.5",
           "p": 2000.0,
           "c": 2000.0,
+          "x": null,
+          "a": false
+        }
+      ]
+    },
+    {
+      "id": "53582",
+      "titulo": "Tênis Nike Air Max Plus Masculino",
+      "url": "https://www.authenticfeet.com.br/tenis-nike-air-max-plus-masculino-fd429-0-003/p",
+      "ref": "FD429-0-003",
+      "tipo": "/Tênis/Masculino/Nike/ Tênis",
+      "tags": [],
+      "publicado": "2024-01-22T00:00:00Z",
+      "imagens": [
+        "https://authenticfeet.vteximg.com.br/arquivos/ids/410772/FD429-0-003-1.jpg?v=638460366290500000",
+        "https://authenticfeet.vteximg.com.br/arquivos/ids/410773/FD429-0-003-2.jpg?v=638460366465970000",
+        "https://authenticfeet.vteximg.com.br/arquivos/ids/410774/FD429-0-003-3.jpg?v=638460366734770000",
+        "https://authenticfeet.vteximg.com.br/arquivos/ids/410775/FD429-0-003-4.jpg?v=638460366837170000"
+      ],
+      "variantes": [
+        {
+          "t": "42",
+          "p": 519.99,
+          "c": 1299.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "43",
+          "p": 519.99,
+          "c": 1299.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "44",
+          "p": 519.99,
+          "c": 1299.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "45",
+          "p": 519.99,
+          "c": 1299.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "39",
+          "p": 519.99,
+          "c": 1299.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "40",
+          "p": 519.99,
+          "c": 1299.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "41",
+          "p": 519.99,
+          "c": 1299.99,
           "x": null,
           "a": false
         }
@@ -24570,8 +26617,8 @@
         },
         {
           "t": "42.5",
-          "p": 399.99,
-          "c": 399.99,
+          "p": 400.0,
+          "c": 400.0,
           "x": null,
           "a": false
         },
@@ -24591,15 +26638,15 @@
         },
         {
           "t": "44",
-          "p": 399.99,
-          "c": 399.99,
+          "p": 400.0,
+          "c": 400.0,
           "x": null,
           "a": false
         },
         {
           "t": "45",
-          "p": 400.0,
-          "c": 400.0,
+          "p": 399.99,
+          "c": 399.99,
           "x": null,
           "a": false
         },
@@ -24621,79 +26668,6 @@
           "t": "48",
           "p": 400.0,
           "c": 400.0,
-          "x": null,
-          "a": false
-        }
-      ]
-    },
-    {
-      "id": "53698",
-      "titulo": "Camiseta Nike Sportswear Club Masculina",
-      "url": "https://www.authenticfeet.com.br/camiseta-nike-sportswear-club-masculina-ar499-7-622/p",
-      "ref": "AR499-7-622",
-      "tipo": "/Roupas/Masculino/Camisetas/ Camisetas",
-      "tags": [],
-      "publicado": "2020-06-29T00:00:00Z",
-      "imagens": [
-        "https://authenticfeet.vteximg.com.br/arquivos/ids/453378/AR499-7-622-1-AF-800x1000.jpg?v=638586594443830000",
-        "https://authenticfeet.vteximg.com.br/arquivos/ids/455042/AR499-7-622-2-AF-800x1000.jpg?v=638586615147100000",
-        "https://authenticfeet.vteximg.com.br/arquivos/ids/456376/AR499-7-622-3-AF-800x1000.jpg?v=638586620805870000",
-        "https://authenticfeet.vteximg.com.br/arquivos/ids/457050/AR499-7-622-4-AF-800x1000.jpg?v=638586625399200000"
-      ],
-      "variantes": [
-        {
-          "t": "G",
-          "p": 59.99,
-          "c": 119.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "GG",
-          "p": 59.99,
-          "c": 119.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "GGG",
-          "p": 59.99,
-          "c": 119.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "GGGG",
-          "p": 59.99,
-          "c": 119.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "GGGGG",
-          "p": 59.99,
-          "c": 119.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "M",
-          "p": 59.99,
-          "c": 119.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "P",
-          "p": 59.99,
-          "c": 119.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "PP",
-          "p": 59.99,
-          "c": 119.99,
           "x": null,
           "a": false
         }
@@ -25262,8 +27236,8 @@
       "variantes": [
         {
           "t": "G",
-          "p": 279.99,
-          "c": 279.99,
+          "p": 280.0,
+          "c": 280.0,
           "x": null,
           "a": false
         },
@@ -25311,8 +27285,8 @@
         },
         {
           "t": "PP",
-          "p": 279.99,
-          "c": 279.99,
+          "p": 280.0,
+          "c": 280.0,
           "x": null,
           "a": false
         }
@@ -26007,30 +27981,6 @@
           "c": 1299.99,
           "x": null,
           "a": false
-        }
-      ]
-    },
-    {
-      "id": "53773",
-      "titulo": "Mochila Nike Sportswear RPM 2.0 Unissex",
-      "url": "https://www.authenticfeet.com.br/mochila-nike-sportswear-rpm-2-0-unissex-fd754-4-010/p",
-      "ref": "FD754-4-010",
-      "tipo": "/Acessorios/Masculino/Bolsas e Mochilas/ Mochilas",
-      "tags": [],
-      "publicado": "2024-03-19T00:00:00Z",
-      "imagens": [
-        "https://authenticfeet.vteximg.com.br/arquivos/ids/438860/FD754-4-010-1.jpg?v=638564114495500000",
-        "https://authenticfeet.vteximg.com.br/arquivos/ids/438982/FD754-4-010-2.jpg?v=639210306262530000",
-        "https://authenticfeet.vteximg.com.br/arquivos/ids/439104/FD754-4-010-3.jpg?v=639210306263130000",
-        "https://authenticfeet.vteximg.com.br/arquivos/ids/439219/FD754-4-010-4.jpg?v=639210306263930000"
-      ],
-      "variantes": [
-        {
-          "t": "Mochila Nike Sportswear RPM 2.0 Unissex",
-          "p": 399.99,
-          "c": 799.99,
-          "x": 399.99,
-          "a": true
         }
       ]
     },
@@ -28596,79 +30546,6 @@
       ]
     },
     {
-      "id": "55161",
-      "titulo": "Camiseta Nike Sportswear Club Masculina",
-      "url": "https://www.authenticfeet.com.br/camiseta-nike-sportswear-club-masculina-ar499-7-345/p",
-      "ref": "AR499-7-345",
-      "tipo": "/Roupas/Masculino/Camisetas/ Camisetas",
-      "tags": [],
-      "publicado": "2020-06-29T00:00:00Z",
-      "imagens": [
-        "https://authenticfeet.vteximg.com.br/arquivos/ids/453535/AR499-7-345-1-AF-800x1000.jpg?v=638586594976070000",
-        "https://authenticfeet.vteximg.com.br/arquivos/ids/455199/AR499-7-345-2-AF-800x1000.jpg?v=638586615697700000",
-        "https://authenticfeet.vteximg.com.br/arquivos/ids/456521/AR499-7-345-3-AF-800x1000.jpg?v=638586621380370000",
-        "https://authenticfeet.vteximg.com.br/arquivos/ids/457147/AR499-7-345-4-AF-800x1000.jpg?v=638586625868070000"
-      ],
-      "variantes": [
-        {
-          "t": "G",
-          "p": 59.99,
-          "c": 119.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "GG",
-          "p": 59.99,
-          "c": 119.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "GGG",
-          "p": 59.99,
-          "c": 119.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "GGGG",
-          "p": 59.99,
-          "c": 119.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "GGGGG",
-          "p": 59.99,
-          "c": 119.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "M",
-          "p": 59.99,
-          "c": 119.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "P",
-          "p": 59.99,
-          "c": 119.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "PP",
-          "p": 59.99,
-          "c": 119.99,
-          "x": null,
-          "a": false
-        }
-      ]
-    },
-    {
       "id": "55231",
       "titulo": "Tênis Nike Air Max DN Masculino",
       "url": "https://www.authenticfeet.com.br/tenis-nike-air-max-masculino-dv333-7-101/p",
@@ -28935,203 +30812,6 @@
           "t": "48",
           "p": 1039.99,
           "c": 1299.99,
-          "x": null,
-          "a": false
-        }
-      ]
-    },
-    {
-      "id": "55240",
-      "titulo": "Jaqueta Nike Sportswear Windrunner Masculina",
-      "url": "https://www.authenticfeet.com.br/jaqueta-nike-sportswear-windrunner-masculina-da000-1-018/p",
-      "ref": "DA000-1-018",
-      "tipo": "/Roupas/Masculino/Jaquetas/ Jaquetas",
-      "tags": [],
-      "publicado": "2020-12-16T00:00:00Z",
-      "imagens": [
-        "https://authenticfeet.vteximg.com.br/arquivos/ids/482697/DA000-1-018-1-AF-800x1000.jpg?v=638899270122870000",
-        "https://authenticfeet.vteximg.com.br/arquivos/ids/482698/DA000-1-018-2-AF-800x1000.jpg?v=638899270123000000",
-        "https://authenticfeet.vteximg.com.br/arquivos/ids/482699/DA000-1-018-3-AF-800x1000.jpg?v=638899270123000000",
-        "https://authenticfeet.vteximg.com.br/arquivos/ids/482710/DA000-1-018-4-AF-800x1000.jpg?v=638899270123000000"
-      ],
-      "variantes": [
-        {
-          "t": "G",
-          "p": 479.99,
-          "c": 599.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "GG",
-          "p": 479.99,
-          "c": 599.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "GGG",
-          "p": 479.99,
-          "c": 599.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "GGGG",
-          "p": 479.99,
-          "c": 599.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "M",
-          "p": 479.99,
-          "c": 599.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "P",
-          "p": 479.99,
-          "c": 599.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "PP",
-          "p": 479.99,
-          "c": 599.99,
-          "x": null,
-          "a": false
-        }
-      ]
-    },
-    {
-      "id": "55241",
-      "titulo": "Jaqueta Nike Sportswear Windrunner Masculina",
-      "url": "https://www.authenticfeet.com.br/jaqueta-nike-masculina-da000-1-135/p",
-      "ref": "DA000-1-135",
-      "tipo": "/Roupas/Masculino/Jaquetas/ Jaquetas",
-      "tags": [],
-      "publicado": "2020-12-16T00:00:00Z",
-      "imagens": [
-        "https://authenticfeet.vteximg.com.br/arquivos/ids/477558/DA000-1-135-1-AF-800X1000.jpg?v=638598716319470000",
-        "https://authenticfeet.vteximg.com.br/arquivos/ids/477559/DA000-1-135-2-AF-800X1000.jpg?v=638598716406370000",
-        "https://authenticfeet.vteximg.com.br/arquivos/ids/477560/DA000-1-135-3-AF-800X1000.jpg?v=638598716517230000"
-      ],
-      "variantes": [
-        {
-          "t": "G",
-          "p": 359.99,
-          "c": 599.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "GG",
-          "p": 359.99,
-          "c": 599.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "GGG",
-          "p": 359.99,
-          "c": 599.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "GGGG",
-          "p": 359.99,
-          "c": 599.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "M",
-          "p": 359.99,
-          "c": 599.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "P",
-          "p": 359.99,
-          "c": 599.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "PP",
-          "p": 359.99,
-          "c": 599.99,
-          "x": null,
-          "a": false
-        }
-      ]
-    },
-    {
-      "id": "55242",
-      "titulo": "Jaqueta Nike Sportswear Windrunner Masculina",
-      "url": "https://www.authenticfeet.com.br/jaqueta-nike-sportswear-windrunner-masculina-da000-1-224/p",
-      "ref": "DA000-1-224",
-      "tipo": "/Roupas/Masculino/Jaquetas/ Jaquetas",
-      "tags": [],
-      "publicado": "2020-12-16T00:00:00Z",
-      "imagens": [
-        "https://authenticfeet.vteximg.com.br/arquivos/ids/482703/DA000-1-224-1-AF-800x1000.jpg?v=638899287147300000",
-        "https://authenticfeet.vteximg.com.br/arquivos/ids/482704/DA000-1-224-2-AF-800x1000.jpg?v=638899287147300000",
-        "https://authenticfeet.vteximg.com.br/arquivos/ids/482705/DA000-1-224-3-AF-800x1000.jpg?v=638899287147430000",
-        "https://authenticfeet.vteximg.com.br/arquivos/ids/482706/DA000-1-224-4-AF-800x1000.jpg?v=638899287147430000"
-      ],
-      "variantes": [
-        {
-          "t": "G",
-          "p": 299.99,
-          "c": 599.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "GG",
-          "p": 299.99,
-          "c": 599.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "GGG",
-          "p": 299.99,
-          "c": 599.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "GGGG",
-          "p": 299.99,
-          "c": 599.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "M",
-          "p": 299.99,
-          "c": 599.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "P",
-          "p": 299.99,
-          "c": 599.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "PP",
-          "p": 299.99,
-          "c": 599.99,
           "x": null,
           "a": false
         }
@@ -29648,6 +31328,148 @@
           "t": "PP",
           "p": 549.99,
           "c": 799.99,
+          "x": null,
+          "a": false
+        }
+      ]
+    },
+    {
+      "id": "55257",
+      "titulo": "Shorts Nike Sportswear Tech Fleece Masculino",
+      "url": "https://www.authenticfeet.com.br/shorts-nike-sportswear-tech-fleece-masculino-fb817-1-010/p",
+      "ref": "FB817-1-010",
+      "tipo": "/Roupas/Masculino/Shorts e Bermudas/ Shorts",
+      "tags": [],
+      "publicado": "2023-06-29T00:00:00Z",
+      "imagens": [
+        "https://authenticfeet.vteximg.com.br/arquivos/ids/473198/FB817-1-010-1-AF-800X1000.jpg?v=638592327384130000",
+        "https://authenticfeet.vteximg.com.br/arquivos/ids/473305/FB817-1-010-2-AF-800X1000.jpg?v=639064303911400000"
+      ],
+      "variantes": [
+        {
+          "t": "G",
+          "p": 269.99,
+          "c": 549.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "GG",
+          "p": 269.99,
+          "c": 549.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "GGG",
+          "p": 269.99,
+          "c": 549.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "GGGG",
+          "p": 269.99,
+          "c": 549.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "GGGGG",
+          "p": 269.99,
+          "c": 549.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "M",
+          "p": 269.99,
+          "c": 549.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "P",
+          "p": 269.99,
+          "c": 549.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "PP",
+          "p": 269.99,
+          "c": 549.99,
+          "x": null,
+          "a": false
+        }
+      ]
+    },
+    {
+      "id": "55258",
+      "titulo": "Shorts Nike Sportswear Tech Fleece Masculino",
+      "url": "https://www.authenticfeet.com.br/shorts-nike-masculino-fb817-1-276/p",
+      "ref": "FB817-1-276",
+      "tipo": "/Roupas/Masculino/Shorts e Bermudas/ Shorts",
+      "tags": [],
+      "publicado": "2023-06-29T00:00:00Z",
+      "imagens": [
+        "https://authenticfeet.vteximg.com.br/arquivos/ids/473190/FB817-1-276-1-AF-800X1000.jpg?v=638592327355970000",
+        "https://authenticfeet.vteximg.com.br/arquivos/ids/473297/FB817-1-276-2-AF-800X1000.jpg?v=638592329783970000"
+      ],
+      "variantes": [
+        {
+          "t": "G",
+          "p": 369.99,
+          "c": 549.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "GG",
+          "p": 369.99,
+          "c": 549.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "GGG",
+          "p": 369.99,
+          "c": 549.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "GGGG",
+          "p": 369.99,
+          "c": 549.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "GGGGG",
+          "p": 369.99,
+          "c": 549.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "M",
+          "p": 369.99,
+          "c": 549.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "P",
+          "p": 369.99,
+          "c": 549.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "PP",
+          "p": 369.99,
+          "c": 549.99,
           "x": null,
           "a": false
         }
@@ -30227,79 +32049,6 @@
       ]
     },
     {
-      "id": "55317",
-      "titulo": "Camiseta Nike Sportswear Club Masculina",
-      "url": "https://www.authenticfeet.com.br/camiseta-nike-sportswear-club-masculina-ar499-7-371/p",
-      "ref": "AR499-7-371",
-      "tipo": "/Roupas/Masculino/Camisetas/ Camisetas",
-      "tags": [],
-      "publicado": "2020-06-29T00:00:00Z",
-      "imagens": [
-        "https://authenticfeet.vteximg.com.br/arquivos/ids/453545/AR499-7-371-1-AF-800x1000.jpg?v=638586595015630000",
-        "https://authenticfeet.vteximg.com.br/arquivos/ids/455209/AR499-7-371-2-AF-800x1000.jpg?v=638586615733900000",
-        "https://authenticfeet.vteximg.com.br/arquivos/ids/456531/AR499-7-371-3-AF-800x1000.jpg?v=638586621417770000",
-        "https://authenticfeet.vteximg.com.br/arquivos/ids/457155/AR499-7-371-4-AF-800x1000.jpg?v=638586625905470000"
-      ],
-      "variantes": [
-        {
-          "t": "G",
-          "p": 79.99,
-          "c": 129.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "GG",
-          "p": 79.99,
-          "c": 129.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "GGG",
-          "p": 79.99,
-          "c": 129.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "GGGG",
-          "p": 79.99,
-          "c": 129.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "GGGGG",
-          "p": 79.99,
-          "c": 129.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "M",
-          "p": 79.99,
-          "c": 129.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "P",
-          "p": 79.99,
-          "c": 129.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "PP",
-          "p": 79.99,
-          "c": 129.99,
-          "x": null,
-          "a": false
-        }
-      ]
-    },
-    {
       "id": "55318",
       "titulo": "Camiseta Nike Sportswear Club Masculina",
       "url": "https://www.authenticfeet.com.br/camiseta-nike-sportswear-club-masculina-ar499-7-504/p",
@@ -30502,6 +32251,177 @@
           "t": "48",
           "p": 399.99,
           "c": 799.99,
+          "x": null,
+          "a": false
+        }
+      ]
+    },
+    {
+      "id": "55355",
+      "titulo": "Tênis Nike Air Max Oly Masculino",
+      "url": "https://www.authenticfeet.com.br/tenis-nike-air-max-oly-masculino-fv225-0-100/p",
+      "ref": "FV225-0-100",
+      "tipo": "/Tênis/Masculino/Nike/ Tênis",
+      "tags": [],
+      "publicado": "2024-07-10T00:00:00Z",
+      "imagens": [
+        "https://authenticfeet.vteximg.com.br/arquivos/ids/474262/FV225-0-100-1-AF-800x1000.jpg?v=638592654375030000",
+        "https://authenticfeet.vteximg.com.br/arquivos/ids/474374/FV225-0-100-2-AF-800x1000.jpg?v=638592655020670000",
+        "https://authenticfeet.vteximg.com.br/arquivos/ids/474486/FV225-0-100-3-AF-800x1000.jpg?v=638592655706700000",
+        "https://authenticfeet.vteximg.com.br/arquivos/ids/474596/FV225-0-100-4-AF-800x1000.jpg?v=638592656674370000"
+      ],
+      "variantes": [
+        {
+          "t": "34",
+          "p": 649.99,
+          "c": 1299.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "34.5",
+          "p": 649.99,
+          "c": 1299.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "35",
+          "p": 649.99,
+          "c": 1299.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "35.5",
+          "p": 649.99,
+          "c": 1299.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "36",
+          "p": 649.99,
+          "c": 1299.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "37",
+          "p": 649.99,
+          "c": 1299.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "37.5",
+          "p": 649.99,
+          "c": 1299.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "38",
+          "p": 649.99,
+          "c": 1299.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "39",
+          "p": 649.99,
+          "c": 1299.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "39.5",
+          "p": 649.99,
+          "c": 1299.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "40",
+          "p": 649.99,
+          "c": 1299.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "40.5",
+          "p": 649.99,
+          "c": 1299.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "41",
+          "p": 649.99,
+          "c": 1299.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "42",
+          "p": 649.99,
+          "c": 1299.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "42.5",
+          "p": 649.99,
+          "c": 1299.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "43",
+          "p": 649.99,
+          "c": 1299.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "43.5",
+          "p": 649.99,
+          "c": 1299.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "44",
+          "p": 649.99,
+          "c": 1299.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "45",
+          "p": 649.99,
+          "c": 1299.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "46",
+          "p": 649.99,
+          "c": 1299.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "47",
+          "p": 649.99,
+          "c": 1299.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "48",
+          "p": 649.99,
+          "c": 1299.99,
           "x": null,
           "a": false
         }
@@ -31776,6 +33696,177 @@
       ]
     },
     {
+      "id": "55403",
+      "titulo": "Tênis Nike Air Max 90 Masculino",
+      "url": "https://www.authenticfeet.com.br/tenis-nike-air-max-90-masculino-hf344-9-100/p",
+      "ref": "HF344-9-100",
+      "tipo": "/Tênis/Masculino/Nike/ Tênis",
+      "tags": [],
+      "publicado": "2024-07-11T00:00:00Z",
+      "imagens": [
+        "https://authenticfeet.vteximg.com.br/arquivos/ids/483024/HF344-9-100-1-AF-800x1000.jpg?v=638630461031570000",
+        "https://authenticfeet.vteximg.com.br/arquivos/ids/483025/HF344-9-100-2-AF-800x1000.jpg?v=638630461148530000",
+        "https://authenticfeet.vteximg.com.br/arquivos/ids/483026/HF344-9-100-3-AF-800x1000.jpg?v=638630461233770000",
+        "https://authenticfeet.vteximg.com.br/arquivos/ids/483027/HF344-9-100-4-AF-800x1000.jpg?v=638630461325500000"
+      ],
+      "variantes": [
+        {
+          "t": "37",
+          "p": 659.99,
+          "c": 1099.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "37.5",
+          "p": 659.99,
+          "c": 1099.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "38",
+          "p": 659.99,
+          "c": 1099.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "39",
+          "p": 659.99,
+          "c": 1099.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "39.5",
+          "p": 659.99,
+          "c": 1099.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "40",
+          "p": 659.99,
+          "c": 1099.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "40.5",
+          "p": 659.99,
+          "c": 1099.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "41",
+          "p": 659.99,
+          "c": 1099.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "42",
+          "p": 659.99,
+          "c": 1099.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "42.5",
+          "p": 659.99,
+          "c": 1099.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "43",
+          "p": 659.99,
+          "c": 1099.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "43.5",
+          "p": 659.99,
+          "c": 1099.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "44",
+          "p": 659.99,
+          "c": 1099.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "45",
+          "p": 659.99,
+          "c": 1099.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "46",
+          "p": 659.99,
+          "c": 1099.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "47",
+          "p": 659.99,
+          "c": 1099.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "48",
+          "p": 659.99,
+          "c": 1099.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "49",
+          "p": 659.99,
+          "c": 1099.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "50",
+          "p": 659.99,
+          "c": 1099.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "51",
+          "p": 659.99,
+          "c": 1099.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "52",
+          "p": 659.99,
+          "c": 1099.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "53",
+          "p": 659.99,
+          "c": 1099.99,
+          "x": null,
+          "a": false
+        }
+      ]
+    },
+    {
       "id": "55410",
       "titulo": "Tênis Nike Dunk Low Se Masculino",
       "url": "https://www.authenticfeet.com.br/tenis-nike-dunk-low-se-masculino-hq151-9-030/p",
@@ -32042,6 +34133,72 @@
           "t": "48",
           "p": 449.99,
           "c": 999.99,
+          "x": null,
+          "a": false
+        }
+      ]
+    },
+    {
+      "id": "55426",
+      "titulo": "Camiseta Nike Essential Masculina",
+      "url": "https://www.authenticfeet.com.br/camiseta-nike-essential-masculina-fv772-6-247/p",
+      "ref": "FV772-6-247",
+      "tipo": "/Roupas/Masculino/Camisetas/ Camisetas",
+      "tags": [],
+      "publicado": "2024-07-11T00:00:00Z",
+      "imagens": [
+        "https://authenticfeet.vteximg.com.br/arquivos/ids/458948/FV772-6-247-1-AF-800x1000.jpg?v=638587229135400000",
+        "https://authenticfeet.vteximg.com.br/arquivos/ids/460561/FV772-6-247-2-AF-800x1000.jpg?v=638587254123800000",
+        "https://authenticfeet.vteximg.com.br/arquivos/ids/462018/FV772-6-247-3-AF-800x1000.jpg?v=638587261772670000",
+        "https://authenticfeet.vteximg.com.br/arquivos/ids/462966/FV772-6-247-4-AF-800x1000.jpg?v=638587269023000000"
+      ],
+      "variantes": [
+        {
+          "t": "G",
+          "p": 280.0,
+          "c": 280.0,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "GG",
+          "p": 280.0,
+          "c": 280.0,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "GGG",
+          "p": 280.0,
+          "c": 280.0,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "GGGG",
+          "p": 280.0,
+          "c": 280.0,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "M",
+          "p": 280.0,
+          "c": 280.0,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "P",
+          "p": 280.0,
+          "c": 280.0,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "PP",
+          "p": 279.99,
+          "c": 279.99,
           "x": null,
           "a": false
         }
@@ -32337,78 +34494,6 @@
       ]
     },
     {
-      "id": "55447",
-      "titulo": "Camiseta Nike M90 Masculina",
-      "url": "https://www.authenticfeet.com.br/camiseta-nike-m90-masculina-hf000-1-100/p",
-      "ref": "HF000-1-100",
-      "tipo": "/Roupas/Masculino/Camisetas/ Camisetas",
-      "tags": [],
-      "publicado": "2024-07-11T00:00:00Z",
-      "imagens": [
-        "https://authenticfeet.vteximg.com.br/arquivos/ids/473239/HF000-1-100-1-AF-800X1000.jpg?v=638592327521530000",
-        "https://authenticfeet.vteximg.com.br/arquivos/ids/473346/HF000-1-100-2-AF-800X1000.jpg?v=638592329940900000",
-        "https://authenticfeet.vteximg.com.br/arquivos/ids/473430/HF000-1-100-3-AF-800X1000.jpg?v=638592331233070000"
-      ],
-      "variantes": [
-        {
-          "t": "G",
-          "p": 119.99,
-          "c": 249.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "GG",
-          "p": 119.99,
-          "c": 249.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "GGG",
-          "p": 119.99,
-          "c": 249.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "GGGG",
-          "p": 119.99,
-          "c": 249.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "GGGGG",
-          "p": 119.99,
-          "c": 249.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "M",
-          "p": 119.99,
-          "c": 249.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "P",
-          "p": 119.99,
-          "c": 249.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "PP",
-          "p": 119.99,
-          "c": 249.99,
-          "x": null,
-          "a": false
-        }
-      ]
-    },
-    {
       "id": "55448",
       "titulo": "Camiseta Nike Masculina",
       "url": "https://www.authenticfeet.com.br/camiseta-nike-masculina-hf704-3-010/p",
@@ -32693,71 +34778,71 @@
       ]
     },
     {
-      "id": "56208",
+      "id": "56207",
       "titulo": "Camiseta Nike M90 Masculina",
-      "url": "https://www.authenticfeet.com.br/camiseta-nike-m90-masculina-fv375-1-100/p",
-      "ref": "FV375-1-100",
+      "url": "https://www.authenticfeet.com.br/camiseta-nike-m90-masculina-fv375-1-010/p",
+      "ref": "FV375-1-010",
       "tipo": "/Roupas/Masculino/Camisetas/ Camisetas",
       "tags": [],
       "publicado": "2024-08-21T00:00:00Z",
       "imagens": [
-        "https://authenticfeet.vteximg.com.br/arquivos/ids/481075/FV375-1-100-1-AF-800X1000.jpg?v=638616848729630000",
-        "https://authenticfeet.vteximg.com.br/arquivos/ids/481076/FV375-1-100-2-AF-800X1000.jpg?v=638616848870300000",
-        "https://authenticfeet.vteximg.com.br/arquivos/ids/481077/FV375-1-100-3-AF-800X1000.jpg?v=638616849010600000"
+        "https://authenticfeet.vteximg.com.br/arquivos/ids/480805/FV375-1-010-1-AF-800X1000.jpg?v=638616799457870000",
+        "https://authenticfeet.vteximg.com.br/arquivos/ids/480855/FV375-1-010-2-AF-800X1000.jpg?v=638616799702800000",
+        "https://authenticfeet.vteximg.com.br/arquivos/ids/480856/FV375-1-010-3-AF-800X1000.jpg?v=638616799853700000"
       ],
       "variantes": [
         {
           "t": "G",
-          "p": 159.99,
+          "p": 169.99,
           "c": 229.99,
           "x": null,
           "a": false
         },
         {
           "t": "GG",
-          "p": 159.99,
+          "p": 169.99,
           "c": 229.99,
           "x": null,
           "a": false
         },
         {
           "t": "GGG",
-          "p": 159.99,
+          "p": 169.99,
           "c": 229.99,
           "x": null,
           "a": false
         },
         {
           "t": "GGGG",
-          "p": 159.99,
+          "p": 169.99,
           "c": 229.99,
           "x": null,
           "a": false
         },
         {
           "t": "GGGGG",
-          "p": 159.99,
+          "p": 169.99,
           "c": 229.99,
           "x": null,
           "a": false
         },
         {
           "t": "M",
-          "p": 159.99,
+          "p": 169.99,
           "c": 229.99,
           "x": null,
           "a": false
         },
         {
           "t": "P",
-          "p": 159.99,
+          "p": 169.99,
           "c": 229.99,
           "x": null,
           "a": false
         },
         {
           "t": "PP",
-          "p": 159.99,
+          "p": 169.99,
           "c": 229.99,
           "x": null,
           "a": false
@@ -33445,17 +35530,17 @@
       ]
     },
     {
-      "id": "56624",
+      "id": "56625",
       "titulo": "Camiseta Nike M90 Masculina",
-      "url": "https://www.authenticfeet.com.br/camiseta-nike-m90-masculina-fz540-4-010/p",
-      "ref": "FZ540-4-010",
+      "url": "https://www.authenticfeet.com.br/camiseta-nike-m90-masculina-fz540-4-100/p",
+      "ref": "FZ540-4-100",
       "tipo": "/Roupas/Masculino/Camisetas/ Camisetas",
       "tags": [],
       "publicado": "2024-09-25T00:00:00Z",
       "imagens": [
-        "https://authenticfeet.vteximg.com.br/arquivos/ids/483852/FZ540-4-010-1-AF-800X1000.jpg?v=638648765994900000",
-        "https://authenticfeet.vteximg.com.br/arquivos/ids/483853/FZ540-4-010-2-AF-800X1000.jpg?v=638648766197230000",
-        "https://authenticfeet.vteximg.com.br/arquivos/ids/483854/FZ540-4-010-3-AF-800X1000.jpg?v=638648766462600000"
+        "https://authenticfeet.vteximg.com.br/arquivos/ids/483379/FZ540-4-100-1-AF-800X1000.jpg?v=638635825935530000",
+        "https://authenticfeet.vteximg.com.br/arquivos/ids/483380/FZ540-4-100-2-AF-800X1000.jpg?v=638635826447670000",
+        "https://authenticfeet.vteximg.com.br/arquivos/ids/483381/FZ540-4-100-3-AF-800X1000.jpg?v=638635826586800000"
       ],
       "variantes": [
         {
@@ -34561,6 +36646,177 @@
           "t": "48",
           "p": 839.99,
           "c": 1199.99,
+          "x": null,
+          "a": false
+        }
+      ]
+    },
+    {
+      "id": "56823",
+      "titulo": "Tênis Nike Air Max DN Masculino",
+      "url": "https://www.authenticfeet.com.br/tenis-nike-air-max-masculino-dv333-7-201/p",
+      "ref": "DV333-7-201",
+      "tipo": "/Tênis/Masculino/Nike/ Tênis",
+      "tags": [],
+      "publicado": "2024-01-22T00:00:00Z",
+      "imagens": [
+        "https://authenticfeet.vteximg.com.br/arquivos/ids/483721/DV333-7-201-1-AF-800x1000.jpg?v=638646873140400000",
+        "https://authenticfeet.vteximg.com.br/arquivos/ids/483722/DV333-7-201-2-AF-800x1000.jpg?v=638646873523330000",
+        "https://authenticfeet.vteximg.com.br/arquivos/ids/483723/DV333-7-201-3-AF-800x1000.jpg?v=638646873621200000",
+        "https://authenticfeet.vteximg.com.br/arquivos/ids/483724/DV333-7-201-4-AF-800x1000.jpg?v=638646873716770000"
+      ],
+      "variantes": [
+        {
+          "t": "37",
+          "p": 599.99,
+          "c": 1299.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "37.5",
+          "p": 599.99,
+          "c": 1299.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "38",
+          "p": 599.99,
+          "c": 1299.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "39",
+          "p": 599.99,
+          "c": 1299.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "39.5",
+          "p": 599.99,
+          "c": 1299.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "40",
+          "p": 599.99,
+          "c": 1299.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "40.5",
+          "p": 599.99,
+          "c": 1299.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "41",
+          "p": 599.99,
+          "c": 1299.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "42",
+          "p": 599.99,
+          "c": 1299.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "42.5",
+          "p": 599.99,
+          "c": 1299.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "43",
+          "p": 599.99,
+          "c": 1299.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "43.5",
+          "p": 599.99,
+          "c": 1299.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "44",
+          "p": 599.99,
+          "c": 1299.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "45",
+          "p": 599.99,
+          "c": 1299.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "46",
+          "p": 599.99,
+          "c": 1299.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "47",
+          "p": 599.99,
+          "c": 1299.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "48",
+          "p": 599.99,
+          "c": 1299.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "49",
+          "p": 599.99,
+          "c": 1299.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "50",
+          "p": 599.99,
+          "c": 1299.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "51",
+          "p": 599.99,
+          "c": 1299.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "52",
+          "p": 599.99,
+          "c": 1299.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "53",
+          "p": 599.99,
+          "c": 1299.99,
           "x": null,
           "a": false
         }
@@ -36052,79 +38308,6 @@
       ]
     },
     {
-      "id": "56888",
-      "titulo": "Camiseta Nike Sportswear Club Masculina",
-      "url": "https://www.authenticfeet.com.br/camiseta-nike-club-masculina-ar499-7-819/p",
-      "ref": "AR499-7-819",
-      "tipo": "/Roupas/Masculino/Camisetas/ Camisetas",
-      "tags": [],
-      "publicado": "2020-06-29T00:00:00Z",
-      "imagens": [
-        "https://authenticfeet.vteximg.com.br/arquivos/ids/487902/AR499-7-819-1-AF-800X1000.jpg?v=639064205080300000",
-        "https://authenticfeet.vteximg.com.br/arquivos/ids/487903/AR499-7-819-2-AF-800X1000.jpg?v=639064205080300000",
-        "https://authenticfeet.vteximg.com.br/arquivos/ids/487904/AR499-7-819-3-AF-800X1000.jpg?v=639064205080300000",
-        "https://authenticfeet.vteximg.com.br/arquivos/ids/487905/AR499-7-819-4-AF-800X1000.jpg?v=639064205080300000"
-      ],
-      "variantes": [
-        {
-          "t": "G",
-          "p": 49.99,
-          "c": 119.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "GG",
-          "p": 49.99,
-          "c": 119.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "GGG",
-          "p": 49.99,
-          "c": 119.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "GGGG",
-          "p": 49.99,
-          "c": 119.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "GGGGG",
-          "p": 49.99,
-          "c": 119.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "M",
-          "p": 49.99,
-          "c": 119.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "P",
-          "p": 49.99,
-          "c": 119.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "PP",
-          "p": 49.99,
-          "c": 119.99,
-          "x": null,
-          "a": false
-        }
-      ]
-    },
-    {
       "id": "56890",
       "titulo": "TÊNIS NIKE AIR MAX 90 M",
       "url": "https://www.authenticfeet.com.br/tenis-nike-air-max-90-m-dm002-9-009/p",
@@ -36277,8 +38460,8 @@
       "variantes": [
         {
           "t": "37",
-          "p": 650.0,
-          "c": 650.0,
+          "p": 649.99,
+          "c": 649.99,
           "x": null,
           "a": false
         },
@@ -36333,8 +38516,8 @@
         },
         {
           "t": "42",
-          "p": 650.0,
-          "c": 650.0,
+          "p": 649.99,
+          "c": 649.99,
           "x": null,
           "a": false
         },
@@ -36634,6 +38817,79 @@
         {
           "t": "PP",
           "p": 139.99,
+          "c": 279.99,
+          "x": null,
+          "a": false
+        }
+      ]
+    },
+    {
+      "id": "56896",
+      "titulo": "Camiseta Nike Sportswear Premium Essentials Masculina",
+      "url": "https://www.authenticfeet.com.br/camiseta-nike-masculina-do739-2-783/p",
+      "ref": "DO739-2-783",
+      "tipo": "/Roupas/Masculino/Camisetas/ Camisetas",
+      "tags": [],
+      "publicado": "2024-10-03T00:00:00Z",
+      "imagens": [
+        "https://authenticfeet.vteximg.com.br/arquivos/ids/487927/DO739-2-783-1-AF-800X1000.jpg?v=638669324462900000",
+        "https://authenticfeet.vteximg.com.br/arquivos/ids/487928/DO739-2-783-2-AF-800X1000.jpg?v=638669324560600000",
+        "https://authenticfeet.vteximg.com.br/arquivos/ids/487929/DO739-2-783-3-AF-800X1000.jpg?v=638669324656370000",
+        "https://authenticfeet.vteximg.com.br/arquivos/ids/487930/DO739-2-783-4-AF-800X1000.jpg?v=638669324799900000"
+      ],
+      "variantes": [
+        {
+          "t": "G",
+          "p": 149.99,
+          "c": 279.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "GG",
+          "p": 149.99,
+          "c": 279.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "PP",
+          "p": 149.99,
+          "c": 279.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "GGG",
+          "p": 149.99,
+          "c": 279.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "P",
+          "p": 149.99,
+          "c": 279.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "GGGG",
+          "p": 149.99,
+          "c": 279.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "M",
+          "p": 149.99,
+          "c": 279.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "GGGGG",
+          "p": 149.99,
           "c": 279.99,
           "x": null,
           "a": false
@@ -37070,6 +39326,177 @@
       ]
     },
     {
+      "id": "56904",
+      "titulo": "Tênis Nike Vomero Masculino",
+      "url": "https://www.authenticfeet.com.br/tenis-nike-zoom-vomero-5-masculino-fj415-1-004/p",
+      "ref": "FJ415-1-004",
+      "tipo": "/Tênis/Masculino/Nike/ Tênis",
+      "tags": [],
+      "publicado": "2024-07-10T00:00:00Z",
+      "imagens": [
+        "https://authenticfeet.vteximg.com.br/arquivos/ids/485758/FJ415-1-004-1-AF-800x1000.jpg?v=638804273741230000",
+        "https://authenticfeet.vteximg.com.br/arquivos/ids/485759/FJ415-1-004-2-AF-800x1000.jpg?v=638804273741230000",
+        "https://authenticfeet.vteximg.com.br/arquivos/ids/485760/FJ415-1-004-3-AF-800x1000.jpg?v=638804273741230000",
+        "https://authenticfeet.vteximg.com.br/arquivos/ids/485761/FJ415-1-004-4-AF-800x1000.jpg?v=638804273741230000"
+      ],
+      "variantes": [
+        {
+          "t": "34",
+          "p": 599.99,
+          "c": 1199.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "34.5",
+          "p": 599.99,
+          "c": 1199.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "35",
+          "p": 599.99,
+          "c": 1199.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "35.5",
+          "p": 599.99,
+          "c": 1199.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "36",
+          "p": 599.99,
+          "c": 1199.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "37",
+          "p": 599.99,
+          "c": 1199.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "37.5",
+          "p": 599.99,
+          "c": 1199.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "38",
+          "p": 599.99,
+          "c": 1199.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "39",
+          "p": 599.99,
+          "c": 1199.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "39.5",
+          "p": 599.99,
+          "c": 1199.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "40",
+          "p": 599.99,
+          "c": 1199.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "40.5",
+          "p": 599.99,
+          "c": 1199.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "41",
+          "p": 599.99,
+          "c": 1199.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "42",
+          "p": 599.99,
+          "c": 1199.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "42.5",
+          "p": 599.99,
+          "c": 1199.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "43",
+          "p": 599.99,
+          "c": 1199.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "43.5",
+          "p": 599.99,
+          "c": 1199.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "44",
+          "p": 599.99,
+          "c": 1199.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "45",
+          "p": 599.99,
+          "c": 1199.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "46",
+          "p": 599.99,
+          "c": 1199.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "47",
+          "p": 599.99,
+          "c": 1199.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "48",
+          "p": 599.99,
+          "c": 1199.99,
+          "x": null,
+          "a": false
+        }
+      ]
+    },
+    {
       "id": "56906",
       "titulo": "Shorts Nike Club Flow Masculino",
       "url": "https://www.authenticfeet.com.br/shorts-nike-club-flow-masculino-fn330-7-224/p",
@@ -37283,6 +39710,79 @@
           "t": "PP",
           "p": 89.99,
           "c": 229.99,
+          "x": null,
+          "a": false
+        }
+      ]
+    },
+    {
+      "id": "56917",
+      "titulo": "Camiseta Nike M90 Masculina",
+      "url": "https://www.authenticfeet.com.br/camiseta-nike-m90-masculina-fv372-0-010/p",
+      "ref": "FV372-0-010",
+      "tipo": "/Roupas/Masculino/Camisetas/ Camisetas",
+      "tags": [],
+      "publicado": "2024-10-03T00:00:00Z",
+      "imagens": [
+        "https://authenticfeet.vteximg.com.br/arquivos/ids/487972/FV372-0-010-1-AF-800X1000.jpg?v=639064308626130000",
+        "https://authenticfeet.vteximg.com.br/arquivos/ids/487973/FV372-0-010-2-AF-800X1000.jpg?v=639064308626130000",
+        "https://authenticfeet.vteximg.com.br/arquivos/ids/487974/FV372-0-010-3-AF-800X1000.jpg?v=639064308626130000",
+        "https://authenticfeet.vteximg.com.br/arquivos/ids/487975/FV372-0-010-4-AF-800X1000.jpg?v=639064308626300000"
+      ],
+      "variantes": [
+        {
+          "t": "G",
+          "p": 129.99,
+          "c": 249.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "GG",
+          "p": 129.99,
+          "c": 249.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "GGG",
+          "p": 129.99,
+          "c": 249.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "GGGG",
+          "p": 129.99,
+          "c": 249.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "GGGGG",
+          "p": 129.99,
+          "c": 249.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "M",
+          "p": 129.99,
+          "c": 249.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "P",
+          "p": 129.99,
+          "c": 249.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "PP",
+          "p": 129.99,
+          "c": 249.99,
           "x": null,
           "a": false
         }
@@ -37938,79 +40438,6 @@
       ]
     },
     {
-      "id": "56933",
-      "titulo": "Camiseta Nike M90 Masculina",
-      "url": "https://www.authenticfeet.com.br/camiseta-nike-m90-masculina-fz797-5-060/p",
-      "ref": "FZ797-5-060",
-      "tipo": "/Roupas/Masculino/Camisetas/ Camisetas",
-      "tags": [],
-      "publicado": "2024-10-03T00:00:00Z",
-      "imagens": [
-        "https://authenticfeet.vteximg.com.br/arquivos/ids/483910/FZ797-5-060-1-AF-800x1000.jpg?v=638651143577770000",
-        "https://authenticfeet.vteximg.com.br/arquivos/ids/483996/FZ797-5-060-2-AF-800x1000.jpg?v=638651144064200000",
-        "https://authenticfeet.vteximg.com.br/arquivos/ids/484076/FZ797-5-060-3-AF-800x1000.jpg?v=638651144694100000",
-        "https://authenticfeet.vteximg.com.br/arquivos/ids/484168/FZ797-5-060-4-AF-800x1000.jpg?v=638651145710900000"
-      ],
-      "variantes": [
-        {
-          "t": "G",
-          "p": 169.99,
-          "c": 279.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "GG",
-          "p": 169.99,
-          "c": 279.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "GGG",
-          "p": 169.99,
-          "c": 279.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "GGGG",
-          "p": 169.99,
-          "c": 279.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "GGGGG",
-          "p": 169.99,
-          "c": 279.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "M",
-          "p": 169.99,
-          "c": 279.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "P",
-          "p": 169.99,
-          "c": 279.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "PP",
-          "p": 169.99,
-          "c": 279.99,
-          "x": null,
-          "a": false
-        }
-      ]
-    },
-    {
       "id": "56934",
       "titulo": "Camiseta Nike Club Masculina",
       "url": "https://www.authenticfeet.com.br/camiseta-nike-club-masculina-fz798-7-010/p",
@@ -38077,79 +40504,6 @@
         {
           "t": "PP",
           "p": 89.99,
-          "c": 229.99,
-          "x": null,
-          "a": false
-        }
-      ]
-    },
-    {
-      "id": "56935",
-      "titulo": "Camiseta Nike Club Masculina",
-      "url": "https://www.authenticfeet.com.br/camiseta-nike-club-masculina-fz798-7-133/p",
-      "ref": "FZ798-7-133",
-      "tipo": "/Roupas/Masculino/Camisetas/ Camisetas",
-      "tags": [],
-      "publicado": "2024-10-03T00:00:00Z",
-      "imagens": [
-        "https://authenticfeet.vteximg.com.br/arquivos/ids/488031/FZ798-7-133-1-AF-800X1000.jpg?v=638669512977300000",
-        "https://authenticfeet.vteximg.com.br/arquivos/ids/488032/FZ798-7-133-2-AF-800X1000.jpg?v=638669513083970000",
-        "https://authenticfeet.vteximg.com.br/arquivos/ids/488033/FZ798-7-133-3-AF-800X1000.jpg?v=638669513219100000",
-        "https://authenticfeet.vteximg.com.br/arquivos/ids/488034/FZ798-7-133-4-AF-800X1000.jpg?v=638669513329500000"
-      ],
-      "variantes": [
-        {
-          "t": "G",
-          "p": 109.99,
-          "c": 229.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "GG",
-          "p": 109.99,
-          "c": 229.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "GGG",
-          "p": 109.99,
-          "c": 229.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "GGGG",
-          "p": 109.99,
-          "c": 229.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "GGGGG",
-          "p": 109.99,
-          "c": 229.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "M",
-          "p": 109.99,
-          "c": 229.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "P",
-          "p": 109.99,
-          "c": 229.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "PP",
-          "p": 109.99,
           "c": 229.99,
           "x": null,
           "a": false
@@ -39270,6 +41624,142 @@
           "t": "48",
           "p": 449.99,
           "c": 899.99,
+          "x": null,
+          "a": false
+        }
+      ]
+    },
+    {
+      "id": "57126",
+      "titulo": "Tênis Nike Air Max Plus Masculino",
+      "url": "https://www.authenticfeet.com.br/tenis-nike-air-max-plus-masculino-fz303-8-001/p",
+      "ref": "FZ303-8-001",
+      "tipo": "/Tênis/Masculino/Nike/ Tênis",
+      "tags": [],
+      "publicado": "2024-10-17T00:00:00Z",
+      "imagens": [
+        "https://authenticfeet.vteximg.com.br/arquivos/ids/490322/FZ303-8-001-1-AF-800x1000.jpg?v=638685094389000000",
+        "https://authenticfeet.vteximg.com.br/arquivos/ids/490323/FZ303-8-001-2-AF-800x1000.jpg?v=638685094494400000",
+        "https://authenticfeet.vteximg.com.br/arquivos/ids/490324/FZ303-8-001-3-AF-800x1000.jpg?v=638685094633400000",
+        "https://authenticfeet.vteximg.com.br/arquivos/ids/490325/FZ303-8-001-4-AF-800x1000.jpg?v=638685094737400000"
+      ],
+      "variantes": [
+        {
+          "t": "37",
+          "p": 829.99,
+          "c": 1299.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "37.5",
+          "p": 829.99,
+          "c": 1299.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "38",
+          "p": 829.99,
+          "c": 1299.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "39",
+          "p": 829.99,
+          "c": 1299.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "39.5",
+          "p": 829.99,
+          "c": 1299.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "40",
+          "p": 829.99,
+          "c": 1299.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "40.5",
+          "p": 829.99,
+          "c": 1299.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "41",
+          "p": 829.99,
+          "c": 1299.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "42",
+          "p": 829.99,
+          "c": 1299.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "42.5",
+          "p": 829.99,
+          "c": 1299.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "43",
+          "p": 829.99,
+          "c": 1299.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "43.5",
+          "p": 829.99,
+          "c": 1299.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "44",
+          "p": 829.99,
+          "c": 1299.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "45",
+          "p": 829.99,
+          "c": 1299.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "46",
+          "p": 829.99,
+          "c": 1299.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "47",
+          "p": 829.99,
+          "c": 1299.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "48",
+          "p": 829.99,
+          "c": 1299.99,
           "x": null,
           "a": false
         }
@@ -40944,6 +43434,65 @@
       ]
     },
     {
+      "id": "58517",
+      "titulo": "Tênis Nike Air Force 1 07 LV8 Masculino",
+      "url": "https://www.authenticfeet.com.br/tenis-nike-air-force-1-07-lv8-masculino-hf289-8-001/p",
+      "ref": "HF289-8-001",
+      "tipo": "/Tênis/Masculino/Nike/ Tênis",
+      "tags": [],
+      "publicado": "2024-12-24T00:00:00Z",
+      "imagens": [
+        "https://authenticfeet.vteximg.com.br/arquivos/ids/494208/HF289-8-001-1-AF-800x1000.jpg?v=638739398917700000",
+        "https://authenticfeet.vteximg.com.br/arquivos/ids/494209/HF289-8-001-2-AF-800x1000.jpg?v=638739399023370000",
+        "https://authenticfeet.vteximg.com.br/arquivos/ids/494210/HF289-8-001-3-AF-800x1000.jpg?v=638739399115670000",
+        "https://authenticfeet.vteximg.com.br/arquivos/ids/494211/HF289-8-001-4-AF-800x1000.jpg?v=638739399543100000"
+      ],
+      "variantes": [
+        {
+          "t": "38",
+          "p": 569.99,
+          "c": 899.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "39",
+          "p": 569.99,
+          "c": 899.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "40",
+          "p": 569.99,
+          "c": 899.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "41",
+          "p": 569.99,
+          "c": 899.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "42",
+          "p": 569.99,
+          "c": 899.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "43",
+          "p": 569.99,
+          "c": 899.99,
+          "x": null,
+          "a": false
+        }
+      ]
+    },
+    {
       "id": "58523",
       "titulo": "Tênis Nike Dunk Low Retro Se Masculino",
       "url": "https://www.authenticfeet.com.br/tenis-nike-dunk-low-retro-se-masculino-hf314-1-200/p",
@@ -41195,6 +43744,65 @@
           "t": "43",
           "p": 449.99,
           "c": 899.99,
+          "x": null,
+          "a": false
+        }
+      ]
+    },
+    {
+      "id": "58529",
+      "titulo": "Tênis Nike Air Max DN SE Masculino",
+      "url": "https://www.authenticfeet.com.br/tenis-nike-air-max-dn-se-masculino-hf553-1-400/p",
+      "ref": "HF553-1-400",
+      "tipo": "/Tênis/Masculino/Nike/ Tênis",
+      "tags": [],
+      "publicado": "2024-12-24T00:00:00Z",
+      "imagens": [
+        "https://authenticfeet.vteximg.com.br/arquivos/ids/494239/HF553-1-400-1-AF-800x1000.jpg?v=638739417058030000",
+        "https://authenticfeet.vteximg.com.br/arquivos/ids/494240/HF553-1-400-2-AF-800x1000.jpg?v=638739417143070000",
+        "https://authenticfeet.vteximg.com.br/arquivos/ids/494241/HF553-1-400-3-AF-800x1000.jpg?v=638739417238230000",
+        "https://authenticfeet.vteximg.com.br/arquivos/ids/494242/HF553-1-400-4-AF-800x1000.jpg?v=638739417341830000"
+      ],
+      "variantes": [
+        {
+          "t": "38",
+          "p": 839.99,
+          "c": 1299.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "39",
+          "p": 839.99,
+          "c": 1299.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "40",
+          "p": 839.99,
+          "c": 1299.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "41",
+          "p": 839.99,
+          "c": 1299.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "42",
+          "p": 839.99,
+          "c": 1299.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "43",
+          "p": 839.99,
+          "c": 1299.99,
           "x": null,
           "a": false
         }
@@ -42018,6 +44626,72 @@
       ]
     },
     {
+      "id": "58579",
+      "titulo": "Tênis Nike Air Max DN Masculino",
+      "url": "https://www.authenticfeet.com.br/tenis-nike-air-max-dn-masculino-hv523-5-002/p",
+      "ref": "HV523-5-002",
+      "tipo": "/Tênis/Masculino/Nike/ Tênis",
+      "tags": [],
+      "publicado": "2024-12-24T00:00:00Z",
+      "imagens": [
+        "https://authenticfeet.vteximg.com.br/arquivos/ids/496182/HV523-5-002-1-AF-800x1000.jpg?v=638772240241200000",
+        "https://authenticfeet.vteximg.com.br/arquivos/ids/496183/HV523-5-002-2-AF-800x1000.jpg?v=638772240355000000",
+        "https://authenticfeet.vteximg.com.br/arquivos/ids/496184/HV523-5-002-3-AF-800x1000.jpg?v=638772240446900000",
+        "https://authenticfeet.vteximg.com.br/arquivos/ids/496185/HV523-5-002-4-AF-800x1000.jpg?v=638772240538530000"
+      ],
+      "variantes": [
+        {
+          "t": "38",
+          "p": 779.99,
+          "c": 1299.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "39",
+          "p": 779.99,
+          "c": 1299.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "40",
+          "p": 779.99,
+          "c": 1299.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "41",
+          "p": 779.99,
+          "c": 1299.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "42",
+          "p": 779.99,
+          "c": 1299.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "43",
+          "p": 779.99,
+          "c": 1299.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "44",
+          "p": 779.99,
+          "c": 1299.99,
+          "x": null,
+          "a": false
+        }
+      ]
+    },
+    {
       "id": "58583",
       "titulo": "Tênis Nike Dunk Low Se Masculino",
       "url": "https://www.authenticfeet.com.br/tenis-nike-dunk-low-se-masculino-hv693-2-299/p",
@@ -42562,51 +45236,6 @@
       ]
     },
     {
-      "id": "58738",
-      "titulo": "Camiseta Nike M90 Masculina",
-      "url": "https://www.authenticfeet.com.br/camiseta-nike-m90-masculina-hj058-4-010/p",
-      "ref": "HJ058-4-010",
-      "tipo": "/Roupas/Masculino/Camisetas/ Camisetas",
-      "tags": [],
-      "publicado": "2024-12-27T00:00:00Z",
-      "imagens": [
-        "https://authenticfeet.vteximg.com.br/arquivos/ids/494045/HJ058-4-010-1-AF-800x1000.jpg?v=639064306747530000",
-        "https://authenticfeet.vteximg.com.br/arquivos/ids/494046/HJ058-4-010-2-AF-800x1000.jpg?v=639064306747530000",
-        "https://authenticfeet.vteximg.com.br/arquivos/ids/494047/HJ058-4-010-3-AF-800x1000.jpg?v=639064306747530000",
-        "https://authenticfeet.vteximg.com.br/arquivos/ids/494048/HJ058-4-010-4-AF-800x1000.jpg?v=639064306747700000"
-      ],
-      "variantes": [
-        {
-          "t": "G",
-          "p": 99.99,
-          "c": 249.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "GG",
-          "p": 99.99,
-          "c": 249.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "M",
-          "p": 99.99,
-          "c": 249.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "P",
-          "p": 99.99,
-          "c": 249.99,
-          "x": null,
-          "a": false
-        }
-      ]
-    },
-    {
       "id": "58739",
       "titulo": "Camiseta Nike M90 Masculina",
       "url": "https://www.authenticfeet.com.br/camiseta-nike-m90-masculina-hj058-4-663/p",
@@ -42695,90 +45324,44 @@
       ]
     },
     {
-      "id": "58741",
-      "titulo": "Camiseta Nike M90 Masculina",
-      "url": "https://www.authenticfeet.com.br/camiseta-nike-m90-masculina-hj059-9-010/p",
-      "ref": "HJ059-9-010",
+      "id": "58776",
+      "titulo": "Camiseta Nike Fitness Masculina",
+      "url": "https://www.authenticfeet.com.br/camiseta-nike-fitness-masculina-hj361-9-010/p",
+      "ref": "HJ361-9-010",
       "tipo": "/Roupas/Masculino/Camisetas/ Camisetas",
       "tags": [],
       "publicado": "2024-12-27T00:00:00Z",
       "imagens": [
-        "https://authenticfeet.vteximg.com.br/arquivos/ids/493799/HJ059-9-010-1-AF-800x1000.jpg?v=638726535466370000",
-        "https://authenticfeet.vteximg.com.br/arquivos/ids/493800/HJ059-9-010-2-AF-800x1000.jpg?v=638726535546700000",
-        "https://authenticfeet.vteximg.com.br/arquivos/ids/493801/HJ059-9-010-3-AF-800x1000.jpg?v=638726535631370000",
-        "https://authenticfeet.vteximg.com.br/arquivos/ids/493802/HJ059-9-010-4-AF-800x1000.jpg?v=638726535697900000"
+        "https://authenticfeet.vteximg.com.br/arquivos/ids/494042/HJ361-9-010-1-AF-800x1000.jpg?v=639033217238100000",
+        "https://authenticfeet.vteximg.com.br/arquivos/ids/494043/HJ361-9-010-2-AF-800x1000.jpg?v=639033217238100000",
+        "https://authenticfeet.vteximg.com.br/arquivos/ids/494044/HJ361-9-010-3-AF-800x1000.jpg?v=639033217238100000"
       ],
       "variantes": [
         {
           "t": "G",
-          "p": 139.99,
-          "c": 249.99,
+          "p": 99.99,
+          "c": 149.99,
           "x": null,
           "a": false
         },
         {
           "t": "GG",
-          "p": 139.99,
-          "c": 249.99,
+          "p": 99.99,
+          "c": 149.99,
           "x": null,
           "a": false
         },
         {
           "t": "M",
-          "p": 139.99,
-          "c": 249.99,
+          "p": 99.99,
+          "c": 149.99,
           "x": null,
           "a": false
         },
         {
           "t": "P",
-          "p": 139.99,
-          "c": 249.99,
-          "x": null,
-          "a": false
-        }
-      ]
-    },
-    {
-      "id": "58742",
-      "titulo": "Camiseta Nike M90 Masculina",
-      "url": "https://www.authenticfeet.com.br/camiseta-nike-m90-masculina-hj059-9-030/p",
-      "ref": "HJ059-9-030",
-      "tipo": "/Roupas/Masculino/Camisetas/ Camisetas",
-      "tags": [],
-      "publicado": "2024-12-27T00:00:00Z",
-      "imagens": [
-        "https://authenticfeet.vteximg.com.br/arquivos/ids/493963/HJ059-9-030-1-AF-800x1000.jpg?v=639233725519200000",
-        "https://authenticfeet.vteximg.com.br/arquivos/ids/493964/HJ059-9-030-2-AF-800x1000.jpg?v=639233725519230000",
-        "https://authenticfeet.vteximg.com.br/arquivos/ids/493965/HJ059-9-030-3-AF-800x1000.jpg?v=639233725519270000",
-        "https://authenticfeet.vteximg.com.br/arquivos/ids/493966/HJ059-9-030-4-AF-800x1000.jpg?v=639233725519300000"
-      ],
-      "variantes": [
-        {
-          "t": "G",
-          "p": 139.99,
-          "c": 249.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "GG",
-          "p": 139.99,
-          "c": 249.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "M",
-          "p": 139.99,
-          "c": 249.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "P",
-          "p": 139.99,
-          "c": 249.99,
+          "p": 99.99,
+          "c": 149.99,
           "x": null,
           "a": false
         }
@@ -43485,6 +46068,177 @@
       ]
     },
     {
+      "id": "59490",
+      "titulo": "Tênis Nike Air Max Plus Masculino",
+      "url": "https://www.authenticfeet.com.br/tenis-nike-air-max-plus-masculino-cv883-8-400/p",
+      "ref": "CV883-8-400",
+      "tipo": "/Tênis/Masculino/Nike/ Tênis",
+      "tags": [],
+      "publicado": "2025-01-27T00:00:00Z",
+      "imagens": [
+        "https://authenticfeet.vteximg.com.br/arquivos/ids/495257/CV883-8-400-1-AF-800x1000.jpg?v=638754044385630000",
+        "https://authenticfeet.vteximg.com.br/arquivos/ids/495258/CV883-8-400-2-AF-800x1000.jpg?v=638754044539400000",
+        "https://authenticfeet.vteximg.com.br/arquivos/ids/495259/CV883-8-400-3-AF-800x1000.jpg?v=638754044673200000",
+        "https://authenticfeet.vteximg.com.br/arquivos/ids/495260/CV883-8-400-4-AF-800x1000.jpg?v=638754044816170000"
+      ],
+      "variantes": [
+        {
+          "t": "34",
+          "p": 899.99,
+          "c": 1299.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "34.5",
+          "p": 899.99,
+          "c": 1299.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "35",
+          "p": 899.99,
+          "c": 1299.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "35.5",
+          "p": 899.99,
+          "c": 1299.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "36",
+          "p": 899.99,
+          "c": 1299.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "37",
+          "p": 899.99,
+          "c": 1299.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "37.5",
+          "p": 899.99,
+          "c": 1299.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "38",
+          "p": 899.99,
+          "c": 1299.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "39",
+          "p": 899.99,
+          "c": 1299.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "39.5",
+          "p": 899.99,
+          "c": 1299.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "40",
+          "p": 899.99,
+          "c": 1299.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "40.5",
+          "p": 899.99,
+          "c": 1299.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "41",
+          "p": 899.99,
+          "c": 1299.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "42",
+          "p": 899.99,
+          "c": 1299.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "42.5",
+          "p": 899.99,
+          "c": 1299.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "43",
+          "p": 899.99,
+          "c": 1299.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "43.5",
+          "p": 899.99,
+          "c": 1299.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "44",
+          "p": 899.99,
+          "c": 1299.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "45",
+          "p": 899.99,
+          "c": 1299.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "46",
+          "p": 899.99,
+          "c": 1299.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "47",
+          "p": 899.99,
+          "c": 1299.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "48",
+          "p": 899.99,
+          "c": 1299.99,
+          "x": null,
+          "a": false
+        }
+      ]
+    },
+    {
       "id": "59496",
       "titulo": "Tênis Nike Cortez Masculino",
       "url": "https://www.authenticfeet.com.br/tenis-nike-cortez-masculino-dm404-4-110/p",
@@ -44134,8 +46888,8 @@
           "t": "38",
           "p": 1399.99,
           "c": 1399.99,
-          "x": 1329.99,
-          "a": true
+          "x": null,
+          "a": false
         },
         {
           "t": "39",
@@ -44311,6 +47065,58 @@
         {
           "t": "44",
           "p": 1039.99,
+          "c": 1299.99,
+          "x": null,
+          "a": false
+        }
+      ]
+    },
+    {
+      "id": "60301",
+      "titulo": "Tênis Nike Air Max DN Masculino",
+      "url": "https://www.authenticfeet.com.br/tenis-nike-air-max-dn-masculino-dv333-7-015/p",
+      "ref": "DV333-7-015",
+      "tipo": "/Tênis/Masculino/Nike/ Tênis",
+      "tags": [],
+      "publicado": "2024-01-22T00:00:00Z",
+      "imagens": [
+        "https://authenticfeet.vteximg.com.br/arquivos/ids/499365/DV333-7-015-1-AF-800X1000.jpg?v=638840573634370000",
+        "https://authenticfeet.vteximg.com.br/arquivos/ids/499366/DV333-7-015-2-AF-800X1000.jpg?v=638840573634370000",
+        "https://authenticfeet.vteximg.com.br/arquivos/ids/499367/DV333-7-015-3-AF-800X1000.jpg?v=638840573634370000",
+        "https://authenticfeet.vteximg.com.br/arquivos/ids/499368/DV333-7-015-4-AF-800X1000.jpg?v=638840573634370000"
+      ],
+      "variantes": [
+        {
+          "t": "40",
+          "p": 909.99,
+          "c": 1299.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "41",
+          "p": 909.99,
+          "c": 1299.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "42",
+          "p": 909.99,
+          "c": 1299.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "43",
+          "p": 909.99,
+          "c": 1299.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "44",
+          "p": 909.99,
           "c": 1299.99,
           "x": null,
           "a": false
@@ -45020,6 +47826,65 @@
         {
           "t": "44",
           "p": 899.99,
+          "c": 1499.99,
+          "x": null,
+          "a": false
+        }
+      ]
+    },
+    {
+      "id": "60323",
+      "titulo": "Tênis Nike Air Max DN8 Masculino",
+      "url": "https://www.authenticfeet.com.br/tenis-nike-air-max-dn8-masculino-fq786-0-100/p",
+      "ref": "FQ786-0-100",
+      "tipo": "/Tênis/Masculino/Nike/ Tênis",
+      "tags": [],
+      "publicado": "2024-12-24T00:00:00Z",
+      "imagens": [
+        "https://authenticfeet.vteximg.com.br/arquivos/ids/499389/FQ786-0-100-1-AF-800X1000.jpg?v=638839744568000000",
+        "https://authenticfeet.vteximg.com.br/arquivos/ids/499390/FQ786-0-100-2-AF-800X1000.jpg?v=638839744642000000",
+        "https://authenticfeet.vteximg.com.br/arquivos/ids/499391/FQ786-0-100-3-AF-800X1000.jpg?v=638839744767470000",
+        "https://authenticfeet.vteximg.com.br/arquivos/ids/499392/FQ786-0-100-4-AF-800X1000.jpg?v=638839744881830000"
+      ],
+      "variantes": [
+        {
+          "t": "38",
+          "p": 1499.99,
+          "c": 1499.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "39",
+          "p": 1499.99,
+          "c": 1499.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "40",
+          "p": 1499.99,
+          "c": 1499.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "41",
+          "p": 1499.99,
+          "c": 1499.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "42",
+          "p": 1499.99,
+          "c": 1499.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "43",
+          "p": 1499.99,
           "c": 1499.99,
           "x": null,
           "a": false
@@ -46202,6 +49067,72 @@
       ]
     },
     {
+      "id": "60364",
+      "titulo": "Tênis Nike Air Max DN Masculino",
+      "url": "https://www.authenticfeet.com.br/tenis-nike-air-max-dn-masculino-ib806-5-045/p",
+      "ref": "IB806-5-045",
+      "tipo": "/Tênis/Masculino/Nike/ Tênis",
+      "tags": [],
+      "publicado": "2025-03-31T00:00:00Z",
+      "imagens": [
+        "https://authenticfeet.vteximg.com.br/arquivos/ids/498298/IB806-5-045-1-AF-800x1000.jpg?v=638816368264000000",
+        "https://authenticfeet.vteximg.com.br/arquivos/ids/498299/IB806-5-045-2-AF-800x1000.jpg?v=638816368619800000",
+        "https://authenticfeet.vteximg.com.br/arquivos/ids/498300/IB806-5-045-3-AF-800x1000.jpg?v=638816368683230000",
+        "https://authenticfeet.vteximg.com.br/arquivos/ids/498301/IB806-5-045-4-AF-800x1000.jpg?v=638816368817630000"
+      ],
+      "variantes": [
+        {
+          "t": "38",
+          "p": 649.99,
+          "c": 1299.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "39",
+          "p": 649.99,
+          "c": 1299.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "40",
+          "p": 649.99,
+          "c": 1299.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "41",
+          "p": 649.99,
+          "c": 1299.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "42",
+          "p": 649.99,
+          "c": 1299.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "43",
+          "p": 649.99,
+          "c": 1299.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "44",
+          "p": 649.99,
+          "c": 1299.99,
+          "x": null,
+          "a": false
+        }
+      ]
+    },
+    {
       "id": "60370",
       "titulo": "Tênis Nike P-6000 Masculino",
       "url": "https://www.authenticfeet.com.br/tenis-nike-p-6000-masculino-if066-8-001/p",
@@ -46641,51 +49572,6 @@
       ]
     },
     {
-      "id": "60528",
-      "titulo": "Camiseta Nike Sportswear Max90 Masculina",
-      "url": "https://www.authenticfeet.com.br/camiseta-nike-sportswear-max90-masculina-hj075-0-100/p",
-      "ref": "HJ075-0-100",
-      "tipo": "/Roupas/Masculino/Camisetas/ Camisetas",
-      "tags": [],
-      "publicado": "2025-04-03T00:00:00Z",
-      "imagens": [
-        "https://authenticfeet.vteximg.com.br/arquivos/ids/497558/HJ075-0-100-1-AF-800X1000.jpg?v=638798247841200000",
-        "https://authenticfeet.vteximg.com.br/arquivos/ids/497559/HJ075-0-100-2-AF-800X1000.jpg?v=638798247841200000",
-        "https://authenticfeet.vteximg.com.br/arquivos/ids/497560/HJ075-0-100-3-AF-800X1000.jpg?v=638798247841200000",
-        "https://authenticfeet.vteximg.com.br/arquivos/ids/497561/HJ075-0-100-4-AF-800X1000.jpg?v=638798247841370000"
-      ],
-      "variantes": [
-        {
-          "t": "G",
-          "p": 99.99,
-          "c": 249.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "GG",
-          "p": 99.99,
-          "c": 249.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "M",
-          "p": 99.99,
-          "c": 249.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "P",
-          "p": 99.99,
-          "c": 249.99,
-          "x": null,
-          "a": false
-        }
-      ]
-    },
-    {
       "id": "60582",
       "titulo": "Blusão Nike Club Masculino",
       "url": "https://www.authenticfeet.com.br/blusao-nike-club-masculino-fn385-9-010/p",
@@ -46859,50 +49745,6 @@
           "t": "P",
           "p": 119.99,
           "c": 199.99,
-          "x": null,
-          "a": false
-        }
-      ]
-    },
-    {
-      "id": "60629",
-      "titulo": "Camiseta Nike Sportswear Max90 Masculina",
-      "url": "https://www.authenticfeet.com.br/camiseta-nike-sportswear-max90-masculina-ib138-2-010/p",
-      "ref": "IB138-2-010",
-      "tipo": "/Roupas/Masculino/Camisetas/ Camisetas",
-      "tags": [],
-      "publicado": "2025-04-04T00:00:00Z",
-      "imagens": [
-        "https://authenticfeet.vteximg.com.br/arquivos/ids/499266/IB138-2-010-1-AF-800X1000.jpg?v=638838840749930000",
-        "https://authenticfeet.vteximg.com.br/arquivos/ids/499267/IB138-2-010-2-AF-800X1000.jpg?v=638838840827800000",
-        "https://authenticfeet.vteximg.com.br/arquivos/ids/499269/IB138-2-010-3-AF-800X1000.jpg?v=638838841276070000"
-      ],
-      "variantes": [
-        {
-          "t": "G",
-          "p": 99.99,
-          "c": 229.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "GG",
-          "p": 99.99,
-          "c": 229.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "M",
-          "p": 99.99,
-          "c": 229.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "P",
-          "p": 99.99,
-          "c": 229.99,
           "x": null,
           "a": false
         }
@@ -47626,6 +50468,58 @@
           "c": 449.99,
           "x": 179.99,
           "a": true
+        }
+      ]
+    },
+    {
+      "id": "61675",
+      "titulo": "Shorts Nike Air Masculino",
+      "url": "https://www.authenticfeet.com.br/shorts-nike-air-masculino-hv087-6-133/p",
+      "ref": "HV087-6-133",
+      "tipo": "/Roupas/Masculino/Shorts e Bermudas/ Shorts",
+      "tags": [],
+      "publicado": "2025-06-24T00:00:00Z",
+      "imagens": [
+        "https://authenticfeet.vteximg.com.br/arquivos/ids/503593/HV087-6-133-1-AF-800x1000.jpg?v=638912363199870000",
+        "https://authenticfeet.vteximg.com.br/arquivos/ids/503594/HV087-6-133-2-AF-800x1000.jpg?v=638912363317970000",
+        "https://authenticfeet.vteximg.com.br/arquivos/ids/503595/HV087-6-133-3-AF-800x1000.jpg?v=638912363395870000",
+        "https://authenticfeet.vteximg.com.br/arquivos/ids/503596/HV087-6-133-4-AF-800x1000.jpg?v=638912364361670000"
+      ],
+      "variantes": [
+        {
+          "t": "G",
+          "p": 179.99,
+          "c": 449.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "GG",
+          "p": 179.99,
+          "c": 449.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "GGG",
+          "p": 179.99,
+          "c": 449.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "M",
+          "p": 179.99,
+          "c": 449.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "P",
+          "p": 179.99,
+          "c": 449.99,
+          "x": null,
+          "a": false
         }
       ]
     },
@@ -51642,30 +54536,6 @@
       ]
     },
     {
-      "id": "62705",
-      "titulo": "Mochila Nike Sportswear Puffle Mini Unissex",
-      "url": "https://www.authenticfeet.com.br/mochila-nike-sportswear-puffle-mini-unissex-hq669-3-072/p",
-      "ref": "HQ669-3-072",
-      "tipo": "/Acessorios/Masculino/Bolsas e Mochilas/ Mochilas",
-      "tags": [],
-      "publicado": "2025-09-22T00:00:00Z",
-      "imagens": [
-        "https://authenticfeet.vteximg.com.br/arquivos/ids/508639/HQ669-3-072-1-800x1000.jpg?v=639000502260900000",
-        "https://authenticfeet.vteximg.com.br/arquivos/ids/508640/HQ669-3-072-2-800x1000.jpg?v=639000502363130000",
-        "https://authenticfeet.vteximg.com.br/arquivos/ids/508641/HQ669-3-072-3-800x1000.jpg?v=639000502475830000",
-        "https://authenticfeet.vteximg.com.br/arquivos/ids/508642/HQ669-3-072-4-800x1000.jpg?v=639000502608500000"
-      ],
-      "variantes": [
-        {
-          "t": "ÚNICO",
-          "p": 249.99,
-          "c": 499.99,
-          "x": 249.99,
-          "a": true
-        }
-      ]
-    },
-    {
       "id": "62714",
       "titulo": "Tênis Nike P-6000 Masculino",
       "url": "https://www.authenticfeet.com.br/tenis-nike-p-6000-masculino-cd640-4-204/p",
@@ -52970,8 +55840,8 @@
           "t": "P",
           "p": 239.99,
           "c": 599.99,
-          "x": 239.99,
-          "a": true
+          "x": null,
+          "a": false
         }
       ]
     },
@@ -54510,6 +57380,151 @@
       ]
     },
     {
+      "id": "64273",
+      "titulo": "Camiseta Nike Sportswear M90 Air Masculina",
+      "url": "https://www.authenticfeet.com.br/camiseta-nike-sportswear-air-masculina-hv013-5-010/p",
+      "ref": "HV013-5-010",
+      "tipo": "/Roupas/Masculino/Camisetas/ Camisetas",
+      "tags": [],
+      "publicado": "2025-12-19T00:00:00Z",
+      "imagens": [
+        "https://authenticfeet.vteximg.com.br/arquivos/ids/509606/HV013-5-010-1-AF-800x1000.jpg?v=639027019438470000",
+        "https://authenticfeet.vteximg.com.br/arquivos/ids/509607/HV013-5-010-2-AF-800x1000.jpg?v=639027019438470000",
+        "https://authenticfeet.vteximg.com.br/arquivos/ids/509608/HV013-5-010-3-AF-800x1000.jpg?v=639027019438630000"
+      ],
+      "variantes": [
+        {
+          "t": "Camiseta Nike Sportswear M90 Air Masculina",
+          "p": 219.99,
+          "c": 299.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "Camiseta Nike Sportswear M90 Air Masculina",
+          "p": 219.99,
+          "c": 299.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "Camiseta Nike Sportswear M90 Air Masculina",
+          "p": 219.99,
+          "c": 299.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "Camiseta Nike Sportswear M90 Air Masculina",
+          "p": 219.99,
+          "c": 299.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "Camiseta Nike Sportswear M90 Air Masculina",
+          "p": 219.99,
+          "c": 299.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "Camiseta Nike Sportswear M90 Air Masculina",
+          "p": 219.99,
+          "c": 299.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "Camiseta Nike Sportswear M90 Air Masculina",
+          "p": 219.99,
+          "c": 299.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "Camiseta Nike Sportswear M90 Air Masculina",
+          "p": 219.99,
+          "c": 299.99,
+          "x": null,
+          "a": false
+        }
+      ]
+    },
+    {
+      "id": "64275",
+      "titulo": "Camiseta Nike Sportswear M90 Air Masculina",
+      "url": "https://www.authenticfeet.com.br/camiseta-nike-sportswear-air-masculina-hv013-5-619/p",
+      "ref": "HV013-5-619",
+      "tipo": "/Roupas/Masculino/Camisetas/ Camisetas",
+      "tags": [],
+      "publicado": "2025-12-19T00:00:00Z",
+      "imagens": [
+        "https://authenticfeet.vteximg.com.br/arquivos/ids/509609/HV013-5-619-1-AF-800x1000.jpg?v=639032262290500000",
+        "https://authenticfeet.vteximg.com.br/arquivos/ids/509610/HV013-5-619-2-AF-800x1000.jpg?v=639032262290500000",
+        "https://authenticfeet.vteximg.com.br/arquivos/ids/509611/HV013-5-619-3-AF-800x1000.jpg?v=639032262290670000",
+        "https://authenticfeet.vteximg.com.br/arquivos/ids/509612/HV013-5-619-4-AF-800x1000.jpg?v=639032262290670000"
+      ],
+      "variantes": [
+        {
+          "t": "G",
+          "p": 119.99,
+          "c": 299.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "GG",
+          "p": 119.99,
+          "c": 299.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "GGG",
+          "p": 119.99,
+          "c": 299.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "GGGG",
+          "p": 119.99,
+          "c": 299.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "GGGGG",
+          "p": 119.99,
+          "c": 299.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "M",
+          "p": 119.99,
+          "c": 299.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "P",
+          "p": 119.99,
+          "c": 299.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "PP",
+          "p": 119.99,
+          "c": 299.99,
+          "x": null,
+          "a": false
+        }
+      ]
+    },
+    {
       "id": "64277",
       "titulo": "Tênis Nike Air Force 1 ´07 LV8 Masculino",
       "url": "https://www.authenticfeet.com.br/tenis-nike-air-force-1--07-lv8-masculino-hq203-7-006/p",
@@ -55022,30 +58037,6 @@
           "p": 299.99,
           "c": 499.99,
           "x": 299.99,
-          "a": true
-        }
-      ]
-    },
-    {
-      "id": "64290",
-      "titulo": "Mochila Nike Sportswear RPM 2.0 Unissex",
-      "url": "https://www.authenticfeet.com.br/mochila-nike-sportswear-rpm-2-0-unissex-fd754-4-502/p",
-      "ref": "FD754-4-502",
-      "tipo": "/Acessorios/Masculino/Bolsas e Mochilas/ Mochilas",
-      "tags": [],
-      "publicado": "2024-03-19T00:00:00Z",
-      "imagens": [
-        "https://authenticfeet.vteximg.com.br/arquivos/ids/523819/FD754-4-502-1-800x1000.jpg?v=639059120262200000",
-        "https://authenticfeet.vteximg.com.br/arquivos/ids/523820/FD754-4-502-2-800x1000.jpg?v=639059120262330000",
-        "https://authenticfeet.vteximg.com.br/arquivos/ids/523821/FD754-4-502-3-800x1000.jpg?v=639059120262330000",
-        "https://authenticfeet.vteximg.com.br/arquivos/ids/523822/FD754-4-502-4-800x1000.jpg?v=639059120262330000"
-      ],
-      "variantes": [
-        {
-          "t": "ÚNICO",
-          "p": 479.99,
-          "c": 799.99,
-          "x": 479.99,
           "a": true
         }
       ]
@@ -61803,8 +64794,8 @@
           "t": "43",
           "p": 599.99,
           "c": 999.99,
-          "x": 599.99,
-          "a": true
+          "x": null,
+          "a": false
         },
         {
           "t": "43.5",
@@ -62835,8 +65826,8 @@
           "t": "38",
           "p": 599.99,
           "c": 1499.99,
-          "x": 599.99,
-          "a": true
+          "x": null,
+          "a": false
         },
         {
           "t": "39",
@@ -63522,7 +66513,7 @@
           "t": "39",
           "p": 499.99,
           "c": 999.99,
-          "x": 499.99,
+          "x": null,
           "a": false
         },
         {
