@@ -233,6 +233,7 @@ function grupoDe(p) {
 }
 function rotuloGrupo(g) {
   const [marca, tipo, modelo] = g.split('|');
+  if (tipo === '*') return `Tudo da ${marca}`;
   if (tipo === 'tenis') return `Tênis ${modelo} da ${marca}`;
   const s = SUBTIPOS.find(x => x[0] === tipo);
   return `${s ? s[2] : (KIND_LABEL[tipo] || tipo)} da ${marca}`;

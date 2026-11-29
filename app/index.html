@@ -498,7 +498,7 @@ input, select, .panel, .notice, .field input, .search { border-radius: 0 !import
 <div id="toast" class="toast" role="status" hidden></div>
 
 <script src="icones.js"></script>
-<script src="core.js?v=1795981249"></script>
+<script src="core.js?v=1795981528"></script>
 <script>
 /* ---------- Ícones ---------- */
 const ICON = {
@@ -599,19 +599,50 @@ async function load() {
   SX = await get("stockx.json").catch(() => null);
 }
 
-// o app aprende com o "Não curti": cada peça escondida da mesma marca e tipo empurra as parecidas para baixo no feed
-const escondida = p => !!(S.ocultas[p.key] || S.gruposOcultos[grupoDe(p)]);
-// esconde a peça e todas as iguais (mesma marca e tipo; tênis: mesmo modelo). Volta com "Desfazer".
+// "Não curti": some a peça e as PARECIDAS com ela (mesmo tipo, mesmas cores e detalhes, de qualquer marca).
+// Tênis: o mesmo modelo. Depois de 3 "Não curti" na mesma marca, a marca inteira sai (volta pelo Perfil).
+const escondida = p => !!(S.ocultas[p.key] || S.gruposOcultos[p.marca + '|*'] || (p.kind === 'tenis' && S.gruposOcultos[grupoDe(p)]));
+const MARCA_SAI_COM = 3;
+// grupos antigos ("Camisetas da marca X" inteira) viram só a peça escondida, como pedido em 29/11
+if (!store.get('naoCurtiV2', false)) {
+  S.gruposOcultos = Object.fromEntries(Object.entries(S.gruposOcultos).filter(([g]) => g.split('|')[1] === 'tenis'));
+  store.set('gruposOcultos', S.gruposOcultos); store.set('naoCurtiV2', true);
+}
+const subtipoDe = p => { const t = (p.titulo || '').toLowerCase(), s = SUBTIPOS.find(([, re]) => re.test(t)); return s ? s[0] : p.kind; };
+function parecidasParaEsconder(p, max = 15) {
+  if (p.kind === 'tenis') { const g = grupoDe(p); return g ? DATA.produtos.filter(q => q.key !== p.key && grupoDe(q) === g) : []; }
+  const a = tracos(p), sub = subtipoDe(p), preco = evaluate(p).price || 0;
+  if (!a.cores.length && !a.estilo.length) return [];
+  return DATA.produtos.filter(q => q.key !== p.key && q.kind === p.kind && !S.curtidas[q.key] && !escondida(q) && subtipoDe(q) === sub)
+    .map(q => {
+      const b = tracos(q);
+      const cor = a.cores.length ? a.cores.filter(c => b.cores.includes(c)).length / a.cores.length : 0;
+      const est = a.estilo.filter(w => b.estilo.includes(w)).length;
+      return { q, cor, est, sim: cor * 2 + est };
+    })
+    // parecida de verdade: mesma cor E pelo menos um detalhe igual (ou, sem cor no nome, dois detalhes iguais)
+    .filter(x => a.cores.length ? x.cor >= 1 && (x.est >= 1 || !a.estilo.length) : x.est >= 2)
+    .map(x => ({ ...x, e: evaluate(x.q) })).filter(x => x.e.ok && (!preco || (x.e.price >= preco * 0.4 && x.e.price <= preco * 2.5)))
+    .sort((x, y) => y.sim - x.sim).slice(0, max).map(x => x.q);
+}
 let DESFAZER = null;
 function esconderGrupo(p) {
-  const g = grupoDe(p);
   const antes = { ocultas: S.ocultas, grupos: S.gruposOcultos };
-  S.ocultas = { ...S.ocultas, [p.key]: { marca: p.marca, kind: p.kind } };
-  if (g) S.gruposOcultos = { ...S.gruposOcultos, [g]: { em: Date.now() } };
-  const n = g ? DATA.produtos.filter(q => grupoDe(q) === g).length : 1;
+  const iguais = parecidasParaEsconder(p);
+  const novas = { [p.key]: { marca: p.marca, kind: p.kind, em: Date.now() } };
+  for (const q of iguais) novas[q.key] = { marca: q.marca, kind: q.kind, auto: true };
+  S.ocultas = { ...S.ocultas, ...novas };
+  if (p.kind === 'tenis' && grupoDe(p)) S.gruposOcultos = { ...S.gruposOcultos, [grupoDe(p)]: { em: Date.now() } };
+  // 3 "Não curti" na mesma marca (contando só os que você mesmo tocou): a marca sai
+  const daMarca = Object.values(S.ocultas).filter(o => o.marca === p.marca && o.em && !o.auto).length;
+  let msg = iguais.length ? `Escondi essa e ${iguais.length} ${iguais.length > 1 ? 'parecidas' : 'parecida'}` : 'Escondi essa peça';
+  if (daMarca >= MARCA_SAI_COM && !S.gruposOcultos[p.marca + '|*']) {
+    S.gruposOcultos = { ...S.gruposOcultos, [p.marca + '|*']: { em: Date.now() } };
+    msg = `Você não curtiu ${daMarca} peças da ${p.marca}: escondi a marca`;
+  }
   DESFAZER = () => { S.ocultas = antes.ocultas; S.gruposOcultos = antes.grupos; };
   persist();
-  toastAcao(n > 1 ? `Escondi ${n} peças: ${rotuloGrupo(g)}` : 'Escondi essa peça', 'Desfazer');
+  toastAcao(msg, 'Desfazer');
 }
 function toastAcao(msg, botao) {
   const t = document.getElementById('toast');
@@ -676,7 +707,7 @@ function chegouBloco() {
 
 function naoCurtiContagem() {
   const c = {};
-  for (const o of Object.values(S.ocultas)) c[o.marca + '|' + o.kind] = (c[o.marca + '|' + o.kind] || 0) + 1;
+  for (const o of Object.values(S.ocultas)) if (!o.auto) c[o.marca + '|' + o.kind] = (c[o.marca + '|' + o.kind] || 0) + 1;
   return c;
 }
 const naoCurtiPeso = p => Math.min(40, 12 * (naoCurtiContagem()[p.marca + '|' + p.kind] || 0));
@@ -709,7 +740,7 @@ function tile({ p, e }) {
   else if (e.justo?.nivel === 'abaixo') tags.push('<span class="tag t-ok">Preço bom</span>');
   // o coração fica por cima da foto, fora do botão da peça, para curtir sem abrir
   const curti = !!S.curtidas[p.key];
-  return `<div class="tilewrap"><button class="heart ${curti ? 'on' : ''}" data-curti="${esc(p.key)}" aria-pressed="${curti}" aria-label="${curti ? 'Remover curtida' : 'Curtir'}">${icone('salvos', 20, { cheio: curti })}</button><button class="naocurti" data-esconder="${esc(p.key)}" aria-label="Não curti: esconder esta e as iguais">${icone('fechar', 14)}</button><button class="tile" data-open="${esc(p.key)}">
+  return `<div class="tilewrap"><button class="heart ${curti ? 'on' : ''}" data-curti="${esc(p.key)}" aria-pressed="${curti}" aria-label="${curti ? 'Remover curtida' : 'Curtir'}">${icone('salvos', 20, { cheio: curti })}</button><button class="naocurti" data-esconder="${esc(p.key)}" aria-label="Não curti: esconder esta e as parecidas">${icone('fechar', 14)}</button><button class="tile" data-open="${esc(p.key)}">
     <div class="ph"><img loading="lazy" src="${esc(img(p.imagens[0], 540))}" alt=""><div class="tags">${tags.join('')}</div></div>
     <div class="body">
       <span class="brand">${esc(p.marca)}${p.relacao === 'sugerida' ? ' · sugerida' : ''}${e.lojas.length > 1 ? ` · ${e.lojas.length} lojas` : p.ofertas[0].loja.startsWith('Site ') ? '' : ` · ${esc(e.lojas[0].loja)}`}</span>
@@ -1685,6 +1716,8 @@ function openDetail(key) {
   // tamanhos: disponível se existir em alguma loja
   const tam = new Map();
   for (const v of p.ofertas.flatMap(o => o.variantes)) { const l = sizeLabel(v.t); tam.set(l, { t: v.t, a: (tam.get(l)?.a || v.a) }); }
+  // loja que não informa tamanho (Amazon, algumas peças da Nike/Centauro...): não é "Único", é para conferir na loja
+  if (p.group !== 'one' && tam.has('Único')) { const v = tam.get('Único'); tam.delete('Único'); tam.set('Ver tamanhos na loja', { ...v, t: 'Default Title' }); }
   const sizes = [...tam.entries()].map(([l, v]) => `<span class="size ${!v.a ? 'off' : fits(v.t, p.group) && p.group !== 'one' ? 'mine' : ''}">${esc(l)}</span>`).join('');
   const bars = e.ok ? [['Desconto da loja', e.parts.desconto, 45], [`Preço vs. ${KIND_LABEL[p.kind].toLowerCase()} parecidas (mediana ${brl(Math.round(e.med))})`, e.parts.parecidas, 30], ['Menor preço já registrado', e.parts.historico, 15], ...(e.lojas.length > 1 ? [['Comparação entre lojas', e.parts.lojas, 25]] : [])] : [];
   const imp = e.ok && e.lojas.find(l => l.intl) || e.intlDescartado;
@@ -1769,7 +1802,7 @@ function openDetail(key) {
       ${sanfona('Importar', intlBlock)}
       ${sanfona('Histórico de preço', histBlock)}
       ${sanfona('Combinar', miniLook(p))}
-      <button class="btn tertiary" data-ocultar="${esc(key)}" style="margin:16px 0 calc(16px + env(safe-area-inset-bottom, 0px))">Não curti: esconder esta e as iguais</button>
+      <button class="btn tertiary" data-ocultar="${esc(key)}" style="margin:16px 0 calc(16px + env(safe-area-inset-bottom, 0px))">Não curti: esconder esta e as parecidas</button>
     </div>`);
 }
 
