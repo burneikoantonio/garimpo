@@ -1,0 +1,14 @@
+# Lojas nacionais de prata lidas pelo robô para o filtro "Pulseiras e colares" (aba Importados).
+# nome | endereço de busca ({q} = termo) | modelo
+# O robô busca os termos do modelo (correntes-modelos.json), abre cada peça achada e lê nome, preço, preço antigo, fotos e medidas.
+Rei Pratas | https://reipratas.com.br/search?q={q}&type=product ; https://reipratas.com.br/collections/pulseira-prata-masculina ; https://reipratas.com.br/collections/corrente-de-prata-masculina | marinheiro
+Santos Pratas | https://santospratasatacado.com.br/search/?q={q} ; https://santospratasatacado.com.br/prata-925-legitima/pulseiras1/pulseiras-masculinas/ | marinheiro
+Terra da Prata | https://www.terradaprata.com.br/?s={q}&post_type=product | marinheiro
+Marias Prata 925 | https://www.mariasprata925.com.br/search/?q={q} | marinheiro
+Rechia Store | https://www.rechiastore.com.br/search/?q={q} | marinheiro
+Azory Joalheria | https://www.azoryjoalheria.com.br/search/?q={q} | marinheiro
+Old Siller | https://oldsiller.com.br/search?q={q}&type=product | marinheiro
+Céu de Prata | https://www.ceudeprata.com.br/search/?q={q} | marinheiro
+Dalí Joias | https://dalijoias.com.br/search/?q={q} ; https://dalijoias.com.br/prata-masculina/pulseiras-masculinas-de-prata-925/ | marinheiro
+Convex Brasil | https://www.convexbrasil.com.br/loja/busca.php?palavra_busca={q} | marinheiro
+Qbiju | https://www.qbiju.com.br/buscar?q={q} | marinheiro

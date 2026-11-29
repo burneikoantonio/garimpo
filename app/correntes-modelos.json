@@ -1,0 +1,26 @@
+{
+  "_como_usar": "Cada modelo de corrente é um bloco. Para adicionar outro modelo no futuro, copie o bloco 'marinheiro', troque o nome, as palavras e as medidas. Os textos são procurados no nome e na descrição da peça (sem acento, minúsculas).",
+  "geral": {
+    "preco_maximo": 600,
+    "materiais_aceitos": { "Prata 925": "\\b925\\b|prata de lei|sterling|prata macica|prata legitima", "Aço inox": "aco inox|inoxidavel|stainless|\\b316l\\b", "Prata (teor não informado)": "\\bprata\\b|\\bsilver\\b" },
+    "nao_aceitar": "dourad|\\bouro\\b|gold|folhead|banhad|banho|rose|rosé|colorid|esmalt|cravejad|zirc|\\bice\\b|strass|feminin|infantil|semijoia|semi joia|bijuteria|tornozeleira|brinco|anel\\b|pingente avulso|berloque",
+    "tipos": {
+      "Pulseira": { "palavras": "pulseira|bracelet", "comprimento_cm": [19, 22] },
+      "Colar": { "palavras": "corrente|cordao|colar|gargantilha|necklace|chain", "comprimento_cm": [50, 60] }
+    }
+  },
+  "modelos": {
+    "marinheiro": {
+      "nome": "Marinheiro (com barra)",
+      "descricao": "Elos ovais com uma barra central reta. Também chamada de mariner, anchor chain ou elo com barra.",
+      "palavras": "marinheir|mariner|anchor|ancora|elo com barra|piastrine com barra",
+      "buscas": ["mariner", "marinheiro", "anchor chain", "ancora"],
+      "nao_aceitar": "cubana|cuban|grumet|grume\\b|baian|veneziana|rabo de rato|bolinha|tampa de lata|3x1|1x1|2x1|figaro|cartier|cadeado|sem barra|flat|baguete|duplo|dupla|piastrine(?! com barra)|no de marinheiro|elastic|infinit|pingente|berloque|crucifix|medalha",
+      "largura_mm": [3.5, 6],
+      "largura_ideal_mm": [4, 5],
+      "_preco_referencia": "preço normal de mercado (prata 925, 4,5 mm), visto nas lojas em 29/11/2026; 'Preço bom' = até esse valor, proporcional à largura",
+      "preco_referencia": { "Pulseira": 170, "Colar": 300 },
+      "fecho_preferido": "lagosta|mosquet|lobster"
+    }
+  }
+}

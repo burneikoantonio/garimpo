@@ -110,6 +110,8 @@ done | jq -s 'add' > "$TMP/cambio.json" && jq -e '.EUR' "$TMP/cambio.json" >/dev
 # regras de cada loja (desconto no Pix, frete grátis), lidas do site todo dia
 echo "→ Regras das lojas (Pix e frete grátis)"
 ruby lojas_info.rb 2>&1 | sed "s/^/  /" || true
+# pulseiras e colares parecidos com a corrente de referência (correntes-modelos.json, lojas em correntes-lojas.txt)
+echo "Correntes:"; ruby correntes.rb 2>&1 | sed "s/^/  /" || true
 
 # ---------- 1c. Lojas lidas pelo navegador do Mac (ex.: Your ID), salvas em extra/ ----------
 # o robô não consegue abrir essas lojas; a tarefa diária do Mac grava extra/<loja>-<marca>.json e aqui elas entram no catálogo
