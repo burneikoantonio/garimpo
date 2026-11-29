@@ -399,7 +399,7 @@ input, select, .panel, .notice, .field input, .search { border-radius: 0 !import
 .tile { position: relative; background: transparent; border: 0; padding: 0; display: block; }
 .tile .ph { aspect-ratio: 3 / 4.4; margin: 0 !important; border-radius: 0 !important; width: 100% !important; }
 .tile .ph img { object-fit: contain; }
-.tile .body { position: absolute; left: 6px; right: 6px; bottom: 6px; z-index: 1; background: #0d0d0d; color: #f2f2f2; padding: 5px 7px; transform: rotate(-1.5deg); display: grid; gap: 1px; }
+.tile .body { position: relative; margin: -6px 6px 4px; z-index: 1; background: #0d0d0d; color: #f2f2f2; padding: 5px 7px; transform: rotate(-1.5deg); display: grid; gap: 1px; }
 .tile .body .brand { font-size: 10px; color: #8a8a8a; }
 .tile .body .pname { font-size: 11px; color: #f2f2f2; -webkit-line-clamp: 1; line-clamp: 1; }
 .tile .body .prices { gap: 6px; align-items: baseline; }
@@ -498,7 +498,7 @@ input, select, .panel, .notice, .field input, .search { border-radius: 0 !import
 <div id="toast" class="toast" role="status" hidden></div>
 
 <script src="icones.js"></script>
-<script src="core.js?v=1795980869"></script>
+<script src="core.js?v=1795981249"></script>
 <script>
 /* ---------- Ícones ---------- */
 const ICON = {
@@ -1785,6 +1785,22 @@ function voltar() {
   if (!ant) { closeSheet(); render(); return; }
   ant.fn(...ant.args); document.getElementById('sheet').scrollTop = ant.y;
 }
+// arrastar para a esquerda numa peça abre a seguinte da mesma lista de onde ela foi aberta (grade, vitrine, Top...)
+let SEQ = { tipo: null, itens: [] };
+function guardarSequencia(botao, tipo) {
+  const caixa = botao.closest('.grid, .vitrine, .list, .top-lista, .look, .wrap') || document.getElementById('app');
+  const itens = [...new Set([...caixa.querySelectorAll(`[data-${tipo}]`)].map(x => x.dataset[tipo]))];
+  if (itens.length > 1) SEQ = { tipo, itens };
+}
+function proximaPeca(abrir) {
+  if (!ATUAL) return false;
+  const tipo = ATUAL.fn === openDetail ? 'open' : ATUAL.fn === abrirImportado ? 'ffi' : null;
+  if (!tipo || SEQ.tipo !== tipo) return false;
+  const atual = String(ATUAL.args[0]), i = SEQ.itens.indexOf(atual), prox = SEQ.itens[i + 1];
+  if (i < 0 || prox === undefined) return false;
+  if (abrir) { tipo === 'open' ? openDetail(prox) : abrirImportado(+prox); document.getElementById('sheet').scrollTop = 0; }
+  return true;
+}
 function showSheet(html) { const s = document.getElementById('sheet'); s.innerHTML = html; s.hidden = false; s.scrollTop = 0; document.body.style.overflow = 'hidden'; aplicarRecortes(); }
 function closeSheet() { PILHA.length = 0; ATUAL = null; const s = document.getElementById('sheet'); s.hidden = true; s.innerHTML = ''; document.body.style.overflow = ''; }
 let toastT;
@@ -1851,7 +1867,7 @@ document.addEventListener('click', ev => {
   else if ('more' in d) { S.limit += 40; render(); }
   else if (d.recarregar !== undefined) location.reload();
   else if (d.sanfona !== undefined) { const sf = b.closest('.sanfona'); sf.classList.toggle('aberta'); b.setAttribute('aria-expanded', sf.classList.contains('aberta')); }
-  else if (d.open) { navegar(openDetail, d.open); }
+  else if (d.open) { guardarSequencia(b, 'open'); navegar(openDetail, d.open); }
   else if ('alerts' in d) { openAlerts(); }
   else if ('close' in d) { voltar(); }
   else if (d.brand) { S.tab = 'ofertas'; S.qBrand = d.brand; S.q = ''; S.qKind = 'Tudo'; S.limit = 40; render(); window.scrollTo(0, 0); }
@@ -1934,7 +1950,7 @@ document.addEventListener('click', ev => {
   else if (d.fftipo) { FFS.tipo = d.fftipo; render(); }
   else if ('ffsale' in d) { FFS.sale = !FFS.sale; render(); }
   else if (d.tema) { S.tema = d.tema; aplicarTema(); render(); }
-  else if (d.ffi !== undefined) { navegar(abrirImportado, +d.ffi); }
+  else if (d.ffi !== undefined) { guardarSequencia(b, 'ffi'); navegar(abrirImportado, +d.ffi); }
   else if ('filtros' in d) { S.filtrosAbertos = !S.filtrosAbertos; render(); }
   else if ('novas' in d) { Object.assign(S, { tab: 'ofertas', q: '', qKind: 'Tudo', qBrand: 'Todas', qLoja: 'Todas', qSale: false, qBaixou: false, qNovas: true, limit: 40 }); render(); window.scrollTo(0, 0); }
   else if ('limpar' in d) { Object.assign(S, { q: '', qKind: 'Tudo', qBrand: 'Todas', qLoja: 'Todas', qMax: 3000, qSale: false, qBaixou: false, qNovas: false, limit: 40 }); render(); }
@@ -2073,7 +2089,7 @@ function abrirPorLink() {
     }
     e.preventDefault();
     g.dx = dx;
-    if (g.naTela) { const s = sheet(); s.classList.add('arrastando'); s.style.transform = `translateX(${Math.max(0, dx)}px)`; }
+    if (g.naTela) { const s = sheet(); s.classList.add('arrastando'); s.style.transform = `translateX(${dx > 0 ? dx : proximaPeca(false) ? dx : dx * 0.25}px)`; }
     else { const a = app(); a.style.transform = `translateX(${dx * 0.35}px)`; a.style.opacity = String(1 - Math.min(0.5, Math.abs(dx) / 600)); }
   }, { passive: false });
   const soltar = () => {
@@ -2085,7 +2101,17 @@ function abrirPorLink() {
       if (dx > innerWidth * 0.33 || (vel > 0.45 && dx > 40)) {
         s.style.transform = 'translateX(100%)';
         fim(s, () => { s.classList.remove('soltando'); voltar(); s.style.transform = ''; });
-      } else { s.style.transform = ''; fim(s, () => s.classList.remove('soltando')); }
+      } else if ((dx < -innerWidth * 0.25 || (vel < -0.45 && dx < -40)) && proximaPeca(false)) {
+        // arrastou para a esquerda: a peça seguinte da lista entra pela direita
+        s.style.transform = 'translateX(-100%)';
+        fim(s, () => {
+          s.classList.remove('soltando'); proximaPeca(true); s.style.transform = 'translateX(100%)';
+          requestAnimationFrame(() => requestAnimationFrame(() => { s.classList.add('soltando'); s.style.transform = ''; fim(s, () => s.classList.remove('soltando')); }));
+        });
+      } else {
+        if (dx < -60 && !proximaPeca(false)) toast('Essa é a última peça da lista');
+        s.style.transform = ''; fim(s, () => s.classList.remove('soltando'));
+      }
       return;
     }
     const a = app(), i = TABS.findIndex(([k]) => k === S.tab), j = dx < 0 ? i + 1 : i - 1;
