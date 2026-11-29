@@ -68,6 +68,8 @@ async function rodarCanal(n) {
   const site = (process.env.SITE_URL || '').replace(/\/$/, '');
   const link = p => site ? `${site}/#produto=${encodeURIComponent(p.key)}` : undefined;
   const brl = v => 'R$ ' + Math.round(v).toLocaleString('pt-BR');
+  // aviso com várias peças: abre no app uma tela só com elas (#lista=<título>|<chave>,<chave>...)
+  const linkLista = (titulo, ps) => site ? `${site}/#lista=${encodeURIComponent(titulo)}|${ps.slice(0, 40).map(p => encodeURIComponent(p.key)).join(',')}` : undefined;
   const foto = p => p.imagens[0] ? p.imagens[0] + (p.imagens[0].includes('vteximg') ? '' : (p.imagens[0].includes('?') ? '&' : '?') + 'width=400') : undefined;
   let enviadosAgora = 0;
 
@@ -96,7 +98,9 @@ async function rodarCanal(n) {
     }
   }
   if (process.env.TESTE_PUSH) {
-    await enviarPush({ title: 'Achei', message: 'Teste: as notificações do Achei estão chegando direitinho. Toque para abrir o Top da semana.', click: site ? `${site}/#top10` : undefined, tag: 'teste' });
+    // teste: abre uma lista com as 12 melhores ofertas de agora (o mesmo tipo de tela dos avisos com várias peças)
+    const doze = DATA.produtos.map(p => ({ p, e: core.evaluate(p) })).filter(x => x.e.ok && x.e.off > 0).sort((a, b) => b.e.score - a.e.score).slice(0, 12).map(x => x.p);
+    await enviarPush({ title: 'Achei: teste', message: `Toque para ver ${doze.length} ofertas numa lista só, igual aos avisos de "Mais ofertas" e "Resumo do dia".`, click: linkLista(`Teste: ${doze.length} ofertas`, doze), tag: 'teste' });
     console.log(`Teste de notificação: ${pushes.length} celular(es), ${pushOk} enviada(s), ${pushErro} erro(s)`);
     if (!TESTE && prefs) { fs.mkdirSync(path.dirname(PREFS), { recursive: true }); fs.writeFileSync(PREFS, JSON.stringify(prefs)); }
     return;
@@ -156,14 +160,14 @@ async function rodarCanal(n) {
   }
   if (alertas.length > individuais.length) {
     const resto = alertas.slice(individuais.length);
-    await enviar({ title: `Mais ${resto.length} ofertas no Achei`, message: resto.slice(0, 6).map(a => `• ${a.p.marca} ${a.p.titulo}: ${brl(a.e.price)}`).join('\n'), tags: ['shopping'], click: site || undefined });
+    await enviar({ title: `Mais ${resto.length} ofertas no Achei`, message: resto.slice(0, 6).map(a => `• ${a.p.marca} ${a.p.titulo}: ${brl(a.e.price)}`).join('\n'), tags: ['shopping'], click: linkLista(`Mais ${resto.length} ofertas`, resto.map(a => a.p)) });
   }
   for (const a of alertas) enviados[a.chave] = hoje;
 
   // 4. Leva nova de marcas recomendadas: avisa uma vez, no dia em que entra na aba Novas
   const levaHoje = idx.marcas.filter(m => m.relacao === 'sugerida' && !cfg.dispensadas.includes(m.nome) && m.liberada === hoje && (m.arquivos || []).length);
   if (levaHoje.length && !enviados[`leva|${hoje}`]) {
-    await enviar({ title: 'Marcas novas para você', message: `${levaHoje.map(m => m.nome).join(', ')} entraram na aba Marcas. Siga as que gostar.`, tags: ['sparkles'], click: site || undefined });
+    await enviar({ title: 'Marcas novas para você', message: `${levaHoje.map(m => m.nome).join(', ')} entraram na aba Marcas. Siga as que gostar.`, tags: ['sparkles'], click: site ? `${site}/#aba=marcas` : undefined });
     enviados[`leva|${hoje}`] = hoje;
   }
 
@@ -185,7 +189,7 @@ async function rodarCanal(n) {
   // 6. Resumo do dia: na rodada da tarde, se nenhum aviso saiu hoje
   const saiuHoje = Object.values(enviados).includes(hoje);
   if (!saiuHoje && hora >= cfg.resumoAPartirDas && resumo.length) {
-    await enviar({ title: 'Resumo do dia no Achei', message: resumo.map(x => `• ${x.p.marca} ${x.p.titulo}: ${brl(x.e.price)} (-${Math.round(x.e.off * 100)}%)`).join('\n'), tags: ['shopping'], click: site || undefined });
+    await enviar({ title: 'Resumo do dia no Achei', message: resumo.map(x => `• ${x.p.marca} ${x.p.titulo}: ${brl(x.e.price)} (-${Math.round(x.e.off * 100)}%)`).join('\n'), tags: ['shopping'], click: linkLista('Resumo do dia', resumo.map(x => x.p)) });
     enviados[`resumo|${hoje}`] = hoje;
   }
 

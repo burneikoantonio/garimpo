@@ -506,7 +506,7 @@ input, select, .panel, .notice, .field input, .search { border-radius: 0 !import
 <div id="toast" class="toast" role="status" hidden></div>
 
 <script src="icones.js"></script>
-<script src="core.js?v=1795984288"></script>
+<script src="core.js?v=1795986173"></script>
 <script>
 /* ---------- Ícones ---------- */
 const ICON = {
@@ -1487,6 +1487,18 @@ function telaCarregando() {
     <div class="desenhar">${icone(ic, 56)}</div></div>`;
 }
 
+/* ---------- Lista de um aviso com várias peças ("Mais 12 ofertas", "Resumo do dia") ----------
+   O aviso abre o link #lista=<título>|<chave>,<chave>... e esta tela mostra exatamente aquelas peças. */
+function abrirListaAviso(titulo, chaves) {
+  ATUAL = { fn: abrirListaAviso, args: [titulo, chaves] };
+  const achar = k => DATA.produtos.find(p => p.key === k || p.ofertas.some(o => o.key === k));
+  const itens = [...new Set(chaves.map(achar).filter(Boolean))].map(p => ({ p, e: evaluate(p) })).filter(x => x.e.ok);
+  const sumiram = chaves.length - itens.length;
+  showSheet(`<header class="hdr"><div class="wrap"><button class="iconbtn" data-close aria-label="Voltar">${ICON.back}</button><h1 style="font-size:16px">${esc(titulo)}</h1></div></header>
+    <div class="wrap"><p class="section-sub" style="margin:12px 0">${itens.length} ${itens.length === 1 ? 'peça' : 'peças'} do aviso${sumiram > 0 ? ` · ${sumiram} já ${sumiram > 1 ? 'esgotaram ou mudaram' : 'esgotou ou mudou'} desde então` : ''}. Dentro de uma peça, arraste para a esquerda para ver a próxima.</p></div>
+    <div class="grid">${itens.map(tile).join('')}</div>${itens.length ? '' : '<div class="wrap note"><span>As peças deste aviso não estão mais disponíveis no seu tamanho.</span></div>'}`);
+}
+
 /* ---------- Top 10 da semana: a mesma lista que o robô manda no domingo ---------- */
 function abrirTop10(slug = 'tenis') {
   ATUAL = { fn: abrirTop10, args: [slug] };
@@ -2148,6 +2160,11 @@ function abrirPorLink() {
   if (m) openDetail(decodeURIComponent(m[1]));
   else if (location.hash === '#novidades') { Object.assign(S, { tab: 'ofertas', q: '', qKind: 'Tudo', qBrand: 'Todas', qLoja: 'Todas', qSale: false, qBaixou: false, qNovas: true, limit: 40 }); closeSheet(); render(); }
   else if (/^#top10(-\w+)?$/.test(location.hash)) abrirTop10(location.hash.split('-')[1]);
+  else if (location.hash.startsWith('#lista=')) {
+    const [titulo, chaves] = location.hash.slice(7).split('|');
+    closeSheet(); abrirListaAviso(decodeURIComponent(titulo || 'Ofertas do aviso'), (chaves || '').split(',').filter(Boolean).map(decodeURIComponent));
+  }
+  else if (/^#aba=\w+$/.test(location.hash) && VIEWS[location.hash.slice(5)]) { S.tab = location.hash.slice(5); S.limit = 40; closeSheet(); render(); window.scrollTo(0, 0); }
   else return;
   history.replaceState(null, '', location.pathname);
 }
