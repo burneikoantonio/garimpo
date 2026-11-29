@@ -189,6 +189,20 @@ async function rodarCanal(n) {
     enviados[`resumo|${hoje}`] = hoje;
   }
 
+  // 7. Aviso de cada atualização (pedido em 29/11): só no canal principal, com o que chegou nesta rodada
+  if (n === 1) {
+    const rod = (ler('data/novidades.json', { rodadas: [] }).rodadas || [])[0];
+    if (rod) {
+      const novos = new Set(rod.pecas || []), ocult = new Set(prefs?.ocultas || []);
+      const chegaram = DATA.produtos.filter(p => !ocult.has(p.key) && p.ofertas.some(o => novos.has(o.key))).map(p => core.evaluate(p)).filter(e => e.ok).length;
+      const baixaram = DATA.produtos.filter(p => !ocult.has(p.key)).map(p => core.evaluate(p)).filter(e => e.ok && e.baixou).length;
+      const partes = [chegaram ? `${chegaram} ${chegaram > 1 ? 'peças novas' : 'peça nova'} no seu tamanho` : 'nenhuma peça nova no seu tamanho',
+        rod.marcas?.length ? `${rod.marcas.length} ${rod.marcas.length > 1 ? 'marcas novas' : 'marca nova'}` : '',
+        baixaram ? `${baixaram} baixaram de preço` : ''].filter(Boolean);
+      await enviar({ title: 'Achei atualizado', message: `Atualização de ${rod.rotulo || 'agora'}: ${partes.join(', ')}.${chegaram ? ' Toque para ver o que chegou.' : ''}`, tags: ['arrows_counterclockwise'], click: site ? `${site}/#novidades` : undefined, tag: 'atualizacao' });
+    }
+  }
+
   if (!TESTE) fs.writeFileSync(path.join(dir, ARQ_ENVIADOS), JSON.stringify(enviados, null, 1));
   if (!TESTE && prefs) { fs.mkdirSync(path.dirname(PREFS), { recursive: true }); fs.writeFileSync(PREFS, JSON.stringify(prefs)); }  // guarda inscrições limpas
   console.log(`Notificações do Achei: ${pushes.length} celular(es), ${pushOk} enviadas, ${pushErro} erros`);

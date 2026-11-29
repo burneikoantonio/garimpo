@@ -498,7 +498,7 @@ input, select, .panel, .notice, .field input, .search { border-radius: 0 !import
 <div id="toast" class="toast" role="status" hidden></div>
 
 <script src="icones.js"></script>
-<script src="core.js?v=1795981528"></script>
+<script src="core.js?v=1795982206"></script>
 <script>
 /* ---------- Ícones ---------- */
 const ICON = {
@@ -611,7 +611,7 @@ if (!store.get('naoCurtiV2', false)) {
 const subtipoDe = p => { const t = (p.titulo || '').toLowerCase(), s = SUBTIPOS.find(([, re]) => re.test(t)); return s ? s[0] : p.kind; };
 function parecidasParaEsconder(p, max = 15) {
   if (p.kind === 'tenis') { const g = grupoDe(p); return g ? DATA.produtos.filter(q => q.key !== p.key && grupoDe(q) === g) : []; }
-  const a = tracos(p), sub = subtipoDe(p), preco = evaluate(p).price || 0;
+  const a = tracos(p), sub = subtipoDe(p), preco = evaluate(p).price || 0, porMarca = {};   // no máximo 5 parecidas de cada marca
   if (!a.cores.length && !a.estilo.length) return [];
   return DATA.produtos.filter(q => q.key !== p.key && q.kind === p.kind && !S.curtidas[q.key] && !escondida(q) && subtipoDe(q) === sub)
     .map(q => {
@@ -623,7 +623,7 @@ function parecidasParaEsconder(p, max = 15) {
     // parecida de verdade: mesma cor E pelo menos um detalhe igual (ou, sem cor no nome, dois detalhes iguais)
     .filter(x => a.cores.length ? x.cor >= 1 && (x.est >= 1 || !a.estilo.length) : x.est >= 2)
     .map(x => ({ ...x, e: evaluate(x.q) })).filter(x => x.e.ok && (!preco || (x.e.price >= preco * 0.4 && x.e.price <= preco * 2.5)))
-    .sort((x, y) => y.sim - x.sim).slice(0, max).map(x => x.q);
+    .sort((x, y) => y.sim - x.sim).filter(x => (porMarca[x.q.marca] = (porMarca[x.q.marca] || 0) + 1) <= 5).slice(0, max).map(x => x.q);
 }
 let DESFAZER = null;
 function esconderGrupo(p) {
@@ -1718,7 +1718,7 @@ function openDetail(key) {
   for (const v of p.ofertas.flatMap(o => o.variantes)) { const l = sizeLabel(v.t); tam.set(l, { t: v.t, a: (tam.get(l)?.a || v.a) }); }
   // loja que não informa tamanho (Amazon, algumas peças da Nike/Centauro...): não é "Único", é para conferir na loja
   if (p.group !== 'one' && tam.has('Único')) { const v = tam.get('Único'); tam.delete('Único'); tam.set('Ver tamanhos na loja', { ...v, t: 'Default Title' }); }
-  const sizes = [...tam.entries()].map(([l, v]) => `<span class="size ${!v.a ? 'off' : fits(v.t, p.group) && p.group !== 'one' ? 'mine' : ''}">${esc(l)}</span>`).join('');
+  const sizes = [...tam.entries()].map(([l, v]) => `<span class="size ${!v.a ? 'off' : v.t !== 'Default Title' && fits(v.t, p.group) && p.group !== 'one' ? 'mine' : ''}">${esc(l)}</span>`).join('');
   const bars = e.ok ? [['Desconto da loja', e.parts.desconto, 45], [`Preço vs. ${KIND_LABEL[p.kind].toLowerCase()} parecidas (mediana ${brl(Math.round(e.med))})`, e.parts.parecidas, 30], ['Menor preço já registrado', e.parts.historico, 15], ...(e.lojas.length > 1 ? [['Comparação entre lojas', e.parts.lojas, 25]] : [])] : [];
   const imp = e.ok && e.lojas.find(l => l.intl) || e.intlDescartado;
   const brMin = e.ok ? e.lojas.find(l => !l.intl)?.price : null;
@@ -2084,6 +2084,7 @@ prefereClaro?.addEventListener?.('change', () => { if (S.tema === 'auto') aplica
 function abrirPorLink() {
   const m = location.hash.match(/^#produto=(.+)$/);
   if (m) openDetail(decodeURIComponent(m[1]));
+  else if (location.hash === '#novidades') { Object.assign(S, { tab: 'ofertas', q: '', qKind: 'Tudo', qBrand: 'Todas', qLoja: 'Todas', qSale: false, qBaixou: false, qNovas: true, limit: 40 }); closeSheet(); render(); }
   else if (/^#top10(-\w+)?$/.test(location.hash)) abrirTop10(location.hash.split('-')[1]);
   else return;
   history.replaceState(null, '', location.pathname);

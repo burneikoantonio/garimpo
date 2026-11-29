@@ -36,12 +36,22 @@ window.enrUm = async ([id, url]) => {
     if (r.status !== 200) return 'status ' + r.status;
     const t = await r.text();
     const m = t.match(/<script id="__NEXT_DATA__"[^>]*>([\s\S]*?)<\/script>/);
-    if (!m) return 'sem dados';
+    if (!m) {
+      // lojas sem __NEXT_DATA__ (ex.: Shop2gether): as fotos vêm do bloco padrão de produto (ld+json); tamanhos não vêm
+      const lds = [...t.matchAll(/<script type=["']?application\/ld\+json["']?[^>]*>([\s\S]*?)<\/script>/g)]
+        .map(x => { try { return JSON.parse(x[1]); } catch (e) { return null; } }).flatMap(x => x && x['@graph'] ? x['@graph'] : [x]);
+      const prod = lds.find(x => x && x['@type'] === 'Product');
+      if (!prod) return 'sem dados';
+      const im = [].concat(prod.image || []).map(i => typeof i === 'string' ? i : i.url || i.contentUrl).filter(Boolean);
+      ENR.feito[id] = { tam: null, imgs: [...new Set(im)].slice(0, 6) };
+      return 'ok';
+    }
     const nd = JSON.parse(m[1]);
     const sizes = enrAchar(nd, 'sizes');
     const imgs = (enrAchar(nd, 'images') || (enrAchar(nd, 'visualMedias') || []).filter(v => v.type !== 'video')).sort((a, b) => (a.order || 0) - (b.order || 0)).map(i => i.url || i.src).filter(u => u && /\.(jpe?g|png|webp)/i.test(u));
     ENR.feito[id] = {
-      tam: sizes && sizes.filter(s => s.isAvailable !== false && s.hasStock !== false && !s.isMarketplace)   // só o que a própria loja vende.map(s => s.description || s.name || s.size).filter(Boolean),
+      // tamanhos com estoque vendidos pela própria loja (sem vendedores de fora do marketplace)
+      tam: sizes && sizes.filter(s => s.isAvailable !== false && s.hasStock !== false && !s.isMarketplace).map(s => s.description || s.name || s.size).filter(Boolean),
       imgs: [...new Set(imgs)].slice(0, 6),
     };
     return 'ok';
