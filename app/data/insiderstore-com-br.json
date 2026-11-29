@@ -2,7 +2,7 @@
   "marca": "Insider",
   "loja": "Site Insider",
   "site": "insiderstore.com.br",
-  "atualizado": "2026-11-29T20:52:39Z",
+  "atualizado": "2026-11-29T23:49:18Z",
   "produtos": [
     {
       "id": "8956851716245",
@@ -289,7 +289,7 @@
       "variantes": [
         {
           "t": "Default Title",
-          "p": 746.51,
+          "p": 817.61,
           "c": 1044.00,
           "a": true
         }
@@ -318,7 +318,7 @@
       "variantes": [
         {
           "t": "Default Title",
-          "p": 503.10,
+          "p": 574.20,
           "c": 684.00,
           "a": true
         }
@@ -547,7 +547,7 @@
       "variantes": [
         {
           "t": "Default Title",
-          "p": 547.20,
+          "p": 618.30,
           "c": 734.00,
           "a": true
         }
@@ -576,7 +576,7 @@
       "variantes": [
         {
           "t": "Default Title",
-          "p": 607.50,
+          "p": 678.60,
           "c": 844.00,
           "a": true
         }
@@ -721,7 +721,7 @@
       "variantes": [
         {
           "t": "Default Title",
-          "p": 906.30,
+          "p": 977.40,
           "c": 1303.00,
           "a": true
         }
@@ -3966,30 +3966,6 @@
           "a": false
         },
         {
-          "t": "Rust Brown / P",
-          "p": 139.00,
-          "c": 139.00,
-          "a": false
-        },
-        {
-          "t": "Rust Brown / M",
-          "p": 139.00,
-          "c": 139.00,
-          "a": true
-        },
-        {
-          "t": "Rust Brown / G",
-          "p": 139.00,
-          "c": 139.00,
-          "a": false
-        },
-        {
-          "t": "Rust Brown / GG",
-          "p": 139.00,
-          "c": 139.00,
-          "a": true
-        },
-        {
           "t": "Azul / P",
           "p": 139.00,
           "c": 139.00,
@@ -4018,6 +3994,30 @@
           "p": 139.00,
           "c": 139.00,
           "a": false
+        },
+        {
+          "t": "Rust Brown / P",
+          "p": 139.00,
+          "c": 139.00,
+          "a": false
+        },
+        {
+          "t": "Rust Brown / M",
+          "p": 139.00,
+          "c": 139.00,
+          "a": true
+        },
+        {
+          "t": "Rust Brown / G",
+          "p": 139.00,
+          "c": 139.00,
+          "a": false
+        },
+        {
+          "t": "Rust Brown / GG",
+          "p": 139.00,
+          "c": 139.00,
+          "a": true
         },
         {
           "t": "Woodsmoke / P",
@@ -4191,7 +4191,7 @@
           "t": "Comfy Brown / GG",
           "p": 189.00,
           "c": 189.00,
-          "a": true
+          "a": false
         },
         {
           "t": "Comfy Brown / XGG",
@@ -8181,7 +8181,7 @@
           "t": "Azul / G",
           "p": 99.00,
           "c": 169.00,
-          "a": true
+          "a": false
         },
         {
           "t": "Azul / GG",
@@ -8474,7 +8474,7 @@
           "t": "Carmenere / GG",
           "p": 104.00,
           "c": 169.00,
-          "a": true
+          "a": false
         },
         {
           "t": "Carmenere / XGG",
@@ -13394,12 +13394,6 @@
           "p": 0.00,
           "c": 29.00,
           "a": true
-        },
-        {
-          "t": "Preta / 34 a 36",
-          "p": 0.00,
-          "c": 29.00,
-          "a": true
         }
       ]
     },
@@ -14149,42 +14143,6 @@
           "a": false
         },
         {
-          "t": "Nori Green / PP",
-          "p": 104.00,
-          "c": 195.00,
-          "a": true
-        },
-        {
-          "t": "Nori Green / P",
-          "p": 104.00,
-          "c": 199.00,
-          "a": false
-        },
-        {
-          "t": "Nori Green / M",
-          "p": 104.00,
-          "c": 199.00,
-          "a": true
-        },
-        {
-          "t": "Nori Green / G",
-          "p": 104.00,
-          "c": 199.00,
-          "a": false
-        },
-        {
-          "t": "Nori Green / GG",
-          "p": 104.00,
-          "c": 199.00,
-          "a": false
-        },
-        {
-          "t": "Nori Green / XGG",
-          "p": 104.00,
-          "c": 199.00,
-          "a": false
-        },
-        {
           "t": "Preto / PP",
           "p": 104.00,
           "c": 195.00,
@@ -14216,6 +14174,42 @@
         },
         {
           "t": "Preto / XGG",
+          "p": 104.00,
+          "c": 199.00,
+          "a": false
+        },
+        {
+          "t": "Nori Green / PP",
+          "p": 104.00,
+          "c": 195.00,
+          "a": true
+        },
+        {
+          "t": "Nori Green / P",
+          "p": 104.00,
+          "c": 199.00,
+          "a": false
+        },
+        {
+          "t": "Nori Green / M",
+          "p": 104.00,
+          "c": 199.00,
+          "a": false
+        },
+        {
+          "t": "Nori Green / G",
+          "p": 104.00,
+          "c": 199.00,
+          "a": false
+        },
+        {
+          "t": "Nori Green / GG",
+          "p": 104.00,
+          "c": 199.00,
+          "a": false
+        },
+        {
+          "t": "Nori Green / XGG",
           "p": 104.00,
           "c": 199.00,
           "a": false
@@ -15065,7 +15059,7 @@
       "variantes": [
         {
           "t": "Default Title",
-          "p": 251.87,
+          "p": 242.97,
           "c": 368.00,
           "a": true
         }
@@ -20014,18 +20008,6 @@
           "a": true
         },
         {
-          "t": "Preta / PP",
-          "p": 92.00,
-          "c": 169.00,
-          "a": false
-        },
-        {
-          "t": "Preta / XGG",
-          "p": 92.00,
-          "c": 169.00,
-          "a": false
-        },
-        {
           "t": "Nori Green / PP",
           "p": 92.00,
           "c": 169.00,
@@ -20045,6 +20027,18 @@
         },
         {
           "t": "Walnut Brown / XGG",
+          "p": 92.00,
+          "c": 169.00,
+          "a": false
+        },
+        {
+          "t": "Preta / PP",
+          "p": 92.00,
+          "c": 169.00,
+          "a": false
+        },
+        {
+          "t": "Preta / XGG",
           "p": 92.00,
           "c": 169.00,
           "a": false
@@ -22501,7 +22495,7 @@
           "t": "Azul Marinho / PP",
           "p": 153.00,
           "c": 279.00,
-          "a": true
+          "a": false
         },
         {
           "t": "Off White / G",
@@ -24019,7 +24013,7 @@
           "t": "Comfy Brown / GG",
           "p": 179.00,
           "c": 189.00,
-          "a": true
+          "a": false
         },
         {
           "t": "Comfy Brown / XGG",
@@ -24724,7 +24718,7 @@
           "t": "Azul / G",
           "p": 169.00,
           "c": 169.00,
-          "a": true
+          "a": false
         },
         {
           "t": "Azul / GG",
@@ -27637,7 +27631,7 @@
           "t": "Azul / G",
           "p": 169.00,
           "c": 169.00,
-          "a": true
+          "a": false
         },
         {
           "t": "Azul / GG",
@@ -29383,7 +29377,7 @@
       "variantes": [
         {
           "t": "Default Title",
-          "p": 760.92,
+          "p": 715.90,
           "c": 995.00,
           "a": true
         }
@@ -29592,30 +29586,6 @@
       ],
       "variantes": [
         {
-          "t": "Preto / P",
-          "p": 459.00,
-          "c": 459.00,
-          "a": true
-        },
-        {
-          "t": "Preto / M",
-          "p": 459.00,
-          "c": 459.00,
-          "a": true
-        },
-        {
-          "t": "Preto / G",
-          "p": 459.00,
-          "c": 459.00,
-          "a": true
-        },
-        {
-          "t": "Preto / GG",
-          "p": 459.00,
-          "c": 459.00,
-          "a": true
-        },
-        {
           "t": "Amazon Green / P",
           "p": 459.00,
           "c": 459.00,
@@ -29636,6 +29606,30 @@
         {
           "t": "Amazon Green / GG",
           "p": 415.00,
+          "c": 459.00,
+          "a": true
+        },
+        {
+          "t": "Preto / P",
+          "p": 459.00,
+          "c": 459.00,
+          "a": true
+        },
+        {
+          "t": "Preto / M",
+          "p": 459.00,
+          "c": 459.00,
+          "a": true
+        },
+        {
+          "t": "Preto / G",
+          "p": 459.00,
+          "c": 459.00,
+          "a": true
+        },
+        {
+          "t": "Preto / GG",
+          "p": 459.00,
           "c": 459.00,
           "a": true
         },
@@ -30443,7 +30437,7 @@
           "t": "Carmenere / GG",
           "p": 169.00,
           "c": 169.00,
-          "a": true
+          "a": false
         },
         {
           "t": "Carmenere / XGG",
@@ -30916,7 +30910,7 @@
           "t": "Cinnamon Pink / G",
           "p": 69.00,
           "c": 79.00,
-          "a": true
+          "a": false
         },
         {
           "t": "Cinnamon Pink / PP",
@@ -32884,42 +32878,6 @@
           "a": true
         },
         {
-          "t": "Lavender Blue / P",
-          "p": 39.00,
-          "c": 39.00,
-          "a": false
-        },
-        {
-          "t": "Lavender Blue / XGG",
-          "p": 39.00,
-          "c": 39.00,
-          "a": true
-        },
-        {
-          "t": "Lavender Blue / GG",
-          "p": 39.00,
-          "c": 39.00,
-          "a": true
-        },
-        {
-          "t": "Lavender Blue / PP",
-          "p": 39.00,
-          "c": 39.00,
-          "a": true
-        },
-        {
-          "t": "Lavender Blue / M",
-          "p": 39.00,
-          "c": 39.00,
-          "a": false
-        },
-        {
-          "t": "Lavender Blue / G",
-          "p": 39.00,
-          "c": 39.00,
-          "a": false
-        },
-        {
           "t": "Branco / PP",
           "p": 39.00,
           "c": 39.00,
@@ -32954,6 +32912,42 @@
           "p": 39.00,
           "c": 39.00,
           "a": true
+        },
+        {
+          "t": "Lavender Blue / P",
+          "p": 39.00,
+          "c": 39.00,
+          "a": false
+        },
+        {
+          "t": "Lavender Blue / XGG",
+          "p": 39.00,
+          "c": 39.00,
+          "a": true
+        },
+        {
+          "t": "Lavender Blue / GG",
+          "p": 39.00,
+          "c": 39.00,
+          "a": true
+        },
+        {
+          "t": "Lavender Blue / PP",
+          "p": 39.00,
+          "c": 39.00,
+          "a": true
+        },
+        {
+          "t": "Lavender Blue / M",
+          "p": 39.00,
+          "c": 39.00,
+          "a": false
+        },
+        {
+          "t": "Lavender Blue / G",
+          "p": 39.00,
+          "c": 39.00,
+          "a": false
         },
         {
           "t": "Faded Beige / G",
@@ -34039,7 +34033,7 @@
       "variantes": [
         {
           "t": "Default Title",
-          "p": 481.50,
+          "p": 453.01,
           "c": 597.00,
           "a": true
         }
@@ -34295,7 +34289,7 @@
           "t": "Blueish / G",
           "p": 275.00,
           "c": 279.00,
-          "a": true
+          "a": false
         },
         {
           "t": "Blueish / GG",
@@ -34640,42 +34634,6 @@
           "a": true
         },
         {
-          "t": "Lavender Blue / P",
-          "p": 39.00,
-          "c": 39.00,
-          "a": false
-        },
-        {
-          "t": "Lavender Blue / M",
-          "p": 39.00,
-          "c": 39.00,
-          "a": false
-        },
-        {
-          "t": "Lavender Blue / G",
-          "p": 39.00,
-          "c": 39.00,
-          "a": false
-        },
-        {
-          "t": "Lavender Blue / XGG",
-          "p": 39.00,
-          "c": 39.00,
-          "a": true
-        },
-        {
-          "t": "Lavender Blue / GG",
-          "p": 39.00,
-          "c": 39.00,
-          "a": true
-        },
-        {
-          "t": "Lavender Blue / PP",
-          "p": 39.00,
-          "c": 39.00,
-          "a": true
-        },
-        {
           "t": "Branco / GG",
           "p": 39.00,
           "c": 39.00,
@@ -34707,6 +34665,42 @@
         },
         {
           "t": "Branco / G",
+          "p": 39.00,
+          "c": 39.00,
+          "a": true
+        },
+        {
+          "t": "Lavender Blue / P",
+          "p": 39.00,
+          "c": 39.00,
+          "a": false
+        },
+        {
+          "t": "Lavender Blue / M",
+          "p": 39.00,
+          "c": 39.00,
+          "a": false
+        },
+        {
+          "t": "Lavender Blue / G",
+          "p": 39.00,
+          "c": 39.00,
+          "a": false
+        },
+        {
+          "t": "Lavender Blue / XGG",
+          "p": 39.00,
+          "c": 39.00,
+          "a": true
+        },
+        {
+          "t": "Lavender Blue / GG",
+          "p": 39.00,
+          "c": 39.00,
+          "a": true
+        },
+        {
+          "t": "Lavender Blue / PP",
           "p": 39.00,
           "c": 39.00,
           "a": true
@@ -39009,7 +39003,7 @@
           "t": "Azul Marinho / PP",
           "p": 249.00,
           "c": 279.00,
-          "a": true
+          "a": false
         },
         {
           "t": "Preto / G",
@@ -39979,6 +39973,7 @@
         "__lblCust:Últimas Peças|topright|black|white",
         "aerolook",
         "all-feminino",
+        "colecao-flash-promo",
         "futureform",
         "GI-mulher",
         "lançamento",
@@ -40002,145 +39997,145 @@
       "variantes": [
         {
           "t": "Preto / P",
-          "p": 309.00,
+          "p": 294.00,
           "c": 359.00,
           "a": true
         },
         {
           "t": "Preto / M",
-          "p": 309.00,
+          "p": 294.00,
           "c": 359.00,
           "a": true
         },
         {
           "t": "Preto / G",
-          "p": 309.00,
+          "p": 294.00,
           "c": 359.00,
           "a": true
         },
         {
           "t": "Preto / GG",
-          "p": 309.00,
+          "p": 294.00,
           "c": 359.00,
           "a": true
         },
         {
           "t": "Amazon Green / P",
-          "p": 309.00,
+          "p": 294.00,
           "c": 359.00,
           "a": true
         },
         {
           "t": "Amazon Green / M",
-          "p": 309.00,
+          "p": 294.00,
           "c": 359.00,
           "a": true
         },
         {
           "t": "Amazon Green / G",
-          "p": 309.00,
+          "p": 294.00,
           "c": 359.00,
           "a": true
         },
         {
           "t": "Amazon Green / GG",
-          "p": 309.00,
+          "p": 294.00,
           "c": 359.00,
           "a": true
         },
         {
           "t": "Brown Moss / P",
-          "p": 309.00,
+          "p": 294.00,
           "c": 359.00,
           "a": true
         },
         {
           "t": "Brown Moss / M",
-          "p": 309.00,
+          "p": 294.00,
           "c": 359.00,
           "a": true
         },
         {
           "t": "Brown Moss / G",
-          "p": 309.00,
+          "p": 294.00,
           "c": 359.00,
           "a": true
         },
         {
           "t": "Brown Moss / GG",
-          "p": 309.00,
+          "p": 294.00,
           "c": 359.00,
           "a": true
         },
         {
           "t": "Cactus Green / P",
-          "p": 309.00,
+          "p": 294.00,
           "c": 359.00,
           "a": true
         },
         {
           "t": "Cactus Green / M",
-          "p": 309.00,
+          "p": 294.00,
           "c": 359.00,
           "a": false
         },
         {
           "t": "Cactus Green / G",
-          "p": 309.00,
+          "p": 294.00,
           "c": 359.00,
           "a": true
         },
         {
           "t": "Cactus Green / GG",
-          "p": 309.00,
+          "p": 294.00,
           "c": 359.00,
           "a": true
         },
         {
           "t": "Marinho / P",
-          "p": 309.00,
+          "p": 294.00,
           "c": 359.00,
           "a": false
         },
         {
           "t": "Marinho / M",
-          "p": 309.00,
+          "p": 294.00,
           "c": 359.00,
           "a": false
         },
         {
           "t": "Marinho / G",
-          "p": 309.00,
+          "p": 294.00,
           "c": 359.00,
           "a": false
         },
         {
           "t": "Marinho / GG",
-          "p": 319.00,
+          "p": 294.00,
           "c": 359.00,
           "a": false
         },
         {
           "t": "New Khaki / P",
-          "p": 309.00,
+          "p": 294.00,
           "c": 359.00,
           "a": false
         },
         {
           "t": "New Khaki / M",
-          "p": 309.00,
+          "p": 294.00,
           "c": 359.00,
           "a": false
         },
         {
           "t": "New Khaki / G",
-          "p": 309.00,
+          "p": 294.00,
           "c": 359.00,
           "a": false
         },
         {
           "t": "New Khaki / GG",
-          "p": 309.00,
+          "p": 294.00,
           "c": 359.00,
           "a": false
         }
@@ -40255,7 +40250,7 @@
           "t": "Brown Moss / M",
           "p": 293.60,
           "c": 389.00,
-          "a": true
+          "a": false
         },
         {
           "t": "Brown Moss / G",
@@ -41369,6 +41364,36 @@
           "a": true
         },
         {
+          "t": "Branco / G",
+          "p": 45.00,
+          "c": 45.00,
+          "a": true
+        },
+        {
+          "t": "Branco / GG",
+          "p": 39.00,
+          "c": 45.00,
+          "a": true
+        },
+        {
+          "t": "Branco / XGG",
+          "p": 39.00,
+          "c": 45.00,
+          "a": true
+        },
+        {
+          "t": "Branco / P",
+          "p": 45.00,
+          "c": 45.00,
+          "a": false
+        },
+        {
+          "t": "Branco / M",
+          "p": 45.00,
+          "c": 45.00,
+          "a": true
+        },
+        {
           "t": "Lavender Blue / XGG",
           "p": 39.00,
           "c": 45.00,
@@ -41457,36 +41482,6 @@
           "p": 45.00,
           "c": 45.00,
           "a": false
-        },
-        {
-          "t": "Branco / G",
-          "p": 45.00,
-          "c": 45.00,
-          "a": true
-        },
-        {
-          "t": "Branco / GG",
-          "p": 39.00,
-          "c": 45.00,
-          "a": true
-        },
-        {
-          "t": "Branco / XGG",
-          "p": 39.00,
-          "c": 45.00,
-          "a": true
-        },
-        {
-          "t": "Branco / P",
-          "p": 45.00,
-          "c": 45.00,
-          "a": false
-        },
-        {
-          "t": "Branco / M",
-          "p": 45.00,
-          "c": 45.00,
-          "a": true
         },
         {
           "t": "Cocoa Brown / GG",
@@ -41654,42 +41649,6 @@
           "a": true
         },
         {
-          "t": "Lavender Blue / XGG",
-          "p": 35.00,
-          "c": 39.00,
-          "a": true
-        },
-        {
-          "t": "Lavender Blue / P",
-          "p": 39.00,
-          "c": 39.00,
-          "a": false
-        },
-        {
-          "t": "Lavender Blue / M",
-          "p": 39.00,
-          "c": 39.00,
-          "a": true
-        },
-        {
-          "t": "Lavender Blue / G",
-          "p": 39.00,
-          "c": 39.00,
-          "a": true
-        },
-        {
-          "t": "Lavender Blue / GG",
-          "p": 35.00,
-          "c": 39.00,
-          "a": true
-        },
-        {
-          "t": "Lavender Blue / PP",
-          "p": 35.00,
-          "c": 39.00,
-          "a": true
-        },
-        {
           "t": "Branco / PP",
           "p": 35.00,
           "c": 39.00,
@@ -41724,6 +41683,42 @@
           "p": 39.00,
           "c": 39.00,
           "a": false
+        },
+        {
+          "t": "Lavender Blue / XGG",
+          "p": 35.00,
+          "c": 39.00,
+          "a": true
+        },
+        {
+          "t": "Lavender Blue / P",
+          "p": 39.00,
+          "c": 39.00,
+          "a": false
+        },
+        {
+          "t": "Lavender Blue / M",
+          "p": 39.00,
+          "c": 39.00,
+          "a": true
+        },
+        {
+          "t": "Lavender Blue / G",
+          "p": 39.00,
+          "c": 39.00,
+          "a": true
+        },
+        {
+          "t": "Lavender Blue / GG",
+          "p": 35.00,
+          "c": 39.00,
+          "a": true
+        },
+        {
+          "t": "Lavender Blue / PP",
+          "p": 35.00,
+          "c": 39.00,
+          "a": true
         },
         {
           "t": "Faded Beige / PP",
@@ -43361,7 +43356,7 @@
           "t": "Azul / G",
           "p": 169.00,
           "c": 169.00,
-          "a": true
+          "a": false
         },
         {
           "t": "Azul / GG",
@@ -46395,7 +46390,7 @@
           "t": "Azul / G",
           "p": 169.00,
           "c": 169.00,
-          "a": true
+          "a": false
         },
         {
           "t": "Azul / GG",
@@ -46965,30 +46960,6 @@
           "a": true
         },
         {
-          "t": "Bright Red / P",
-          "p": 139.00,
-          "c": 149.00,
-          "a": true
-        },
-        {
-          "t": "Bright Red / M",
-          "p": 139.00,
-          "c": 149.00,
-          "a": true
-        },
-        {
-          "t": "Bright Red / G",
-          "p": 139.00,
-          "c": 149.00,
-          "a": true
-        },
-        {
-          "t": "Bright Red / GG",
-          "p": 139.00,
-          "c": 149.00,
-          "a": true
-        },
-        {
           "t": "Rust Brown / P",
           "p": 149.00,
           "c": 149.00,
@@ -47009,6 +46980,30 @@
         {
           "t": "Rust Brown / GG",
           "p": 149.00,
+          "c": 149.00,
+          "a": true
+        },
+        {
+          "t": "Bright Red / P",
+          "p": 139.00,
+          "c": 149.00,
+          "a": true
+        },
+        {
+          "t": "Bright Red / M",
+          "p": 139.00,
+          "c": 149.00,
+          "a": true
+        },
+        {
+          "t": "Bright Red / G",
+          "p": 139.00,
+          "c": 149.00,
+          "a": true
+        },
+        {
+          "t": "Bright Red / GG",
+          "p": 139.00,
           "c": 149.00,
           "a": true
         },
@@ -49231,7 +49226,7 @@
           "t": "Carmenere / GG",
           "p": 159.00,
           "c": 169.00,
-          "a": true
+          "a": false
         },
         {
           "t": "Carmenere / XGG",
@@ -53884,7 +53879,7 @@
           "t": "Azul / G",
           "p": 169.00,
           "c": 169.00,
-          "a": true
+          "a": false
         },
         {
           "t": "Azul / GG",
@@ -55262,7 +55257,7 @@
           "t": "Azul / G",
           "p": 159.00,
           "c": 169.00,
-          "a": true
+          "a": false
         },
         {
           "t": "Azul / GG",
@@ -60003,7 +59998,7 @@
           "t": "Azul / G",
           "p": 159.00,
           "c": 169.00,
-          "a": true
+          "a": false
         },
         {
           "t": "Azul / GG",
@@ -61297,7 +61292,7 @@
           "t": "Azul / G",
           "p": 169.00,
           "c": 169.00,
-          "a": true
+          "a": false
         },
         {
           "t": "Azul / GG",
@@ -62389,7 +62384,7 @@
           "t": "Carmenere / GG",
           "p": 159.00,
           "c": 169.00,
-          "a": true
+          "a": false
         },
         {
           "t": "Carmenere / XGG",
@@ -63204,7 +63199,7 @@
           "t": "Azul / G",
           "p": 159.00,
           "c": 169.00,
-          "a": true
+          "a": false
         },
         {
           "t": "Azul / GG",
@@ -65567,7 +65562,7 @@
           "t": "Azul / G",
           "p": 159.00,
           "c": 169.00,
-          "a": true
+          "a": false
         }
       ]
     },
@@ -67888,19 +67883,19 @@
       "variantes": [
         {
           "t": "Preto / PP",
-          "p": 139.00,
+          "p": 135.00,
           "c": 139.00,
           "a": true
         },
         {
           "t": "Preto / P",
-          "p": 129.00,
+          "p": 139.00,
           "c": 139.00,
           "a": true
         },
         {
           "t": "Preto / M",
-          "p": 139.00,
+          "p": 135.00,
           "c": 139.00,
           "a": true
         },
@@ -67912,7 +67907,7 @@
         },
         {
           "t": "Preto / GG",
-          "p": 135.00,
+          "p": 119.00,
           "c": 139.00,
           "a": true
         },
@@ -67936,7 +67931,7 @@
         },
         {
           "t": "Azul Marinho / P",
-          "p": 135.00,
+          "p": 119.00,
           "c": 139.00,
           "a": true
         },
@@ -67954,13 +67949,13 @@
         },
         {
           "t": "Azul Marinho / GG",
-          "p": 139.00,
+          "p": 135.00,
           "c": 139.00,
           "a": true
         },
         {
           "t": "Azul Marinho / XGG",
-          "p": 139.00,
+          "p": 119.00,
           "c": 139.00,
           "a": true
         },
@@ -67990,7 +67985,7 @@
         },
         {
           "t": "Nori Green / G",
-          "p": 129.00,
+          "p": 139.00,
           "c": 139.00,
           "a": true
         },
@@ -68008,7 +68003,7 @@
         },
         {
           "t": "Nori Green / XXGG",
-          "p": 139.00,
+          "p": 135.00,
           "c": 139.00,
           "a": true
         },
@@ -68032,7 +68027,7 @@
         },
         {
           "t": "Milk / G",
-          "p": 125.00,
+          "p": 139.00,
           "c": 139.00,
           "a": true
         },
@@ -68062,13 +68057,13 @@
         },
         {
           "t": "Flame Red / P",
-          "p": 135.00,
+          "p": 139.00,
           "c": 139.00,
           "a": false
         },
         {
           "t": "Flame Red / M",
-          "p": 119.00,
+          "p": 135.00,
           "c": 139.00,
           "a": false
         },
@@ -68080,13 +68075,13 @@
         },
         {
           "t": "Flame Red / GG",
-          "p": 139.00,
+          "p": 119.00,
           "c": 139.00,
           "a": false
         },
         {
           "t": "Flame Red / XGG",
-          "p": 125.00,
+          "p": 119.00,
           "c": 139.00,
           "a": false
         },
@@ -70777,7 +70772,6 @@
         "calça-masculina",
         "camadas-base",
         "Casual",
-        "colecao-flash-promo",
         "colecao-workwear",
         "combine-e-ganhe",
         "comprimento-regular",
@@ -71148,7 +71142,6 @@
         "calça-feminina",
         "camadas-base",
         "Casual",
-        "colecao-flash-promo",
         "colecao-workwear",
         "compra-antecipada",
         "comprimento-regular",
@@ -71188,109 +71181,109 @@
       "variantes": [
         {
           "t": "Preto / PP",
-          "p": 420.00,
+          "p": 499.00,
           "c": 545.00,
           "a": true
         },
         {
           "t": "Preto / P",
-          "p": 420.00,
+          "p": 499.00,
           "c": 545.00,
           "a": true
         },
         {
           "t": "Preto / M",
-          "p": 420.00,
+          "p": 499.00,
           "c": 545.00,
           "a": true
         },
         {
           "t": "Preto / G",
-          "p": 420.00,
+          "p": 499.00,
           "c": 545.00,
           "a": true
         },
         {
           "t": "Preto / GG",
-          "p": 420.00,
+          "p": 499.00,
           "c": 545.00,
           "a": true
         },
         {
           "t": "Preto / XGG",
-          "p": 420.00,
+          "p": 499.00,
           "c": 545.00,
           "a": false
         },
         {
           "t": "Urban Brown / PP",
-          "p": 420.00,
+          "p": 499.00,
           "c": 545.00,
           "a": true
         },
         {
           "t": "Urban Brown / P",
-          "p": 420.00,
+          "p": 499.00,
           "c": 545.00,
           "a": true
         },
         {
           "t": "Urban Brown / M",
-          "p": 420.00,
+          "p": 499.00,
           "c": 545.00,
           "a": true
         },
         {
           "t": "Urban Brown / G",
-          "p": 420.00,
+          "p": 499.00,
           "c": 545.00,
           "a": true
         },
         {
           "t": "Urban Brown / GG",
-          "p": 420.00,
+          "p": 499.00,
           "c": 545.00,
           "a": true
         },
         {
           "t": "Urban Brown / XGG",
-          "p": 420.00,
+          "p": 499.00,
           "c": 545.00,
           "a": true
         },
         {
           "t": "Ocean Blue / PP",
-          "p": 420.00,
+          "p": 499.00,
           "c": 545.00,
           "a": false
         },
         {
           "t": "Ocean Blue / P",
-          "p": 420.00,
+          "p": 499.00,
           "c": 545.00,
           "a": true
         },
         {
           "t": "Ocean Blue / M",
-          "p": 420.00,
+          "p": 499.00,
           "c": 545.00,
           "a": true
         },
         {
           "t": "Ocean Blue / G",
-          "p": 420.00,
+          "p": 499.00,
           "c": 545.00,
           "a": true
         },
         {
           "t": "Ocean Blue / GG",
-          "p": 420.00,
+          "p": 499.00,
           "c": 545.00,
           "a": true
         },
         {
           "t": "Ocean Blue / XGG",
-          "p": 420.00,
+          "p": 499.00,
           "c": 545.00,
           "a": true
         }
@@ -72827,6 +72820,7 @@
         "camisetas-de-rapida-evaporacao-do-suor",
         "camisetas-que-caem-bem",
         "Casual",
+        "colecao-flash-promo",
         "conforto-termico",
         "desamassa-no-corpo",
         "dia-a-dia-h",
@@ -72868,139 +72862,139 @@
       "variantes": [
         {
           "t": "Preta / PP",
-          "p": 179.00,
+          "p": 159.00,
           "c": 199.00,
           "a": true
         },
         {
           "t": "Preta / P",
-          "p": 179.00,
+          "p": 159.00,
           "c": 199.00,
           "a": true
         },
         {
           "t": "Preta / M",
-          "p": 179.00,
+          "p": 159.00,
           "c": 199.00,
           "a": true
         },
         {
           "t": "Preta / G",
-          "p": 199.00,
+          "p": 159.00,
           "c": 199.00,
           "a": true
         },
         {
           "t": "Preta / GG",
-          "p": 179.00,
+          "p": 159.00,
           "c": 199.00,
           "a": true
         },
         {
           "t": "Preta / XGG",
-          "p": 179.00,
+          "p": 159.00,
           "c": 199.00,
           "a": true
         },
         {
           "t": "Branca / P",
-          "p": 169.00,
+          "p": 159.00,
           "c": 199.00,
           "a": true
         },
         {
           "t": "Branca / M",
-          "p": 169.00,
+          "p": 159.00,
           "c": 199.00,
           "a": true
         },
         {
           "t": "Branca / G",
-          "p": 169.00,
+          "p": 159.00,
           "c": 199.00,
           "a": true
         },
         {
           "t": "Branca / GG",
-          "p": 185.00,
+          "p": 159.00,
           "c": 199.00,
           "a": true
         },
         {
           "t": "Branca / XGG",
-          "p": 169.00,
+          "p": 159.00,
           "c": 199.00,
           "a": true
         },
         {
           "t": "Dark Blue / PP",
-          "p": 169.00,
+          "p": 159.00,
           "c": 199.00,
           "a": true
         },
         {
           "t": "Dark Blue / P",
-          "p": 169.00,
+          "p": 159.00,
           "c": 199.00,
           "a": true
         },
         {
           "t": "Dark Blue / M",
-          "p": 185.00,
+          "p": 159.00,
           "c": 199.00,
           "a": true
         },
         {
           "t": "Dark Blue / G",
-          "p": 169.00,
+          "p": 159.00,
           "c": 199.00,
           "a": true
         },
         {
           "t": "Dark Blue / GG",
-          "p": 169.00,
+          "p": 159.00,
           "c": 199.00,
           "a": true
         },
         {
           "t": "Dark Blue / XGG",
-          "p": 169.00,
+          "p": 159.00,
           "c": 199.00,
           "a": true
         },
         {
           "t": "Green Root / PP",
-          "p": 179.00,
+          "p": 159.00,
           "c": 199.00,
           "a": true
         },
         {
           "t": "Green Root / P",
-          "p": 179.00,
+          "p": 159.00,
           "c": 199.00,
           "a": false
         },
         {
           "t": "Green Root / M",
-          "p": 179.00,
+          "p": 159.00,
           "c": 199.00,
           "a": false
         },
         {
           "t": "Green Root / G",
-          "p": 199.00,
+          "p": 159.00,
           "c": 199.00,
           "a": false
         },
         {
           "t": "Green Root / GG",
-          "p": 179.00,
+          "p": 159.00,
           "c": 199.00,
           "a": true
         },
         {
           "t": "Green Root / XGG",
-          "p": 179.00,
+          "p": 159.00,
           "c": 199.00,
           "a": true
         }
@@ -78566,7 +78560,7 @@
           "t": "Bright Red / P",
           "p": 115.00,
           "c": 139.00,
-          "a": true
+          "a": false
         },
         {
           "t": "Bright Red / M",
@@ -78620,7 +78614,7 @@
           "t": "Merlot Red / PP",
           "p": 115.00,
           "c": 139.00,
-          "a": true
+          "a": false
         },
         {
           "t": "Graphite Green / P",
@@ -79333,37 +79327,43 @@
           "a": true
         },
         {
-          "t": "Carmenere / PP",
+          "t": "Maple Brown / PP",
           "p": 135.00,
           "c": 169.00,
           "a": true
         },
         {
-          "t": "Carmenere / P",
+          "t": "Maple Brown / P",
           "p": 135.00,
           "c": 169.00,
           "a": true
         },
         {
-          "t": "Carmenere / M",
-          "p": 135.00,
-          "c": 169.00,
-          "a": false
-        },
-        {
-          "t": "Carmenere / G",
+          "t": "Maple Brown / M",
           "p": 135.00,
           "c": 169.00,
           "a": true
         },
         {
-          "t": "Carmenere / GG",
+          "t": "Maple Brown / G",
           "p": 135.00,
           "c": 169.00,
           "a": true
         },
         {
-          "t": "Carmenere / XGG",
+          "t": "Maple Brown / GG",
+          "p": 135.00,
+          "c": 169.00,
+          "a": true
+        },
+        {
+          "t": "Maple Brown / XGG",
+          "p": 135.00,
+          "c": 169.00,
+          "a": true
+        },
+        {
+          "t": "Maple Brown / XXGG",
           "p": 135.00,
           "c": 169.00,
           "a": false
@@ -79406,48 +79406,6 @@
         },
         {
           "t": "Azul / XXGG",
-          "p": 135.00,
-          "c": 169.00,
-          "a": false
-        },
-        {
-          "t": "Maple Brown / PP",
-          "p": 135.00,
-          "c": 169.00,
-          "a": true
-        },
-        {
-          "t": "Maple Brown / P",
-          "p": 135.00,
-          "c": 169.00,
-          "a": true
-        },
-        {
-          "t": "Maple Brown / M",
-          "p": 135.00,
-          "c": 169.00,
-          "a": true
-        },
-        {
-          "t": "Maple Brown / G",
-          "p": 135.00,
-          "c": 169.00,
-          "a": true
-        },
-        {
-          "t": "Maple Brown / GG",
-          "p": 135.00,
-          "c": 169.00,
-          "a": true
-        },
-        {
-          "t": "Maple Brown / XGG",
-          "p": 135.00,
-          "c": 169.00,
-          "a": true
-        },
-        {
-          "t": "Maple Brown / XXGG",
           "p": 135.00,
           "c": 169.00,
           "a": false
@@ -79523,6 +79481,42 @@
           "p": 135.00,
           "c": 169.00,
           "a": true
+        },
+        {
+          "t": "Carmenere / PP",
+          "p": 135.00,
+          "c": 169.00,
+          "a": true
+        },
+        {
+          "t": "Carmenere / P",
+          "p": 135.00,
+          "c": 169.00,
+          "a": true
+        },
+        {
+          "t": "Carmenere / M",
+          "p": 135.00,
+          "c": 169.00,
+          "a": false
+        },
+        {
+          "t": "Carmenere / G",
+          "p": 135.00,
+          "c": 169.00,
+          "a": true
+        },
+        {
+          "t": "Carmenere / GG",
+          "p": 135.00,
+          "c": 169.00,
+          "a": false
+        },
+        {
+          "t": "Carmenere / XGG",
+          "p": 135.00,
+          "c": 169.00,
+          "a": false
         },
         {
           "t": "Indigo / PP",
@@ -82809,7 +82803,7 @@
           "t": "Bright Red / M",
           "p": 409.45,
           "c": 499.00,
-          "a": true
+          "a": false
         },
         {
           "t": "Bright Red / G",
@@ -84475,36 +84469,6 @@
           "a": true
         },
         {
-          "t": "Azul / P",
-          "p": 114.00,
-          "c": 169.00,
-          "a": false
-        },
-        {
-          "t": "Azul / M",
-          "p": 114.00,
-          "c": 169.00,
-          "a": false
-        },
-        {
-          "t": "Azul / G",
-          "p": 114.00,
-          "c": 169.00,
-          "a": true
-        },
-        {
-          "t": "Azul / GG",
-          "p": 114.00,
-          "c": 169.00,
-          "a": true
-        },
-        {
-          "t": "Azul / XGG",
-          "p": 114.00,
-          "c": 169.00,
-          "a": false
-        },
-        {
           "t": "Indigo / P",
           "p": 114.00,
           "c": 169.00,
@@ -84533,6 +84497,36 @@
           "p": 114.00,
           "c": 169.00,
           "a": true
+        },
+        {
+          "t": "Azul / P",
+          "p": 114.00,
+          "c": 169.00,
+          "a": false
+        },
+        {
+          "t": "Azul / M",
+          "p": 114.00,
+          "c": 169.00,
+          "a": false
+        },
+        {
+          "t": "Azul / G",
+          "p": 114.00,
+          "c": 169.00,
+          "a": false
+        },
+        {
+          "t": "Azul / GG",
+          "p": 114.00,
+          "c": 169.00,
+          "a": true
+        },
+        {
+          "t": "Azul / XGG",
+          "p": 114.00,
+          "c": 169.00,
+          "a": false
         },
         {
           "t": "Nori Green / PP",
@@ -85307,36 +85301,6 @@
       ],
       "variantes": [
         {
-          "t": "Woodsmoke / 40",
-          "p": 99.00,
-          "c": 179.00,
-          "a": false
-        },
-        {
-          "t": "Woodsmoke / 42",
-          "p": 99.00,
-          "c": 179.00,
-          "a": true
-        },
-        {
-          "t": "Woodsmoke / 44",
-          "p": 99.00,
-          "c": 179.00,
-          "a": true
-        },
-        {
-          "t": "Woodsmoke / 46",
-          "p": 99.00,
-          "c": 179.00,
-          "a": true
-        },
-        {
-          "t": "Woodsmoke / 48",
-          "p": 99.00,
-          "c": 179.00,
-          "a": true
-        },
-        {
           "t": "Azul / 40",
           "p": 99.00,
           "c": 179.00,
@@ -85443,6 +85407,36 @@
           "p": 99.00,
           "c": 179.00,
           "a": true
+        },
+        {
+          "t": "Woodsmoke / 40",
+          "p": 99.00,
+          "c": 179.00,
+          "a": false
+        },
+        {
+          "t": "Woodsmoke / 42",
+          "p": 99.00,
+          "c": 179.00,
+          "a": true
+        },
+        {
+          "t": "Woodsmoke / 44",
+          "p": 99.00,
+          "c": 179.00,
+          "a": true
+        },
+        {
+          "t": "Woodsmoke / 46",
+          "p": 99.00,
+          "c": 179.00,
+          "a": true
+        },
+        {
+          "t": "Woodsmoke / 48",
+          "p": 99.00,
+          "c": 179.00,
+          "a": false
         },
         {
           "t": "Beetroot / 40",
