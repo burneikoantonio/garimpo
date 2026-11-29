@@ -108,6 +108,7 @@ function productHist(p) {
 }
 
 function evaluate(p) {
+  if (!p || !Array.isArray(p.ofertas)) return { ok: false, avail: [], lojas: [], hist: [], allVars: [], mine: [] };   // peça que sumiu do catálogo (ex.: curtida antiga)
   const allVars = p.ofertas.flatMap(o => o.variantes);
   const avail = allVars.filter(v => v.a);
   const mine = avail.filter(v => fits(v.t, p.group));
