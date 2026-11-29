@@ -10,14 +10,14 @@ require 'fileutils'
 arq, loja, site, prefixo = ARGV
 dados = JSON.parse(File.read(arq, encoding: 'UTF-8'))
 por_marca = Hash.new { |h, k| h[k] = [] }
-dados.each_value do |x|
+dados.each do |chave, x|
   next unless x['nome'] && x['por'].to_f >= 10 && x['marca']
   de = x['de'].to_f > x['por'].to_f ? x['de'].to_f : 0
   pix = x['pix'] && x['pix'].to_f < x['por'].to_f ? x['pix'].to_f : nil
   tams = x['tam'].to_s.split(',').map(&:strip).reject(&:empty?)
   tams = ['Default Title'] if tams.empty?   # loja não informa tamanhos na lista: vale para todos
   por_marca[x['marca']] << {
-    id: x['id'].to_s, titulo: x['nome'], url: x['url'], ref: '', tipo: x['tipo'].to_s, tags: [], publicado: nil,
+    id: (x['id'].to_s.empty? ? chave.to_s : x['id'].to_s), titulo: x['nome'], url: x['url'], ref: '', tipo: x['tipo'].to_s, tags: [], publicado: nil,
     imagens: [x['img']].compact,
     variantes: tams.map { |t| { t: t, p: x['por'].to_f, c: de, x: pix, a: true } },
   }
