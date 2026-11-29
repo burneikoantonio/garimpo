@@ -1,0 +1,86 @@
+{
+  "atualizado": "2026-11-29T20:50:39Z",
+  "preco_maximo": 600,
+  "modelos": {
+    "marinheiro": {
+      "nome": "Marinheiro (com barra)",
+      "descricao": "Elos ovais com uma barra central reta. Também chamada de mariner, anchor chain ou elo com barra.",
+      "largura_mm": [
+        3.5,
+        6
+      ],
+      "largura_ideal_mm": [
+        4,
+        5
+      ]
+    }
+  },
+  "itens": [
+    {
+      "modelo": "marinheiro",
+      "tipo": "Pulseira",
+      "origem": "Nacional",
+      "loja": "Santos Pratas",
+      "marca": "Santos Pratas",
+      "nome": "Pulseira Mariner 4mm 21cm Prata 925",
+      "url": "https://santospratasatacado.com.br/produtos/pulseira-mariner-4mm-21cm-prata-925-5dcy0/",
+      "img": "https://acdn-us.mitiendanube.com/stores/003/463/864/products/photoroom_20261016_220038-e1fd15b9ed42ac184117921988482916-640-0.webp",
+      "imgs": [
+        "https://acdn-us.mitiendanube.com/stores/003/463/864/products/photoroom_20261016_220038-e1fd15b9ed42ac184117921988482916-640-0.webp"
+      ],
+      "por": 102.95,
+      "de": 121.12,
+      "off": 15,
+      "material": "Prata 925",
+      "largura": 4.0,
+      "comprimento": 21.0,
+      "fecho": "Lagosta",
+      "nota": 100,
+      "muitoParecida": true,
+      "referencia": 151,
+      "precoBom": true
+    },
+    {
+      "modelo": "marinheiro",
+      "tipo": "Pulseira",
+      "origem": "Nacional",
+      "loja": "Rechia Store",
+      "marca": "Rechia Store",
+      "nome": "Pulseira Masculina de Prata 925 Marinheiro 21cm",
+      "url": "https://www.rechiastore.com.br/produtos/pulseira-masculina-de-prata-925-marinheiro-21cm/",
+      "img": "https://acdn-us.mitiendanube.com/stores/776/326/products/img_5013-c10f7795d5177da96e17568986978379-640-0.webp",
+      "imgs": [
+        "https://acdn-us.mitiendanube.com/stores/776/326/products/img_5013-c10f7795d5177da96e17568986978379-640-0.webp"
+      ],
+      "por": 139.95,
+      "de": null,
+      "off": 0,
+      "material": "Prata 925",
+      "largura": null,
+      "comprimento": 21.0,
+      "fecho": null,
+      "nota": 73,
+      "muitoParecida": false,
+      "referencia": 170,
+      "precoBom": true
+    }
+  ],
+  "fora": {
+    "largura 1.8 mm fora de 3.5–6 mm": 2,
+    "esgotada": 6,
+    "largura 2.1 mm fora de 3.5–6 mm": 3,
+    "largura 1.9 mm fora de 3.5–6 mm": 1,
+    "largura 2.4 mm fora de 3.5–6 mm": 1,
+    "largura 3.0 mm fora de 3.5–6 mm": 1,
+    "largura 3.3 mm fora de 3.5–6 mm": 1,
+    "outro tipo de corrente": 3,
+    "largura 1.0 mm fora de 3.5–6 mm": 1,
+    "não é o modelo": 26,
+    "comprimento 70.0 cm fora da faixa": 1,
+    "não é pulseira nem colar": 2,
+    "sem preço": 1,
+    "dourada, banhada ou fora do estilo": 5,
+    "material não é prata 925 nem aço": 2,
+    "nem promoção nem preço bom": 0
+  }
+}
