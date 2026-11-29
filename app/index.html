@@ -506,7 +506,7 @@ input, select, .panel, .notice, .field input, .search { border-radius: 0 !import
 <div id="toast" class="toast" role="status" hidden></div>
 
 <script src="icones.js"></script>
-<script src="core.js?v=1795986711"></script>
+<script src="core.js?v=1795987082"></script>
 <script>
 /* ---------- Ícones ---------- */
 const ICON = {
@@ -2264,16 +2264,28 @@ function abrirPorLink() {
 
 document.getElementById('app').innerHTML = telaCarregando();
 abertura();
+// erro do app (não de internet): o texto técnico aparece na tela para o usuário me mandar (nada é enviado para fora)
+function relatarErro(onde, err) {
+  const msg = `${onde}: ${err && err.message || err}`.slice(0, 300);
+  console.error(msg, err);
+  return msg;
+}
+let CARREGOU = false;
 load().then(() => {
+  CARREGOU = true;
   clearInterval(FERVER);
   render();
-  // link de notificação: abre a peça direto
-  abrirPorLink();
+  // link de notificação: abre a peça direto (um erro aqui não pode derrubar o app)
+  try { abrirPorLink(); } catch (e) { relatarErro('abrirPorLink', e); }
   abrirPendente();   // tocou numa notificação e o app abriu pelo endereço inicial
-  addEventListener('hashchange', abrirPorLink);
+  addEventListener('hashchange', () => { try { abrirPorLink(); } catch (e) { relatarErro('abrirPorLink', e); } });
   if (PRIMEIRA_VEZ && document.getElementById('sheet').hidden) abrirBoasVindas();
 }).catch(err => {
-  clearInterval(FERVER); document.getElementById('app').innerHTML = telaVazia('semConexao') + `<p class="loading" style="display:none">${esc(err.message)}</p>`;
+  clearInterval(FERVER);
+  const msg = relatarErro(CARREGOU ? 'tela' : 'carregar', err);
+  document.getElementById('app').innerHTML = CARREGOU
+    ? `<div class="wrap note" style="margin-top:24px"><span><b>Deu um erro no app</b> (não é a sua internet). Tire um print desta tela e me mande. Detalhe: ${esc(msg)}</span><button class="btn tertiary" data-recarregar style="margin-top:12px">Tentar de novo</button></div>`
+    : telaVazia('semConexao') + `<p class="section-sub" style="text-align:center;font-size:11px;margin-top:8px">Detalhe: ${esc(msg)}</p>`;
 });
 </script>
 </body>
