@@ -15,14 +15,24 @@ self.addEventListener('push', e => {
   }));
 });
 
+// Ao tocar: o destino (ex.: #lista=..., #produto=...) fica guardado por alguns minutos num cache próprio.
+// No iPhone o app às vezes abre pelo endereço inicial (sem o #) ou não recebe a mensagem, e o focus() pode falhar;
+// por isso o app também confere esse "destino pendente" sempre que aparece na tela.
 self.addEventListener('notificationclick', e => {
   e.notification.close();
   const alvo = new URL(e.notification.data?.url || './', self.registration.scope).href;
   e.waitUntil((async () => {
+    try {
+      const c = await caches.open('achei-abrir');
+      await c.put('pendente', new Response(JSON.stringify({ url: alvo, em: Date.now() }), { headers: { 'Content-Type': 'application/json' } }));
+    } catch (_) {}
     const abertas = await self.clients.matchAll({ type: 'window', includeUncontrolled: true });
-    for (const c of abertas) {
-      if (c.url.startsWith(self.registration.scope)) { await c.focus(); c.postMessage({ abrir: alvo }); return; }
+    const app = abertas.find(c => c.url.startsWith(self.registration.scope));
+    if (app) {
+      try { app.postMessage({ abrir: alvo }); } catch (_) {}
+      try { await app.focus(); } catch (_) {}
+      return;
     }
-    await self.clients.openWindow(alvo);
+    try { await self.clients.openWindow(alvo); } catch (_) {}
   })());
 });
