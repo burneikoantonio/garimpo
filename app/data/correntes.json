@@ -1,5 +1,5 @@
 {
-  "atualizado": "2026-11-30T12:02:01Z",
+  "atualizado": "2026-11-30T16:09:11Z",
   "preco_maximo": 600,
   "modelos": {
     "marinheiro": {
@@ -66,8 +66,10 @@
     }
   ],
   "fora": {
+    "esgotada": 10,
+    "acima de R$ 600": 1,
+    "não é o modelo": 23,
     "largura 1.8 mm fora de 3.5–6 mm": 2,
-    "esgotada": 6,
     "largura 2.1 mm fora de 3.5–6 mm": 3,
     "largura 1.9 mm fora de 3.5–6 mm": 1,
     "largura 2.4 mm fora de 3.5–6 mm": 1,
@@ -75,10 +77,10 @@
     "largura 3.3 mm fora de 3.5–6 mm": 1,
     "outro tipo de corrente": 3,
     "largura 1.0 mm fora de 3.5–6 mm": 1,
-    "não é o modelo": 24,
     "comprimento 70.0 cm fora da faixa": 1,
     "não é pulseira nem colar": 2,
-    "dourada, banhada ou fora do estilo": 4,
+    "sem preço": 1,
+    "dourada, banhada ou fora do estilo": 5,
     "material não é prata 925 nem aço": 2,
     "nem promoção nem preço bom": 0
   }
