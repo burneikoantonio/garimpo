@@ -2,7 +2,7 @@
   "marca": "Stüssy",
   "loja": "Site Stüssy",
   "site": "www.stussy.com",
-  "atualizado": "2026-11-28T11:50:47Z",
+  "atualizado": "2026-12-01T13:15:10Z",
   "intl": {
     "moeda": "USD",
     "frete": 20,
@@ -318,7 +318,6 @@
       "tipo": "TOPS",
       "tags": [
         "COLORSWATCHES",
-        "NEWCOLLECTION",
         "product-family:1925103",
         "SWEATSCOLLECTION",
         "UNISEX"
@@ -357,13 +356,13 @@
           "t": "ASH HEATHER / XL",
           "p": 130.00,
           "c": 0,
-          "a": true
+          "a": false
         },
         {
           "t": "ASH HEATHER / XXL",
           "p": 130.00,
           "c": 0,
-          "a": true
+          "a": false
         }
       ]
     },
@@ -375,7 +374,6 @@
       "tipo": "TOPS",
       "tags": [
         "COLORSWATCHES",
-        "NEWCOLLECTION",
         "product-family:1925103",
         "SWEATSCOLLECTION",
         "UNISEX"
@@ -408,7 +406,7 @@
           "t": "BLACK / L",
           "p": 130.00,
           "c": 0,
-          "a": false
+          "a": true
         },
         {
           "t": "BLACK / XL",
@@ -432,7 +430,6 @@
       "tipo": "TOPS",
       "tags": [
         "COLORSWATCHES",
-        "NEWCOLLECTION",
         "product-family:1925103",
         "SWEATSCOLLECTION",
         "UNISEX"
@@ -489,7 +486,6 @@
       "tipo": "TOPS",
       "tags": [
         "COLORSWATCHES",
-        "NEWCOLLECTION",
         "product-family:1925103",
         "SWEATSCOLLECTION",
         "UNISEX"
@@ -528,7 +524,7 @@
           "t": "OFF WHITE / XL",
           "p": 130.00,
           "c": 0,
-          "a": true
+          "a": false
         },
         {
           "t": "OFF WHITE / XXL",
@@ -993,7 +989,7 @@
           "t": "Ash Heather / XL",
           "p": 150.00,
           "c": 0,
-          "a": false
+          "a": true
         },
         {
           "t": "Ash Heather / XXL",
@@ -1747,6 +1743,55 @@
           "p": 50.00,
           "c": 0,
           "a": false
+        }
+      ]
+    },
+    {
+      "id": "7279115370592",
+      "titulo": "9TWENTY BASIC TRUCKER",
+      "url": "https://www.stussy.com/products/1311126-new-era-9twenty-tonal-basic-trucker-kelly",
+      "ref": "",
+      "tipo": "HEADWEAR",
+      "tags": [
+        "10-20-25-PROMO",
+        "11-30-26-NA-PUBLISH",
+        "11-4-25-PROMO",
+        "4/23/24-PROMO",
+        "5/17/24-promo",
+        "5/21/24-PROMO",
+        "ADD-NEWARRIVALS-W46",
+        "ALL",
+        "bis-active",
+        "color-green",
+        "COLORSWATCHES",
+        "DRAFT-SP26-D1",
+        "HEADWEAR",
+        "HEADWEARCOLLECTION",
+        "HO25-D1-DRAFT",
+        "NEW",
+        "ONE-SIZE",
+        "product-family:1311126",
+        "REMOVE-NEW-2-21",
+        "RETIRE-FALL26-D1",
+        "SELLABLE-INVENTORY-W23-2026",
+        "size-ea",
+        "SP25-D1",
+        "SU24-D1",
+        "SU24-FLOORSET",
+        "SU26-ADD-BACK"
+      ],
+      "publicado": "2026-11-30T13:09:04-08:00",
+      "imagens": [
+        "https://cdn.shopify.com/s/files/1/0087/6193/3920/files/13211126_KELL_1.jpg?v=1763556185",
+        "https://cdn.shopify.com/s/files/1/0087/6193/3920/files/13211126_KELL_2.jpg?v=1763556181",
+        "https://cdn.shopify.com/s/files/1/0087/6193/3920/files/13211126_KELL_3.jpg?v=1763556181"
+      ],
+      "variantes": [
+        {
+          "t": "Kelly / ONE SIZE",
+          "p": 50.00,
+          "c": 0,
+          "a": true
         }
       ]
     },
@@ -3573,7 +3618,7 @@
           "t": "Ash Heather / L",
           "p": 150.00,
           "c": 0,
-          "a": true
+          "a": false
         },
         {
           "t": "Ash Heather / XL",
@@ -3688,7 +3733,7 @@
           "t": "Teal / L",
           "p": 150.00,
           "c": 0,
-          "a": true
+          "a": false
         },
         {
           "t": "Teal / XL",
@@ -5045,7 +5090,7 @@
           "t": "Black / XXL",
           "p": 130.00,
           "c": 0,
-          "a": false
+          "a": true
         }
       ]
     },
@@ -5414,13 +5459,13 @@
           "t": "Black / M",
           "p": 55.00,
           "c": 0,
-          "a": true
+          "a": false
         },
         {
           "t": "Black / L",
           "p": 55.00,
           "c": 0,
-          "a": true
+          "a": false
         },
         {
           "t": "Black / XL",
@@ -5656,7 +5701,7 @@
           "t": "Curry / L",
           "p": 55.00,
           "c": 0,
-          "a": true
+          "a": false
         },
         {
           "t": "Curry / XL",
@@ -5772,7 +5817,7 @@
           "t": "Ash Heather / L",
           "p": 55.00,
           "c": 0,
-          "a": true
+          "a": false
         },
         {
           "t": "Ash Heather / XL",
@@ -5802,7 +5847,6 @@
         "NAFTA",
         "PRE-FA26",
         "product-family:1995000",
-        "TEESCOLLECTION",
         "TEST-SITE-BUILD-PREFA26"
       ],
       "publicado": "2026-07-31T10:01:44-07:00",
@@ -6449,7 +6493,7 @@
           "t": "White / S",
           "p": 45.00,
           "c": 0,
-          "a": true
+          "a": false
         },
         {
           "t": "White / M",
@@ -6874,7 +6918,7 @@
           "t": "Olive / L",
           "p": 45.00,
           "c": 0,
-          "a": true
+          "a": false
         },
         {
           "t": "Olive / XL",
@@ -6904,7 +6948,6 @@
         "NAFTA",
         "product-family:1905000",
         "RETIRE-FALL26-D1",
-        "TEESCOLLECTION",
         "UNISEX"
       ],
       "publicado": "2026-11-18T13:03:36-08:00",
@@ -6965,7 +7008,6 @@
         "PRE-FA26",
         "product-family:1905000",
         "product-family:1905001",
-        "TEESCOLLECTION",
         "TEST-SITE-BUILD-PREFA26",
         "UNISEX"
       ],
@@ -7113,13 +7155,13 @@
           "t": "Bone / S",
           "p": 80.00,
           "c": 0,
-          "a": true
+          "a": false
         },
         {
           "t": "Bone / M",
           "p": 80.00,
           "c": 0,
-          "a": true
+          "a": false
         },
         {
           "t": "Bone / L",
@@ -7339,7 +7381,7 @@
           "t": "Leopard / XXL",
           "p": 80.00,
           "c": 0,
-          "a": true
+          "a": false
         }
       ]
     },
@@ -7640,7 +7682,7 @@
           "t": "Navy / XXL",
           "p": 80.00,
           "c": 0,
-          "a": false
+          "a": true
         }
       ]
     },
@@ -7792,7 +7834,7 @@
           "t": "Tree Bark Camo / M",
           "p": 80.00,
           "c": 0,
-          "a": false
+          "a": true
         },
         {
           "t": "Tree Bark Camo / L",
@@ -7866,7 +7908,7 @@
           "t": "Ash Heather / S",
           "p": 150.00,
           "c": 0,
-          "a": false
+          "a": true
         },
         {
           "t": "Ash Heather / M",
@@ -7955,19 +7997,19 @@
           "t": "Black / L",
           "p": 150.00,
           "c": 0,
-          "a": true
+          "a": false
         },
         {
           "t": "Black / XL",
           "p": 150.00,
           "c": 0,
-          "a": true
+          "a": false
         },
         {
           "t": "Black / XXL",
           "p": 150.00,
           "c": 0,
-          "a": false
+          "a": true
         }
       ]
     },
@@ -8047,7 +8089,7 @@
           "t": "Navy / XL",
           "p": 150.00,
           "c": 0,
-          "a": true
+          "a": false
         },
         {
           "t": "Navy / XXL",
@@ -8645,7 +8687,7 @@
           "t": "Natural / L",
           "p": 45.00,
           "c": 0,
-          "a": true
+          "a": false
         },
         {
           "t": "Natural / XL",
@@ -8830,7 +8872,7 @@
           "t": "Indigo / XXL",
           "p": 150.00,
           "c": 0,
-          "a": true
+          "a": false
         }
       ]
     },
@@ -9367,7 +9409,7 @@
           "t": "Indigo Stone Wash / 36",
           "p": 160.00,
           "c": 0,
-          "a": true
+          "a": false
         },
         {
           "t": "Indigo Stone Wash / 38",
@@ -10507,7 +10549,7 @@
           "t": "Faded Black / S",
           "p": 135.00,
           "c": 0,
-          "a": false
+          "a": true
         },
         {
           "t": "Faded Black / M",
@@ -10564,7 +10606,7 @@
           "t": "Midnight / S",
           "p": 135.00,
           "c": 0,
-          "a": true
+          "a": false
         },
         {
           "t": "Midnight / M",
@@ -10634,7 +10676,7 @@
           "t": "Ash Heather / L",
           "p": 50.00,
           "c": 0,
-          "a": true
+          "a": false
         },
         {
           "t": "Ash Heather / XL",
@@ -10705,7 +10747,7 @@
           "t": "Black / XXL",
           "p": 50.00,
           "c": 0,
-          "a": true
+          "a": false
         }
       ]
     },
@@ -10816,7 +10858,7 @@
           "t": "Olive / XL",
           "p": 50.00,
           "c": 0,
-          "a": true
+          "a": false
         },
         {
           "t": "Olive / XXL",
@@ -11033,7 +11075,7 @@
           "t": "Bone / XS",
           "p": 195.00,
           "c": 0,
-          "a": true
+          "a": false
         },
         {
           "t": "Bone / S",
@@ -11119,7 +11161,7 @@
           "t": "Navy / XL",
           "p": 195.00,
           "c": 0,
-          "a": true
+          "a": false
         },
         {
           "t": "Navy / XXL",
@@ -11442,7 +11484,7 @@
           "t": "White / S",
           "p": 38.00,
           "c": 0,
-          "a": true
+          "a": false
         },
         {
           "t": "White / M",
@@ -11963,7 +12005,7 @@
           "t": "Plum / ONE SIZE",
           "p": 50.00,
           "c": 0,
-          "a": true
+          "a": false
         }
       ]
     },
@@ -12261,7 +12303,7 @@
           "t": "Natural / L",
           "p": 200.00,
           "c": 0,
-          "a": true
+          "a": false
         },
         {
           "t": "Natural / XL",
@@ -12365,7 +12407,6 @@
         "HO26-DELIVERY-2",
         "HO26-GRAPHIC-PACK",
         "NAFTA",
-        "NEWCOLLECTION",
         "product-family:1905208",
         "TEESCOLLECTION",
         "UNISEX"
@@ -12386,7 +12427,7 @@
           "t": "Black / S",
           "p": 45.00,
           "c": 0,
-          "a": true
+          "a": false
         },
         {
           "t": "Black / M",
@@ -12445,7 +12486,7 @@
           "t": "Camo / S",
           "p": 45.00,
           "c": 0,
-          "a": true
+          "a": false
         },
         {
           "t": "Camo / M",
@@ -12457,7 +12498,7 @@
           "t": "Camo / L",
           "p": 45.00,
           "c": 0,
-          "a": true
+          "a": false
         },
         {
           "t": "Camo / XL",
@@ -12545,7 +12586,6 @@
         "HO26-GRAPHIC-PACK",
         "NAFTA",
         "product-family:1905208",
-        "TEESCOLLECTION",
         "UNISEX"
       ],
       "publicado": "2026-11-06T08:52:52-08:00",
@@ -12582,7 +12622,7 @@
           "t": "White / XL",
           "p": 45.00,
           "c": 0,
-          "a": false
+          "a": true
         },
         {
           "t": "White / XXL",
@@ -12601,7 +12641,6 @@
       "tags": [
         "COLORSWATCHES",
         "HO26-GRAPHIC-PACK",
-        "NEWCOLLECTION",
         "product-family:1975208",
         "SWEATSCOLLECTION",
         "UNISEX"
@@ -12628,7 +12667,7 @@
           "t": "Ash Heather / M",
           "p": 150.00,
           "c": 0,
-          "a": true
+          "a": false
         },
         {
           "t": "Ash Heather / L",
@@ -12646,7 +12685,7 @@
           "t": "Ash Heather / XXL",
           "p": 150.00,
           "c": 0,
-          "a": true
+          "a": false
         }
       ]
     },
@@ -12659,7 +12698,6 @@
       "tags": [
         "COLORSWATCHES",
         "HO26-GRAPHIC-PACK",
-        "NEWCOLLECTION",
         "product-family:1975208",
         "SWEATSCOLLECTION",
         "UNISEX"
@@ -12750,7 +12788,7 @@
           "t": "Navy / L",
           "p": 150.00,
           "c": 0,
-          "a": true
+          "a": false
         },
         {
           "t": "Navy / XL",
@@ -13008,7 +13046,7 @@
           "t": "Brown Camo / XXL",
           "p": 55.00,
           "c": 0,
-          "a": true
+          "a": false
         }
       ]
     },
@@ -13124,7 +13162,7 @@
           "t": "Brown Camo / XXL",
           "p": 160.00,
           "c": 0,
-          "a": true
+          "a": false
         }
       ]
     },
@@ -17827,7 +17865,7 @@
           "t": "Multi / L",
           "p": 275.00,
           "c": 0,
-          "a": true
+          "a": false
         },
         {
           "t": "Multi / XL",
@@ -18525,7 +18563,7 @@
           "t": "Chocolate / S",
           "p": 45.00,
           "c": 0,
-          "a": false
+          "a": true
         },
         {
           "t": "Chocolate / M",
@@ -18594,7 +18632,7 @@
           "t": "Clay / L",
           "p": 45.00,
           "c": 0,
-          "a": false
+          "a": true
         },
         {
           "t": "Clay / XL",
@@ -18620,7 +18658,6 @@
         "COLORSWATCHES",
         "HO26-GRAPHIC-PACK",
         "NAFTA",
-        "NEWCOLLECTION",
         "product-family:1905206",
         "TEESCOLLECTION",
         "UNISEX"
@@ -18647,7 +18684,7 @@
           "t": "White / M",
           "p": 45.00,
           "c": 0,
-          "a": false
+          "a": true
         },
         {
           "t": "White / L",
@@ -18754,7 +18791,7 @@
           "t": "Black / S",
           "p": 150.00,
           "c": 0,
-          "a": false
+          "a": true
         },
         {
           "t": "Black / M",
@@ -18772,7 +18809,7 @@
           "t": "Black / XL",
           "p": 150.00,
           "c": 0,
-          "a": true
+          "a": false
         },
         {
           "t": "Black / XXL",
@@ -18810,7 +18847,7 @@
           "t": "Navy / S",
           "p": 150.00,
           "c": 0,
-          "a": false
+          "a": true
         },
         {
           "t": "Navy / M",
@@ -18822,7 +18859,7 @@
           "t": "Navy / L",
           "p": 150.00,
           "c": 0,
-          "a": false
+          "a": true
         },
         {
           "t": "Navy / XL",
@@ -19049,7 +19086,7 @@
           "t": "White / S",
           "p": 45.00,
           "c": 0,
-          "a": true
+          "a": false
         },
         {
           "t": "White / M",
@@ -19114,7 +19151,7 @@
           "t": "Ash Heather / M",
           "p": 45.00,
           "c": 0,
-          "a": true
+          "a": false
         },
         {
           "t": "Ash Heather / L",
@@ -19126,7 +19163,7 @@
           "t": "Ash Heather / XL",
           "p": 45.00,
           "c": 0,
-          "a": true
+          "a": false
         },
         {
           "t": "Ash Heather / XXL",
@@ -19167,7 +19204,7 @@
           "t": "Black / S",
           "p": 45.00,
           "c": 0,
-          "a": false
+          "a": true
         },
         {
           "t": "Black / M",
@@ -19245,7 +19282,7 @@
           "t": "Blue / XL",
           "p": 45.00,
           "c": 0,
-          "a": true
+          "a": false
         },
         {
           "t": "Blue / XXL",
@@ -19267,8 +19304,7 @@
         "FA26-DELIVERY-1",
         "product-family:1905202",
         "REMOVE-NEW-9-18-26",
-        "REMOVE-NEW-W43",
-        "TEESCOLLECTION"
+        "REMOVE-NEW-W43"
       ],
       "publicado": "2026-08-21T00:54:14-07:00",
       "imagens": [
@@ -19451,7 +19487,7 @@
           "t": "Ash Heather / M",
           "p": 45.00,
           "c": 0,
-          "a": false
+          "a": true
         },
         {
           "t": "Ash Heather / L",
@@ -19522,7 +19558,7 @@
           "t": "Black / XL",
           "p": 45.00,
           "c": 0,
-          "a": false
+          "a": true
         },
         {
           "t": "Black / XXL",
@@ -19564,7 +19600,7 @@
           "t": "Lemon / S",
           "p": 45.00,
           "c": 0,
-          "a": true
+          "a": false
         },
         {
           "t": "Lemon / M",
@@ -19624,7 +19660,7 @@
           "t": "Navy / S",
           "p": 45.00,
           "c": 0,
-          "a": true
+          "a": false
         },
         {
           "t": "Navy / M",
@@ -19932,7 +19968,7 @@
           "t": "Off White / L",
           "p": 150.00,
           "c": 0,
-          "a": true
+          "a": false
         },
         {
           "t": "Off White / XL",
@@ -20106,7 +20142,7 @@
           "t": "Ash Heather / S",
           "p": 160.00,
           "c": 0,
-          "a": true
+          "a": false
         },
         {
           "t": "Ash Heather / M",
@@ -20318,7 +20354,7 @@
           "t": "Black / ONE SIZE",
           "p": 50.00,
           "c": 0,
-          "a": true
+          "a": false
         }
       ]
     },
@@ -20378,7 +20414,7 @@
           "t": "Olive / ONE SIZE",
           "p": 50.00,
           "c": 0,
-          "a": true
+          "a": false
         }
       ]
     },
@@ -20978,7 +21014,6 @@
         "COLORSWATCHES",
         "HO26-DELIVERY-1",
         "NAFTA",
-        "NEWCOLLECTION",
         "product-family:1995213",
         "TEESCOLLECTION",
         "UNISEX"
@@ -20999,19 +21034,19 @@
           "t": "Faded Black / S",
           "p": 55.00,
           "c": 0,
-          "a": false
+          "a": true
         },
         {
           "t": "Faded Black / M",
           "p": 55.00,
           "c": 0,
-          "a": true
+          "a": false
         },
         {
           "t": "Faded Black / L",
           "p": 55.00,
           "c": 0,
-          "a": true
+          "a": false
         },
         {
           "t": "Faded Black / XL",
@@ -21059,7 +21094,7 @@
           "t": "Natural / S",
           "p": 55.00,
           "c": 0,
-          "a": true
+          "a": false
         },
         {
           "t": "Natural / M",
@@ -21158,7 +21193,6 @@
         "HO26-DELIVERY-1",
         "NAFTA",
         "product-family:1995213",
-        "TEESCOLLECTION",
         "UNISEX"
       ],
       "publicado": "2026-10-23T10:00:02-07:00",
@@ -21189,13 +21223,13 @@
           "t": "Rock / L",
           "p": 55.00,
           "c": 0,
-          "a": false
+          "a": true
         },
         {
           "t": "Rock / XL",
           "p": 55.00,
           "c": 0,
-          "a": false
+          "a": true
         },
         {
           "t": "Rock / XXL",
@@ -22386,7 +22420,7 @@
           "t": "Black / XS",
           "p": 110.00,
           "c": 0,
-          "a": true
+          "a": false
         },
         {
           "t": "Black / S",
@@ -22526,7 +22560,7 @@
           "t": "Grey Heather / L",
           "p": 110.00,
           "c": 0,
-          "a": true
+          "a": false
         },
         {
           "t": "Grey Heather / XL",
@@ -23209,7 +23243,7 @@
           "t": "Bone / M",
           "p": 130.00,
           "c": 0,
-          "a": false
+          "a": true
         },
         {
           "t": "Bone / L",
@@ -23318,7 +23352,7 @@
           "t": "Red / S",
           "p": 130.00,
           "c": 0,
-          "a": true
+          "a": false
         },
         {
           "t": "Red / M",
@@ -23342,7 +23376,7 @@
           "t": "Red / XXL",
           "p": 130.00,
           "c": 0,
-          "a": true
+          "a": false
         }
       ]
     },
@@ -23946,7 +23980,7 @@
           "t": "Black / XL",
           "p": 650.00,
           "c": 0,
-          "a": true
+          "a": false
         },
         {
           "t": "Black / XXL",
@@ -23968,7 +24002,6 @@
         "FAHO26-TEST-SITE",
         "HO26-DELIVERY-1",
         "MENS",
-        "NEWCOLLECTION",
         "OUTERWEARCOLLECTION",
         "product-family:115975"
       ],
@@ -23990,7 +24023,7 @@
           "t": "Brown / S",
           "p": 650.00,
           "c": 0,
-          "a": true
+          "a": false
         },
         {
           "t": "Brown / M",
@@ -24002,7 +24035,7 @@
           "t": "Brown / L",
           "p": 650.00,
           "c": 0,
-          "a": true
+          "a": false
         },
         {
           "t": "Brown / XL",
@@ -25222,7 +25255,7 @@
           "t": "Berry / XXL",
           "p": 475.00,
           "c": 0,
-          "a": true
+          "a": false
         }
       ]
     },
@@ -25826,7 +25859,7 @@
           "t": "Faded Black / S",
           "p": 45.00,
           "c": 0,
-          "a": false
+          "a": true
         },
         {
           "t": "Faded Black / M",
@@ -25954,13 +25987,13 @@
           "t": "Natural / L",
           "p": 45.00,
           "c": 0,
-          "a": false
+          "a": true
         },
         {
           "t": "Natural / XL",
           "p": 45.00,
           "c": 0,
-          "a": true
+          "a": false
         },
         {
           "t": "Natural / XXL",
@@ -26018,7 +26051,7 @@
           "t": "Rock / XL",
           "p": 45.00,
           "c": 0,
-          "a": true
+          "a": false
         },
         {
           "t": "Rock / XXL",
@@ -27383,7 +27416,7 @@
           "t": "Navy / ONE SIZE",
           "p": 45.00,
           "c": 0,
-          "a": true
+          "a": false
         }
       ]
     },
@@ -28109,7 +28142,7 @@
           "t": "Blue / L",
           "p": 45.00,
           "c": 0,
-          "a": true
+          "a": false
         },
         {
           "t": "Blue / XL",
@@ -28212,7 +28245,7 @@
           "t": "White / S",
           "p": 45.00,
           "c": 0,
-          "a": true
+          "a": false
         },
         {
           "t": "White / M",
@@ -28300,7 +28333,7 @@
           "t": "Navy / ONE SIZE",
           "p": 40.00,
           "c": 0,
-          "a": true
+          "a": false
         }
       ]
     },
@@ -28453,7 +28486,7 @@
           "t": "Surfman / ONE SIZE",
           "p": 18.00,
           "c": 0,
-          "a": true
+          "a": false
         }
       ]
     },
@@ -28973,7 +29006,7 @@
           "t": "White / XS",
           "p": 60.00,
           "c": 0,
-          "a": false
+          "a": true
         },
         {
           "t": "White / S",
@@ -29314,7 +29347,7 @@
           "t": "Light Olive / XS",
           "p": 50.00,
           "c": 0,
-          "a": true
+          "a": false
         },
         {
           "t": "Light Olive / S",
@@ -29507,6 +29540,69 @@
         {
           "t": "Black / ONE SIZE",
           "p": 90.00,
+          "c": 0,
+          "a": false
+        }
+      ]
+    },
+    {
+      "id": "7354891010144",
+      "titulo": "LEATHER BUILT BOMBER",
+      "url": "https://www.stussy.com/products/115875-leather-built-bomber-black",
+      "ref": "",
+      "tipo": "OUTERWEAR",
+      "tags": [
+        "10-13-25-PROMO",
+        "11-30-26-NA-PUBLISH",
+        "bis-active",
+        "DRAFT-SP26-D1",
+        "HO25-DELIVERY-1",
+        "MENS",
+        "OUTERWEARCOLLECTION",
+        "product-family:115875",
+        "TP-BUILD-PT3"
+      ],
+      "publicado": "2026-11-30T13:09:04-08:00",
+      "imagens": [
+        "https://cdn.shopify.com/s/files/1/0087/6193/3920/files/115875_BLAC_3.jpg?v=1760438656",
+        "https://cdn.shopify.com/s/files/1/0087/6193/3920/files/115875_BLAC_4.jpg?v=1760438656",
+        "https://cdn.shopify.com/s/files/1/0087/6193/3920/files/115875_BLAC_5.jpg?v=1760438656",
+        "https://cdn.shopify.com/s/files/1/0087/6193/3920/files/115875_BLAC_6.jpg?v=1760438656"
+      ],
+      "variantes": [
+        {
+          "t": "Black / XS",
+          "p": 550.00,
+          "c": 0,
+          "a": true
+        },
+        {
+          "t": "Black / S",
+          "p": 550.00,
+          "c": 0,
+          "a": true
+        },
+        {
+          "t": "Black / M",
+          "p": 550.00,
+          "c": 0,
+          "a": true
+        },
+        {
+          "t": "Black / L",
+          "p": 550.00,
+          "c": 0,
+          "a": true
+        },
+        {
+          "t": "Black / XL",
+          "p": 550.00,
+          "c": 0,
+          "a": true
+        },
+        {
+          "t": "Black / XXL",
+          "p": 550.00,
           "c": 0,
           "a": true
         }
@@ -30239,7 +30335,7 @@
           "t": "Black / M",
           "p": 185.00,
           "c": 0,
-          "a": false
+          "a": true
         },
         {
           "t": "Black / L",
@@ -30379,6 +30475,70 @@
         },
         {
           "t": "Black / XXL",
+          "p": 185.00,
+          "c": 0,
+          "a": true
+        }
+      ]
+    },
+    {
+      "id": "7461170544736",
+      "titulo": "LIGHTWEIGHT MOCK JACKET",
+      "url": "https://www.stussy.com/products/115902-lightweight-mock-jacket-blue",
+      "ref": "",
+      "tipo": "OUTERWEAR",
+      "tags": [
+        "11-30-26-NA-PUBLISH",
+        "5-15-26-THOR",
+        "bis-active",
+        "COLORSWATCHES",
+        "FA26-RETURN-ONLINE",
+        "MENS",
+        "OUTERWEARCOLLECTION",
+        "product-family:115902",
+        "REMOVE-NEW-W22",
+        "RETIRE-FALL26-D1"
+      ],
+      "publicado": "2026-11-30T13:09:06-08:00",
+      "imagens": [
+        "https://cdn.shopify.com/s/files/1/0087/6193/3920/files/115902_BLUE_3.jpg?v=1778691707",
+        "https://cdn.shopify.com/s/files/1/0087/6193/3920/files/115902_BLUE_5.jpg?v=1778691707",
+        "https://cdn.shopify.com/s/files/1/0087/6193/3920/files/115902_BLUE_4.jpg?v=1778691707",
+        "https://cdn.shopify.com/s/files/1/0087/6193/3920/files/115902_BLUE_1.jpg?v=1778691707"
+      ],
+      "variantes": [
+        {
+          "t": "Blue / XS",
+          "p": 185.00,
+          "c": 0,
+          "a": true
+        },
+        {
+          "t": "Blue / S",
+          "p": 185.00,
+          "c": 0,
+          "a": true
+        },
+        {
+          "t": "Blue / M",
+          "p": 185.00,
+          "c": 0,
+          "a": true
+        },
+        {
+          "t": "Blue / L",
+          "p": 185.00,
+          "c": 0,
+          "a": true
+        },
+        {
+          "t": "Blue / XL",
+          "p": 185.00,
+          "c": 0,
+          "a": true
+        },
+        {
+          "t": "Blue / XXL",
           "p": 185.00,
           "c": 0,
           "a": true
@@ -30663,7 +30823,7 @@
           "t": "White / S",
           "p": 185.00,
           "c": 0,
-          "a": true
+          "a": false
         },
         {
           "t": "White / M",
@@ -32015,7 +32175,7 @@
           "t": "Black / M",
           "p": 150.00,
           "c": 0,
-          "a": true
+          "a": false
         },
         {
           "t": "Black / L",
@@ -32326,7 +32486,7 @@
           "t": "Bone / L",
           "p": 265.00,
           "c": 0,
-          "a": true
+          "a": false
         },
         {
           "t": "Bone / XL",
@@ -33303,7 +33463,7 @@
           "t": "Silver / ONE SIZE",
           "p": 40.00,
           "c": 0,
-          "a": false
+          "a": true
         }
       ]
     },
@@ -33778,7 +33938,7 @@
           "t": "Olive / XS",
           "p": 245.00,
           "c": 0,
-          "a": true
+          "a": false
         },
         {
           "t": "Olive / S",
@@ -34589,7 +34749,7 @@
           "t": "Khaki / S",
           "p": 295.00,
           "c": 0,
-          "a": true
+          "a": false
         },
         {
           "t": "Khaki / M",
@@ -34849,6 +35009,74 @@
           "p": 140.00,
           "c": 0,
           "a": false
+        }
+      ]
+    },
+    {
+      "id": "7515839430752",
+      "titulo": "MOTION FLOWER TIE",
+      "url": "https://www.stussy.com/products/139006-motion-flower-tie-black",
+      "ref": "",
+      "tipo": "ACCESSORIES",
+      "tags": [
+        "11-30-26-NA-PUBLISH",
+        "ACCESSORIES",
+        "ACCESSORIESCOLLECTION",
+        "bis-active",
+        "COLORSWATCHES",
+        "FA26-RETURN-ONLINE",
+        "ONE-SIZE",
+        "product-family:139006",
+        "RETIRE-FALL26-D1",
+        "SP26-DELIVERY-2",
+        "SP26-TEST-SITE-BUILD-121125"
+      ],
+      "publicado": "2026-11-30T13:09:09-08:00",
+      "imagens": [
+        "https://cdn.shopify.com/s/files/1/0087/6193/3920/files/139006_BLAC_3.jpg?v=1775854000",
+        "https://cdn.shopify.com/s/files/1/0087/6193/3920/files/139006_BLAC_1_93fdbf21-d62e-4add-9d93-0782ce414b39.jpg?v=1775854000",
+        "https://cdn.shopify.com/s/files/1/0087/6193/3920/files/139006_BLAC_2.jpg?v=1775854000"
+      ],
+      "variantes": [
+        {
+          "t": "Black / ONE SIZE",
+          "p": 70.00,
+          "c": 0,
+          "a": true
+        }
+      ]
+    },
+    {
+      "id": "7515839463520",
+      "titulo": "MOTION FLOWER TIE",
+      "url": "https://www.stussy.com/products/139006-motion-flower-tie-red",
+      "ref": "",
+      "tipo": "ACCESSORIES",
+      "tags": [
+        "11-30-26-NA-PUBLISH",
+        "ACCESSORIES",
+        "ACCESSORIESCOLLECTION",
+        "bis-active",
+        "COLORSWATCHES",
+        "FA26-RETURN-ONLINE",
+        "ONE-SIZE",
+        "product-family:139006",
+        "RETIRE-FALL26-D1",
+        "SP26-DELIVERY-2",
+        "SP26-TEST-SITE-BUILD-121125"
+      ],
+      "publicado": "2026-11-30T13:09:10-08:00",
+      "imagens": [
+        "https://cdn.shopify.com/s/files/1/0087/6193/3920/files/139006_REDD_3.jpg?v=1775854003",
+        "https://cdn.shopify.com/s/files/1/0087/6193/3920/files/139006_REDD_1_e504173c-9779-4d6a-b776-8ea6be59e262.jpg?v=1775854003",
+        "https://cdn.shopify.com/s/files/1/0087/6193/3920/files/139006_REDD_2.jpg?v=1775854003"
+      ],
+      "variantes": [
+        {
+          "t": "Red / ONE SIZE",
+          "p": 70.00,
+          "c": 0,
+          "a": true
         }
       ]
     },
@@ -35359,7 +35587,7 @@
           "t": "Indigo Stone Wash / 34",
           "p": 160.00,
           "c": 0,
-          "a": true
+          "a": false
         },
         {
           "t": "Indigo Stone Wash / 36",
@@ -35434,7 +35662,7 @@
           "t": "Vintage Black / 36",
           "p": 160.00,
           "c": 0,
-          "a": true
+          "a": false
         },
         {
           "t": "Vintage Black / 38",
@@ -35605,7 +35833,7 @@
           "t": "Dark Wash Indigo / 26",
           "p": 160.00,
           "c": 0,
-          "a": true
+          "a": false
         },
         {
           "t": "Dark Wash Indigo / 28",
@@ -35709,7 +35937,7 @@
           "t": "Light Wash Indigo / 38",
           "p": 160.00,
           "c": 0,
-          "a": false
+          "a": true
         }
       ]
     },
@@ -37097,7 +37325,7 @@
           "t": "BLACK / 40",
           "p": 590.00,
           "c": 0,
-          "a": true
+          "a": false
         },
         {
           "t": "BLACK / 41",
@@ -39100,7 +39328,7 @@
           "t": "Washed Red / L",
           "p": 60.00,
           "c": 0,
-          "a": true
+          "a": false
         },
         {
           "t": "Washed Red / XL",
@@ -39229,7 +39457,7 @@
           "t": "Black / XL",
           "p": 450.00,
           "c": 0,
-          "a": true
+          "a": false
         },
         {
           "t": "Black / XXL",
@@ -40613,7 +40841,7 @@
           "t": "Sky Blue / XS",
           "p": 325.00,
           "c": 0,
-          "a": true
+          "a": false
         },
         {
           "t": "Sky Blue / S",
@@ -40761,7 +40989,7 @@
           "t": "Natural / XL",
           "p": 550.00,
           "c": 0,
-          "a": true
+          "a": false
         },
         {
           "t": "Natural / XXL",
@@ -42212,7 +42440,7 @@
           "t": "Black / S",
           "p": 145.00,
           "c": 0,
-          "a": true
+          "a": false
         },
         {
           "t": "Black / M",
@@ -42764,7 +42992,7 @@
           "t": "Ash Heather / L",
           "p": 45.00,
           "c": 0,
-          "a": false
+          "a": true
         },
         {
           "t": "Ash Heather / XL",
@@ -42879,7 +43107,7 @@
           "t": "Navy / L",
           "p": 45.00,
           "c": 0,
-          "a": true
+          "a": false
         },
         {
           "t": "Navy / XL",
@@ -42924,7 +43152,7 @@
           "t": "White / S",
           "p": 45.00,
           "c": 0,
-          "a": true
+          "a": false
         },
         {
           "t": "White / M",
@@ -43125,13 +43353,13 @@
           "t": "Black / L",
           "p": 45.00,
           "c": 0,
-          "a": false
+          "a": true
         },
         {
           "t": "Black / XL",
           "p": 45.00,
           "c": 0,
-          "a": true
+          "a": false
         },
         {
           "t": "Black / XXL",
@@ -43401,13 +43629,13 @@
           "t": "Navy / S",
           "p": 150.00,
           "c": 0,
-          "a": false
+          "a": true
         },
         {
           "t": "Navy / M",
           "p": 150.00,
           "c": 0,
-          "a": false
+          "a": true
         },
         {
           "t": "Navy / L",
@@ -43829,7 +44057,7 @@
           "t": "Ash Heather / XL",
           "p": 120.00,
           "c": 0,
-          "a": true
+          "a": false
         },
         {
           "t": "Ash Heather / XXL",
@@ -44370,7 +44598,7 @@
           "t": "Faded Black / S",
           "p": 45.00,
           "c": 0,
-          "a": true
+          "a": false
         },
         {
           "t": "Faded Black / M",
@@ -44713,9 +44941,7 @@
         "COLORSWATCHES",
         "MENS",
         "product-family:1110387",
-        "REMOVE-NEW-SP26-D2",
-        "SP26-TEST-SITE-BUILD-121125",
-        "SU26-D1-LAUNCH-AS-RECVD"
+        "SHIRTSCOLLECTION"
       ],
       "publicado": "2026-02-19T10:12:08-08:00",
       "imagens": [
@@ -45241,6 +45467,42 @@
       ]
     },
     {
+      "id": "7461230510176",
+      "titulo": "STOCK CUFF BEANIE",
+      "url": "https://www.stussy.com/products/1321020-cuff-beanie-stock-marled-orange",
+      "ref": "",
+      "tipo": "HEADWEAR",
+      "tags": [
+        "1-6-26-LAUNCH",
+        "11-30-26-NA-PUBLISH",
+        "12-17-25-PROMO",
+        "ACCESSORIES",
+        "BEANIESCOLLECTION",
+        "bis-active",
+        "COLORSWATCHES",
+        "FA26-RETURN-ONLINE",
+        "HEADWEARCOLLECTION",
+        "ONE-SIZE",
+        "PRE-SP26",
+        "product-family:1321020",
+        "RETIRE-FALL26-D1",
+        "SP26-TEST-SITE-BUILD-121125"
+      ],
+      "publicado": "2026-11-30T13:09:07-08:00",
+      "imagens": [
+        "https://cdn.shopify.com/s/files/1/0087/6193/3920/files/1321020_MAOR_1.jpg?v=1767726270",
+        "https://cdn.shopify.com/s/files/1/0087/6193/3920/files/1321020_MAOR_2.jpg?v=1767726270"
+      ],
+      "variantes": [
+        {
+          "t": "Marled Orange / ONE SIZE",
+          "p": 45.00,
+          "c": 0,
+          "a": true
+        }
+      ]
+    },
+    {
       "id": "7627495342176",
       "titulo": "STOCK CUFF BEANIE",
       "url": "https://www.stussy.com/products/1321020-stock-cuff-beanie-eclipse-navy",
@@ -45494,7 +45756,7 @@
           "t": "Navy / M",
           "p": 125.00,
           "c": 0,
-          "a": true
+          "a": false
         },
         {
           "t": "Navy / L",
@@ -45659,7 +45921,7 @@
           "t": "NAVY / S",
           "p": 135.00,
           "c": 0,
-          "a": true
+          "a": false
         },
         {
           "t": "NAVY / M",
@@ -45671,7 +45933,7 @@
           "t": "NAVY / L",
           "p": 135.00,
           "c": 0,
-          "a": true
+          "a": false
         },
         {
           "t": "NAVY / XL",
@@ -45683,7 +45945,7 @@
           "t": "NAVY / XXL",
           "p": 135.00,
           "c": 0,
-          "a": true
+          "a": false
         }
       ]
     },
@@ -46619,7 +46881,7 @@
           "t": "Raw Black Contrast Stitch / 34",
           "p": 160.00,
           "c": 0,
-          "a": true
+          "a": false
         },
         {
           "t": "Raw Black Contrast Stitch / 36",
@@ -46664,7 +46926,7 @@
           "t": "Dark Wash Indigo / 26",
           "p": 160.00,
           "c": 0,
-          "a": true
+          "a": false
         },
         {
           "t": "Dark Wash Indigo / 28",
@@ -46694,7 +46956,7 @@
           "t": "Dark Wash Indigo / 36",
           "p": 160.00,
           "c": 0,
-          "a": false
+          "a": true
         },
         {
           "t": "Dark Wash Indigo / 38",
@@ -46756,7 +47018,7 @@
           "t": "Light Wash Indigo / 34",
           "p": 160.00,
           "c": 0,
-          "a": true
+          "a": false
         },
         {
           "t": "Light Wash Indigo / 36",
@@ -46812,7 +47074,7 @@
           "t": "Sand / 30",
           "p": 160.00,
           "c": 0,
-          "a": true
+          "a": false
         },
         {
           "t": "Sand / 32",
@@ -47319,7 +47581,7 @@
           "t": "Black / XS",
           "p": 125.00,
           "c": 0,
-          "a": true
+          "a": false
         },
         {
           "t": "Black / S",
@@ -47950,6 +48212,43 @@
       ]
     },
     {
+      "id": "7627497013344",
+      "titulo": "STÜSSY SPORT BUCKET HAT",
+      "url": "https://www.stussy.com/products/1321254-stussy-sport-bucket-hat-navy",
+      "ref": "",
+      "tipo": "HEADWEAR",
+      "tags": [
+        "11-30-26-NA-PUBLISH",
+        "7-3-26-REMOVE-NEW",
+        "ACCESSORIES",
+        "bis-active",
+        "COLORSWATCHES",
+        "HEADWEARCOLLECTION",
+        "product-family:1321254",
+        "RETIRE-FALL26-D1",
+        "SU26-EYEGEAR"
+      ],
+      "publicado": "2026-11-30T13:09:10-08:00",
+      "imagens": [
+        "https://cdn.shopify.com/s/files/1/0087/6193/3920/files/1321254_NAVY_1.jpg?v=1782320356",
+        "https://cdn.shopify.com/s/files/1/0087/6193/3920/files/1321254_NAVY_2.jpg?v=1782320356"
+      ],
+      "variantes": [
+        {
+          "t": "Navy / S/M",
+          "p": 55.00,
+          "c": 0,
+          "a": true
+        },
+        {
+          "t": "Navy / L/XL",
+          "p": 55.00,
+          "c": 0,
+          "a": true
+        }
+      ]
+    },
+    {
       "id": "7627497209952",
       "titulo": "STÜSSY SPORT BUCKET HAT",
       "url": "https://www.stussy.com/products/1321254-stussy-sport-bucket-hat-woodland-grey",
@@ -47980,6 +48279,76 @@
           "p": 55.00,
           "c": 0,
           "a": false
+        }
+      ]
+    },
+    {
+      "id": "7461237850208",
+      "titulo": "STÜSSY SPORT STRIPE SKULLCAP",
+      "url": "https://www.stussy.com/products/1321253-stussy-sport-stripe-skullcap-royal",
+      "ref": "",
+      "tipo": "HEADWEAR",
+      "tags": [
+        "11-30-26-NA-PUBLISH",
+        "7-3-26-BEANIE-REMOVAL",
+        "ACCESSORIES",
+        "BEANIESCOLLECTION",
+        "bis-active",
+        "COLORSWATCHES",
+        "FA26-RETURN-ONLINE",
+        "HEADWEARCOLLECTION",
+        "ONE-SIZE",
+        "product-family:1321253",
+        "REMOVE-NEW-SP26-D2",
+        "SP26-DELIVERY-1",
+        "SP26-TEST-SITE-BUILD-121125"
+      ],
+      "publicado": "2026-11-30T13:09:08-08:00",
+      "imagens": [
+        "https://cdn.shopify.com/s/files/1/0087/6193/3920/files/1321253_ROYL_1.jpg?v=1771462998",
+        "https://cdn.shopify.com/s/files/1/0087/6193/3920/files/1321253_ROYL_2.jpg?v=1771462998"
+      ],
+      "variantes": [
+        {
+          "t": "Royal / ONE SIZE",
+          "p": 50.00,
+          "c": 0,
+          "a": true
+        }
+      ]
+    },
+    {
+      "id": "7461238538336",
+      "titulo": "STÜSSY SPORT STRIPE SKULLCAP",
+      "url": "https://www.stussy.com/products/1321253-stussy-sport-stripe-skullcap-sand",
+      "ref": "",
+      "tipo": "HEADWEAR",
+      "tags": [
+        "11-30-26-NA-PUBLISH",
+        "7-3-26-BEANIE-REMOVAL",
+        "ACCESSORIES",
+        "BEANIESCOLLECTION",
+        "bis-active",
+        "COLORSWATCHES",
+        "FA26-RETURN-ONLINE",
+        "HEADWEARCOLLECTION",
+        "ONE-SIZE",
+        "product-family:1321253",
+        "REMOVE-NEW-SP26-D2",
+        "SP26-DELIVERY-1",
+        "SP26-TEST-SITE-BUILD-121125"
+      ],
+      "publicado": "2026-11-30T13:09:08-08:00",
+      "imagens": [
+        "https://cdn.shopify.com/s/files/1/0087/6193/3920/files/1321253_SAND_1.jpg?v=1771463013",
+        "https://cdn.shopify.com/s/files/1/0087/6193/3920/files/1321253_SAND_2.jpg?v=1771463012"
+      ],
+      "variantes": [
+        {
+          "t": "Sand / ONE SIZE",
+          "p": 50.00,
+          "c": 0,
+          "a": true
         }
       ]
     },
@@ -48317,7 +48686,7 @@
           "t": "Blue / S",
           "p": 55.00,
           "c": 0,
-          "a": true
+          "a": false
         },
         {
           "t": "Blue / M",
@@ -48436,13 +48805,13 @@
           "t": "White / M",
           "p": 55.00,
           "c": 0,
-          "a": false
+          "a": true
         },
         {
           "t": "White / L",
           "p": 55.00,
           "c": 0,
-          "a": true
+          "a": false
         },
         {
           "t": "White / XL",
@@ -48550,7 +48919,7 @@
           "t": "Bone / M",
           "p": 130.00,
           "c": 0,
-          "a": true
+          "a": false
         },
         {
           "t": "Bone / L",
@@ -48619,7 +48988,7 @@
           "t": "Faded Black / XL",
           "p": 130.00,
           "c": 0,
-          "a": true
+          "a": false
         },
         {
           "t": "Faded Black / XXL",
@@ -49345,7 +49714,7 @@
           "t": "White / XXL",
           "p": 45.00,
           "c": 0,
-          "a": true
+          "a": false
         }
       ]
     },
@@ -49395,7 +49764,7 @@
           "t": "Ash Heather / XL",
           "p": 150.00,
           "c": 0,
-          "a": false
+          "a": true
         },
         {
           "t": "Ash Heather / XXL",
@@ -49883,7 +50252,7 @@
           "t": "Multi / S",
           "p": 38.00,
           "c": 0,
-          "a": true
+          "a": false
         },
         {
           "t": "Multi / M",
@@ -50459,7 +50828,7 @@
           "t": "Black / S",
           "p": 185.00,
           "c": 0,
-          "a": true
+          "a": false
         },
         {
           "t": "Black / M",
@@ -51185,7 +51554,7 @@
           "t": "Faded Black / S",
           "p": 45.00,
           "c": 0,
-          "a": true
+          "a": false
         },
         {
           "t": "Faded Black / M",
@@ -51209,7 +51578,7 @@
           "t": "Faded Black / XXL",
           "p": 45.00,
           "c": 0,
-          "a": true
+          "a": false
         }
       ]
     },
@@ -51302,7 +51671,7 @@
           "t": "Natural / S",
           "p": 45.00,
           "c": 0,
-          "a": true
+          "a": false
         },
         {
           "t": "Natural / M",
@@ -51494,13 +51863,13 @@
           "t": "Black / L",
           "p": 160.00,
           "c": 0,
-          "a": true
+          "a": false
         },
         {
           "t": "Black / XL",
           "p": 160.00,
           "c": 0,
-          "a": true
+          "a": false
         },
         {
           "t": "Black / XXL",
@@ -51809,7 +52178,7 @@
           "t": "Blue / 32",
           "p": 155.00,
           "c": 0,
-          "a": true
+          "a": false
         },
         {
           "t": "Blue / 34",
@@ -52732,6 +53101,76 @@
       ]
     },
     {
+      "id": "7354943209568",
+      "titulo": "WAFFLE BUILT TOUGH SKULLCAP",
+      "url": "https://www.stussy.com/products/1321238-built-tough-skullcap-navy",
+      "ref": "",
+      "tipo": "HEADWEAR",
+      "tags": [
+        "11-30-26-NA-PUBLISH",
+        "7-3-26-BEANIE-REMOVAL",
+        "8-28-25-PROMO",
+        "ACCESSORIES",
+        "BEANIESCOLLECTION",
+        "bis-active",
+        "COLORSWATCHES",
+        "FA26-RETURN-ONLINE",
+        "HEADWEARCOLLECTION",
+        "HO25-DELIVERY-1",
+        "ONE-SIZE",
+        "product-family:1321238",
+        "TP-BUILD-PT3"
+      ],
+      "publicado": "2026-11-30T13:09:05-08:00",
+      "imagens": [
+        "https://cdn.shopify.com/s/files/1/0087/6193/3920/files/1321238_NAVY_1.jpg?v=1759768676",
+        "https://cdn.shopify.com/s/files/1/0087/6193/3920/files/1321238_NAVY_2.jpg?v=1759768676"
+      ],
+      "variantes": [
+        {
+          "t": "Navy / ONE SIZE",
+          "p": 50.00,
+          "c": 0,
+          "a": true
+        }
+      ]
+    },
+    {
+      "id": "7354944815200",
+      "titulo": "WAFFLE BUILT TOUGH SKULLCAP",
+      "url": "https://www.stussy.com/products/1321238-built-tough-skullcap-sand",
+      "ref": "",
+      "tipo": "HEADWEAR",
+      "tags": [
+        "11-30-26-NA-PUBLISH",
+        "7-3-26-BEANIE-REMOVAL",
+        "8-28-25-PROMO",
+        "ACCESSORIES",
+        "BEANIESCOLLECTION",
+        "bis-active",
+        "COLORSWATCHES",
+        "FA26-RETURN-ONLINE",
+        "HEADWEARCOLLECTION",
+        "HO25-DELIVERY-1",
+        "ONE-SIZE",
+        "product-family:1321238",
+        "TP-BUILD-PT3"
+      ],
+      "publicado": "2026-11-30T13:09:06-08:00",
+      "imagens": [
+        "https://cdn.shopify.com/s/files/1/0087/6193/3920/files/1321238_SAND_1.jpg?v=1759768690",
+        "https://cdn.shopify.com/s/files/1/0087/6193/3920/files/1321238_SAND_2.jpg?v=1759768690"
+      ],
+      "variantes": [
+        {
+          "t": "Sand / ONE SIZE",
+          "p": 50.00,
+          "c": 0,
+          "a": true
+        }
+      ]
+    },
+    {
       "id": "6939326513248",
       "titulo": "WAFFLE CASHMERE SWEATER",
       "url": "https://www.stussy.com/products/117257-waffle-cashmere-sweater-black",
@@ -52844,7 +53283,7 @@
           "t": "Ivory / S",
           "p": 225.00,
           "c": 0,
-          "a": true
+          "a": false
         },
         {
           "t": "Ivory / M",
@@ -53357,454 +53796,6 @@
         {
           "t": "Black / XXL",
           "p": 165.00,
-          "c": 0,
-          "a": false
-        }
-      ]
-    },
-    {
-      "id": "7515836088416",
-      "titulo": "WASHED BASIC STÜSSY CAP",
-      "url": "https://www.stussy.com/products/1311210-washed-basic-stussy-cap-black",
-      "ref": "",
-      "tipo": "HEADWEAR",
-      "tags": [
-        "ACCESSORIES",
-        "bis-active",
-        "COLORSWATCHES",
-        "HEADWEARCOLLECTION",
-        "ONE-SIZE",
-        "product-family:1311210",
-        "SP26-DELIVERY-1",
-        "SP26-TEST-SITE-BUILD-121125",
-        "SU26-D1-LAUNCH-AS-RECVD"
-      ],
-      "publicado": "2026-02-18T10:54:07-08:00",
-      "imagens": [
-        "https://cdn.shopify.com/s/files/1/0087/6193/3920/files/1311210_BLAC_1.jpg?v=1771464046",
-        "https://cdn.shopify.com/s/files/1/0087/6193/3920/files/1311210_BLAC_2.jpg?v=1771464046"
-      ],
-      "variantes": [
-        {
-          "t": "Black / ONE SIZE",
-          "p": 45.00,
-          "c": 0,
-          "a": true
-        }
-      ]
-    },
-    {
-      "id": "7515836153952",
-      "titulo": "WASHED BASIC STÜSSY CAP",
-      "url": "https://www.stussy.com/products/1311210-basic-stussy-cap-washed-canvas-blue",
-      "ref": "",
-      "tipo": "HEADWEAR",
-      "tags": [
-        "ACCESSORIES",
-        "bis-active",
-        "COLORSWATCHES",
-        "ONE-SIZE",
-        "product-family:1311210",
-        "SP26-DELIVERY-1",
-        "SP26-TEST-SITE-BUILD-121125",
-        "SU26-D1-LAUNCH-AS-RECVD"
-      ],
-      "publicado": "2026-02-18T10:56:05-08:00",
-      "imagens": [
-        "https://cdn.shopify.com/s/files/1/0087/6193/3920/files/1311210_BLUE_1.jpg?v=1771464078",
-        "https://cdn.shopify.com/s/files/1/0087/6193/3920/files/1311210_BLUE_2.jpg?v=1771464078",
-        "https://cdn.shopify.com/s/files/1/0087/6193/3920/files/1311210_BLUE_3.jpg?v=1771464078"
-      ],
-      "variantes": [
-        {
-          "t": "Blue / ONE SIZE",
-          "p": 45.00,
-          "c": 0,
-          "a": true
-        }
-      ]
-    },
-    {
-      "id": "7515836219488",
-      "titulo": "WASHED BASIC STÜSSY CAP",
-      "url": "https://www.stussy.com/products/1311210-basic-stussy-cap-washed-canvas-red",
-      "ref": "",
-      "tipo": "HEADWEAR",
-      "tags": [
-        "ACCESSORIES",
-        "bis-active",
-        "COLORSWATCHES",
-        "ONE-SIZE",
-        "product-family:1311210",
-        "SP26-DELIVERY-1",
-        "SP26-TEST-SITE-BUILD-121125",
-        "SU26-D1-LAUNCH-AS-RECVD"
-      ],
-      "publicado": "2026-02-18T10:56:07-08:00",
-      "imagens": [
-        "https://cdn.shopify.com/s/files/1/0087/6193/3920/files/1311210_REDD_1.jpg?v=1771464108",
-        "https://cdn.shopify.com/s/files/1/0087/6193/3920/files/1311210_REDD_2.jpg?v=1771464107",
-        "https://cdn.shopify.com/s/files/1/0087/6193/3920/files/1311210_REDD_3.jpg?v=1771464108"
-      ],
-      "variantes": [
-        {
-          "t": "Red / ONE SIZE",
-          "p": 45.00,
-          "c": 0,
-          "a": false
-        }
-      ]
-    },
-    {
-      "id": "7627491016800",
-      "titulo": "WASHED BASIC STÜSSY CAP",
-      "url": "https://www.stussy.com/products/1311210-washed-basic-stussy-cap-brown",
-      "ref": "",
-      "tipo": "HEADWEAR",
-      "tags": [
-        "ACCESSORIES",
-        "bis-active",
-        "COLORSWATCHES",
-        "FA26-DELIVERY-1",
-        "HEADWEARCOLLECTION",
-        "ONE-SIZE",
-        "product-family:1311210"
-      ],
-      "publicado": "2026-08-21T00:54:40-07:00",
-      "imagens": [
-        "https://cdn.shopify.com/s/files/1/0087/6193/3920/files/1311210_BROW_1.jpg?v=1786993758",
-        "https://cdn.shopify.com/s/files/1/0087/6193/3920/files/1311210_BROW_2.jpg?v=1786993758",
-        "https://cdn.shopify.com/s/files/1/0087/6193/3920/files/1311210_BROW_3.jpg?v=1786993758"
-      ],
-      "variantes": [
-        {
-          "t": "Brown / ONE SIZE",
-          "p": 45.00,
-          "c": 0,
-          "a": true
-        }
-      ]
-    },
-    {
-      "id": "7627491311712",
-      "titulo": "WASHED BASIC STÜSSY CAP",
-      "url": "https://www.stussy.com/products/1311210-washed-basic-stussy-cap-pine",
-      "ref": "",
-      "tipo": "HEADWEAR",
-      "tags": [
-        "ACCESSORIES",
-        "bis-active",
-        "COLORSWATCHES",
-        "FA26-DELIVERY-1",
-        "FAHO26-TEST-SITE",
-        "HEADWEARCOLLECTION",
-        "ONE-SIZE",
-        "product-family:1311210"
-      ],
-      "publicado": "2026-08-21T00:54:40-07:00",
-      "imagens": [
-        "https://cdn.shopify.com/s/files/1/0087/6193/3920/files/1311210_PINE_1.jpg?v=1786993771",
-        "https://cdn.shopify.com/s/files/1/0087/6193/3920/files/1311210_PINE_2.jpg?v=1786993771",
-        "https://cdn.shopify.com/s/files/1/0087/6193/3920/files/1311210_PINE_3.jpg?v=1786993771"
-      ],
-      "variantes": [
-        {
-          "t": "Pine / ONE SIZE",
-          "p": 45.00,
-          "c": 0,
-          "a": true
-        }
-      ]
-    },
-    {
-      "id": "6974947983456",
-      "titulo": "WASHED HELVETICA CREW SOCK",
-      "url": "https://www.stussy.com/products/138947-washed-helvetica-crew-sock-black",
-      "ref": "",
-      "tipo": "ACCESSORIES",
-      "tags": [
-        "ACCESSORIES",
-        "ACCESSORIESCOLLECTION",
-        "ALL ACCESSORIES",
-        "bis-active",
-        "COLORSWATCHES",
-        "D1-REMOVE-SU25-OBSOLETE",
-        "final-sale",
-        "HO24-D1",
-        "HO25-D1-DRAFT",
-        "HO26-DELIVERY-1",
-        "ONE-SIZE",
-        "product-family:138947",
-        "size-one-size",
-        "upcoming-jan-inbound"
-      ],
-      "publicado": "2026-10-23T10:01:00-07:00",
-      "imagens": [
-        "https://cdn.shopify.com/s/files/1/0087/6193/3920/files/138947_BLAC_1.jpg?v=1792530739",
-        "https://cdn.shopify.com/s/files/1/0087/6193/3920/files/138947_BLAC_2.jpg?v=1792530739"
-      ],
-      "variantes": [
-        {
-          "t": "Black / ONE SIZE",
-          "p": 15.00,
-          "c": 0,
-          "a": true
-        }
-      ]
-    },
-    {
-      "id": "6974948245600",
-      "titulo": "WASHED HELVETICA CREW SOCK",
-      "url": "https://www.stussy.com/products/138947-washed-helvetica-crew-sock-green",
-      "ref": "",
-      "tipo": "ACCESSORIES",
-      "tags": [
-        "ACCESSORIES",
-        "ACCESSORIESCOLLECTION",
-        "ALL",
-        "ALLCOLLECTION",
-        "bis-active",
-        "COLORSWATCHES",
-        "final-sale",
-        "ONE-SIZE",
-        "PHOTO-STUDIO-PROMO-1-17",
-        "product-family:138947",
-        "REMOVE-NEW-4-3",
-        "SP25-D1",
-        "SU26-D1-LAUNCH-AS-RECVD",
-        "WEARABLESCOLLECTION"
-      ],
-      "publicado": "2026-05-29T10:19:35-07:00",
-      "imagens": [
-        "https://cdn.shopify.com/s/files/1/0087/6193/3920/files/138947_GREN_1_81b59413-7207-492f-8978-c1ffb8e58eab.jpg?v=1780075014"
-      ],
-      "variantes": [
-        {
-          "t": "Green / ONE SIZE",
-          "p": 15.00,
-          "c": 0,
-          "a": true
-        }
-      ]
-    },
-    {
-      "id": "6974948606048",
-      "titulo": "WASHED HELVETICA CREW SOCK",
-      "url": "https://www.stussy.com/products/138947-washed-helvetica-crew-sock-grey",
-      "ref": "",
-      "tipo": "ACCESSORIES",
-      "tags": [
-        "10-15-25-PROMO",
-        "11-19-RESHOOT-UPLOAD",
-        "11-4-25-PROMO",
-        "ACCESSORIES",
-        "ACCESSORIESCOLLECTION",
-        "ALL",
-        "bis-active",
-        "COLORSWATCHES",
-        "DRAFT-SP26-D1",
-        "final-sale",
-        "HO25-D1-DRAFT",
-        "HO25-RESHOOTS-NOV-6",
-        "ONE-SIZE",
-        "PHOTO-STUDIO-PROMO-1-17",
-        "product-family:138947",
-        "REMOVE-NEW-4-3",
-        "SP25-D1",
-        "SU26-D1-LAUNCH-AS-RECVD",
-        "WEARABLESCOLLECTION"
-      ],
-      "publicado": "2026-05-26T11:54:59-07:00",
-      "imagens": [
-        "https://cdn.shopify.com/s/files/1/0087/6193/3920/files/138947_GREY_1.jpg?v=1763552639"
-      ],
-      "variantes": [
-        {
-          "t": "Grey / ONE SIZE",
-          "p": 15.00,
-          "c": 0,
-          "a": true
-        }
-      ]
-    },
-    {
-      "id": "7627464573024",
-      "titulo": "WAVE KNIT SWEATER",
-      "url": "https://www.stussy.com/products/117312-wave-knit-sweater-black",
-      "ref": "",
-      "tipo": "SWEATERS",
-      "tags": [
-        "bis-active",
-        "COLORSWATCHES",
-        "FA26-DELIVERY-2",
-        "FAHO26-TEST-SITE",
-        "KNITSCOLLECTION",
-        "MENS",
-        "product-family:117312",
-        "REMOVE-NEW-W43"
-      ],
-      "publicado": "2026-09-18T10:00:34-07:00",
-      "imagens": [
-        "https://cdn.shopify.com/s/files/1/0087/6193/3920/files/117312_BLAC_3.jpg?v=1789493599",
-        "https://cdn.shopify.com/s/files/1/0087/6193/3920/files/117312_BLAC_4.jpg?v=1789493599",
-        "https://cdn.shopify.com/s/files/1/0087/6193/3920/files/117312_BLAC_5.jpg?v=1789493599",
-        "https://cdn.shopify.com/s/files/1/0087/6193/3920/files/117312_BLAC_6.jpg?v=1789493599"
-      ],
-      "variantes": [
-        {
-          "t": "Black / XS",
-          "p": 150.00,
-          "c": 0,
-          "a": true
-        },
-        {
-          "t": "Black / S",
-          "p": 150.00,
-          "c": 0,
-          "a": true
-        },
-        {
-          "t": "Black / M",
-          "p": 150.00,
-          "c": 0,
-          "a": true
-        },
-        {
-          "t": "Black / L",
-          "p": 150.00,
-          "c": 0,
-          "a": true
-        },
-        {
-          "t": "Black / XL",
-          "p": 150.00,
-          "c": 0,
-          "a": true
-        },
-        {
-          "t": "Black / XXL",
-          "p": 150.00,
-          "c": 0,
-          "a": true
-        }
-      ]
-    },
-    {
-      "id": "7627465490528",
-      "titulo": "WAVE KNIT SWEATER",
-      "url": "https://www.stussy.com/products/117312-wave-knit-sweater-lavender",
-      "ref": "",
-      "tipo": "SWEATERS",
-      "tags": [
-        "bis-active",
-        "COLORSWATCHES",
-        "FA26-DELIVERY-2",
-        "FAHO26-TEST-SITE",
-        "KNITSCOLLECTION",
-        "MENS",
-        "product-family:117312",
-        "REMOVE-NEW-W43"
-      ],
-      "publicado": "2026-09-18T10:00:35-07:00",
-      "imagens": [
-        "https://cdn.shopify.com/s/files/1/0087/6193/3920/files/117312_LAVE_3.jpg?v=1789493614",
-        "https://cdn.shopify.com/s/files/1/0087/6193/3920/files/117312_LAVE_4.jpg?v=1789493614",
-        "https://cdn.shopify.com/s/files/1/0087/6193/3920/files/117312_LAVE_5.jpg?v=1789493614",
-        "https://cdn.shopify.com/s/files/1/0087/6193/3920/files/117312_LAVE_8.jpg?v=1789493614"
-      ],
-      "variantes": [
-        {
-          "t": "Lavender / XS",
-          "p": 150.00,
-          "c": 0,
-          "a": true
-        },
-        {
-          "t": "Lavender / S",
-          "p": 150.00,
-          "c": 0,
-          "a": true
-        },
-        {
-          "t": "Lavender / M",
-          "p": 150.00,
-          "c": 0,
-          "a": true
-        },
-        {
-          "t": "Lavender / L",
-          "p": 150.00,
-          "c": 0,
-          "a": true
-        },
-        {
-          "t": "Lavender / XL",
-          "p": 150.00,
-          "c": 0,
-          "a": true
-        },
-        {
-          "t": "Lavender / XXL",
-          "p": 150.00,
-          "c": 0,
-          "a": true
-        }
-      ]
-    },
-    {
-      "id": "7553642135648",
-      "titulo": "WAVE OVAL HOODIE",
-      "url": "https://www.stussy.com/products/1925181-wave-oval-hoodie-black",
-      "ref": "",
-      "tipo": "FLEECE",
-      "tags": [
-        "bis-active",
-        "COLORSWATCHES",
-        "MENS",
-        "product-family:1925181",
-        "SP26-COLLECTION-MERCH",
-        "SP26-LAUNCH-AS-RECVD",
-        "SP26-TEST-SITE-BUILD-121125"
-      ],
-      "publicado": "2026-04-17T10:00:09-07:00",
-      "imagens": [
-        "https://cdn.shopify.com/s/files/1/0087/6193/3920/files/1925181_BLAC_1.jpg?v=1777315173",
-        "https://cdn.shopify.com/s/files/1/0087/6193/3920/files/1925181_BLAC_2.jpg?v=1777315173"
-      ],
-      "variantes": [
-        {
-          "t": "Black / XS",
-          "p": 130.00,
-          "c": 0,
-          "a": false
-        },
-        {
-          "t": "Black / S",
-          "p": 130.00,
-          "c": 0,
-          "a": false
-        },
-        {
-          "t": "Black / M",
-          "p": 130.00,
-          "c": 0,
-          "a": false
-        },
-        {
-          "t": "Black / L",
-          "p": 130.00,
-          "c": 0,
-          "a": false
-        },
-        {
-          "t": "Black / XL",
-          "p": 130.00,
-          "c": 0,
-          "a": false
-        },
-        {
-          "t": "Black / XXL",
-          "p": 130.00,
           "c": 0,
           "a": false
         }
