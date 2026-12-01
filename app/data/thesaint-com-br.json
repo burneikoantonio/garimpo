@@ -2,7 +2,7 @@
   "marca": "THESAINT",
   "loja": "Site THESAINT",
   "site": "thesaint.com.br",
-  "atualizado": "2026-11-30T16:09:55Z",
+  "atualizado": "2026-12-01T00:04:03Z",
   "produtos": [
     {
       "id": "10183368311075",
@@ -2375,7 +2375,7 @@
           "t": "M / LIGHT GREEN",
           "p": 79.20,
           "c": 198.00,
-          "a": true
+          "a": false
         },
         {
           "t": "GG / LIGHT GREEN",
@@ -2502,7 +2502,7 @@
           "t": "P / GRAY",
           "p": 71.20,
           "c": 178.00,
-          "a": false
+          "a": true
         },
         {
           "t": "M / GRAY",
@@ -2997,7 +2997,7 @@
           "t": "XGG / BLACK",
           "p": 147.20,
           "c": 368.00,
-          "a": true
+          "a": false
         },
         {
           "t": "GG / BLACK",
@@ -5945,7 +5945,7 @@
           "t": "G / BLACK",
           "p": 99.20,
           "c": 248.00,
-          "a": false
+          "a": true
         },
         {
           "t": "XGG / BLACK",
@@ -6991,12 +6991,6 @@
           "p": 143.20,
           "c": 358.00,
           "a": false
-        },
-        {
-          "t": "G / BLACK",
-          "p": 143.20,
-          "c": 358.00,
-          "a": true
         },
         {
           "t": "GG / BLACK",
@@ -8625,7 +8619,7 @@
           "t": "G / OFF WHITE",
           "p": 107.20,
           "c": 268.00,
-          "a": true
+          "a": false
         },
         {
           "t": "XGG / OFF WHITE",
@@ -11416,12 +11410,6 @@
           "a": false
         },
         {
-          "t": "M / BLACK",
-          "p": 119.20,
-          "c": 298.00,
-          "a": true
-        },
-        {
           "t": "G / BLACK",
           "p": 119.20,
           "c": 298.00,
@@ -11724,13 +11712,13 @@
           "t": "GG / STONED BLACK",
           "p": 131.20,
           "c": 328.00,
-          "a": false
+          "a": true
         },
         {
           "t": "XGG / STONED BLACK",
           "p": 131.20,
           "c": 328.00,
-          "a": false
+          "a": true
         }
       ]
     },
@@ -14330,7 +14318,7 @@
           "t": "GG / AZUL",
           "p": 99.20,
           "c": 248.00,
-          "a": true
+          "a": false
         },
         {
           "t": "M / AZUL",
