@@ -2,27 +2,108 @@
   "marca": "Dendezeiro",
   "loja": "Site Dendezeiro",
   "site": "dendezeiro.com.br",
-  "atualizado": "2026-12-01T13:19:25Z",
+  "atualizado": "2026-12-01T22:47:07Z",
   "produtos": [
     {
-      "id": "15501861716264",
-      "titulo": "Bermuda Brasiliano 3 - Marrom",
-      "url": "https://dendezeiro.com.br/products/bermuda-brasiliano-3-marrom",
+      "id": "10419993313576",
+      "titulo": "camisa cantaloupe",
+      "url": "https://dendezeiro.com.br/products/camisa-cantaloupe",
       "ref": "",
-      "tipo": "",
+      "tipo": "CAMISA",
       "tags": [
+        "Essentials",
         "todos"
       ],
-      "publicado": "2026-11-19T16:29:13-03:00",
+      "publicado": "2026-12-01T16:41:45-03:00",
       "imagens": [
-        "https://cdn.shopify.com/s/files/1/0914/2327/7352/files/IMG_5702_copiar.jpg?v=1762471785"
+        "https://cdn.shopify.com/s/files/1/0914/2327/7352/files/05_tshirt_frente.jpg?v=1788192757",
+        "https://cdn.shopify.com/s/files/1/0914/2327/7352/files/IMG_8872.jpg?v=1788048789",
+        "https://cdn.shopify.com/s/files/1/0914/2327/7352/files/05_tshirt_costa.jpg?v=1788192756",
+        "https://cdn.shopify.com/s/files/1/0914/2327/7352/files/IMG_8883.jpg?v=1788048784"
       ],
       "variantes": [
         {
-          "t": "Default Title",
-          "p": 500.00,
+          "t": "PP",
+          "p": 300.00,
           "c": 0,
           "a": false
+        },
+        {
+          "t": "P",
+          "p": 300.00,
+          "c": 0,
+          "a": true
+        },
+        {
+          "t": "M",
+          "p": 300.00,
+          "c": 0,
+          "a": true
+        },
+        {
+          "t": "G",
+          "p": 300.00,
+          "c": 0,
+          "a": true
+        },
+        {
+          "t": "GG",
+          "p": 300.00,
+          "c": 0,
+          "a": true
+        },
+        {
+          "t": "EGG",
+          "p": 300.00,
+          "c": 0,
+          "a": true
+        }
+      ]
+    },
+    {
+      "id": "10420013433128",
+      "titulo": "CAMISA BA TOKEN",
+      "url": "https://dendezeiro.com.br/products/camisa-ba-token",
+      "ref": "",
+      "tipo": "",
+      "tags": [],
+      "publicado": "2026-12-01T16:41:38-03:00",
+      "imagens": [
+        "https://cdn.shopify.com/s/files/1/0914/2327/7352/files/01_tshirt_costa.jpg?v=1788192755",
+        "https://cdn.shopify.com/s/files/1/0914/2327/7352/files/IMG_8937.jpg?v=1788048785",
+        "https://cdn.shopify.com/s/files/1/0914/2327/7352/files/01_tshirt_frente.jpg?v=1788192755",
+        "https://cdn.shopify.com/s/files/1/0914/2327/7352/files/IMG_8934.jpg?v=1788048780"
+      ],
+      "variantes": [
+        {
+          "t": "P",
+          "p": 269.00,
+          "c": 0,
+          "a": true
+        },
+        {
+          "t": "M",
+          "p": 269.00,
+          "c": 0,
+          "a": true
+        },
+        {
+          "t": "G",
+          "p": 269.00,
+          "c": 0,
+          "a": true
+        },
+        {
+          "t": "GG",
+          "p": 269.00,
+          "c": 0,
+          "a": true
+        },
+        {
+          "t": "EGG",
+          "p": 269.00,
+          "c": 0,
+          "a": true
         }
       ]
     },
@@ -1258,61 +1339,6 @@
         {
           "t": "EGG",
           "p": 750.00,
-          "c": 0,
-          "a": true
-        }
-      ]
-    },
-    {
-      "id": "10273156497704",
-      "titulo": "Vestido Fem + Calcinha",
-      "url": "https://dendezeiro.com.br/products/vestido-fem-calcinha",
-      "ref": "",
-      "tipo": "",
-      "tags": [
-        "todos"
-      ],
-      "publicado": "2026-05-05T22:22:06-03:00",
-      "imagens": [
-        "https://cdn.shopify.com/s/files/1/0914/2327/7352/files/IMG_6377.jpg?v=1777669307",
-        "https://cdn.shopify.com/s/files/1/0914/2327/7352/files/IMG_6360.jpg?v=1777669290",
-        "https://cdn.shopify.com/s/files/1/0914/2327/7352/files/IMG_6614_JPG.jpg?v=1778030264",
-        "https://cdn.shopify.com/s/files/1/0914/2327/7352/files/IMG_6378.jpg?v=1777669308"
-      ],
-      "variantes": [
-        {
-          "t": "PP",
-          "p": 700.00,
-          "c": 0,
-          "a": true
-        },
-        {
-          "t": "P",
-          "p": 700.00,
-          "c": 0,
-          "a": true
-        },
-        {
-          "t": "M",
-          "p": 700.00,
-          "c": 0,
-          "a": true
-        },
-        {
-          "t": "G",
-          "p": 700.00,
-          "c": 0,
-          "a": true
-        },
-        {
-          "t": "GG",
-          "p": 700.00,
-          "c": 0,
-          "a": true
-        },
-        {
-          "t": "EGG",
-          "p": 700.00,
           "c": 0,
           "a": true
         }

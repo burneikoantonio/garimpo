@@ -2,7 +2,7 @@
   "marca": "Piet",
   "loja": "Site Piet",
   "site": "piet.com.br",
-  "atualizado": "2026-12-01T13:17:25Z",
+  "atualizado": "2026-12-01T22:45:21Z",
   "produtos": [
     {
       "id": "15566494138597",
@@ -375,7 +375,7 @@
           "t": "38BR | 28US",
           "p": 1399.90,
           "c": 1399.90,
-          "a": false
+          "a": true
         },
         {
           "t": "40BR | 30US",
@@ -3872,71 +3872,6 @@
           "p": 699.90,
           "c": 699.90,
           "a": true
-        }
-      ]
-    },
-    {
-      "id": "9270943416549",
-      "titulo": "Jaqueta Puffer - Preta",
-      "url": "https://piet.com.br/products/puffer-jacket-black",
-      "ref": "",
-      "tipo": "Jaquetas",
-      "tags": [
-        "FLII",
-        "FW25",
-        "Jaqueta",
-        "Jaquetas",
-        "PIET"
-      ],
-      "publicado": "2026-05-25T14:54:17-03:00",
-      "imagens": [
-        "https://cdn.shopify.com/s/files/1/0628/0999/7541/files/Jaqueta-Puffer-Preta.webp?v=1793806765",
-        "https://cdn.shopify.com/s/files/1/0628/0999/7541/files/Jaqueta-Puffer-Preta-2.webp?v=1793806766",
-        "https://cdn.shopify.com/s/files/1/0628/0999/7541/files/Jaqueta-Puffer-Preta-3.webp?v=1793806767",
-        "https://cdn.shopify.com/s/files/1/0628/0999/7541/files/Jaqueta-Puffer-Preta-4.webp?v=1793806768"
-      ],
-      "variantes": [
-        {
-          "t": "PP | XS",
-          "p": 1499.90,
-          "c": 2299.90,
-          "a": false
-        },
-        {
-          "t": "P | S",
-          "p": 1499.90,
-          "c": 2299.90,
-          "a": false
-        },
-        {
-          "t": "M",
-          "p": 1499.90,
-          "c": 2299.90,
-          "a": false
-        },
-        {
-          "t": "G | L",
-          "p": 1499.90,
-          "c": 2299.90,
-          "a": false
-        },
-        {
-          "t": "XG | XL",
-          "p": 1499.90,
-          "c": 2299.90,
-          "a": false
-        },
-        {
-          "t": "2XG | 2XL",
-          "p": 1499.90,
-          "c": 2299.90,
-          "a": false
-        },
-        {
-          "t": "3XG | 3XL",
-          "p": 1499.90,
-          "c": 2299.90,
-          "a": false
         }
       ]
     },
