@@ -2,7 +2,7 @@
   "marca": "Stüssy",
   "loja": "Site Stüssy",
   "site": "www.stussy.com",
-  "atualizado": "2026-12-04T21:58:01Z",
+  "atualizado": "2026-12-05T11:55:56Z",
   "intl": {
     "moeda": "USD",
     "frete": 20,
@@ -4482,7 +4482,7 @@
           "t": "Gold / M",
           "p": 120.00,
           "c": 0,
-          "a": false
+          "a": true
         },
         {
           "t": "Gold / L",
@@ -4827,7 +4827,7 @@
           "t": "Ash Heather / XXL",
           "p": 130.00,
           "c": 0,
-          "a": true
+          "a": false
         }
       ]
     },
@@ -4913,7 +4913,7 @@
           "t": "Black / XXL",
           "p": 130.00,
           "c": 0,
-          "a": false
+          "a": true
         }
       ]
     },
@@ -5282,7 +5282,7 @@
           "t": "Black / M",
           "p": 55.00,
           "c": 0,
-          "a": false
+          "a": true
         },
         {
           "t": "Black / L",
@@ -5321,14 +5321,12 @@
         "Bleu",
         "Blue",
         "color-navy",
-        "COLORSWATCHES",
         "CORE-STYLES",
         "HO24-CO-D1",
         "HO24-D1",
         "HO25-D1-CARRYOVER",
         "import-toronto",
         "NAFTA",
-        "product-family:1995000",
         "RETIRE-FALL26-D1",
         "SEARCHABLE-ONLY-12-20",
         "size-l",
@@ -5370,7 +5368,7 @@
           "t": "Navy / L",
           "p": 55.00,
           "c": 0,
-          "a": false
+          "a": true
         },
         {
           "t": "Navy / XL",
@@ -5551,7 +5549,6 @@
         "bis-active",
         "MENS",
         "NAFTA",
-        "product-family:1995000",
         "SP26-TEST-SITE-BUILD-121125"
       ],
       "publicado": "2026-01-12T11:53:30-08:00",
@@ -5663,12 +5660,10 @@
       "tipo": "BASIC STUSSY",
       "tags": [
         "bis-active",
-        "COLORSWATCHES",
         "HO26-BASIC-RESTOCK",
         "MENS",
         "NAFTA",
         "PRE-FA26",
-        "product-family:1995000",
         "TEST-SITE-BUILD-PREFA26"
       ],
       "publicado": "2026-07-31T10:01:44-07:00",
@@ -5724,12 +5719,10 @@
       "tags": [
         "BASICTEES",
         "bis-active",
-        "COLORSWATCHES",
         "HO26-BASIC-RESTOCK",
         "MENS",
         "NAFTA",
         "PRE-FA26",
-        "product-family:1995000",
         "TEESCOLLECTION",
         "TEST-SITE-BUILD-PREFA26"
       ],
@@ -6339,7 +6332,7 @@
           "t": "White / XXL",
           "p": 45.00,
           "c": 0,
-          "a": true
+          "a": false
         }
       ]
     },
@@ -6356,7 +6349,6 @@
         "BASICTEES",
         "bis-active",
         "color-black",
-        "COLORSWATCHES",
         "CORE-STYLES",
         "HO25-D1-CARRYOVER",
         "image-updates-12-16-25",
@@ -6364,7 +6356,6 @@
         "Negro",
         "Nero",
         "Noire",
-        "product-family:1905001",
         "REMOVE-NEW-W46-2025",
         "SEARCHABLE-ONLY-12-20",
         "size-l",
@@ -6444,7 +6435,6 @@
         "Naturale",
         "Naturel",
         "product-family:1905000",
-        "product-family:1905001",
         "REMOVE-NEW-W46-2025",
         "SBL-2024 MISSING-IMAGES-SP24-D1",
         "SEARCHABLE-ONLY-12-20",
@@ -6766,9 +6756,7 @@
         "11-18-26-BASICS",
         "BASICTEES",
         "bis-active",
-        "COLORSWATCHES",
         "NAFTA",
-        "product-family:1905000",
         "RETIRE-FALL26-D1",
         "UNISEX"
       ],
@@ -6825,10 +6813,8 @@
       "tags": [
         "BASICTEES",
         "bis-active",
-        "COLORSWATCHES",
         "NAFTA",
         "PRE-FA26",
-        "product-family:1905000",
         "TEST-SITE-BUILD-PREFA26",
         "UNISEX"
       ],
@@ -6910,7 +6896,7 @@
           "t": "ASH HEATHER/BLUE / M",
           "p": 45.00,
           "c": 0,
-          "a": false
+          "a": true
         },
         {
           "t": "ASH HEATHER/BLUE / L",
@@ -7502,7 +7488,7 @@
           "t": "Navy / XXL",
           "p": 80.00,
           "c": 0,
-          "a": false
+          "a": true
         }
       ]
     },
@@ -7514,9 +7500,11 @@
       "tipo": "KNIT/JERSEY",
       "tags": [
         "bis-active",
+        "COLORSWATCHES",
         "FA26-DELIVERY-1",
         "FAHO26-TEST-SITE",
-        "MENS"
+        "MENS",
+        "product-family:1140356"
       ],
       "publicado": "2026-08-21T00:55:02-07:00",
       "imagens": [
@@ -7570,8 +7558,10 @@
       "tipo": "KNIT/JERSEY",
       "tags": [
         "bis-active",
+        "COLORSWATCHES",
         "FA26-DELIVERY-1",
-        "MENS"
+        "MENS",
+        "product-family:1140356"
       ],
       "publicado": "2026-08-21T00:55:02-07:00",
       "imagens": [
@@ -9207,7 +9197,7 @@
           "t": "Dark Wash Indigo / 36",
           "p": 160.00,
           "c": 0,
-          "a": true
+          "a": false
         },
         {
           "t": "Dark Wash Indigo / 38",
@@ -9582,12 +9572,7 @@
         "FA26-D1-LAUNCH-AS-RECVD",
         "MENS",
         "product-family:112296T",
-        "product-family:112354",
-        "REMOVE-NEW-9-18-26",
-        "REMOVE-NEW-W43",
-        "shortscollection",
-        "SP26-TEST-SITE-BUILD-121125",
-        "SU26-D1-LAUNCH-AS-RECVD"
+        "shortscollection"
       ],
       "publicado": "2026-01-12T11:52:40-08:00",
       "imagens": [
@@ -10265,7 +10250,7 @@
           "t": "Ash Heather / L",
           "p": 50.00,
           "c": 0,
-          "a": false
+          "a": true
         },
         {
           "t": "Ash Heather / XL",
@@ -10336,7 +10321,7 @@
           "t": "Black / XXL",
           "p": 50.00,
           "c": 0,
-          "a": true
+          "a": false
         }
       ]
     },
@@ -10748,7 +10733,7 @@
           "t": "Navy / XL",
           "p": 195.00,
           "c": 0,
-          "a": true
+          "a": false
         },
         {
           "t": "Navy / XXL",
@@ -12384,7 +12369,7 @@
           "t": "Brown Camo / M",
           "p": 55.00,
           "c": 0,
-          "a": true
+          "a": false
         },
         {
           "t": "Brown Camo / L",
@@ -14625,7 +14610,7 @@
           "t": "WHITE / M",
           "p": 55.00,
           "c": 0,
-          "a": true
+          "a": false
         },
         {
           "t": "WHITE / L",
@@ -14793,7 +14778,7 @@
           "t": "BLACK / ONE SIZE",
           "p": 87.00,
           "c": 0,
-          "a": true
+          "a": false
         }
       ]
     },
@@ -16727,7 +16712,7 @@
           "t": "Gold / XS",
           "p": 160.00,
           "c": 0,
-          "a": true
+          "a": false
         },
         {
           "t": "Gold / S",
@@ -17434,7 +17419,7 @@
           "t": "White / S",
           "p": 135.00,
           "c": 0,
-          "a": true
+          "a": false
         },
         {
           "t": "White / M",
@@ -18088,7 +18073,7 @@
           "t": "Clay / L",
           "p": 45.00,
           "c": 0,
-          "a": false
+          "a": true
         },
         {
           "t": "Clay / XL",
@@ -18139,7 +18124,7 @@
           "t": "White / M",
           "p": 45.00,
           "c": 0,
-          "a": false
+          "a": true
         },
         {
           "t": "White / L",
@@ -18361,7 +18346,7 @@
           "t": "Black / S",
           "p": 45.00,
           "c": 0,
-          "a": false
+          "a": true
         },
         {
           "t": "Black / M",
@@ -18539,7 +18524,7 @@
           "t": "White / S",
           "p": 45.00,
           "c": 0,
-          "a": true
+          "a": false
         },
         {
           "t": "White / M",
@@ -18903,6 +18888,309 @@
       ]
     },
     {
+      "id": "7660306530400",
+      "titulo": "DOT SURF PUFF PRINT TEE",
+      "url": "https://www.stussy.com/products/1905195-dot-surf-puff-print-tee-ash-heather",
+      "ref": "",
+      "tipo": "TEES",
+      "tags": [
+        "12-4-26-SEATTLE-TAKEDOWN",
+        "6-26-26-REMOVE-NEW",
+        "bis-active",
+        "COLORSWATCHES",
+        "MENS",
+        "NAFTA",
+        "product-family:1905195",
+        "SU26-DELIVERY-2",
+        "TEESCOLLECTION"
+      ],
+      "publicado": "2026-12-04T14:12:51-08:00",
+      "imagens": [
+        "https://cdn.shopify.com/s/files/1/0087/6193/3920/files/1905195_ASHH_1.jpg?v=1780350930",
+        "https://cdn.shopify.com/s/files/1/0087/6193/3920/files/1905195_ASHH_2.jpg?v=1780350931"
+      ],
+      "variantes": [
+        {
+          "t": "Ash Heather / XS",
+          "p": 45.00,
+          "c": 0,
+          "a": false
+        },
+        {
+          "t": "Ash Heather / S",
+          "p": 45.00,
+          "c": 0,
+          "a": false
+        },
+        {
+          "t": "Ash Heather / M",
+          "p": 45.00,
+          "c": 0,
+          "a": false
+        },
+        {
+          "t": "Ash Heather / L",
+          "p": 45.00,
+          "c": 0,
+          "a": true
+        },
+        {
+          "t": "Ash Heather / XL",
+          "p": 45.00,
+          "c": 0,
+          "a": true
+        },
+        {
+          "t": "Ash Heather / XXL",
+          "p": 45.00,
+          "c": 0,
+          "a": true
+        }
+      ]
+    },
+    {
+      "id": "7660306792544",
+      "titulo": "DOT SURF PUFF PRINT TEE",
+      "url": "https://www.stussy.com/products/1905195-dot-surf-puff-print-tee-black",
+      "ref": "",
+      "tipo": "TEES",
+      "tags": [
+        "12-4-26-SEATTLE-TAKEDOWN",
+        "bis-active",
+        "COLORSWATCHES",
+        "MENS",
+        "NAFTA",
+        "product-family:1905195",
+        "SU26-DELIVERY-2",
+        "TEESCOLLECTION"
+      ],
+      "publicado": "2026-12-04T14:11:55-08:00",
+      "imagens": [
+        "https://cdn.shopify.com/s/files/1/0087/6193/3920/files/1905195_BLAC_1.jpg?v=1780586865",
+        "https://cdn.shopify.com/s/files/1/0087/6193/3920/files/1905195_BLAC_2.jpg?v=1780586865"
+      ],
+      "variantes": [
+        {
+          "t": "Black / XS",
+          "p": 45.00,
+          "c": 0,
+          "a": false
+        },
+        {
+          "t": "Black / S",
+          "p": 45.00,
+          "c": 0,
+          "a": false
+        },
+        {
+          "t": "Black / M",
+          "p": 45.00,
+          "c": 0,
+          "a": true
+        },
+        {
+          "t": "Black / L",
+          "p": 45.00,
+          "c": 0,
+          "a": true
+        },
+        {
+          "t": "Black / XL",
+          "p": 45.00,
+          "c": 0,
+          "a": false
+        },
+        {
+          "t": "Black / XXL",
+          "p": 45.00,
+          "c": 0,
+          "a": true
+        }
+      ]
+    },
+    {
+      "id": "7660307185760",
+      "titulo": "DOT SURF PUFF PRINT TEE",
+      "url": "https://www.stussy.com/products/1905195-dot-surf-puff-print-tee-lemon",
+      "ref": "",
+      "tipo": "TEES",
+      "tags": [
+        "12-4-26-SEATTLE-TAKEDOWN",
+        "6-26-26-REMOVE-NEW",
+        "bis-active",
+        "COLORSWATCHES",
+        "MENS",
+        "NAFTA",
+        "product-family:1905195",
+        "SU26-DELIVERY-2",
+        "TEESCOLLECTION"
+      ],
+      "publicado": "2026-12-04T14:12:20-08:00",
+      "imagens": [
+        "https://cdn.shopify.com/s/files/1/0087/6193/3920/files/1905195_LEMO_1.jpg?v=1780350944",
+        "https://cdn.shopify.com/s/files/1/0087/6193/3920/files/1905195_LEMO_2.jpg?v=1780350944"
+      ],
+      "variantes": [
+        {
+          "t": "Lemon / XS",
+          "p": 45.00,
+          "c": 0,
+          "a": false
+        },
+        {
+          "t": "Lemon / S",
+          "p": 45.00,
+          "c": 0,
+          "a": false
+        },
+        {
+          "t": "Lemon / M",
+          "p": 45.00,
+          "c": 0,
+          "a": true
+        },
+        {
+          "t": "Lemon / L",
+          "p": 45.00,
+          "c": 0,
+          "a": true
+        },
+        {
+          "t": "Lemon / XL",
+          "p": 45.00,
+          "c": 0,
+          "a": true
+        },
+        {
+          "t": "Lemon / XXL",
+          "p": 45.00,
+          "c": 0,
+          "a": true
+        }
+      ]
+    },
+    {
+      "id": "7660307546208",
+      "titulo": "DOT SURF PUFF PRINT TEE",
+      "url": "https://www.stussy.com/products/1905195-dot-surf-puff-print-tee-navy",
+      "ref": "",
+      "tipo": "TEES",
+      "tags": [
+        "12-4-26-SEATTLE-TAKEDOWN",
+        "6-26-26-REMOVE-NEW",
+        "bis-active",
+        "COLORSWATCHES",
+        "MENS",
+        "NAFTA",
+        "product-family:1905195",
+        "SU26-DELIVERY-2",
+        "TEESCOLLECTION"
+      ],
+      "publicado": "2026-12-04T14:11:38-08:00",
+      "imagens": [
+        "https://cdn.shopify.com/s/files/1/0087/6193/3920/files/1905195_NAVY_1.jpg?v=1780350977",
+        "https://cdn.shopify.com/s/files/1/0087/6193/3920/files/1905195_NAVY_2.jpg?v=1780350977"
+      ],
+      "variantes": [
+        {
+          "t": "Navy / XS",
+          "p": 45.00,
+          "c": 0,
+          "a": false
+        },
+        {
+          "t": "Navy / S",
+          "p": 45.00,
+          "c": 0,
+          "a": true
+        },
+        {
+          "t": "Navy / M",
+          "p": 45.00,
+          "c": 0,
+          "a": true
+        },
+        {
+          "t": "Navy / L",
+          "p": 45.00,
+          "c": 0,
+          "a": true
+        },
+        {
+          "t": "Navy / XL",
+          "p": 45.00,
+          "c": 0,
+          "a": true
+        },
+        {
+          "t": "Navy / XXL",
+          "p": 45.00,
+          "c": 0,
+          "a": true
+        }
+      ]
+    },
+    {
+      "id": "7660307775584",
+      "titulo": "DOT SURF PUFF PRINT TEE",
+      "url": "https://www.stussy.com/products/1905195-dot-surf-puff-print-tee-white",
+      "ref": "",
+      "tipo": "TEES",
+      "tags": [
+        "12-4-26-SEATTLE-TAKEDOWN",
+        "bis-active",
+        "COLORSWATCHES",
+        "MENS",
+        "NAFTA",
+        "product-family:1905195",
+        "SU26-DELIVERY-2",
+        "TEESCOLLECTION"
+      ],
+      "publicado": "2026-12-04T14:12:08-08:00",
+      "imagens": [
+        "https://cdn.shopify.com/s/files/1/0087/6193/3920/files/1905195_WHIT_1.jpg?v=1780350990",
+        "https://cdn.shopify.com/s/files/1/0087/6193/3920/files/1905195_WHIT_2.jpg?v=1780350990"
+      ],
+      "variantes": [
+        {
+          "t": "White / XS",
+          "p": 45.00,
+          "c": 0,
+          "a": false
+        },
+        {
+          "t": "White / S",
+          "p": 45.00,
+          "c": 0,
+          "a": true
+        },
+        {
+          "t": "White / M",
+          "p": 45.00,
+          "c": 0,
+          "a": true
+        },
+        {
+          "t": "White / L",
+          "p": 45.00,
+          "c": 0,
+          "a": false
+        },
+        {
+          "t": "White / XL",
+          "p": 45.00,
+          "c": 0,
+          "a": false
+        },
+        {
+          "t": "White / XXL",
+          "p": 45.00,
+          "c": 0,
+          "a": true
+        }
+      ]
+    },
+    {
       "id": "7677810212960",
       "titulo": "DOUBLE BREASTED OVERCOAT",
       "url": "https://www.stussy.com/products/115977-double-breasted-overcoat-black",
@@ -19222,7 +19510,7 @@
           "t": "Bone / XL",
           "p": 350.00,
           "c": 0,
-          "a": false
+          "a": true
         },
         {
           "t": "Bone / XXL",
@@ -19671,7 +19959,7 @@
           "t": "Faded Black / XXL",
           "p": 55.00,
           "c": 0,
-          "a": true
+          "a": false
         }
       ]
     },
@@ -21736,7 +22024,7 @@
           "t": "Faded Black / XXL",
           "p": 130.00,
           "c": 0,
-          "a": true
+          "a": false
         }
       ]
     },
@@ -22682,7 +22970,7 @@
           "t": "Natural / L",
           "p": 45.00,
           "c": 0,
-          "a": false
+          "a": true
         },
         {
           "t": "Natural / XL",
@@ -23005,7 +23293,7 @@
           "t": "Brown / S",
           "p": 50.00,
           "c": 0,
-          "a": true
+          "a": false
         },
         {
           "t": "Brown / M",
@@ -24235,7 +24523,7 @@
           "t": "Marigold / XL",
           "p": 45.00,
           "c": 0,
-          "a": true
+          "a": false
         },
         {
           "t": "Marigold / XXL",
@@ -25589,7 +25877,7 @@
           "t": "Brown / ONE SIZE",
           "p": 45.00,
           "c": 0,
-          "a": false
+          "a": true
         }
       ]
     },
@@ -27210,7 +27498,7 @@
           "t": "Black / ONE SIZE",
           "p": 90.00,
           "c": 0,
-          "a": false
+          "a": true
         }
       ]
     },
@@ -27320,6 +27608,7 @@
         "HO26-DELIVERY-2",
         "NEWCOLLECTION",
         "ONE-SIZE",
+        "product-family:136142",
         "UNISEX"
       ],
       "publicado": "2026-11-06T09:42:53-08:00",
@@ -27879,13 +28168,13 @@
           "t": "Black / S",
           "p": 185.00,
           "c": 0,
-          "a": false
+          "a": true
         },
         {
           "t": "Black / M",
           "p": 185.00,
           "c": 0,
-          "a": false
+          "a": true
         },
         {
           "t": "Black / L",
@@ -27940,7 +28229,7 @@
           "t": "Olive / S",
           "p": 185.00,
           "c": 0,
-          "a": true
+          "a": false
         },
         {
           "t": "Olive / M",
@@ -30806,7 +31095,7 @@
           "t": "Fuchsia / S",
           "p": 245.00,
           "c": 0,
-          "a": false
+          "a": true
         },
         {
           "t": "Fuchsia / M",
@@ -31439,7 +31728,7 @@
           "t": "Black / XL",
           "p": 295.00,
           "c": 0,
-          "a": true
+          "a": false
         },
         {
           "t": "Black / XXL",
@@ -31724,7 +32013,7 @@
           "t": "Black / L",
           "p": 140.00,
           "c": 0,
-          "a": false
+          "a": true
         },
         {
           "t": "Black / XL",
@@ -34445,7 +34734,7 @@
           "t": "Plaid / XS",
           "p": 65.00,
           "c": 0,
-          "a": true
+          "a": false
         },
         {
           "t": "Plaid / S",
@@ -34642,7 +34931,7 @@
           "t": "Black / L",
           "p": 45.00,
           "c": 0,
-          "a": false
+          "a": true
         },
         {
           "t": "Black / XL",
@@ -34914,7 +35203,7 @@
           "t": "Ash Heather / S",
           "p": 150.00,
           "c": 0,
-          "a": true
+          "a": false
         },
         {
           "t": "Ash Heather / M",
@@ -36560,7 +36849,7 @@
           "t": "Hairy Zebra Pattern / S/M",
           "p": 80.00,
           "c": 0,
-          "a": true
+          "a": false
         },
         {
           "t": "Hairy Zebra Pattern / L/XL",
@@ -36657,7 +36946,7 @@
           "t": "Grey / XL",
           "p": 190.00,
           "c": 0,
-          "a": true
+          "a": false
         },
         {
           "t": "Grey / XXL",
@@ -36942,7 +37231,7 @@
           "t": "Black / XS",
           "p": 325.00,
           "c": 0,
-          "a": true
+          "a": false
         },
         {
           "t": "Black / S",
@@ -37192,7 +37481,7 @@
           "t": "Natural / XS",
           "p": 550.00,
           "c": 0,
-          "a": true
+          "a": false
         },
         {
           "t": "Natural / S",
@@ -38606,7 +38895,7 @@
           "t": "Bluestone / S",
           "p": 200.00,
           "c": 0,
-          "a": true
+          "a": false
         },
         {
           "t": "Bluestone / M",
@@ -39874,7 +40163,7 @@
           "t": "Navy / XL",
           "p": 150.00,
           "c": 0,
-          "a": true
+          "a": false
         },
         {
           "t": "Navy / XXL",
@@ -39908,7 +40197,7 @@
           "t": "Olive Suede / S/M",
           "p": 80.00,
           "c": 0,
-          "a": true
+          "a": false
         },
         {
           "t": "Olive Suede / L/XL",
@@ -40665,7 +40954,7 @@
           "t": "Faded Black / M",
           "p": 45.00,
           "c": 0,
-          "a": false
+          "a": true
         },
         {
           "t": "Faded Black / L",
@@ -40677,7 +40966,7 @@
           "t": "Faded Black / XL",
           "p": 45.00,
           "c": 0,
-          "a": false
+          "a": true
         },
         {
           "t": "Faded Black / XXL",
@@ -40787,13 +41076,13 @@
           "t": "Midnight / M",
           "p": 45.00,
           "c": 0,
-          "a": true
+          "a": false
         },
         {
           "t": "Midnight / L",
           "p": 45.00,
           "c": 0,
-          "a": false
+          "a": true
         },
         {
           "t": "Midnight / XL",
@@ -40805,7 +41094,7 @@
           "t": "Midnight / XXL",
           "p": 45.00,
           "c": 0,
-          "a": true
+          "a": false
         }
       ]
     },
@@ -41701,7 +41990,7 @@
           "t": "Ash Heather / L",
           "p": 125.00,
           "c": 0,
-          "a": true
+          "a": false
         },
         {
           "t": "Ash Heather / XL",
@@ -41750,7 +42039,7 @@
           "t": "Black / S",
           "p": 125.00,
           "c": 0,
-          "a": true
+          "a": false
         },
         {
           "t": "Black / M",
@@ -41762,7 +42051,7 @@
           "t": "Black / L",
           "p": 125.00,
           "c": 0,
-          "a": true
+          "a": false
         },
         {
           "t": "Black / XL",
@@ -41930,7 +42219,7 @@
           "t": "BLACK / M",
           "p": 135.00,
           "c": 0,
-          "a": false
+          "a": true
         },
         {
           "t": "BLACK / L",
@@ -43002,7 +43291,7 @@
           "t": "Dark Wash Indigo / 32",
           "p": 160.00,
           "c": 0,
-          "a": true
+          "a": false
         },
         {
           "t": "Dark Wash Indigo / 34",
@@ -43014,7 +43303,7 @@
           "t": "Dark Wash Indigo / 36",
           "p": 160.00,
           "c": 0,
-          "a": true
+          "a": false
         },
         {
           "t": "Dark Wash Indigo / 38",
@@ -43218,7 +43507,7 @@
           "t": "Navy / ONE SIZE",
           "p": 55.00,
           "c": 0,
-          "a": true
+          "a": false
         }
       ]
     },
@@ -44471,7 +44760,7 @@
           "t": "Blue / M",
           "p": 55.00,
           "c": 0,
-          "a": true
+          "a": false
         },
         {
           "t": "Blue / L",
@@ -44595,7 +44884,7 @@
           "t": "White / XL",
           "p": 55.00,
           "c": 0,
-          "a": false
+          "a": true
         },
         {
           "t": "White / XXL",
@@ -45754,13 +46043,13 @@
           "t": "Multi / M",
           "p": 38.00,
           "c": 0,
-          "a": false
+          "a": true
         },
         {
           "t": "Multi / L",
           "p": 38.00,
           "c": 0,
-          "a": false
+          "a": true
         },
         {
           "t": "Multi / XL",
@@ -46999,7 +47288,7 @@
           "t": "Midnight / S",
           "p": 45.00,
           "c": 0,
-          "a": false
+          "a": true
         },
         {
           "t": "Midnight / M",
@@ -47063,7 +47352,7 @@
           "t": "Natural / M",
           "p": 45.00,
           "c": 0,
-          "a": true
+          "a": false
         },
         {
           "t": "Natural / L",
@@ -47081,7 +47370,7 @@
           "t": "Natural / XXL",
           "p": 45.00,
           "c": 0,
-          "a": false
+          "a": true
         }
       ]
     },
@@ -47446,7 +47735,7 @@
           "t": "Black / 36",
           "p": 155.00,
           "c": 0,
-          "a": true
+          "a": false
         },
         {
           "t": "Black / 38",
@@ -47807,25 +48096,25 @@
           "t": "Navy / S",
           "p": 120.00,
           "c": 0,
-          "a": false
+          "a": true
         },
         {
           "t": "Navy / M",
           "p": 120.00,
           "c": 0,
-          "a": false
+          "a": true
         },
         {
           "t": "Navy / L",
           "p": 120.00,
           "c": 0,
-          "a": false
+          "a": true
         },
         {
           "t": "Navy / XL",
           "p": 120.00,
           "c": 0,
-          "a": false
+          "a": true
         },
         {
           "t": "Navy / XXL",
@@ -47861,31 +48150,31 @@
           "t": "Washed Black / XS",
           "p": 120.00,
           "c": 0,
-          "a": false
+          "a": true
         },
         {
           "t": "Washed Black / S",
           "p": 120.00,
           "c": 0,
-          "a": false
+          "a": true
         },
         {
           "t": "Washed Black / M",
           "p": 120.00,
           "c": 0,
-          "a": false
+          "a": true
         },
         {
           "t": "Washed Black / L",
           "p": 120.00,
           "c": 0,
-          "a": false
+          "a": true
         },
         {
           "t": "Washed Black / XL",
           "p": 120.00,
           "c": 0,
-          "a": false
+          "a": true
         },
         {
           "t": "Washed Black / XXL",
@@ -48123,25 +48412,25 @@
           "t": "Grey Heather / S",
           "p": 150.00,
           "c": 0,
-          "a": false
+          "a": true
         },
         {
           "t": "Grey Heather / M",
           "p": 150.00,
           "c": 0,
-          "a": false
+          "a": true
         },
         {
           "t": "Grey Heather / L",
           "p": 150.00,
           "c": 0,
-          "a": false
+          "a": true
         },
         {
           "t": "Grey Heather / XL",
           "p": 150.00,
           "c": 0,
-          "a": false
+          "a": true
         },
         {
           "t": "Grey Heather / XXL",
@@ -48187,31 +48476,31 @@
           "t": "Navy / S",
           "p": 150.00,
           "c": 0,
-          "a": false
+          "a": true
         },
         {
           "t": "Navy / M",
           "p": 150.00,
           "c": 0,
-          "a": false
+          "a": true
         },
         {
           "t": "Navy / L",
           "p": 150.00,
           "c": 0,
-          "a": false
+          "a": true
         },
         {
           "t": "Navy / XL",
           "p": 150.00,
           "c": 0,
-          "a": false
+          "a": true
         },
         {
           "t": "Navy / XXL",
           "p": 150.00,
           "c": 0,
-          "a": false
+          "a": true
         }
       ]
     },
@@ -48251,25 +48540,25 @@
           "t": "Washed Black / S",
           "p": 150.00,
           "c": 0,
-          "a": false
+          "a": true
         },
         {
           "t": "Washed Black / M",
           "p": 150.00,
           "c": 0,
-          "a": false
+          "a": true
         },
         {
           "t": "Washed Black / L",
           "p": 150.00,
           "c": 0,
-          "a": false
+          "a": true
         },
         {
           "t": "Washed Black / XL",
           "p": 150.00,
           "c": 0,
-          "a": false
+          "a": true
         },
         {
           "t": "Washed Black / XXL",
@@ -50643,7 +50932,7 @@
           "t": "Olive / L",
           "p": 195.00,
           "c": 0,
-          "a": true
+          "a": false
         },
         {
           "t": "Olive / XL",

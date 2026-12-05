@@ -2,61 +2,125 @@
   "marca": "Handred",
   "loja": "Site Handred",
   "site": "handred.com.br",
-  "atualizado": "2026-12-03T13:25:26Z",
+  "atualizado": "2026-12-05T11:58:42Z",
   "produtos": [
     {
-      "id": "10689170571445",
-      "titulo": "Blazer Box Tafetá Listrado",
-      "url": "https://handred.com.br/products/blazer-box-tafeta-listrado",
+      "id": "10719144771765",
+      "titulo": "Sunga",
+      "url": "https://handred.com.br/products/sunga-2",
       "ref": "",
-      "tipo": "Overtops",
+      "tipo": "Acessórios",
       "tags": [
-        "OVERTOPS",
+        "ACESSÓRIOS",
+        "NOVIDADES",
         "ROUPAS",
-        "SALE",
         "SHOP",
+        "VERAO27",
         "VERTUDO"
       ],
-      "publicado": "2026-12-02T11:54:57-03:00",
+      "publicado": "2026-12-03T17:58:14-03:00",
       "imagens": [
-        "https://cdn.shopify.com/s/files/1/0593/7115/9733/files/2026_04_16_HANDRED_RFW_BACKSTAGE0335_fdbb1ec9-9ade-4713-8244-a7f8c0dec339.webp?v=1795467652"
+        "https://cdn.shopify.com/s/files/1/0593/7115/9733/files/SUNGACINZA_1038_c0a4b276-3d28-40f8-8dd2-4ea3a2b2b528.webp?v=1796330805",
+        "https://cdn.shopify.com/s/files/1/0593/7115/9733/files/SUNGACINZA_1039_af5cac4b-e9f9-43d4-8ca1-73fc2d0f471e.webp?v=1796330805"
       ],
       "variantes": [
         {
-          "t": "ESTAMPADO / PP",
-          "p": 1260.00,
-          "c": 4200.00,
+          "t": "CINZA / PP",
+          "p": 297.00,
+          "c": 0,
           "a": false
         },
         {
-          "t": "ESTAMPADO / P",
-          "p": 1260.00,
-          "c": 4200.00,
+          "t": "CINZA / P",
+          "p": 297.00,
+          "c": 0,
           "a": true
         },
         {
-          "t": "ESTAMPADO / M",
-          "p": 1260.00,
-          "c": 4200.00,
+          "t": "CINZA / M",
+          "p": 297.00,
+          "c": 0,
+          "a": true
+        },
+        {
+          "t": "CINZA / G",
+          "p": 297.00,
+          "c": 0,
+          "a": true
+        },
+        {
+          "t": "CINZA / GG",
+          "p": 297.00,
+          "c": 0,
+          "a": true
+        }
+      ]
+    },
+    {
+      "id": "10684999696565",
+      "titulo": "Boardshort",
+      "url": "https://handred.com.br/products/boardshort",
+      "ref": "",
+      "tipo": "Shorts",
+      "tags": [
+        "DESTAQUE",
+        "NOVIDADES",
+        "ROUPAS",
+        "SHOP",
+        "SHORT",
+        "SHORTS",
+        "VERAO27",
+        "VERTUDO"
+      ],
+      "publicado": "2026-12-03T17:38:52-03:00",
+      "imagens": [
+        "https://cdn.shopify.com/s/files/1/0593/7115/9733/files/BOARDSHORTMARROM_919.webp?v=1796329687",
+        "https://cdn.shopify.com/s/files/1/0593/7115/9733/files/BOARDSHORTMARROM_921.webp?v=1796329687",
+        "https://cdn.shopify.com/s/files/1/0593/7115/9733/files/BOARDSHORTMARROM_922.webp?v=1796329687",
+        "https://cdn.shopify.com/s/files/1/0593/7115/9733/files/BOARDSHORTMARROM_923.webp?v=1796329687"
+      ],
+      "variantes": [
+        {
+          "t": "MARROM / XXP",
+          "p": 587.00,
+          "c": 0,
           "a": false
         },
         {
-          "t": "ESTAMPADO / G",
-          "p": 1260.00,
-          "c": 4200.00,
+          "t": "MARROM / PP",
+          "p": 587.00,
+          "c": 0,
           "a": false
         },
         {
-          "t": "ESTAMPADO / GG",
-          "p": 1260.00,
-          "c": 4200.00,
-          "a": false
+          "t": "MARROM / P",
+          "p": 587.00,
+          "c": 0,
+          "a": true
+        },
+        {
+          "t": "MARROM / M",
+          "p": 587.00,
+          "c": 0,
+          "a": true
+        },
+        {
+          "t": "MARROM / G",
+          "p": 587.00,
+          "c": 0,
+          "a": true
+        },
+        {
+          "t": "MARROM / GG",
+          "p": 587.00,
+          "c": 0,
+          "a": true
         }
       ]
     },
     {
       "id": "10715756036277",
-      "titulo": "Vestido Seda Vincos Sentō",
+      "titulo": "Vestido Seda Vincos Sento",
       "url": "https://handred.com.br/products/vestido-seda-vincos-sento",
       "ref": "",
       "tipo": "Vestidos",
@@ -391,7 +455,7 @@
           "t": "MARINHO / PP",
           "p": 257.10,
           "c": 857.00,
-          "a": true
+          "a": false
         },
         {
           "t": "MARINHO / P",
@@ -403,7 +467,7 @@
           "t": "MARINHO / M",
           "p": 257.10,
           "c": 857.00,
-          "a": true
+          "a": false
         },
         {
           "t": "MARINHO / G",
@@ -458,13 +522,13 @@
           "t": "AZUL JEANS / M",
           "p": 221.10,
           "c": 737.00,
-          "a": true
+          "a": false
         },
         {
           "t": "AZUL JEANS / G",
           "p": 221.10,
           "c": 737.00,
-          "a": true
+          "a": false
         },
         {
           "t": "AZUL JEANS / GG",
@@ -698,6 +762,7 @@
       "tipo": "Camisas",
       "tags": [
         "CAMISAS",
+        "DESTAQUE",
         "NOVIDADES",
         "ROUPAS",
         "SHOP",
@@ -853,7 +918,7 @@
           "t": "PRETO / 38",
           "p": 2597.00,
           "c": 0,
-          "a": true
+          "a": false
         },
         {
           "t": "PRETO / 39",
@@ -1044,13 +1109,13 @@
           "t": "CAMELO / G",
           "p": 1037.00,
           "c": 0,
-          "a": false
+          "a": true
         },
         {
           "t": "CAMELO / GG",
           "p": 1037.00,
           "c": 0,
-          "a": false
+          "a": true
         }
       ]
     },
@@ -1174,6 +1239,7 @@
       "tipo": "Camisas",
       "tags": [
         "CAMISAS",
+        "DESTAQUE",
         "NOVIDADES",
         "ROUPAS",
         "SHOP",
@@ -1240,7 +1306,7 @@
           "t": "AZUL CHUMBO / O2",
           "p": 2567.00,
           "c": 0,
-          "a": true
+          "a": false
         }
       ]
     },
@@ -1312,6 +1378,7 @@
       "tipo": "Camisas",
       "tags": [
         "CAMISAS",
+        "DESTAQUE",
         "NOVIDADES",
         "ROUPAS",
         "SHOP",
@@ -1738,7 +1805,6 @@
       "tipo": "Calças",
       "tags": [
         "CALÇAS",
-        "DESTAQUE",
         "NOVIDADES",
         "ROUPAS",
         "SHOP",
@@ -1858,7 +1924,6 @@
       "ref": "",
       "tipo": "Overtops",
       "tags": [
-        "DESTAQUE",
         "NOVIDADES",
         "ROUPAS",
         "SHOP",
@@ -2122,7 +2187,6 @@
       "ref": "",
       "tipo": "Vestidos",
       "tags": [
-        "DESTAQUE",
         "NOVIDADES",
         "ROUPAS",
         "SHOP",
@@ -2227,7 +2291,6 @@
       "tipo": "Camisas",
       "tags": [
         "CAMISAS",
-        "DESTAQUE",
         "NOVIDADES",
         "ROUPAS",
         "SHOP",
@@ -2246,7 +2309,7 @@
           "t": "ESTAMPADO / OV 0",
           "p": 2797.00,
           "c": 0,
-          "a": true
+          "a": false
         },
         {
           "t": "ESTAMPADO / OV 1",
@@ -2306,7 +2369,6 @@
       "tipo": "Camisas",
       "tags": [
         "CAMISAS",
-        "DESTAQUE",
         "NOVIDADES",
         "ROUPAS",
         "SHOP",
@@ -2489,6 +2551,7 @@
       "tipo": "Camisas",
       "tags": [
         "CAMISAS",
+        "DESTAQUE",
         "NOVIDADES",
         "ROUPAS",
         "SHOP",
@@ -2579,7 +2642,6 @@
       "tipo": "Camisas",
       "tags": [
         "CAMISAS",
-        "DESTAQUE",
         "NOVIDADES",
         "ROUPAS",
         "SHOP",
@@ -2616,7 +2678,7 @@
           "t": "VERMELHO TORII / M",
           "p": 1097.00,
           "c": 0,
-          "a": true
+          "a": false
         },
         {
           "t": "VERMELHO TORII / G",
@@ -2634,7 +2696,7 @@
     },
     {
       "id": "10618270056629",
-      "titulo": "Camisa Algodão Quadrada Sentō",
+      "titulo": "Camisa Algodão Quadrada Sento",
       "url": "https://handred.com.br/products/camisa-algodao-quadrada-sento",
       "ref": "",
       "tipo": "Camisas",
@@ -2664,7 +2726,7 @@
           "t": "ESTAMPADO / O2",
           "p": 847.00,
           "c": 0,
-          "a": true
+          "a": false
         }
       ]
     },
@@ -3227,7 +3289,7 @@
           "t": "ESTAMPADO / OV 2",
           "p": 2987.00,
           "c": 0,
-          "a": true
+          "a": false
         }
       ]
     },
@@ -3275,13 +3337,13 @@
           "t": "OFF / M",
           "p": 1697.00,
           "c": 0,
-          "a": true
+          "a": false
         },
         {
           "t": "OFF / G",
           "p": 1697.00,
           "c": 0,
-          "a": true
+          "a": false
         },
         {
           "t": "OFF / GG",
@@ -3324,13 +3386,13 @@
           "t": "ESTAMPADO / PP",
           "p": 3227.00,
           "c": 0,
-          "a": true
+          "a": false
         },
         {
           "t": "ESTAMPADO / P",
           "p": 3227.00,
           "c": 0,
-          "a": false
+          "a": true
         },
         {
           "t": "ESTAMPADO / M",
@@ -3468,7 +3530,7 @@
           "t": "VERDE CHÁ / GG",
           "p": 1177.00,
           "c": 0,
-          "a": true
+          "a": false
         }
       ]
     },
@@ -3504,7 +3566,7 @@
           "t": "VERDE CHÁ / PP",
           "p": 2137.00,
           "c": 0,
-          "a": true
+          "a": false
         },
         {
           "t": "VERDE CHÁ / P",
@@ -4087,7 +4149,7 @@
           "t": "VERMELHO / XXP",
           "p": 2867.00,
           "c": 0,
-          "a": true
+          "a": false
         },
         {
           "t": "VERMELHO / PP",
@@ -4762,7 +4824,7 @@
           "t": "PRETO / G",
           "p": 1497.00,
           "c": 0,
-          "a": true
+          "a": false
         },
         {
           "t": "PRETO / GG",
@@ -5239,10 +5301,10 @@
       ],
       "publicado": "2025-11-12T18:31:44-03:00",
       "imagens": [
-        "https://cdn.shopify.com/s/files/1/0593/7115/9733/files/BLAZER_SEDA_ALFAIATARIA_MARROM_CALCA_JEANS_PRETAHANDRED_0844_copiar.webp?v=1757430726",
-        "https://cdn.shopify.com/s/files/1/0593/7115/9733/files/BLAZER_SEDA_ALFAIATARIA_MARROM_CALCA_JEANS_PRETAHANDRED_0826_copiar.webp?v=1757430770",
-        "https://cdn.shopify.com/s/files/1/0593/7115/9733/files/BLAZER_SEDA_ALFAIATARIA_MARROM_CALCA_JEANS_PRETAHANDRED_0850_copiar.webp?v=1757430770",
-        "https://cdn.shopify.com/s/files/1/0593/7115/9733/files/BLAZER_SEDA_ALFAIATARIA_MARROM_CALCA_JEANS_PRETAHANDRED_0834_copiar.webp?v=1757430770"
+        "https://cdn.shopify.com/s/files/1/0593/7115/9733/files/CALCA_SEDA_MAX_PREGAS_AZUL_CHUNBO_CAMISA_SEDA_OVER_AZUL_CHUMBO_BLAZER_SEDA_ALFAIATARIA_MARROM_747.webp?v=1796332045",
+        "https://cdn.shopify.com/s/files/1/0593/7115/9733/files/CALCA_SEDA_MAX_PREGAS_AZUL_CHUNBO_CAMISA_SEDA_OVER_AZUL_CHUMBO_BLAZER_SEDA_ALFAIATARIA_MARROM_749_1.webp?v=1796332040",
+        "https://cdn.shopify.com/s/files/1/0593/7115/9733/files/CALCA_SEDA_MAX_PREGAS_AZUL_CHUNBO_CAMISA_SEDA_OVER_AZUL_CHUMBO_BLAZER_SEDA_ALFAIATARIA_MARROM_750.webp?v=1796332040",
+        "https://cdn.shopify.com/s/files/1/0593/7115/9733/files/BLAZER_ALFAIATARIA_SEDA_PRETA_CALCA_SEDA_TRANSPASSADA_PRETA__3_copiar.webp?v=1751918598"
       ],
       "variantes": [
         {
@@ -5555,7 +5617,7 @@
           "t": "Padrão / XXP",
           "p": 2067.00,
           "c": 0,
-          "a": true
+          "a": false
         },
         {
           "t": "Padrão / PP",
@@ -6149,7 +6211,7 @@
           "t": "PRETO / G",
           "p": 2697.00,
           "c": 0,
-          "a": true
+          "a": false
         },
         {
           "t": "PRETO / GG",
@@ -6469,7 +6531,7 @@
           "t": "CRU / P",
           "p": 1147.00,
           "c": 0,
-          "a": false
+          "a": true
         },
         {
           "t": "CRU / M",
@@ -6544,7 +6606,7 @@
           "t": "BRANCO / G",
           "p": 967.00,
           "c": 0,
-          "a": false
+          "a": true
         },
         {
           "t": "BRANCO / GG",
@@ -6887,7 +6949,7 @@
           "t": "CRU / P",
           "p": 1537.00,
           "c": 0,
-          "a": false
+          "a": true
         },
         {
           "t": "CRU / M",
@@ -6905,7 +6967,7 @@
           "t": "CRU / GG",
           "p": 1537.00,
           "c": 0,
-          "a": true
+          "a": false
         }
       ]
     },
