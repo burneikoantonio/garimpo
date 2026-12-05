@@ -2,7 +2,7 @@
   "marca": "New Balance",
   "loja": "Authentic Feet",
   "site": "www.authenticfeet.com.br",
-  "atualizado": "2026-12-05T11:50:25Z",
+  "atualizado": "2026-12-05T21:45:36Z",
   "produtos": [
     {
       "id": "48380",
@@ -945,6 +945,50 @@
           "c": 1299.99,
           "x": 1234.99,
           "a": true
+        }
+      ]
+    },
+    {
+      "id": "53526",
+      "titulo": "Camiseta New Balance Baseball Masculina",
+      "url": "https://www.authenticfeet.com.br/camiseta-new-balance-baseball-masculinacamiseta-new-balance-baseball-m-m4157-7-100/p",
+      "ref": "M4157-7-100",
+      "tipo": "/Roupas/Masculino/Camisetas/ Camisetas",
+      "tags": [],
+      "publicado": "2023-12-07T00:00:00Z",
+      "imagens": [
+        "https://authenticfeet.vteximg.com.br/arquivos/ids/458655/M4157-7-100-1-AF-800x1000.jpg?v=638587228082000000",
+        "https://authenticfeet.vteximg.com.br/arquivos/ids/460268/M4157-7-100-2-AF-800x1000.jpg?v=638587253066900000",
+        "https://authenticfeet.vteximg.com.br/arquivos/ids/461725/M4157-7-100-3-AF-800x1000.jpg?v=638587260572330000"
+      ],
+      "variantes": [
+        {
+          "t": "P",
+          "p": 250.0,
+          "c": 250.0,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "M",
+          "p": 250.0,
+          "c": 250.0,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "G",
+          "p": 250.0,
+          "c": 250.0,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "GG",
+          "p": 250.0,
+          "c": 250.0,
+          "x": null,
+          "a": false
         }
       ]
     },
@@ -5463,6 +5507,100 @@
       ]
     },
     {
+      "id": "61223",
+      "titulo": "Tênis New Balance 530 Unissex",
+      "url": "https://www.authenticfeet.com.br/tenis-new-balance-530-unissex-32798-1-001/p",
+      "ref": "32798-1-001",
+      "tipo": "/Tênis/Masculino/New Balance/ Tênis",
+      "tags": [],
+      "publicado": "2025-05-27T00:00:00Z",
+      "imagens": [
+        "https://authenticfeet.vteximg.com.br/arquivos/ids/553473/32798-1-001-1-AF-800x1000.jpg?v=639162687771000000",
+        "https://authenticfeet.vteximg.com.br/arquivos/ids/553474/32798-1-001-2..jpg?v=639162687771170000",
+        "https://authenticfeet.vteximg.com.br/arquivos/ids/553475/32798-1-001-2-AF-800x1000.jpg?v=639162687771300000",
+        "https://authenticfeet.vteximg.com.br/arquivos/ids/553476/32798-1-001-3-AF-800x1000.jpg?v=639162687771500000"
+      ],
+      "variantes": [
+        {
+          "t": "34",
+          "p": 749.99,
+          "c": 749.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "35",
+          "p": 749.99,
+          "c": 749.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "36",
+          "p": 749.99,
+          "c": 749.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "37",
+          "p": 749.99,
+          "c": 749.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "38",
+          "p": 749.99,
+          "c": 749.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "39",
+          "p": 749.99,
+          "c": 749.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "40",
+          "p": 749.99,
+          "c": 749.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "41",
+          "p": 749.99,
+          "c": 749.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "42",
+          "p": 749.99,
+          "c": 749.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "43",
+          "p": 749.99,
+          "c": 749.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "44",
+          "p": 749.99,
+          "c": 749.99,
+          "x": null,
+          "a": false
+        }
+      ]
+    },
+    {
       "id": "61358",
       "titulo": "Tênis New Balance Fuelcell Rebel V5 Masculino",
       "url": "https://www.authenticfeet.com.br/tenis-new-balance-fuelcell-rebel-v5-masculino-31478-0-100/p",
@@ -5799,7 +5937,7 @@
         },
         {
           "t": "39",
-          "p": 499.99,
+          "p": 599.99,
           "c": 999.99,
           "x": null,
           "a": false
@@ -8350,8 +8488,8 @@
           "t": "G",
           "p": 69.99,
           "c": 129.99,
-          "x": null,
-          "a": false
+          "x": 69.99,
+          "a": true
         },
         {
           "t": "GG",
@@ -9541,7 +9679,7 @@
       "variantes": [
         {
           "t": "34",
-          "p": 599.99,
+          "p": 399.99,
           "c": 799.99,
           "x": null,
           "a": false
@@ -9841,72 +9979,6 @@
       ]
     },
     {
-      "id": "64615",
-      "titulo": "Tênis New Balance Fresh Foam X More V6 Masculino",
-      "url": "https://www.authenticfeet.com.br/tenis-new-balance-fresh-foam-x-more-v6-masculino-31537-4-001/p",
-      "ref": "31537-4-001",
-      "tipo": "/Tênis/Masculino/New Balance/ Tênis",
-      "tags": [],
-      "publicado": "2025-12-29T00:00:00Z",
-      "imagens": [
-        "https://authenticfeet.vteximg.com.br/arquivos/ids/529685/31537-4-001-1-AF-800x1000.jpg?v=639082399013830000",
-        "https://authenticfeet.vteximg.com.br/arquivos/ids/529686/31537-4-001-2-AF-800x1000.jpg?v=639082399013830000",
-        "https://authenticfeet.vteximg.com.br/arquivos/ids/529687/31537-4-001-3-AF-800x1000.jpg?v=639082399013830000",
-        "https://authenticfeet.vteximg.com.br/arquivos/ids/529688/31537-4-001-4-AF-800x1000.jpg?v=639082399014000000"
-      ],
-      "variantes": [
-        {
-          "t": "38",
-          "p": 699.99,
-          "c": 1099.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "39",
-          "p": 549.99,
-          "c": 1099.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "40",
-          "p": 549.99,
-          "c": 1099.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "41",
-          "p": 549.99,
-          "c": 1099.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "42",
-          "p": 699.99,
-          "c": 1099.99,
-          "x": 699.99,
-          "a": true
-        },
-        {
-          "t": "43",
-          "p": 699.99,
-          "c": 1099.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "44",
-          "p": 699.99,
-          "c": 1099.99,
-          "x": null,
-          "a": false
-        }
-      ]
-    },
-    {
       "id": "64616",
       "titulo": "Tênis New Balance 1080 V15 Infinion Masculino",
       "url": "https://www.authenticfeet.com.br/tenis-new-balance-1080-v15-infinion-masculino-34826-3-001/p",
@@ -10141,6 +10213,51 @@
           "t": "47",
           "p": 699.99,
           "c": 1099.99,
+          "x": null,
+          "a": false
+        }
+      ]
+    },
+    {
+      "id": "64726",
+      "titulo": "Tênis New Balance 530 Unissex",
+      "url": "https://www.authenticfeet.com.br/tenis-new-balance-530-unissex-34804-7-001/p",
+      "ref": "34804-7-001",
+      "tipo": "/Tênis/Masculino/New Balance/ Tênis",
+      "tags": [],
+      "publicado": "2025-12-31T00:00:00Z",
+      "imagens": [
+        "https://authenticfeet.vteximg.com.br/arquivos/ids/543591/34804-7-001-1-800x1000.jpg?v=639135225613000000",
+        "https://authenticfeet.vteximg.com.br/arquivos/ids/543592/34804-7-001-2-800x1000.jpg?v=639135225613170000",
+        "https://authenticfeet.vteximg.com.br/arquivos/ids/543593/34804-7-001-3-800x1000.jpg?v=639135225613170000",
+        "https://authenticfeet.vteximg.com.br/arquivos/ids/543594/34804-7-001-4-800x1000.jpg?v=639135225613170000"
+      ],
+      "variantes": [
+        {
+          "t": "34",
+          "p": 749.99,
+          "c": 749.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "35",
+          "p": 749.99,
+          "c": 749.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "36",
+          "p": 749.99,
+          "c": 749.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "37",
+          "p": 749.99,
+          "c": 749.99,
           "x": null,
           "a": false
         }
@@ -10702,8 +10819,8 @@
           "t": "38",
           "p": 1299.99,
           "c": 1299.99,
-          "x": 1234.99,
-          "a": true
+          "x": null,
+          "a": false
         },
         {
           "t": "39",
@@ -12129,8 +12246,8 @@
           "t": "43",
           "p": 1299.99,
           "c": 1299.99,
-          "x": 1234.99,
-          "a": true
+          "x": null,
+          "a": false
         },
         {
           "t": "44",
@@ -12916,8 +13033,8 @@
           "t": "40",
           "p": 749.99,
           "c": 749.99,
-          "x": null,
-          "a": false
+          "x": 712.49,
+          "a": true
         },
         {
           "t": "41",
@@ -12975,8 +13092,8 @@
           "t": "35",
           "p": 749.99,
           "c": 749.99,
-          "x": 712.49,
-          "a": true
+          "x": null,
+          "a": false
         },
         {
           "t": "36",
@@ -13138,6 +13255,91 @@
       ]
     },
     {
+      "id": "66860",
+      "titulo": "Tênis New Balance 530 Unissex",
+      "url": "https://www.authenticfeet.com.br/tenis-new-balance-530-unissex-39561-6-001/p",
+      "ref": "39561-6-001",
+      "tipo": "/Tênis/Masculino/New Balance/ Tênis",
+      "tags": [],
+      "publicado": "2026-07-28T00:00:00Z",
+      "imagens": [
+        "https://authenticfeet.vteximg.com.br/arquivos/ids/594659/39561-6-001-1-800x1000.jpg?v=639257708180700000",
+        "https://authenticfeet.vteximg.com.br/arquivos/ids/594660/39561-6-001-2-800x1000.jpg?v=639257708180830000"
+      ],
+      "variantes": [
+        {
+          "t": "34",
+          "p": 749.99,
+          "c": 749.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "35",
+          "p": 749.99,
+          "c": 749.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "36",
+          "p": 749.99,
+          "c": 749.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "37",
+          "p": 749.99,
+          "c": 749.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "38",
+          "p": 749.99,
+          "c": 749.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "39",
+          "p": 749.99,
+          "c": 749.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "40",
+          "p": 749.99,
+          "c": 749.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "41",
+          "p": 749.99,
+          "c": 749.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "42",
+          "p": 749.99,
+          "c": 749.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "43",
+          "p": 749.99,
+          "c": 749.99,
+          "x": null,
+          "a": false
+        }
+      ]
+    },
+    {
       "id": "66867",
       "titulo": "Tênis New Balance 9060 Unissex",
       "url": "https://www.authenticfeet.com.br/tenis-new-balance-9060-unissex-39640-4-100/p",
@@ -13278,8 +13480,8 @@
           "t": "38",
           "p": 1299.99,
           "c": 1299.99,
-          "x": 1234.99,
-          "a": true
+          "x": null,
+          "a": false
         },
         {
           "t": "39",
@@ -13908,8 +14110,8 @@
           "t": "34",
           "p": 1299.99,
           "c": 1299.99,
-          "x": null,
-          "a": false
+          "x": 1234.99,
+          "a": true
         },
         {
           "t": "35",

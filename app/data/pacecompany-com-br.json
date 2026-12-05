@@ -2,8 +2,71 @@
   "marca": "PACE",
   "loja": "Site PACE",
   "site": "pacecompany.com.br",
-  "atualizado": "2026-12-05T11:57:56Z",
+  "atualizado": "2026-12-05T21:55:23Z",
   "produtos": [
+    {
+      "id": "15604945027309",
+      "titulo": "SAN Vol.01 IDO Steel Cable Bracelet",
+      "url": "https://pacecompany.com.br/products/san-ido-bracelet",
+      "ref": "",
+      "tipo": "Acessórios",
+      "tags": [
+        "acessórios",
+        "ALL",
+        "IDO"
+      ],
+      "publicado": "2026-12-05T10:00:04-03:00",
+      "imagens": [
+        "https://cdn.shopify.com/s/files/1/0107/6769/5968/files/alt2.jpg?v=1796432477",
+        "https://cdn.shopify.com/s/files/1/0107/6769/5968/files/alt1.jpg?v=1796432477",
+        "https://cdn.shopify.com/s/files/1/0107/6769/5968/files/fotomao.jpg?v=1796432477",
+        "https://cdn.shopify.com/s/files/1/0107/6769/5968/files/alt3.jpg?v=1796432477"
+      ],
+      "variantes": [
+        {
+          "t": "XS 16cm",
+          "p": 990.00,
+          "c": 0,
+          "a": true
+        },
+        {
+          "t": "S 17cm",
+          "p": 990.00,
+          "c": 0,
+          "a": false
+        },
+        {
+          "t": "M 18cm",
+          "p": 990.00,
+          "c": 0,
+          "a": false
+        },
+        {
+          "t": "L 19cm",
+          "p": 990.00,
+          "c": 0,
+          "a": true
+        },
+        {
+          "t": "XL 20cm",
+          "p": 990.00,
+          "c": 0,
+          "a": true
+        },
+        {
+          "t": "XXL 21cm",
+          "p": 990.00,
+          "c": 0,
+          "a": true
+        },
+        {
+          "t": "XXXL 22cm",
+          "p": 990.00,
+          "c": 0,
+          "a": false
+        }
+      ]
+    },
     {
       "id": "8675250274541",
       "titulo": "DT2 SEAMLESS SPORTS BRA BLACK",
@@ -1943,7 +2006,7 @@
           "t": "M",
           "p": 1300.00,
           "c": 0,
-          "a": true
+          "a": false
         },
         {
           "t": "L",
@@ -7606,7 +7669,7 @@
           "t": "S",
           "p": 330.00,
           "c": 0,
-          "a": true
+          "a": false
         },
         {
           "t": "M",
