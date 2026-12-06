@@ -2,7 +2,7 @@
   "marca": "ASICS",
   "loja": "Artwalk",
   "site": "www.artwalk.com.br",
-  "atualizado": "2026-12-05T21:49:29Z",
+  "atualizado": "2026-12-06T11:52:58Z",
   "produtos": [
     {
       "id": "2015900",
@@ -35,8 +35,8 @@
         },
         {
           "t": "40",
-          "p": 369.99,
-          "c": 499.99,
+          "p": 500.0,
+          "c": 500.0,
           "x": null,
           "a": false
         },
@@ -594,8 +594,8 @@
         },
         {
           "t": "39",
-          "p": 900.0,
-          "c": 900.0,
+          "p": 899.99,
+          "c": 899.99,
           "x": null,
           "a": false
         },
@@ -1549,15 +1549,15 @@
       "variantes": [
         {
           "t": "36",
-          "p": 1000.0,
-          "c": 1000.0,
+          "p": 999.99,
+          "c": 999.99,
           "x": null,
           "a": false
         },
         {
           "t": "37",
-          "p": 1000.0,
-          "c": 1000.0,
+          "p": 999.99,
+          "c": 999.99,
           "x": null,
           "a": false
         },
@@ -1570,8 +1570,8 @@
         },
         {
           "t": "39",
-          "p": 999.99,
-          "c": 999.99,
+          "p": 1000.0,
+          "c": 1000.0,
           "x": null,
           "a": false
         },
@@ -6321,6 +6321,114 @@
       ]
     },
     {
+      "id": "2044848",
+      "titulo": "Tênis Asics Gel-Nimbus 10.1 Unissex",
+      "url": "https://www.artwalk.com.br/tenis-asics-gel-nimbus-10-1-unissex-03a76-1-100/p",
+      "ref": "03A76-1-100",
+      "tipo": "/Tênis/Masculino/ASICS/ Tênis",
+      "tags": [],
+      "publicado": "2025-09-30T00:00:00Z",
+      "imagens": [
+        "https://artwalk.vteximg.com.br/arquivos/ids/584216/03A76-1-100-1-AW-800x1000.jpg?v=638956281717230000",
+        "https://artwalk.vteximg.com.br/arquivos/ids/584217/03A76-1-100-2-AW-800x1000.jpg?v=638956281796970000",
+        "https://artwalk.vteximg.com.br/arquivos/ids/584218/03A76-1-100-3-AW-800x1000.jpg?v=638956281856270000",
+        "https://artwalk.vteximg.com.br/arquivos/ids/584219/03A76-1-100-4-AW-800x1000.jpg?v=638956281947730000"
+      ],
+      "variantes": [
+        {
+          "t": "34",
+          "p": 599.99,
+          "c": 1199.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "35",
+          "p": 599.99,
+          "c": 1199.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "36",
+          "p": 599.99,
+          "c": 1199.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "37",
+          "p": 599.99,
+          "c": 1199.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "38",
+          "p": 599.99,
+          "c": 1199.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "39",
+          "p": 599.99,
+          "c": 1199.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "40",
+          "p": 599.99,
+          "c": 1199.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "41",
+          "p": 599.99,
+          "c": 1199.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "42",
+          "p": 599.99,
+          "c": 1199.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "43",
+          "p": 599.99,
+          "c": 1199.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "44",
+          "p": 599.99,
+          "c": 1199.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "46",
+          "p": 599.99,
+          "c": 1199.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "47",
+          "p": 599.99,
+          "c": 1199.99,
+          "x": null,
+          "a": false
+        }
+      ]
+    },
+    {
       "id": "2045219",
       "titulo": "Tênis Asics Gel-Kayano 12.1 Unissex",
       "url": "https://www.artwalk.com.br/tenis-asics-gel-kayano-12-1-unissex-03a99-6-001/p",
@@ -6987,8 +7095,8 @@
           "t": "41",
           "p": 699.99,
           "c": 999.99,
-          "x": 699.99,
-          "a": true
+          "x": null,
+          "a": false
         },
         {
           "t": "42",
@@ -7553,7 +7661,7 @@
         },
         {
           "t": "40",
-          "p": 699.99,
+          "p": 499.99,
           "c": 999.99,
           "x": null,
           "a": false
@@ -8499,8 +8607,8 @@
           "t": "40",
           "p": 649.99,
           "c": 999.99,
-          "x": null,
-          "a": false
+          "x": 649.99,
+          "a": true
         },
         {
           "t": "41",
@@ -9147,8 +9255,8 @@
           "t": "40",
           "p": 449.99,
           "c": 699.99,
-          "x": 449.99,
-          "a": true
+          "x": null,
+          "a": false
         },
         {
           "t": "41",
