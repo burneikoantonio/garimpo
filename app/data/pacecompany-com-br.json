@@ -2,7 +2,7 @@
   "marca": "PACE",
   "loja": "Site PACE",
   "site": "pacecompany.com.br",
-  "atualizado": "2026-12-05T21:55:23Z",
+  "atualizado": "2026-12-07T22:04:14Z",
   "produtos": [
     {
       "id": "15604945027309",
@@ -39,7 +39,7 @@
           "t": "M 18cm",
           "p": 990.00,
           "c": 0,
-          "a": false
+          "a": true
         },
         {
           "t": "L 19cm",
@@ -5311,76 +5311,6 @@
       ]
     },
     {
-      "id": "8075373379821",
-      "titulo": "TANK TOP WAFFLE KNIT - BLACK",
-      "url": "https://pacecompany.com.br/products/tank-top-waffle-knit-black",
-      "ref": "",
-      "tipo": "Tank Top",
-      "tags": [
-        "5Y",
-        "ALL",
-        "DC25",
-        "DDCLI26",
-        "grupo:tank-top",
-        "grupo:tanktopwaffle",
-        "PF1",
-        "SUMMER SALE 25",
-        "top",
-        "vestuário"
-      ],
-      "publicado": "2026-09-15T11:50:51-03:00",
-      "imagens": [
-        "https://cdn.shopify.com/s/files/1/0107/6769/5968/files/pace-online_0011_pace52_645f2c67-4e86-4591-b173-0ecd048876a3B.jpg?v=1721343712",
-        "https://cdn.shopify.com/s/files/1/0107/6769/5968/products/pace-online_0010_pace53.jpg?v=1721343716",
-        "https://cdn.shopify.com/s/files/1/0107/6769/5968/files/PACE-06.090815copy2.jpg?v=1730119068",
-        "https://cdn.shopify.com/s/files/1/0107/6769/5968/files/PACE-06.090814copy.jpg?v=1730119069"
-      ],
-      "variantes": [
-        {
-          "t": "XS",
-          "p": 229.00,
-          "c": 0,
-          "a": true
-        },
-        {
-          "t": "S",
-          "p": 229.00,
-          "c": 0,
-          "a": true
-        },
-        {
-          "t": "M",
-          "p": 229.00,
-          "c": 0,
-          "a": false
-        },
-        {
-          "t": "L",
-          "p": 229.00,
-          "c": 0,
-          "a": false
-        },
-        {
-          "t": "XL",
-          "p": 229.00,
-          "c": 0,
-          "a": false
-        },
-        {
-          "t": "XXL",
-          "p": 229.00,
-          "c": 0,
-          "a": false
-        },
-        {
-          "t": "XXXL",
-          "p": 229.00,
-          "c": 0,
-          "a": false
-        }
-      ]
-    },
-    {
       "id": "8176445849837",
       "titulo": "NYLON BLAZER RFL - TITANIUM GREY",
       "url": "https://pacecompany.com.br/products/nylon-blazer-rfl-grey-1",
@@ -5492,145 +5422,6 @@
         {
           "t": "XXXL",
           "p": 340.00,
-          "c": 0,
-          "a": false
-        }
-      ]
-    },
-    {
-      "id": "8075375345901",
-      "titulo": "TANK TOP WAFFLE KNIT STONE - WASHED BLACK",
-      "url": "https://pacecompany.com.br/products/tank-top-waffle-knit-washed-black",
-      "ref": "",
-      "tipo": "Tank Top",
-      "tags": [
-        "5Y",
-        "ALL",
-        "DC25",
-        "grupo:tanktopwaffle",
-        "PF1",
-        "PF2",
-        "POPUP1712",
-        "SUMMER SALE 25",
-        "vestuário"
-      ],
-      "publicado": "2026-09-15T11:47:48-03:00",
-      "imagens": [
-        "https://cdn.shopify.com/s/files/1/0107/6769/5968/files/pace-online_0009_pace54B.jpg?v=1721343635",
-        "https://cdn.shopify.com/s/files/1/0107/6769/5968/files/PACE-06.090804copy2.jpg?v=1730118999",
-        "https://cdn.shopify.com/s/files/1/0107/6769/5968/products/pace-online_0008_pace55.jpg?v=1721343637",
-        "https://cdn.shopify.com/s/files/1/0107/6769/5968/files/PACE-06.090808copy.jpg?v=1730119000"
-      ],
-      "variantes": [
-        {
-          "t": "XS",
-          "p": 229.00,
-          "c": 0,
-          "a": true
-        },
-        {
-          "t": "S",
-          "p": 229.00,
-          "c": 0,
-          "a": false
-        },
-        {
-          "t": "M",
-          "p": 229.00,
-          "c": 0,
-          "a": false
-        },
-        {
-          "t": "L",
-          "p": 229.00,
-          "c": 0,
-          "a": false
-        },
-        {
-          "t": "XL",
-          "p": 229.00,
-          "c": 0,
-          "a": false
-        },
-        {
-          "t": "XXL",
-          "p": 229.00,
-          "c": 0,
-          "a": false
-        },
-        {
-          "t": "XXXL",
-          "p": 229.00,
-          "c": 0,
-          "a": false
-        }
-      ]
-    },
-    {
-      "id": "8075371970797",
-      "titulo": "TANK TOP WAFFLE KNIT - OFF WHITE",
-      "url": "https://pacecompany.com.br/products/tank-top-waffle-knit-off-white",
-      "ref": "",
-      "tipo": "Tank Top",
-      "tags": [
-        "5Y",
-        "ALL",
-        "DDCLI26",
-        "grupo:tank-top",
-        "grupo:tanktopwaffle",
-        "PF1",
-        "POPUP1712",
-        "SUMMER SALE 25",
-        "top",
-        "vestuário"
-      ],
-      "publicado": "2026-09-15T11:45:40-03:00",
-      "imagens": [
-        "https://cdn.shopify.com/s/files/1/0107/6769/5968/files/pace-online_0001_pace62.jpg?v=1721343192",
-        "https://cdn.shopify.com/s/files/1/0107/6769/5968/files/PACE-06.090799copy2.jpg?v=1730118933",
-        "https://cdn.shopify.com/s/files/1/0107/6769/5968/products/pace-online_0000_pace63.jpg?v=1721343193",
-        "https://cdn.shopify.com/s/files/1/0107/6769/5968/files/PACE-06.090797copy.jpg?v=1730118934"
-      ],
-      "variantes": [
-        {
-          "t": "XS",
-          "p": 229.00,
-          "c": 0,
-          "a": true
-        },
-        {
-          "t": "S",
-          "p": 229.00,
-          "c": 0,
-          "a": true
-        },
-        {
-          "t": "M",
-          "p": 229.00,
-          "c": 0,
-          "a": false
-        },
-        {
-          "t": "L",
-          "p": 229.00,
-          "c": 0,
-          "a": false
-        },
-        {
-          "t": "XL",
-          "p": 229.00,
-          "c": 0,
-          "a": false
-        },
-        {
-          "t": "XXL",
-          "p": 229.00,
-          "c": 0,
-          "a": false
-        },
-        {
-          "t": "XXXL",
-          "p": 229.00,
           "c": 0,
           "a": false
         }

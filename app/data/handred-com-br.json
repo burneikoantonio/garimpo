@@ -2,8 +2,50 @@
   "marca": "Handred",
   "loja": "Site Handred",
   "site": "handred.com.br",
-  "atualizado": "2026-12-07T12:05:27Z",
+  "atualizado": "2026-12-07T22:04:54Z",
   "produtos": [
+    {
+      "id": "10719157649589",
+      "titulo": "Camisa Linho Recorte Tadao",
+      "url": "https://handred.com.br/products/camisa-linho-recorte-tadao",
+      "ref": "",
+      "tipo": "Camisas",
+      "tags": [
+        "CAMISAS",
+        "NOVIDADES",
+        "ROUPAS",
+        "SHOP",
+        "VERAO27",
+        "VERTUDO"
+      ],
+      "publicado": "2026-12-07T09:31:47-03:00",
+      "imagens": [
+        "https://cdn.shopify.com/s/files/1/0593/7115/9733/files/CAMISALINHORECORTETADAO_SHORTLINHOVIESVERMELHOTORII_860.webp?v=1796393651",
+        "https://cdn.shopify.com/s/files/1/0593/7115/9733/files/Captura_de_tela_2026-12-04_113248.png?v=1796394788",
+        "https://cdn.shopify.com/s/files/1/0593/7115/9733/files/CAMISALINHORECORTETADAO_SHORTLINHOVIESVERMELHOTORII_862.webp?v=1796393651",
+        "https://cdn.shopify.com/s/files/1/0593/7115/9733/files/CAMISALINHORECORTETADAO_SHORTLINHOVIESVERMELHOTORII_864.webp?v=1796393651"
+      ],
+      "variantes": [
+        {
+          "t": "BRANCO / OV 0",
+          "p": 1697.00,
+          "c": 0,
+          "a": false
+        },
+        {
+          "t": "BRANCO / OV 1",
+          "p": 1697.00,
+          "c": 0,
+          "a": true
+        },
+        {
+          "t": "BRANCO / OV 2",
+          "p": 1697.00,
+          "c": 0,
+          "a": false
+        }
+      ]
+    },
     {
       "id": "10719144771765",
       "titulo": "Sunga",
@@ -2164,7 +2206,7 @@
           "t": "OFF WHITE / M",
           "p": 997.00,
           "c": 0,
-          "a": false
+          "a": true
         },
         {
           "t": "OFF WHITE / G",
@@ -4698,7 +4740,7 @@
           "t": "OFF WHITE / M",
           "p": 1497.00,
           "c": 0,
-          "a": false
+          "a": true
         },
         {
           "t": "OFF WHITE / G",
@@ -6379,6 +6421,7 @@
         "CAMISAS",
         "CLÁSSICOS",
         "namorados25",
+        "NOVIDADES",
         "ROUPAS",
         "SHOP",
         "VERTUDO"
@@ -6698,6 +6741,7 @@
         "CAMISAS",
         "CLÁSSICOS",
         "FIMDEANO",
+        "NOVIDADES",
         "PROGLINHO",
         "ROUPAS",
         "SHOP"
@@ -6820,6 +6864,7 @@
         "DIADASMÃES",
         "DIADOSPAIS",
         "namorados25",
+        "NOVIDADES",
         "PROGLINHO",
         "ROUPAS",
         "SHOP",
@@ -6981,6 +7026,7 @@
         "CALÇAS",
         "CLÁSSICOS",
         "namorados25",
+        "NOVIDADES",
         "PROGLINHO",
         "ROUPAS",
         "SHOP",
@@ -6989,12 +7035,48 @@
       ],
       "publicado": "2022-06-23T12:53:18-03:00",
       "imagens": [
-        "https://cdn.shopify.com/s/files/1/0593/7115/9733/files/CAMISA-LINHO-MC-BRANCA_0301.jpg?v=1765902784",
-        "https://cdn.shopify.com/s/files/1/0593/7115/9733/files/CAMISA-LINHO-MC-BRANCA_0302.jpg?v=1765902784",
-        "https://cdn.shopify.com/s/files/1/0593/7115/9733/products/CALCA-PREGAS-LINHO-PRETA_HANDRED_1857.jpg?v=1765902784",
-        "https://cdn.shopify.com/s/files/1/0593/7115/9733/products/CALCA-PREGAS-LINHO-PRETA_HANDRED_1865.jpg?v=1765902784"
+        "https://cdn.shopify.com/s/files/1/0593/7115/9733/files/CALCA-LINHO-PREGAS-CRU_0326.jpg?v=1765902784",
+        "https://cdn.shopify.com/s/files/1/0593/7115/9733/files/CALCA-LINHO-PREGAS-CRU_0330.jpg?v=1765902784",
+        "https://cdn.shopify.com/s/files/1/0593/7115/9733/files/CALCA-LINHO-PREGAS-CRU_0318.jpg?v=1765902784",
+        "https://cdn.shopify.com/s/files/1/0593/7115/9733/files/CALCA-LINHO-PREGAS-CRU_0317.jpg?v=1765902784"
       ],
       "variantes": [
+        {
+          "t": "CRU / XXP",
+          "p": 1267.00,
+          "c": 0,
+          "a": true
+        },
+        {
+          "t": "CRU / PP",
+          "p": 1267.00,
+          "c": 0,
+          "a": true
+        },
+        {
+          "t": "CRU / P",
+          "p": 1267.00,
+          "c": 0,
+          "a": true
+        },
+        {
+          "t": "CRU / M",
+          "p": 1267.00,
+          "c": 0,
+          "a": true
+        },
+        {
+          "t": "CRU / G",
+          "p": 1267.00,
+          "c": 0,
+          "a": false
+        },
+        {
+          "t": "CRU / GG",
+          "p": 1267.00,
+          "c": 0,
+          "a": true
+        },
         {
           "t": "PRETO / XXP",
           "p": 1267.00,
@@ -7066,42 +7148,6 @@
           "p": 1267.00,
           "c": 0,
           "a": false
-        },
-        {
-          "t": "CRU / XXP",
-          "p": 1267.00,
-          "c": 0,
-          "a": true
-        },
-        {
-          "t": "CRU / PP",
-          "p": 1267.00,
-          "c": 0,
-          "a": true
-        },
-        {
-          "t": "CRU / P",
-          "p": 1267.00,
-          "c": 0,
-          "a": true
-        },
-        {
-          "t": "CRU / M",
-          "p": 1267.00,
-          "c": 0,
-          "a": true
-        },
-        {
-          "t": "CRU / G",
-          "p": 1267.00,
-          "c": 0,
-          "a": false
-        },
-        {
-          "t": "CRU / GG",
-          "p": 1267.00,
-          "c": 0,
-          "a": true
         }
       ]
     },

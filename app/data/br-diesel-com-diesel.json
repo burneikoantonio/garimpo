@@ -2,7 +2,7 @@
   "marca": "Diesel",
   "loja": "Site Diesel",
   "site": "br.diesel.com",
-  "atualizado": "2026-12-07T12:01:56Z",
+  "atualizado": "2026-12-07T22:01:55Z",
   "produtos": [
     {
       "id": "365358",
@@ -23,8 +23,8 @@
           "t": "S ITALIA - P BRASIL",
           "p": 999.0,
           "c": 1299.0,
-          "x": 999.0,
-          "a": true
+          "x": null,
+          "a": false
         },
         {
           "t": "M ITALIA - M BRASIL",
@@ -44,8 +44,8 @@
           "t": "XL ITALIA - GG BRASIL",
           "p": 999.0,
           "c": 1299.0,
-          "x": 999.0,
-          "a": true
+          "x": null,
+          "a": false
         }
       ]
     },
@@ -68,8 +68,8 @@
           "t": "L ITALIA - G BRASIL",
           "p": 999.0,
           "c": 999.0,
-          "x": 999.0,
-          "a": true
+          "x": null,
+          "a": false
         }
       ]
     },
@@ -636,7 +636,7 @@
           "t": "L ITALIA - G BRASIL",
           "p": 895.0,
           "c": 895.0,
-          "x": 895.0,
+          "x": null,
           "a": false
         },
         {
@@ -664,7 +664,7 @@
           "t": "XXL ITALIA - XXG BRASIL",
           "p": 895.0,
           "c": 895.0,
-          "x": 895.0,
+          "x": null,
           "a": false
         },
         {
@@ -1673,7 +1673,7 @@
           "t": "XL ITALIA - GG BRASIL",
           "p": 955.0,
           "c": 955.0,
-          "x": 955.0,
+          "x": null,
           "a": true
         },
         {
@@ -1885,8 +1885,8 @@
         },
         {
           "t": "43 ITALIA - 41 BRASIL",
-          "p": 1599.0,
-          "c": 1599.0,
+          "p": 999.0,
+          "c": 999.0,
           "x": null,
           "a": false
         },
@@ -2043,7 +2043,7 @@
           "t": "29 ITALIA - 39 BRASIL",
           "p": 1495.0,
           "c": 1495.0,
-          "x": 1495.0,
+          "x": null,
           "a": false
         },
         {
@@ -2543,8 +2543,8 @@
           "t": "Marrom",
           "p": 990.0,
           "c": 990.0,
-          "x": null,
-          "a": false
+          "x": 990.0,
+          "a": true
         }
       ]
     },
@@ -3077,7 +3077,7 @@
           "t": "34 ITALIA - 44 BRASIL",
           "p": 2495.0,
           "c": 2495.0,
-          "x": 2495.0,
+          "x": null,
           "a": true
         },
         {
@@ -3182,7 +3182,7 @@
           "p": 5295.0,
           "c": 5295.0,
           "x": 5295.0,
-          "a": true
+          "a": false
         },
         {
           "t": "52 ITALIA - G BRASIL",
@@ -3947,14 +3947,14 @@
           "t": "42 ITALIA - 40 BRASIL",
           "p": 955.0,
           "c": 955.0,
-          "x": 955.0,
+          "x": null,
           "a": true
         },
         {
           "t": "43 ITALIA - 41 BRASIL",
           "p": 955.0,
           "c": 955.0,
-          "x": 955.0,
+          "x": null,
           "a": true
         },
         {
@@ -4013,8 +4013,8 @@
           "t": "44 ITALIA - 42 BRASIL",
           "p": 3595.0,
           "c": 3595.0,
-          "x": 3595.0,
-          "a": true
+          "x": null,
+          "a": false
         },
         {
           "t": "45 ITALIA - 43 BRASIL",
@@ -4103,14 +4103,14 @@
           "t": "38 ITALIA - 36 BRASIL",
           "p": 995.0,
           "c": 995.0,
-          "x": null,
+          "x": 995.0,
           "a": false
         },
         {
           "t": "39 ITALIA - 37 BRASIL",
           "p": 995.0,
           "c": 995.0,
-          "x": null,
+          "x": 995.0,
           "a": false
         },
         {
@@ -4228,7 +4228,7 @@
           "t": "31 ITALIA - 41 BRASIL",
           "p": 2195.0,
           "c": 2195.0,
-          "x": 2195.0,
+          "x": null,
           "a": true
         },
         {
@@ -4599,7 +4599,7 @@
           "t": "S ITALIA - P BRASIL",
           "p": 555.0,
           "c": 555.0,
-          "x": 555.0,
+          "x": null,
           "a": true
         },
         {
@@ -5117,8 +5117,8 @@
           "t": "S ITALIA - P BRASIL",
           "p": 1395.0,
           "c": 1395.0,
-          "x": 1395.0,
-          "a": true
+          "x": null,
+          "a": false
         },
         {
           "t": "XL ITALIA - GG BRASIL",
@@ -5132,58 +5132,6 @@
           "p": 1395.0,
           "c": 1395.0,
           "x": 1395.0,
-          "a": true
-        }
-      ]
-    },
-    {
-      "id": "368524",
-      "titulo": "Calça Diesel P-Hant Chino",
-      "url": "https://br.diesel.com/calca-diesel-p-hant-chino-a196380njbp9xx/p",
-      "ref": "A196380NJBP9XX",
-      "tipo": "/Masculino/Roupas Masculinas/Calças Masculinas/ ",
-      "tags": [],
-      "publicado": "2026-05-11T18:38:00Z",
-      "imagens": [
-        "https://diesel.vteximg.com.br/arquivos/ids/262126/A19638_0NJBP_9XX-1.jpg?v=639142865696300000",
-        "https://diesel.vteximg.com.br/arquivos/ids/262127/A19638_0NJBP_9XX-2.jpg?v=639142865696300000",
-        "https://diesel.vteximg.com.br/arquivos/ids/262128/A19638_0NJBP_9XX-3.jpg?v=639142865696470000",
-        "https://diesel.vteximg.com.br/arquivos/ids/262129/A19638_0NJBP_9XX-4.jpg?v=639142865696470000"
-      ],
-      "variantes": [
-        {
-          "t": "46 ITALIA - PP BRASIL",
-          "p": 1995.0,
-          "c": 1995.0,
-          "x": 1995.0,
-          "a": true
-        },
-        {
-          "t": "48 ITALIA - P BRASIL",
-          "p": 1995.0,
-          "c": 1995.0,
-          "x": 1995.0,
-          "a": true
-        },
-        {
-          "t": "50 ITALIA  - M BRASIL",
-          "p": 1995.0,
-          "c": 1995.0,
-          "x": 1995.0,
-          "a": true
-        },
-        {
-          "t": "52 ITALIA - G BRASIL",
-          "p": 1995.0,
-          "c": 1995.0,
-          "x": 1995.0,
-          "a": true
-        },
-        {
-          "t": "54 ITALIA - GG BRASIL",
-          "p": 1995.0,
-          "c": 1995.0,
-          "x": 1995.0,
           "a": true
         }
       ]
@@ -5314,7 +5262,7 @@
           "t": "29 ITALIA - 39 BRASIL",
           "p": 1595.0,
           "c": 1595.0,
-          "x": 1595.0,
+          "x": null,
           "a": true
         },
         {
@@ -5328,7 +5276,7 @@
           "t": "31 ITALIA - 41 BRASIL",
           "p": 1595.0,
           "c": 1595.0,
-          "x": 1595.0,
+          "x": null,
           "a": true
         },
         {
@@ -5571,22 +5519,22 @@
           "t": "50 ITALIA  - M BRASIL",
           "p": 3355.0,
           "c": 3355.0,
-          "x": 3355.0,
-          "a": true
+          "x": null,
+          "a": false
         },
         {
           "t": "52 ITALIA - G BRASIL",
           "p": 3355.0,
           "c": 3355.0,
-          "x": 3355.0,
+          "x": null,
           "a": true
         },
         {
           "t": "54 ITALIA - GG BRASIL",
           "p": 3355.0,
           "c": 3355.0,
-          "x": 3355.0,
-          "a": true
+          "x": null,
+          "a": false
         }
       ]
     },
@@ -6188,15 +6136,15 @@
           "t": "32 ITALIA - 42 BRASIL",
           "p": 1595.0,
           "c": 1595.0,
-          "x": 1595.0,
-          "a": true
+          "x": null,
+          "a": false
         },
         {
           "t": "33 ITALIA - 43 BRASIL",
           "p": 1595.0,
           "c": 1595.0,
-          "x": 1595.0,
-          "a": true
+          "x": null,
+          "a": false
         },
         {
           "t": "34 ITALIA - 44 BRASIL",
@@ -6449,29 +6397,29 @@
           "t": "42 ITALIA - 40 BRASIL",
           "p": 1995.0,
           "c": 1995.0,
-          "x": 1995.0,
-          "a": true
+          "x": null,
+          "a": false
         },
         {
           "t": "43 ITALIA - 41 BRASIL",
           "p": 1995.0,
           "c": 1995.0,
-          "x": 1995.0,
-          "a": true
+          "x": null,
+          "a": false
         },
         {
           "t": "44 ITALIA - 42 BRASIL",
           "p": 1995.0,
           "c": 1995.0,
-          "x": 1995.0,
-          "a": true
+          "x": null,
+          "a": false
         },
         {
           "t": "45 ITALIA - 43 BRASIL",
           "p": 1995.0,
           "c": 1995.0,
-          "x": 1995.0,
-          "a": true
+          "x": null,
+          "a": false
         }
       ]
     },
@@ -6501,22 +6449,22 @@
           "t": "26 ITALIA - 36 BRASIL",
           "p": 4995.0,
           "c": 4995.0,
-          "x": 4995.0,
-          "a": true
+          "x": null,
+          "a": false
         },
         {
           "t": "27 ITALIA - 37 BRASIL",
           "p": 4995.0,
           "c": 4995.0,
-          "x": 4995.0,
-          "a": true
+          "x": null,
+          "a": false
         },
         {
           "t": "28 ITALIA - 38 BRASIL",
           "p": 4995.0,
           "c": 4995.0,
-          "x": 4995.0,
-          "a": true
+          "x": null,
+          "a": false
         }
       ]
     },
@@ -6858,8 +6806,8 @@
           "t": "40 ITALIA - 50 BRASIL",
           "p": 3495.0,
           "c": 3495.0,
-          "x": 3495.0,
-          "a": true
+          "x": null,
+          "a": false
         }
       ]
     },
@@ -6915,8 +6863,8 @@
           "t": "34 ITALIA - 44 BRASIL",
           "p": 1695.0,
           "c": 1695.0,
-          "x": 1695.0,
-          "a": true
+          "x": null,
+          "a": false
         },
         {
           "t": "36 ITALIA - 46 BRASIL",
@@ -7090,8 +7038,8 @@
           "t": "XS ITALIA - PP BRASIL",
           "p": 895.0,
           "c": 895.0,
-          "x": 895.0,
-          "a": true
+          "x": null,
+          "a": false
         },
         {
           "t": "XXL ITALIA - XXG BRASIL",
@@ -7187,8 +7135,8 @@
           "t": "34 ITALIA - 44 BRASIL",
           "p": 2595.0,
           "c": 2595.0,
-          "x": 2595.0,
-          "a": true
+          "x": null,
+          "a": false
         },
         {
           "t": "36 ITALIA - 46 BRASIL",
@@ -7319,8 +7267,8 @@
           "t": "L ITALIA - G BRASIL",
           "p": 1395.0,
           "c": 1395.0,
-          "x": 1395.0,
-          "a": true
+          "x": null,
+          "a": false
         },
         {
           "t": "M ITALIA - M BRASIL",
@@ -7340,8 +7288,8 @@
           "t": "XL ITALIA - GG BRASIL",
           "p": 1395.0,
           "c": 1395.0,
-          "x": 1395.0,
-          "a": true
+          "x": null,
+          "a": false
         },
         {
           "t": "XXL ITALIA - XXG BRASIL",
@@ -7931,8 +7879,8 @@
           "t": "32 ITALIA - 42 BRASIL",
           "p": 1795.0,
           "c": 1795.0,
-          "x": 1795.0,
-          "a": true
+          "x": null,
+          "a": false
         },
         {
           "t": "33 ITALIA - 43 BRASIL",
@@ -7945,8 +7893,8 @@
           "t": "34 ITALIA - 44 BRASIL",
           "p": 1795.0,
           "c": 1795.0,
-          "x": 1795.0,
-          "a": true
+          "x": null,
+          "a": false
         },
         {
           "t": "36 ITALIA - 46 BRASIL",
@@ -8115,22 +8063,22 @@
           "t": "L ITALIA - G BRASIL",
           "p": 2995.0,
           "c": 2995.0,
-          "x": 2995.0,
-          "a": true
+          "x": null,
+          "a": false
         },
         {
           "t": "M ITALIA - M BRASIL",
           "p": 2995.0,
           "c": 2995.0,
-          "x": 2995.0,
-          "a": true
+          "x": null,
+          "a": false
         },
         {
           "t": "S ITALIA - P BRASIL",
           "p": 2995.0,
           "c": 2995.0,
-          "x": 2995.0,
-          "a": true
+          "x": null,
+          "a": false
         }
       ]
     },
@@ -8191,8 +8139,8 @@
           "t": "50 ITALIA  - M BRASIL",
           "p": 9995.0,
           "c": 9995.0,
-          "x": 9995.0,
-          "a": true
+          "x": null,
+          "a": false
         },
         {
           "t": "52 ITALIA - G BRASIL",
@@ -8222,22 +8170,22 @@
           "t": "48 ITALIA - P BRASIL",
           "p": 8295.0,
           "c": 8295.0,
-          "x": 8295.0,
-          "a": true
+          "x": null,
+          "a": false
         },
         {
           "t": "50 ITALIA  - M BRASIL",
           "p": 8295.0,
           "c": 8295.0,
-          "x": 8295.0,
-          "a": true
+          "x": null,
+          "a": false
         },
         {
           "t": "52 ITALIA - G BRASIL",
           "p": 8295.0,
           "c": 8295.0,
-          "x": 8295.0,
-          "a": true
+          "x": null,
+          "a": false
         }
       ]
     },
@@ -8260,15 +8208,15 @@
           "t": "L ITALIA - G BRASIL",
           "p": 1795.0,
           "c": 1795.0,
-          "x": 1795.0,
-          "a": true
+          "x": null,
+          "a": false
         },
         {
           "t": "M ITALIA - M BRASIL",
           "p": 1795.0,
           "c": 1795.0,
-          "x": 1795.0,
-          "a": true
+          "x": null,
+          "a": false
         },
         {
           "t": "S ITALIA - P BRASIL",
@@ -8281,8 +8229,8 @@
           "t": "XL ITALIA - GG BRASIL",
           "p": 1795.0,
           "c": 1795.0,
-          "x": 1795.0,
-          "a": true
+          "x": null,
+          "a": false
         }
       ]
     },
@@ -8305,22 +8253,22 @@
           "t": "L ITALIA - G BRASIL",
           "p": 1795.0,
           "c": 1795.0,
-          "x": 1795.0,
-          "a": true
+          "x": null,
+          "a": false
         },
         {
           "t": "M ITALIA - M BRASIL",
           "p": 1795.0,
           "c": 1795.0,
-          "x": 1795.0,
-          "a": true
+          "x": null,
+          "a": false
         },
         {
           "t": "XL ITALIA - GG BRASIL",
           "p": 1795.0,
           "c": 1795.0,
-          "x": 1795.0,
-          "a": true
+          "x": null,
+          "a": false
         }
       ]
     },
@@ -8343,22 +8291,22 @@
           "t": "100 (ITÁLIA) / 100 (BRASIL)",
           "p": 995.0,
           "c": 995.0,
-          "x": 995.0,
-          "a": true
+          "x": null,
+          "a": false
         },
         {
           "t": "90 (ITÁLIA) / 90 (BRASIL)",
           "p": 995.0,
           "c": 995.0,
-          "x": 995.0,
-          "a": true
+          "x": null,
+          "a": false
         },
         {
           "t": "95 (ITÁLIA) / 95 (BRASIL)",
           "p": 995.0,
           "c": 995.0,
-          "x": 995.0,
-          "a": true
+          "x": null,
+          "a": false
         }
       ]
     },
@@ -8395,8 +8343,8 @@
           "t": "85 (ITÁLIA) / 85 (BRASIL)",
           "p": 995.0,
           "c": 995.0,
-          "x": 995.0,
-          "a": true
+          "x": null,
+          "a": false
         },
         {
           "t": "90 (ITÁLIA) / 90 (BRASIL)",
@@ -8409,8 +8357,8 @@
           "t": "95 (ITÁLIA) / 95 (BRASIL)",
           "p": 995.0,
           "c": 995.0,
-          "x": 995.0,
-          "a": true
+          "x": null,
+          "a": false
         }
       ]
     },
@@ -8634,8 +8582,8 @@
           "t": "29 ITALIA - 39 BRASIL",
           "p": 1595.0,
           "c": 1595.0,
-          "x": 1595.0,
-          "a": true
+          "x": null,
+          "a": false
         },
         {
           "t": "30 ITALIA - 40 BRASIL",
@@ -8662,8 +8610,8 @@
           "t": "33 ITALIA - 43 BRASIL",
           "p": 1595.0,
           "c": 1595.0,
-          "x": 1595.0,
-          "a": true
+          "x": null,
+          "a": false
         },
         {
           "t": "34 ITALIA - 44 BRASIL",
@@ -8735,8 +8683,8 @@
           "t": "S ITALIA - P BRASIL",
           "p": 695.0,
           "c": 695.0,
-          "x": 695.0,
-          "a": true
+          "x": null,
+          "a": false
         },
         {
           "t": "XL ITALIA - GG BRASIL",
@@ -8853,8 +8801,8 @@
           "t": "34 ITALIA - 44 BRASIL",
           "p": 2755.0,
           "c": 2755.0,
-          "x": 2755.0,
-          "a": true
+          "x": null,
+          "a": false
         }
       ]
     },
@@ -9008,8 +8956,8 @@
           "t": "44 ITALIA - 42 BRASIL",
           "p": 995.0,
           "c": 995.0,
-          "x": 995.0,
-          "a": true
+          "x": null,
+          "a": false
         }
       ]
     },
@@ -9559,15 +9507,15 @@
           "t": "28 ITALIA - 38 BRASIL",
           "p": 2995.0,
           "c": 2995.0,
-          "x": 2995.0,
-          "a": true
+          "x": null,
+          "a": false
         },
         {
           "t": "30 ITALIA - 40 BRASIL",
           "p": 2995.0,
           "c": 2995.0,
-          "x": 2995.0,
-          "a": true
+          "x": null,
+          "a": false
         },
         {
           "t": "32 ITALIA - 42 BRASIL",
@@ -9594,15 +9542,15 @@
           "t": "38 ITALIA - 48 BRASIL",
           "p": 2995.0,
           "c": 2995.0,
-          "x": 2995.0,
-          "a": true
+          "x": null,
+          "a": false
         },
         {
           "t": "40 ITALIA - 50 BRASIL",
           "p": 2995.0,
           "c": 2995.0,
-          "x": 2995.0,
-          "a": true
+          "x": null,
+          "a": false
         }
       ]
     },
@@ -9741,8 +9689,8 @@
           "t": "40 ITALIA - 38 BRASIL",
           "p": 2295.0,
           "c": 2295.0,
-          "x": 2295.0,
-          "a": true
+          "x": null,
+          "a": false
         },
         {
           "t": "41 ITALIA - 39 BRASIL",
@@ -9755,15 +9703,15 @@
           "t": "42 ITALIA - 40 BRASIL",
           "p": 2295.0,
           "c": 2295.0,
-          "x": 2295.0,
-          "a": true
+          "x": null,
+          "a": false
         },
         {
           "t": "43 ITALIA - 41 BRASIL",
           "p": 2295.0,
           "c": 2295.0,
-          "x": 2295.0,
-          "a": true
+          "x": null,
+          "a": false
         },
         {
           "t": "44 ITALIA - 42 BRASIL",
@@ -10265,8 +10213,8 @@
           "t": "3XL ITALIA - 3XG BRASIL",
           "p": 695.0,
           "c": 695.0,
-          "x": 695.0,
-          "a": true
+          "x": null,
+          "a": false
         },
         {
           "t": "L ITALIA - G BRASIL",
@@ -10286,8 +10234,8 @@
           "t": "S ITALIA - P BRASIL",
           "p": 695.0,
           "c": 695.0,
-          "x": 695.0,
-          "a": true
+          "x": null,
+          "a": false
         },
         {
           "t": "XL ITALIA - GG BRASIL",

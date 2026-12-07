@@ -2,7 +2,7 @@
   "marca": "Mizuno",
   "loja": "Artwalk",
   "site": "www.artwalk.com.br",
-  "atualizado": "2026-12-07T12:01:43Z",
+  "atualizado": "2026-12-07T22:01:42Z",
   "produtos": [
     {
       "id": "2034626",
@@ -1094,7 +1094,7 @@
           "t": "42",
           "p": 899.99,
           "c": 1799.99,
-          "x": null,
+          "x": 899.99,
           "a": false
         },
         {
@@ -1198,8 +1198,8 @@
           "t": "39",
           "p": 349.99,
           "c": 699.99,
-          "x": 349.99,
-          "a": true
+          "x": null,
+          "a": false
         },
         {
           "t": "40",

@@ -2,7 +2,7 @@
   "marca": "New Balance",
   "loja": "OStore",
   "site": "www.ostore.com.br",
-  "atualizado": "2026-12-07T11:59:57Z",
+  "atualizado": "2026-12-07T21:59:53Z",
   "produtos": [
     {
       "id": "1873",
@@ -5990,8 +5990,8 @@
           "t": "P",
           "p": 129.99,
           "c": 129.99,
-          "x": null,
-          "a": false
+          "x": 129.99,
+          "a": true
         },
         {
           "t": "M",
@@ -6004,8 +6004,8 @@
           "t": "G",
           "p": 129.99,
           "c": 129.99,
-          "x": 129.99,
-          "a": true
+          "x": null,
+          "a": false
         },
         {
           "t": "GG",

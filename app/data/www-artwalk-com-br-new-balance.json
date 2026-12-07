@@ -2,7 +2,7 @@
   "marca": "New Balance",
   "loja": "Artwalk",
   "site": "www.artwalk.com.br",
-  "atualizado": "2026-12-07T11:54:47Z",
+  "atualizado": "2026-12-07T21:55:00Z",
   "produtos": [
     {
       "id": "16020",
@@ -64,229 +64,382 @@
       ]
     },
     {
-      "id": "2027383",
-      "titulo": "Tênis New Balance 574 Masculino",
-      "url": "https://www.artwalk.com.br/tenis-new-balance-574-masculino-574lo-2-200/p",
-      "ref": "574LO-2-200",
+      "id": "2007903",
+      "titulo": "Tênis New Balance 996 Masculino",
+      "url": "https://www.artwalk.com.br/tenis-new-balance-996-masculino-96ski-b-210/p",
+      "ref": "96SKI-B-210",
       "tipo": "/Tênis/Masculino/New Balance/ Tênis",
       "tags": [],
-      "publicado": "2022-05-27T00:00:00Z",
+      "publicado": "2016-12-06T00:00:00Z",
       "imagens": [
-        "https://artwalk.vteximg.com.br/arquivos/ids/257917/574LO-2-200-1.jpg?v=637910798586400000",
-        "https://artwalk.vteximg.com.br/arquivos/ids/257996/574LO-2-200-2.jpg?v=637910799084670000",
-        "https://artwalk.vteximg.com.br/arquivos/ids/258075/574LO-2-200-3.jpg?v=637910799483170000",
-        "https://artwalk.vteximg.com.br/arquivos/ids/258153/574LO-2-200-4.jpg?v=637910799941130000"
+        "https://artwalk.vteximg.com.br/arquivos/ids/192378/Tenis-New-Balance-996-Masculino.jpg?v=636168847968070000",
+        "https://artwalk.vteximg.com.br/arquivos/ids/192379/Tenis-New-Balance-996-Masculino-2.jpg?v=636168848054870000",
+        "https://artwalk.vteximg.com.br/arquivos/ids/192380/Tenis-New-Balance-996-Masculino-3.jpg?v=636168848802330000",
+        "https://artwalk.vteximg.com.br/arquivos/ids/192381/Tenis-New-Balance-996-Masculino-4.jpg?v=636168848904100000"
       ],
       "variantes": [
         {
+          "t": "38",
+          "p": 499.99,
+          "c": 499.99,
+          "x": null,
+          "a": false
+        },
+        {
           "t": "39",
-          "p": 409.99,
-          "c": 449.99,
+          "p": 499.99,
+          "c": 499.99,
           "x": null,
           "a": false
         },
         {
           "t": "40",
-          "p": 409.99,
-          "c": 449.99,
+          "p": 499.99,
+          "c": 499.99,
           "x": null,
           "a": false
         },
         {
           "t": "41",
-          "p": 409.99,
-          "c": 449.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "42",
-          "p": 409.99,
-          "c": 449.99,
+          "p": 499.99,
+          "c": 499.99,
           "x": null,
           "a": false
         },
         {
           "t": "43",
-          "p": 409.99,
-          "c": 449.99,
+          "p": 499.99,
+          "c": 499.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "42",
+          "p": 499.99,
+          "c": 499.99,
+          "x": null,
+          "a": false
+        }
+      ]
+    },
+    {
+      "id": "2027384",
+      "titulo": "Tênis New Balance 237 Masculino",
+      "url": "https://www.artwalk.com.br/tenis-new-balance-237-masculino-s237b-d-100/p",
+      "ref": "S237B-D-100",
+      "tipo": "/Tênis/Masculino/New Balance/ Tênis",
+      "tags": [],
+      "publicado": "2022-05-27T00:00:00Z",
+      "imagens": [
+        "https://artwalk.vteximg.com.br/arquivos/ids/323773/S237B-D-100-1.jpg?v=638060302041400000",
+        "https://artwalk.vteximg.com.br/arquivos/ids/328471/S237B-D-100-2.jpg?v=638060312738530000",
+        "https://artwalk.vteximg.com.br/arquivos/ids/334053/S237B-D-100-3.jpg?v=638060334524030000",
+        "https://artwalk.vteximg.com.br/arquivos/ids/337773/S237B-D-100-4.jpg?v=638060343174200000"
+      ],
+      "variantes": [
+        {
+          "t": "39",
+          "p": 249.99,
+          "c": 499.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "40",
+          "p": 249.99,
+          "c": 499.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "41",
+          "p": 249.99,
+          "c": 499.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "42",
+          "p": 249.99,
+          "c": 499.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "43",
+          "p": 249.99,
+          "c": 499.99,
           "x": null,
           "a": false
         },
         {
           "t": "44",
-          "p": 409.99,
-          "c": 449.99,
+          "p": 249.99,
+          "c": 499.99,
+          "x": null,
+          "a": false
+        }
+      ]
+    },
+    {
+      "id": "2027385",
+      "titulo": "Tênis New Balance 237 Masculino",
+      "url": "https://www.artwalk.com.br/tenis-new-balance-237-masculino-s237b-g-400/p",
+      "ref": "S237B-G-400",
+      "tipo": "/Tênis/Masculino/New Balance/ Tênis",
+      "tags": [],
+      "publicado": "2022-05-27T00:00:00Z",
+      "imagens": [
+        "https://artwalk.vteximg.com.br/arquivos/ids/260598/S237B-G-400-1.jpg?v=637916960047270000",
+        "https://artwalk.vteximg.com.br/arquivos/ids/260599/S237B-G-400-2.jpg?v=637916960211400000",
+        "https://artwalk.vteximg.com.br/arquivos/ids/260600/S237B-G-400-3.jpg?v=637916960326870000",
+        "https://artwalk.vteximg.com.br/arquivos/ids/260601/S237B-G-400-4.jpg?v=637916960526100000"
+      ],
+      "variantes": [
+        {
+          "t": "39",
+          "p": 249.99,
+          "c": 499.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "40",
+          "p": 249.99,
+          "c": 499.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "41",
+          "p": 249.99,
+          "c": 499.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "42",
+          "p": 249.99,
+          "c": 499.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "43",
+          "p": 249.99,
+          "c": 499.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "44",
+          "p": 249.99,
+          "c": 499.99,
           "x": null,
           "a": false
         },
         {
           "t": "38",
-          "p": 409.99,
-          "c": 449.99,
+          "p": 249.99,
+          "c": 499.99,
           "x": null,
           "a": false
         }
       ]
     },
     {
-      "id": "2027388",
+      "id": "2027389",
       "titulo": "Tênis New Balance 327 Masculino",
-      "url": "https://www.artwalk.com.br/tenis-new-balance-327-masculino-s327l-n-001/p",
-      "ref": "S327L-N-001",
+      "url": "https://www.artwalk.com.br/tenis-new-balance-327-masculino-s327l-o-001/p",
+      "ref": "S327L-O-001",
       "tipo": "/Tênis/Masculino/New Balance/ Tênis",
       "tags": [],
       "publicado": "2022-05-27T00:00:00Z",
       "imagens": [
-        "https://artwalk.vteximg.com.br/arquivos/ids/251861/S327L-N-001-1.jpg?v=637903117123900000",
-        "https://artwalk.vteximg.com.br/arquivos/ids/252009/S327L-N-001-2.jpg?v=637903119580470000",
-        "https://artwalk.vteximg.com.br/arquivos/ids/252145/S327L-N-001-3.jpg?v=637903120626670000",
-        "https://artwalk.vteximg.com.br/arquivos/ids/252282/S327L-N-001-4.jpg?v=637903121353300000"
-      ],
-      "variantes": [
-        {
-          "t": "40",
-          "p": 349.99,
-          "c": 349.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "41",
-          "p": 349.99,
-          "c": 349.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "43",
-          "p": 349.99,
-          "c": 349.99,
-          "x": null,
-          "a": false
-        }
-      ]
-    },
-    {
-      "id": "2027675",
-      "titulo": "Tênis New Balance 574 Masculino",
-      "url": "https://www.artwalk.com.br/tenis-new-balance-574-casual-masculino-574lq-2-400/p",
-      "ref": "574LQ-2-400",
-      "tipo": "/Tênis/Masculino/New Balance/ Tênis",
-      "tags": [],
-      "publicado": "2024-04-17T00:00:00Z",
-      "imagens": [
-        "https://artwalk.vteximg.com.br/arquivos/ids/259934/574LQ-2-400-1.jpg?v=637914441059870000",
-        "https://artwalk.vteximg.com.br/arquivos/ids/260049/574LQ-2-400-2.jpg?v=637914444158900000",
-        "https://artwalk.vteximg.com.br/arquivos/ids/260165/574LQ-2-400-3.jpg?v=637914446827470000",
-        "https://artwalk.vteximg.com.br/arquivos/ids/260276/574LQ-2-400-4.jpg?v=637914447883200000"
+        "https://artwalk.vteximg.com.br/arquivos/ids/251871/S327L-O-001-1.jpg?v=637903117144570000",
+        "https://artwalk.vteximg.com.br/arquivos/ids/252014/S327L-O-001-2.jpg?v=637903119603130000",
+        "https://artwalk.vteximg.com.br/arquivos/ids/252150/S327L-O-001-3.jpg?v=637903120646200000",
+        "https://artwalk.vteximg.com.br/arquivos/ids/252288/S327L-O-001-4.jpg?v=637903121377200000"
       ],
       "variantes": [
         {
           "t": "39",
-          "p": 409.99,
-          "c": 449.99,
+          "p": 349.99,
+          "c": 599.99,
           "x": null,
           "a": false
         },
         {
           "t": "40",
-          "p": 409.99,
-          "c": 449.99,
+          "p": 349.99,
+          "c": 599.99,
           "x": null,
           "a": false
         },
         {
           "t": "41",
-          "p": 409.99,
-          "c": 449.99,
+          "p": 349.99,
+          "c": 599.99,
           "x": null,
           "a": false
         },
         {
           "t": "42",
-          "p": 409.99,
-          "c": 449.99,
+          "p": 349.99,
+          "c": 599.99,
           "x": null,
           "a": false
         },
         {
           "t": "43",
-          "p": 409.99,
-          "c": 449.99,
+          "p": 349.99,
+          "c": 599.99,
           "x": null,
           "a": false
         },
         {
           "t": "44",
-          "p": 409.99,
-          "c": 449.99,
+          "p": 349.99,
+          "c": 599.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "38",
+          "p": 349.99,
+          "c": 599.99,
           "x": null,
           "a": false
         }
       ]
     },
     {
-      "id": "2028378",
-      "titulo": "Tênis New Balance 996 Masculino",
-      "url": "https://www.artwalk.com.br/tenis-new-balance-996-masculino-996ba-2-700/p",
-      "ref": "996BA-2-700",
+      "id": "2028895",
+      "titulo": "Tênis New Balance 327 Masculino",
+      "url": "https://www.artwalk.com.br/tenis-new-balance-327-masculino-s327l-m-400/p",
+      "ref": "S327L-M-400",
       "tipo": "/Tênis/Masculino/New Balance/ Tênis",
       "tags": [],
       "publicado": "2022-07-01T00:00:00Z",
       "imagens": [
-        "https://artwalk.vteximg.com.br/arquivos/ids/269891/Tenis-New-Balance-996-Masculino-Bege-1.jpg?v=637939477581770000",
-        "https://artwalk.vteximg.com.br/arquivos/ids/269892/Tenis-New-Balance-996-Masculino-Bege-2.jpg?v=637939477698430000",
-        "https://artwalk.vteximg.com.br/arquivos/ids/269893/Tenis-New-Balance-996-Masculino-Bege-3.jpg?v=637939477792400000",
-        "https://artwalk.vteximg.com.br/arquivos/ids/269894/Tenis-New-Balance-996-Masculino-Bege-4.jpg?v=637939477911000000"
+        "https://artwalk.vteximg.com.br/arquivos/ids/271436/S327L-M-400-1.jpg?v=637949837451500000",
+        "https://artwalk.vteximg.com.br/arquivos/ids/271547/S327L-M-400-2.jpg?v=637949838096500000",
+        "https://artwalk.vteximg.com.br/arquivos/ids/271658/S327L-M-400-3.jpg?v=637949838694800000",
+        "https://artwalk.vteximg.com.br/arquivos/ids/271769/S327L-M-400-4.jpg?v=637949839273830000"
       ],
       "variantes": [
         {
-          "t": "43",
-          "p": 580.0,
-          "c": 580.0,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "44",
-          "p": 239.99,
-          "c": 579.99,
-          "x": null,
-          "a": false
-        },
-        {
           "t": "38",
-          "p": 580.0,
-          "c": 580.0,
+          "p": 349.99,
+          "c": 599.99,
           "x": null,
           "a": false
         },
         {
           "t": "39",
-          "p": 580.0,
-          "c": 580.0,
+          "p": 349.99,
+          "c": 599.99,
           "x": null,
           "a": false
         },
         {
           "t": "40",
-          "p": 239.99,
-          "c": 579.99,
+          "p": 349.99,
+          "c": 599.99,
           "x": null,
           "a": false
         },
         {
           "t": "41",
-          "p": 580.0,
-          "c": 580.0,
+          "p": 349.99,
+          "c": 599.99,
           "x": null,
           "a": false
         },
         {
           "t": "42",
-          "p": 239.99,
-          "c": 579.99,
+          "p": 349.99,
+          "c": 599.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "43",
+          "p": 349.99,
+          "c": 599.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "44",
+          "p": 349.99,
+          "c": 599.99,
+          "x": null,
+          "a": false
+        }
+      ]
+    },
+    {
+      "id": "2028934",
+      "titulo": "Tênis New Balance 996 Masculino",
+      "url": "https://www.artwalk.com.br/tenis-new-balance-996-masculino-996db-2-001/p",
+      "ref": "996DB-2-001",
+      "tipo": "/Tênis/Masculino/New Balance/ Tênis",
+      "tags": [],
+      "publicado": "2022-07-05T00:00:00Z",
+      "imagens": [
+        "https://artwalk.vteximg.com.br/arquivos/ids/271443/996DB-2-001-1.jpg?v=637949837480570000",
+        "https://artwalk.vteximg.com.br/arquivos/ids/271554/996DB-2-001-2.jpg?v=637949838120330000",
+        "https://artwalk.vteximg.com.br/arquivos/ids/271665/996DB-2-001-3.jpg?v=637949838723570000",
+        "https://artwalk.vteximg.com.br/arquivos/ids/271776/996DB-2-001-4.jpg?v=637949839309030000"
+      ],
+      "variantes": [
+        {
+          "t": "38",
+          "p": 129.99,
+          "c": 159.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "39",
+          "p": 129.99,
+          "c": 159.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "40",
+          "p": 129.99,
+          "c": 159.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "41",
+          "p": 129.99,
+          "c": 159.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "42",
+          "p": 129.99,
+          "c": 159.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "43",
+          "p": 129.99,
+          "c": 159.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "44",
+          "p": 129.99,
+          "c": 159.99,
           "x": null,
           "a": false
         }
@@ -606,6 +759,197 @@
       ]
     },
     {
+      "id": "2030540",
+      "titulo": "Tênis New Balance 650 Masculino",
+      "url": "https://www.artwalk.com.br/tenis-new-balance-650-masculino-b50rb-r-001/p",
+      "ref": "B50RB-R-001",
+      "tipo": "/Tênis/Masculino/New Balance/ Tênis",
+      "tags": [],
+      "publicado": "2023-01-11T00:00:00Z",
+      "imagens": [
+        "https://artwalk.vteximg.com.br/arquivos/ids/360313/B50RB-R-001-1.jpg?v=638140493304600000",
+        "https://artwalk.vteximg.com.br/arquivos/ids/360626/B50RB-R-001-2.jpg?v=638140495550970000",
+        "https://artwalk.vteximg.com.br/arquivos/ids/360915/B50RB-R-001-3.jpg?v=638140496295100000",
+        "https://artwalk.vteximg.com.br/arquivos/ids/361269/B50RB-R-001-4.jpg?v=638140504277270000"
+      ],
+      "variantes": [
+        {
+          "t": "39",
+          "p": 369.99,
+          "c": 1199.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "40",
+          "p": 369.99,
+          "c": 1199.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "41",
+          "p": 369.99,
+          "c": 1199.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "42",
+          "p": 369.99,
+          "c": 1199.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "43",
+          "p": 369.99,
+          "c": 1199.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "44",
+          "p": 369.99,
+          "c": 1199.99,
+          "x": null,
+          "a": false
+        }
+      ]
+    },
+    {
+      "id": "2030541",
+      "titulo": "Tênis New Balance 650 Masculino",
+      "url": "https://www.artwalk.com.br/tenis-new-balance-650-masculino-b50rc-f-100/p",
+      "ref": "B50RC-F-100",
+      "tipo": "/Tênis/Masculino/New Balance/ Tênis",
+      "tags": [],
+      "publicado": "2023-01-11T00:00:00Z",
+      "imagens": [
+        "https://artwalk.vteximg.com.br/arquivos/ids/372440/B50RC-F-100-1.jpg?v=638163874195800000",
+        "https://artwalk.vteximg.com.br/arquivos/ids/372591/B50RC-F-100-2.jpg?v=638163875045530000",
+        "https://artwalk.vteximg.com.br/arquivos/ids/372742/B50RC-F-100-3.jpg?v=638163875679400000",
+        "https://artwalk.vteximg.com.br/arquivos/ids/372893/B50RC-F-100-4.jpg?v=638163876454530000"
+      ],
+      "variantes": [
+        {
+          "t": "39",
+          "p": 649.99,
+          "c": 1199.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "40",
+          "p": 649.99,
+          "c": 1199.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "41",
+          "p": 649.99,
+          "c": 1199.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "42",
+          "p": 649.99,
+          "c": 1199.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "43",
+          "p": 649.99,
+          "c": 1199.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "44",
+          "p": 649.99,
+          "c": 1199.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "38",
+          "p": 649.99,
+          "c": 1199.99,
+          "x": null,
+          "a": false
+        }
+      ]
+    },
+    {
+      "id": "2030542",
+      "titulo": "Tênis New Balance 650 Masculino",
+      "url": "https://www.artwalk.com.br/tenis-new-balance-650-masculino-b50rc-g-100/p",
+      "ref": "B50RC-G-100",
+      "tipo": "/Tênis/Masculino/New Balance/ Tênis",
+      "tags": [],
+      "publicado": "2023-01-11T00:00:00Z",
+      "imagens": [
+        "https://artwalk.vteximg.com.br/arquivos/ids/372446/B50RC-G-100-1.jpg?v=638163874220600000",
+        "https://artwalk.vteximg.com.br/arquivos/ids/372597/B50RC-G-100-2.jpg?v=638163875066630000",
+        "https://artwalk.vteximg.com.br/arquivos/ids/372748/B50RC-G-100-3.jpg?v=638163875701730000",
+        "https://artwalk.vteximg.com.br/arquivos/ids/372899/B50RC-G-100-4.jpg?v=638163876477170000"
+      ],
+      "variantes": [
+        {
+          "t": "39",
+          "p": 479.99,
+          "c": 1199.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "40",
+          "p": 479.99,
+          "c": 1199.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "41",
+          "p": 479.99,
+          "c": 1199.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "42",
+          "p": 479.99,
+          "c": 1199.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "43",
+          "p": 479.99,
+          "c": 1199.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "44",
+          "p": 479.99,
+          "c": 1199.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "38",
+          "p": 479.99,
+          "c": 1199.99,
+          "x": null,
+          "a": false
+        }
+      ]
+    },
+    {
       "id": "2030543",
       "titulo": "Tênis New Balance 550 Masculino",
       "url": "https://www.artwalk.com.br/tenis-new-balance-550-masculino-b50vn-a-400/p",
@@ -797,131 +1141,65 @@
       ]
     },
     {
-      "id": "2030549",
+      "id": "2030548",
       "titulo": "Tênis New Balance 237V1 Masculino",
-      "url": "https://www.artwalk.com.br/tenis-new-balance-237v1-masculino-m237y-d-400/p",
-      "ref": "M237Y-D-400",
+      "url": "https://www.artwalk.com.br/tenis-new-balance-237v1-masculino-m237y-a-400/p",
+      "ref": "M237Y-A-400",
       "tipo": "/Tênis/Masculino/New Balance/ Tênis",
       "tags": [],
       "publicado": "2023-01-11T00:00:00Z",
       "imagens": [
-        "https://artwalk.vteximg.com.br/arquivos/ids/375432/M237Y-D-400-1.jpg?v=638173616214370000",
-        "https://artwalk.vteximg.com.br/arquivos/ids/375536/M237Y-D-400-2.jpg?v=638173616640100000",
-        "https://artwalk.vteximg.com.br/arquivos/ids/375640/M237Y-D-400-3.jpg?v=638173617126530000",
-        "https://artwalk.vteximg.com.br/arquivos/ids/375744/M237Y-D-400-4.jpg?v=638173617646270000"
+        "https://artwalk.vteximg.com.br/arquivos/ids/375425/M237Y-A-400-1.jpg?v=638173616188400000",
+        "https://artwalk.vteximg.com.br/arquivos/ids/375529/M237Y-A-400-2.jpg?v=638173616613370000",
+        "https://artwalk.vteximg.com.br/arquivos/ids/375633/M237Y-A-400-3.jpg?v=638173617099900000",
+        "https://artwalk.vteximg.com.br/arquivos/ids/375737/M237Y-A-400-4.jpg?v=638173617618330000"
       ],
       "variantes": [
         {
           "t": "38",
-          "p": 229.99,
-          "c": 499.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "39",
-          "p": 229.99,
-          "c": 499.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "40",
-          "p": 229.99,
-          "c": 499.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "41",
-          "p": 229.99,
-          "c": 499.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "42",
-          "p": 229.99,
-          "c": 499.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "43",
-          "p": 229.99,
-          "c": 499.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "44",
-          "p": 229.99,
-          "c": 499.99,
-          "x": null,
-          "a": false
-        }
-      ]
-    },
-    {
-      "id": "2030550",
-      "titulo": "Tênis New Balance 237V1 Masculino",
-      "url": "https://www.artwalk.com.br/tenis-new-balance-237v1-masculino-m237y-g-200/p",
-      "ref": "M237Y-G-200",
-      "tipo": "/Tênis/Masculino/New Balance/ Tênis",
-      "tags": [],
-      "publicado": "2023-01-11T00:00:00Z",
-      "imagens": [
-        "https://artwalk.vteximg.com.br/arquivos/ids/376365/M237Y-G-200-1.jpg?v=638183128537270000",
-        "https://artwalk.vteximg.com.br/arquivos/ids/376409/M237Y-G-200-2.jpg?v=638183128789900000",
-        "https://artwalk.vteximg.com.br/arquivos/ids/376453/M237Y-G-200-3.jpg?v=638183130153300000",
-        "https://artwalk.vteximg.com.br/arquivos/ids/376497/M237Y-G-200-4.jpg?v=638183130508630000"
-      ],
-      "variantes": [
-        {
-          "t": "38",
-          "p": 219.99,
+          "p": 274.99,
           "c": 549.99,
           "x": null,
           "a": false
         },
         {
           "t": "39",
-          "p": 219.99,
+          "p": 274.99,
           "c": 549.99,
           "x": null,
           "a": false
         },
         {
           "t": "40",
-          "p": 219.99,
+          "p": 274.99,
           "c": 549.99,
           "x": null,
           "a": false
         },
         {
           "t": "41",
-          "p": 219.99,
+          "p": 274.99,
           "c": 549.99,
           "x": null,
           "a": false
         },
         {
           "t": "42",
-          "p": 219.99,
+          "p": 274.99,
           "c": 549.99,
           "x": null,
           "a": false
         },
         {
           "t": "43",
-          "p": 219.99,
+          "p": 274.99,
           "c": 549.99,
           "x": null,
           "a": false
         },
         {
           "t": "44",
-          "p": 219.99,
+          "p": 274.99,
           "c": 549.99,
           "x": null,
           "a": false
@@ -929,191 +1207,191 @@
       ]
     },
     {
-      "id": "2030551",
-      "titulo": "Tênis New Balance 5740 Masculino",
-      "url": "https://www.artwalk.com.br/tenis-new-balance-5740-masculino-m40cc-c-001/p",
-      "ref": "M40CC-C-001",
+      "id": "2030556",
+      "titulo": "Tênis New Balance 373V2 Masculino",
+      "url": "https://www.artwalk.com.br/tenis-new-balance-373v2-masculino-m73ng-2-001/p",
+      "ref": "M73NG-2-001",
       "tipo": "/Tênis/Masculino/New Balance/ Tênis",
       "tags": [],
       "publicado": "2023-01-11T00:00:00Z",
       "imagens": [
-        "https://artwalk.vteximg.com.br/arquivos/ids/376372/M40CC-C-001-1.jpg?v=638183128564000000",
-        "https://artwalk.vteximg.com.br/arquivos/ids/376416/M40CC-C-001-2.jpg?v=638183128817330000",
-        "https://artwalk.vteximg.com.br/arquivos/ids/376460/M40CC-C-001-3.jpg?v=638183130179330000",
-        "https://artwalk.vteximg.com.br/arquivos/ids/376504/M40CC-C-001-4.jpg?v=638183130534930000"
+        "https://artwalk.vteximg.com.br/arquivos/ids/354975/M73NG-2-001-1-2.jpg?v=638130978341200000",
+        "https://artwalk.vteximg.com.br/arquivos/ids/354976/M73NG-2-001-2-2.jpg?v=638130978449670000",
+        "https://artwalk.vteximg.com.br/arquivos/ids/354977/M73NG-2-001-3-2.jpg?v=638130978611470000",
+        "https://artwalk.vteximg.com.br/arquivos/ids/354978/M73NG-2-001-4-2.jpg?v=638130978719000000"
       ],
       "variantes": [
         {
+          "t": "38",
+          "p": 259.99,
+          "c": 499.99,
+          "x": null,
+          "a": false
+        },
+        {
           "t": "39",
-          "p": 599.99,
-          "c": 799.99,
+          "p": 259.99,
+          "c": 499.99,
           "x": null,
           "a": false
         },
         {
           "t": "40",
-          "p": 599.99,
-          "c": 799.99,
+          "p": 259.99,
+          "c": 499.99,
           "x": null,
           "a": false
         },
         {
           "t": "41",
-          "p": 599.99,
-          "c": 799.99,
+          "p": 259.99,
+          "c": 499.99,
           "x": null,
           "a": false
         },
         {
           "t": "42",
-          "p": 599.99,
-          "c": 799.99,
+          "p": 259.99,
+          "c": 499.99,
           "x": null,
           "a": false
         },
         {
           "t": "43",
-          "p": 599.99,
-          "c": 799.99,
+          "p": 259.99,
+          "c": 499.99,
           "x": null,
           "a": false
         },
         {
           "t": "44",
-          "p": 599.99,
-          "c": 799.99,
+          "p": 259.99,
+          "c": 499.99,
           "x": null,
           "a": false
         }
       ]
     },
     {
-      "id": "2030552",
-      "titulo": "Tênis New Balance 5740 Masculino",
-      "url": "https://www.artwalk.com.br/tenis-new-balance-5740-masculino-m40cc-d-200/p",
-      "ref": "M40CC-D-200",
+      "id": "2030557",
+      "titulo": "Tênis New Balance 373V2 Masculino",
+      "url": "https://www.artwalk.com.br/tenis-new-balance-373v2-masculino-m73nh-2-200/p",
+      "ref": "M73NH-2-200",
       "tipo": "/Tênis/Masculino/New Balance/ Tênis",
       "tags": [],
       "publicado": "2023-01-11T00:00:00Z",
       "imagens": [
-        "https://artwalk.vteximg.com.br/arquivos/ids/408182/M40CC-D-200-1.jpg?v=638230602050830000",
-        "https://artwalk.vteximg.com.br/arquivos/ids/408183/M40CC-D-200-2.jpg?v=638230602123230000",
-        "https://artwalk.vteximg.com.br/arquivos/ids/408184/M40CC-D-200-3.jpg?v=638230602200700000",
-        "https://artwalk.vteximg.com.br/arquivos/ids/410900/M40CC-D-200-4.jpg?v=638247021556100000"
+        "https://artwalk.vteximg.com.br/arquivos/ids/354981/M73NH-2-200-1-2.jpg?v=638130981501400000",
+        "https://artwalk.vteximg.com.br/arquivos/ids/354982/M73NH-2-200-2-2.jpg?v=638130981597500000",
+        "https://artwalk.vteximg.com.br/arquivos/ids/354983/M73NH-2-200-3-2.jpg?v=638130981696600000",
+        "https://artwalk.vteximg.com.br/arquivos/ids/354984/M73NH-2-200-4-2.jpg?v=638130981796230000"
       ],
       "variantes": [
         {
           "t": "38",
-          "p": 349.99,
-          "c": 799.99,
+          "p": 199.99,
+          "c": 449.99,
           "x": null,
           "a": false
         },
         {
           "t": "39",
-          "p": 349.99,
-          "c": 799.99,
+          "p": 199.99,
+          "c": 449.99,
           "x": null,
           "a": false
         },
         {
           "t": "40",
-          "p": 349.99,
-          "c": 799.99,
+          "p": 199.99,
+          "c": 449.99,
           "x": null,
           "a": false
         },
         {
           "t": "41",
-          "p": 349.99,
-          "c": 799.99,
+          "p": 199.99,
+          "c": 449.99,
           "x": null,
           "a": false
         },
         {
           "t": "42",
-          "p": 349.99,
-          "c": 799.99,
+          "p": 199.99,
+          "c": 449.99,
           "x": null,
           "a": false
         },
         {
           "t": "43",
-          "p": 349.99,
-          "c": 799.99,
+          "p": 199.99,
+          "c": 449.99,
           "x": null,
           "a": false
         },
         {
           "t": "44",
-          "p": 349.99,
-          "c": 799.99,
+          "p": 199.99,
+          "c": 449.99,
           "x": null,
           "a": false
         }
       ]
     },
     {
-      "id": "2030553",
-      "titulo": "Tênis New Balance 5740 Masculino",
-      "url": "https://www.artwalk.com.br/tenis-new-balance-5740-masculino-m40vp-b-001/p",
-      "ref": "M40VP-B-001",
+      "id": "2030558",
+      "titulo": "Tênis New Balance 580 Masculino",
+      "url": "https://www.artwalk.com.br/tenis-new-balance-580-masculino-m80rc-b-001/p",
+      "ref": "M80RC-B-001",
       "tipo": "/Tênis/Masculino/New Balance/ Tênis",
       "tags": [],
       "publicado": "2023-01-11T00:00:00Z",
       "imagens": [
-        "https://artwalk.vteximg.com.br/arquivos/ids/376378/M40VP-B-001-1.jpg?v=638183128588070000",
-        "https://artwalk.vteximg.com.br/arquivos/ids/376422/M40VP-B-001-2.jpg?v=638183128840130000",
-        "https://artwalk.vteximg.com.br/arquivos/ids/376466/M40VP-B-001-3.jpg?v=638183130201100000",
-        "https://artwalk.vteximg.com.br/arquivos/ids/376510/M40VP-B-001-4.jpg?v=638183130556200000"
+        "https://artwalk.vteximg.com.br/arquivos/ids/535540/M80RC-B-001-1-800x1000.jpg?v=638556376401830000",
+        "https://artwalk.vteximg.com.br/arquivos/ids/535541/M80RC-B-001-2-800x1000.jpg?v=638556376511000000",
+        "https://artwalk.vteximg.com.br/arquivos/ids/535542/M80RC-B-001-3-800x1000.jpg?v=638556376654730000",
+        "https://artwalk.vteximg.com.br/arquivos/ids/535543/M80RC-B-001-4-800x1000.jpg?v=638556376792570000"
       ],
       "variantes": [
         {
-          "t": "38",
-          "p": 299.99,
-          "c": 799.99,
-          "x": null,
-          "a": false
-        },
-        {
           "t": "39",
-          "p": 299.99,
-          "c": 799.99,
+          "p": 599.99,
+          "c": 999.99,
           "x": null,
           "a": false
         },
         {
           "t": "40",
-          "p": 299.99,
-          "c": 799.99,
+          "p": 599.99,
+          "c": 999.99,
           "x": null,
           "a": false
         },
         {
           "t": "41",
-          "p": 299.99,
-          "c": 799.99,
+          "p": 599.99,
+          "c": 999.99,
           "x": null,
           "a": false
         },
         {
           "t": "42",
-          "p": 299.99,
-          "c": 799.99,
+          "p": 599.99,
+          "c": 999.99,
           "x": null,
           "a": false
         },
         {
           "t": "43",
-          "p": 299.99,
-          "c": 799.99,
+          "p": 599.99,
+          "c": 999.99,
           "x": null,
           "a": false
         },
         {
           "t": "44",
-          "p": 299.99,
-          "c": 799.99,
+          "p": 599.99,
+          "c": 999.99,
           "x": null,
           "a": false
         }
@@ -1203,6 +1481,242 @@
           "t": "P",
           "p": 89.99,
           "c": 279.99,
+          "x": null,
+          "a": false
+        }
+      ]
+    },
+    {
+      "id": "2030561",
+      "titulo": "Tênis New Balance 990V6 Masculino",
+      "url": "https://www.artwalk.com.br/tenis-new-balance-990v6-masculino-m90gl-6-001/p",
+      "ref": "M90GL-6-001",
+      "tipo": "/Tênis/Masculino/New Balance/ Tênis",
+      "tags": [],
+      "publicado": "2023-01-11T00:00:00Z",
+      "imagens": [
+        "https://artwalk.vteximg.com.br/arquivos/ids/475939/M90GL-6-001-1.jpg?v=638422286664600000",
+        "https://artwalk.vteximg.com.br/arquivos/ids/476048/M90GL-6-001-2.jpg?v=638422288774100000",
+        "https://artwalk.vteximg.com.br/arquivos/ids/476157/M90GL-6-001-3.jpg?v=638422289538170000",
+        "https://artwalk.vteximg.com.br/arquivos/ids/476265/M90GL-6-001-4.jpg?v=638422291479600000"
+      ],
+      "variantes": [
+        {
+          "t": "39",
+          "p": 1899.99,
+          "c": 1899.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "40",
+          "p": 1899.99,
+          "c": 1899.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "41",
+          "p": 1899.99,
+          "c": 1899.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "42",
+          "p": 1899.99,
+          "c": 1899.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "43",
+          "p": 1899.99,
+          "c": 1899.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "44",
+          "p": 1899.99,
+          "c": 1899.99,
+          "x": null,
+          "a": false
+        }
+      ]
+    },
+    {
+      "id": "2030563",
+      "titulo": "Tênis New Balance 327 Warped",
+      "url": "https://www.artwalk.com.br/tenis-new-balance-327-warped-u27wc-a-001/p",
+      "ref": "U27WC-A-001",
+      "tipo": "/Tênis/Masculino/New Balance/ Tênis",
+      "tags": [],
+      "publicado": "2023-01-11T00:00:00Z",
+      "imagens": [
+        "https://artwalk.vteximg.com.br/arquivos/ids/372460/U27WC-A-001-1.jpg?v=638163874275270000",
+        "https://artwalk.vteximg.com.br/arquivos/ids/372611/U27WC-A-001-2.jpg?v=638163875117130000",
+        "https://artwalk.vteximg.com.br/arquivos/ids/372762/U27WC-A-001-3.jpg?v=638163875753900000",
+        "https://artwalk.vteximg.com.br/arquivos/ids/372913/U27WC-A-001-4.jpg?v=638163876527570000"
+      ],
+      "variantes": [
+        {
+          "t": "39",
+          "p": 349.99,
+          "c": 799.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "40",
+          "p": 349.99,
+          "c": 799.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "41",
+          "p": 349.99,
+          "c": 799.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "42",
+          "p": 349.99,
+          "c": 799.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "43",
+          "p": 349.99,
+          "c": 799.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "44",
+          "p": 349.99,
+          "c": 799.99,
+          "x": null,
+          "a": false
+        }
+      ]
+    },
+    {
+      "id": "2030564",
+      "titulo": "Tênis New Balance 327 Warped",
+      "url": "https://www.artwalk.com.br/tenis-new-balance-327-warped-u27wc-b-400/p",
+      "ref": "U27WC-B-400",
+      "tipo": "/Tênis/Masculino/New Balance/ Tênis",
+      "tags": [],
+      "publicado": "2023-01-11T00:00:00Z",
+      "imagens": [
+        "https://artwalk.vteximg.com.br/arquivos/ids/372466/U27WC-B-400-1.jpg?v=638163874297970000",
+        "https://artwalk.vteximg.com.br/arquivos/ids/372617/U27WC-B-400-2.jpg?v=638163875140500000",
+        "https://artwalk.vteximg.com.br/arquivos/ids/372768/U27WC-B-400-3.jpg?v=638163875774630000",
+        "https://artwalk.vteximg.com.br/arquivos/ids/372919/U27WC-B-400-4.jpg?v=638163876550500000"
+      ],
+      "variantes": [
+        {
+          "t": "39",
+          "p": 349.99,
+          "c": 799.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "40",
+          "p": 349.99,
+          "c": 799.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "41",
+          "p": 349.99,
+          "c": 799.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "42",
+          "p": 349.99,
+          "c": 799.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "43",
+          "p": 349.99,
+          "c": 799.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "44",
+          "p": 349.99,
+          "c": 799.99,
+          "x": null,
+          "a": false
+        }
+      ]
+    },
+    {
+      "id": "2030565",
+      "titulo": "Tênis New Balance 327 Warped",
+      "url": "https://www.artwalk.com.br/tenis-new-balance-327-warped-u27wc-c-001/p",
+      "ref": "U27WC-C-001",
+      "tipo": "/Tênis/Masculino/New Balance/ Tênis",
+      "tags": [],
+      "publicado": "2023-01-11T00:00:00Z",
+      "imagens": [
+        "https://artwalk.vteximg.com.br/arquivos/ids/372472/U27WC-C-001-1.jpg?v=638163874321030000",
+        "https://artwalk.vteximg.com.br/arquivos/ids/372623/U27WC-C-001-2.jpg?v=638163875161770000",
+        "https://artwalk.vteximg.com.br/arquivos/ids/372774/U27WC-C-001-3.jpg?v=638163875798070000",
+        "https://artwalk.vteximg.com.br/arquivos/ids/372925/U27WC-C-001-4.jpg?v=638163876576700000"
+      ],
+      "variantes": [
+        {
+          "t": "34",
+          "p": 399.99,
+          "c": 799.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "35",
+          "p": 399.99,
+          "c": 799.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "36",
+          "p": 399.99,
+          "c": 799.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "37",
+          "p": 399.99,
+          "c": 799.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "38",
+          "p": 399.99,
+          "c": 799.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "39",
+          "p": 399.99,
+          "c": 799.99,
           "x": null,
           "a": false
         }
@@ -1505,29 +2019,29 @@
           "t": "34",
           "p": 599.99,
           "c": 599.99,
-          "x": null,
-          "a": false
+          "x": 569.99,
+          "a": true
         },
         {
           "t": "35",
           "p": 599.99,
           "c": 599.99,
-          "x": null,
-          "a": false
+          "x": 569.99,
+          "a": true
         },
         {
           "t": "36",
           "p": 599.99,
           "c": 599.99,
-          "x": null,
-          "a": false
+          "x": 569.99,
+          "a": true
         },
         {
           "t": "37",
           "p": 599.99,
           "c": 599.99,
-          "x": null,
-          "a": false
+          "x": 569.99,
+          "a": true
         },
         {
           "t": "38",
@@ -2088,44 +2602,65 @@
       ]
     },
     {
-      "id": "2030701",
+      "id": "2030702",
       "titulo": "Tênis New Balance 2002 Masculino",
-      "url": "https://www.artwalk.com.br/tenis-new-balance-2002-masculino-002re-a-400/p",
-      "ref": "002RE-A-400",
+      "url": "https://www.artwalk.com.br/tenis-new-balance-2002-masculino-002re-b-001/p",
+      "ref": "002RE-B-001",
       "tipo": "/Tênis/Masculino/New Balance/ Tênis",
       "tags": [],
       "publicado": "2023-02-08T00:00:00Z",
       "imagens": [
-        "https://artwalk.vteximg.com.br/arquivos/ids/374816/002RE-A-400-1.jpg?v=638169246089330000",
-        "https://artwalk.vteximg.com.br/arquivos/ids/374894/002RE-A-400-2.jpg?v=638169246475300000",
-        "https://artwalk.vteximg.com.br/arquivos/ids/374972/002RE-A-400-3.jpg?v=638169246923400000",
-        "https://artwalk.vteximg.com.br/arquivos/ids/375050/002RE-A-400-4.jpg?v=638169247331630000"
+        "https://artwalk.vteximg.com.br/arquivos/ids/374820/002RE-B-001-1.jpg?v=638169246105900000",
+        "https://artwalk.vteximg.com.br/arquivos/ids/374898/002RE-B-001-2.jpg?v=638169246490230000",
+        "https://artwalk.vteximg.com.br/arquivos/ids/374976/002RE-B-001-3.jpg?v=638169246939870000",
+        "https://artwalk.vteximg.com.br/arquivos/ids/375054/002RE-B-001-4.jpg?v=638169247346230000"
       ],
       "variantes": [
         {
+          "t": "38",
+          "p": 699.99,
+          "c": 1199.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "39",
+          "p": 699.99,
+          "c": 1199.99,
+          "x": null,
+          "a": false
+        },
+        {
           "t": "40",
-          "p": 599.99,
+          "p": 699.99,
           "c": 1199.99,
           "x": null,
           "a": false
         },
         {
           "t": "41",
-          "p": 599.99,
+          "p": 699.99,
           "c": 1199.99,
           "x": null,
           "a": false
         },
         {
           "t": "42",
-          "p": 599.99,
+          "p": 699.99,
           "c": 1199.99,
           "x": null,
           "a": false
         },
         {
           "t": "43",
-          "p": 599.99,
+          "p": 699.99,
+          "c": 1199.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "44",
+          "p": 699.99,
           "c": 1199.99,
           "x": null,
           "a": false
@@ -2434,65 +2969,6 @@
       ]
     },
     {
-      "id": "2031744",
-      "titulo": "Tênis New Balance 650 Masculino",
-      "url": "https://www.artwalk.com.br/tenis-new-balance-650-masculino-b50rw-h-100/p",
-      "ref": "B50RW-H-100",
-      "tipo": "/Tênis/Masculino/New Balance/ Tênis",
-      "tags": [],
-      "publicado": "2023-06-06T00:00:00Z",
-      "imagens": [
-        "https://artwalk.vteximg.com.br/arquivos/ids/445694/B50RW-H-100-1.jpg?v=638303143605600000",
-        "https://artwalk.vteximg.com.br/arquivos/ids/445939/B50RW-H-100-2.jpg?v=638303148742100000",
-        "https://artwalk.vteximg.com.br/arquivos/ids/446184/B50RW-H-100-3.jpg?v=638303150733600000",
-        "https://artwalk.vteximg.com.br/arquivos/ids/446415/B50RW-H-100-4.jpg?v=638303153302500000"
-      ],
-      "variantes": [
-        {
-          "t": "38",
-          "p": 699.99,
-          "c": 1199.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "39",
-          "p": 699.99,
-          "c": 1199.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "40",
-          "p": 699.99,
-          "c": 1199.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "41",
-          "p": 699.99,
-          "c": 1199.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "42",
-          "p": 699.99,
-          "c": 1199.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "43",
-          "p": 699.99,
-          "c": 1199.99,
-          "x": null,
-          "a": false
-        }
-      ]
-    },
-    {
       "id": "2031747",
       "titulo": "Tênis New Balance Ct302",
       "url": "https://www.artwalk.com.br/tenis-new-balance-ct302-c302r-p-200/p",
@@ -2625,65 +3101,65 @@
       ]
     },
     {
-      "id": "2031749",
+      "id": "2031751",
       "titulo": "Tênis New Balance 2002 Masculino",
-      "url": "https://www.artwalk.com.br/tenis-new-balance-2002-masculino-m02rd-n-300/p",
-      "ref": "M02RD-N-300",
+      "url": "https://www.artwalk.com.br/tenis-new-balance-2002-masculino-m02rd-p-300/p",
+      "ref": "M02RD-P-300",
       "tipo": "/Tênis/Masculino/New Balance/ Tênis",
       "tags": [],
       "publicado": "2023-06-06T00:00:00Z",
       "imagens": [
-        "https://artwalk.vteximg.com.br/arquivos/ids/465214/M02RD-N-300-1.jpg?v=638349815767570000",
-        "https://artwalk.vteximg.com.br/arquivos/ids/465537/M02RD-N-300-2.jpg?v=638349817773270000",
-        "https://artwalk.vteximg.com.br/arquivos/ids/465860/M02RD-N-300-3.jpg?v=638349819849270000",
-        "https://artwalk.vteximg.com.br/arquivos/ids/466183/M02RD-N-300-4.jpg?v=638349821858070000"
+        "https://artwalk.vteximg.com.br/arquivos/ids/465221/M02RD-P-300-1.jpg?v=638349815798600000",
+        "https://artwalk.vteximg.com.br/arquivos/ids/465544/M02RD-P-300-2.jpg?v=638349817799130000",
+        "https://artwalk.vteximg.com.br/arquivos/ids/465867/M02RD-P-300-3.jpg?v=638349819881770000",
+        "https://artwalk.vteximg.com.br/arquivos/ids/466190/M02RD-P-300-4.jpg?v=638349821885000000"
       ],
       "variantes": [
         {
           "t": "38",
-          "p": 699.99,
+          "p": 809.99,
           "c": 1199.99,
           "x": null,
           "a": false
         },
         {
           "t": "39",
-          "p": 699.99,
+          "p": 809.99,
           "c": 1199.99,
           "x": null,
           "a": false
         },
         {
           "t": "40",
-          "p": 699.99,
+          "p": 809.99,
           "c": 1199.99,
           "x": null,
           "a": false
         },
         {
           "t": "41",
-          "p": 699.99,
+          "p": 809.99,
           "c": 1199.99,
           "x": null,
           "a": false
         },
         {
           "t": "42",
-          "p": 699.99,
+          "p": 809.99,
           "c": 1199.99,
           "x": null,
           "a": false
         },
         {
           "t": "43",
-          "p": 699.99,
+          "p": 809.99,
           "c": 1199.99,
           "x": null,
           "a": false
         },
         {
           "t": "44",
-          "p": 699.99,
+          "p": 809.99,
           "c": 1199.99,
           "x": null,
           "a": false
@@ -2691,143 +3167,173 @@
       ]
     },
     {
-      "id": "2031750",
-      "titulo": "Tênis New Balance 2002 Masculino",
-      "url": "https://www.artwalk.com.br/tenis-new-balance-2002-masculino-m02rd-o-400/p",
-      "ref": "M02RD-O-400",
-      "tipo": "/Tênis/Masculino/New Balance/ Tênis",
+      "id": "2031767",
+      "titulo": "Camiseta New Balance Athletics Masculina",
+      "url": "https://www.artwalk.com.br/camiseta-new-balance-athletics-masculina-m3350-1-100/p",
+      "ref": "M3350-1-100",
+      "tipo": "/Roupas/Masculino/Camisetas/ Camisetas",
       "tags": [],
       "publicado": "2023-06-06T00:00:00Z",
       "imagens": [
-        "https://artwalk.vteximg.com.br/arquivos/ids/467657/M02RD-O-400-1.jpg?v=638355927228870000",
-        "https://artwalk.vteximg.com.br/arquivos/ids/467872/M02RD-O-400-2.jpg?v=638355928644100000",
-        "https://artwalk.vteximg.com.br/arquivos/ids/468087/M02RD-O-400-3.jpg?v=638355930138730000",
-        "https://artwalk.vteximg.com.br/arquivos/ids/468302/M02RD-O-400-4.jpg?v=638355931344630000"
+        "https://artwalk.vteximg.com.br/arquivos/ids/552462/M3350-1-100-1-AW-800x1000.jpg?v=638628812582130000",
+        "https://artwalk.vteximg.com.br/arquivos/ids/553074/M3350-1-100-2-AW-800x1000.jpg?v=638628817780570000",
+        "https://artwalk.vteximg.com.br/arquivos/ids/553679/M3350-1-100-3-AW-800x1000.jpg?v=638628821311670000"
       ],
       "variantes": [
         {
-          "t": "38",
-          "p": 899.99,
-          "c": 1199.99,
+          "t": "G",
+          "p": 104.99,
+          "c": 249.99,
           "x": null,
           "a": false
         },
         {
-          "t": "39",
-          "p": 899.99,
-          "c": 1199.99,
+          "t": "GG",
+          "p": 104.99,
+          "c": 249.99,
           "x": null,
           "a": false
         },
         {
-          "t": "40",
-          "p": 899.99,
-          "c": 1199.99,
+          "t": "M",
+          "p": 104.99,
+          "c": 249.99,
           "x": null,
           "a": false
         },
         {
-          "t": "41",
-          "p": 899.99,
-          "c": 1199.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "42",
-          "p": 899.99,
-          "c": 1199.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "43",
-          "p": 899.99,
-          "c": 1199.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "44",
-          "p": 899.99,
-          "c": 1199.99,
+          "t": "P",
+          "p": 104.99,
+          "c": 249.99,
           "x": null,
           "a": false
         }
       ]
     },
     {
-      "id": "2031752",
-      "titulo": "Tênis New Balance 2002 Masculino",
-      "url": "https://www.artwalk.com.br/tenis-new-balance-2002-masculino-m02rd-q-200/p",
-      "ref": "M02RD-Q-200",
-      "tipo": "/Tênis/Masculino/New Balance/ Tênis",
+      "id": "2031769",
+      "titulo": "Jaqueta New Balance Essentials Masculina",
+      "url": "https://www.artwalk.com.br/jaqueta-new-balance-essentials-masculina-m3351-5-800/p",
+      "ref": "M3351-5-800",
+      "tipo": "/Roupas/Masculino/Jaquetas/ Jaquetas",
       "tags": [],
       "publicado": "2023-06-06T00:00:00Z",
       "imagens": [
-        "https://artwalk.vteximg.com.br/arquivos/ids/465228/M02RD-Q-200-1.jpg?v=638349815839530000",
-        "https://artwalk.vteximg.com.br/arquivos/ids/465551/M02RD-Q-200-2.jpg?v=638349817829500000",
-        "https://artwalk.vteximg.com.br/arquivos/ids/465874/M02RD-Q-200-3.jpg?v=638349819914400000",
-        "https://artwalk.vteximg.com.br/arquivos/ids/466197/M02RD-Q-200-4.jpg?v=638349821910500000"
+        "https://artwalk.vteximg.com.br/arquivos/ids/507543/M3351-5-800-1-800x1000.jpg?v=638485202278270000",
+        "https://artwalk.vteximg.com.br/arquivos/ids/508817/M3351-5-800-2-800x1000.jpg?v=638772991578500000",
+        "https://artwalk.vteximg.com.br/arquivos/ids/510080/M3351-5-800-3-800x1000.jpg?v=638772991578500000",
+        "https://artwalk.vteximg.com.br/arquivos/ids/510815/M3351-5-800-4-800x1000.jpg?v=638772991578630000"
       ],
       "variantes": [
         {
-          "t": "38",
-          "p": 1019.99,
-          "c": 1199.99,
+          "t": "G",
+          "p": 304.99,
+          "c": 649.99,
           "x": null,
           "a": false
         },
         {
-          "t": "39",
-          "p": 1019.99,
-          "c": 1199.99,
+          "t": "GG",
+          "p": 304.99,
+          "c": 649.99,
           "x": null,
           "a": false
         },
         {
-          "t": "40",
-          "p": 1019.99,
-          "c": 1199.99,
+          "t": "M",
+          "p": 304.99,
+          "c": 649.99,
           "x": null,
           "a": false
         },
         {
-          "t": "41",
-          "p": 1019.99,
-          "c": 1199.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "42",
-          "p": 1019.99,
-          "c": 1199.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "44",
-          "p": 1019.99,
-          "c": 1199.99,
+          "t": "P",
+          "p": 304.99,
+          "c": 649.99,
           "x": null,
           "a": false
         }
       ]
     },
     {
-      "id": "2031789",
+      "id": "2031790",
       "titulo": "Tênis New Balance 5740 Masculino",
-      "url": "https://www.artwalk.com.br/tenis-new-balance-5740-masculino-m40es-b-200/p",
-      "ref": "M40ES-B-200",
+      "url": "https://www.artwalk.com.br/tenis-new-balance-5740-masculino-m40sp-b-300/p",
+      "ref": "M40SP-B-300",
       "tipo": "/Tênis/Masculino/New Balance/ Tênis",
       "tags": [],
       "publicado": "2023-06-06T00:00:00Z",
       "imagens": [
-        "https://artwalk.vteximg.com.br/arquivos/ids/445711/M40ES-B-200-1.jpg?v=638303143665400000",
-        "https://artwalk.vteximg.com.br/arquivos/ids/445956/M40ES-B-200-2.jpg?v=638303148803030000",
-        "https://artwalk.vteximg.com.br/arquivos/ids/446201/M40ES-B-200-3.jpg?v=638303150791900000",
-        "https://artwalk.vteximg.com.br/arquivos/ids/446432/M40ES-B-200-4.jpg?v=638303153674570000"
+        "https://artwalk.vteximg.com.br/arquivos/ids/445662/M40SP-B-300-1.jpg?v=638303143483900000",
+        "https://artwalk.vteximg.com.br/arquivos/ids/445907/M40SP-B-300-2.jpg?v=638303148627430000",
+        "https://artwalk.vteximg.com.br/arquivos/ids/446152/M40SP-B-300-3.jpg?v=638303150622170000",
+        "https://artwalk.vteximg.com.br/arquivos/ids/446383/M40SP-B-300-4.jpg?v=638303152660800000"
+      ],
+      "variantes": [
+        {
+          "t": "38",
+          "p": 449.99,
+          "c": 799.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "39",
+          "p": 449.99,
+          "c": 799.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "40",
+          "p": 449.99,
+          "c": 799.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "41",
+          "p": 449.99,
+          "c": 799.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "42",
+          "p": 449.99,
+          "c": 799.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "43",
+          "p": 449.99,
+          "c": 799.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "44",
+          "p": 449.99,
+          "c": 799.99,
+          "x": null,
+          "a": false
+        }
+      ]
+    },
+    {
+      "id": "2031791",
+      "titulo": "Tênis New Balance 5740 Masculino",
+      "url": "https://www.artwalk.com.br/tenis-new-balance-5740-masculino-m40sp-c-200/p",
+      "ref": "M40SP-C-200",
+      "tipo": "/Tênis/Masculino/New Balance/ Tênis",
+      "tags": [],
+      "publicado": "2023-06-06T00:00:00Z",
+      "imagens": [
+        "https://artwalk.vteximg.com.br/arquivos/ids/445664/M40SP-C-200-1.jpg?v=638303143492500000",
+        "https://artwalk.vteximg.com.br/arquivos/ids/445909/M40SP-C-200-2.jpg?v=638303148635230000",
+        "https://artwalk.vteximg.com.br/arquivos/ids/446154/M40SP-C-200-3.jpg?v=638303150629870000",
+        "https://artwalk.vteximg.com.br/arquivos/ids/446385/M40SP-C-200-4.jpg?v=638303152701070000"
       ],
       "variantes": [
         {
@@ -2876,6 +3382,190 @@
           "t": "44",
           "p": 539.99,
           "c": 799.99,
+          "x": null,
+          "a": false
+        }
+      ]
+    },
+    {
+      "id": "2031793",
+      "titulo": "Tênis New Balance 574v2 Masculino",
+      "url": "https://www.artwalk.com.br/tenis-new-balance-574v2-masculino-m74ga-c-400/p",
+      "ref": "M74GA-C-400",
+      "tipo": "/Tênis/Masculino/New Balance/ Tênis",
+      "tags": [],
+      "publicado": "2023-06-06T00:00:00Z",
+      "imagens": [
+        "https://artwalk.vteximg.com.br/arquivos/ids/447889/M74GA-C-400-1.jpg?v=638309279438000000",
+        "https://artwalk.vteximg.com.br/arquivos/ids/448208/M74GA-C-400-2.jpg?v=638309281098000000",
+        "https://artwalk.vteximg.com.br/arquivos/ids/448527/M74GA-C-400-3.jpg?v=638309283300500000",
+        "https://artwalk.vteximg.com.br/arquivos/ids/448827/M74GA-C-400-4.jpg?v=638309285247470000"
+      ],
+      "variantes": [
+        {
+          "t": "38",
+          "p": 299.99,
+          "c": 599.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "39",
+          "p": 299.99,
+          "c": 599.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "40",
+          "p": 299.99,
+          "c": 599.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "41",
+          "p": 299.99,
+          "c": 599.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "42",
+          "p": 299.99,
+          "c": 599.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "43",
+          "p": 299.99,
+          "c": 599.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "44",
+          "p": 299.99,
+          "c": 599.99,
+          "x": null,
+          "a": false
+        }
+      ]
+    },
+    {
+      "id": "2031794",
+      "titulo": "Tênis New Balance 580 Masculino",
+      "url": "https://www.artwalk.com.br/tenis-new-balance-580-masculino-m80va-2-001/p",
+      "ref": "M80VA-2-001",
+      "tipo": "/Tênis/Masculino/New Balance/ Tênis",
+      "tags": [],
+      "publicado": "2023-06-06T00:00:00Z",
+      "imagens": [
+        "https://artwalk.vteximg.com.br/arquivos/ids/445665/M80VA-2-001-1.jpg?v=638303143495630000",
+        "https://artwalk.vteximg.com.br/arquivos/ids/445910/M80VA-2-001-2.jpg?v=638303148638200000",
+        "https://artwalk.vteximg.com.br/arquivos/ids/446155/M80VA-2-001-3.jpg?v=638303150633000000",
+        "https://artwalk.vteximg.com.br/arquivos/ids/446386/M80VA-2-001-4.jpg?v=638303152719930000"
+      ],
+      "variantes": [
+        {
+          "t": "38",
+          "p": 399.99,
+          "c": 999.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "39",
+          "p": 399.99,
+          "c": 999.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "40",
+          "p": 399.99,
+          "c": 999.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "41",
+          "p": 399.99,
+          "c": 999.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "42",
+          "p": 399.99,
+          "c": 999.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "43",
+          "p": 399.99,
+          "c": 999.99,
+          "x": null,
+          "a": false
+        }
+      ]
+    },
+    {
+      "id": "2031795",
+      "titulo": "Tênis New Balance 580 Masculino",
+      "url": "https://www.artwalk.com.br/tenis-new-balance-580-masculino-m80ve-2-001/p",
+      "ref": "M80VE-2-001",
+      "tipo": "/Tênis/Masculino/New Balance/ Tênis",
+      "tags": [],
+      "publicado": "2023-06-06T00:00:00Z",
+      "imagens": [
+        "https://artwalk.vteximg.com.br/arquivos/ids/445671/M80VE-2-001-1.jpg?v=638303143517430000",
+        "https://artwalk.vteximg.com.br/arquivos/ids/445916/M80VE-2-001-2.jpg?v=638303148660570000",
+        "https://artwalk.vteximg.com.br/arquivos/ids/446161/M80VE-2-001-3.jpg?v=638303150655000000",
+        "https://artwalk.vteximg.com.br/arquivos/ids/446392/M80VE-2-001-4.jpg?v=638303152835870000"
+      ],
+      "variantes": [
+        {
+          "t": "38",
+          "p": 1300.0,
+          "c": 1300.0,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "39",
+          "p": 1300.0,
+          "c": 1300.0,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "40",
+          "p": 1300.0,
+          "c": 1300.0,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "41",
+          "p": 1300.0,
+          "c": 1300.0,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "42",
+          "p": 1300.0,
+          "c": 1300.0,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "43",
+          "p": 1300.0,
+          "c": 1300.0,
           "x": null,
           "a": false
         }
@@ -3064,6 +3754,190 @@
           "t": "44",
           "p": 899.99,
           "c": 1199.99,
+          "x": null,
+          "a": false
+        }
+      ]
+    },
+    {
+      "id": "2031798",
+      "titulo": "Tênis New Balance 327 Warped",
+      "url": "https://www.artwalk.com.br/tenis-new-balance-327-warped-u27wc-h-001/p",
+      "ref": "U27WC-H-001",
+      "tipo": "/Tênis/Masculino/New Balance/ Tênis",
+      "tags": [],
+      "publicado": "2023-06-06T00:00:00Z",
+      "imagens": [
+        "https://artwalk.vteximg.com.br/arquivos/ids/445677/U27WC-H-001-1.jpg?v=638303143538970000",
+        "https://artwalk.vteximg.com.br/arquivos/ids/445922/U27WC-H-001-2.jpg?v=638303148682730000",
+        "https://artwalk.vteximg.com.br/arquivos/ids/446167/U27WC-H-001-3.jpg?v=638303150676670000",
+        "https://artwalk.vteximg.com.br/arquivos/ids/446398/U27WC-H-001-4.jpg?v=638303152952870000"
+      ],
+      "variantes": [
+        {
+          "t": "38",
+          "p": 800.0,
+          "c": 800.0,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "39",
+          "p": 800.0,
+          "c": 800.0,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "40",
+          "p": 449.99,
+          "c": 799.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "41",
+          "p": 800.0,
+          "c": 800.0,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "42",
+          "p": 800.0,
+          "c": 800.0,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "43",
+          "p": 800.0,
+          "c": 800.0,
+          "x": null,
+          "a": false
+        }
+      ]
+    },
+    {
+      "id": "2031799",
+      "titulo": "Tênis New Balance 327 Warped",
+      "url": "https://www.artwalk.com.br/tenis-new-balance-327-warped-u27wc-i-200/p",
+      "ref": "U27WC-I-200",
+      "tipo": "/Tênis/Masculino/New Balance/ Tênis",
+      "tags": [],
+      "publicado": "2023-06-06T00:00:00Z",
+      "imagens": [
+        "https://artwalk.vteximg.com.br/arquivos/ids/445683/U27WC-I-200-1.jpg?v=638303143563300000",
+        "https://artwalk.vteximg.com.br/arquivos/ids/445928/U27WC-I-200-2.jpg?v=638303148703770000",
+        "https://artwalk.vteximg.com.br/arquivos/ids/446173/U27WC-I-200-3.jpg?v=638303150696530000",
+        "https://artwalk.vteximg.com.br/arquivos/ids/446404/U27WC-I-200-4.jpg?v=638303153068430000"
+      ],
+      "variantes": [
+        {
+          "t": "38",
+          "p": 800.0,
+          "c": 800.0,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "39",
+          "p": 449.99,
+          "c": 799.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "40",
+          "p": 800.0,
+          "c": 800.0,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "41",
+          "p": 800.0,
+          "c": 800.0,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "42",
+          "p": 449.99,
+          "c": 799.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "43",
+          "p": 800.0,
+          "c": 800.0,
+          "x": null,
+          "a": false
+        }
+      ]
+    },
+    {
+      "id": "2031801",
+      "titulo": "Tênis New Balance 574 Legacy",
+      "url": "https://www.artwalk.com.br/tenis-new-balance-574-legacy-u4lgd-o-200/p",
+      "ref": "U4LGD-O-200",
+      "tipo": "/Tênis/Masculino/New Balance/ Tênis",
+      "tags": [],
+      "publicado": "2023-06-06T00:00:00Z",
+      "imagens": [
+        "https://artwalk.vteximg.com.br/arquivos/ids/445684/U4LGD-O-200-1.jpg?v=638303143566600000",
+        "https://artwalk.vteximg.com.br/arquivos/ids/445929/U4LGD-O-200-2.jpg?v=638303148707500000",
+        "https://artwalk.vteximg.com.br/arquivos/ids/446174/U4LGD-O-200-3.jpg?v=638303150699830000",
+        "https://artwalk.vteximg.com.br/arquivos/ids/446405/U4LGD-O-200-4.jpg?v=638303153087200000"
+      ],
+      "variantes": [
+        {
+          "t": "38",
+          "p": 489.99,
+          "c": 799.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "39",
+          "p": 489.99,
+          "c": 799.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "40",
+          "p": 800.0,
+          "c": 800.0,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "41",
+          "p": 800.0,
+          "c": 800.0,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "42",
+          "p": 800.0,
+          "c": 800.0,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "43",
+          "p": 489.99,
+          "c": 799.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "44",
+          "p": 489.99,
+          "c": 799.99,
           "x": null,
           "a": false
         }
@@ -3268,6 +4142,131 @@
       ]
     },
     {
+      "id": "2031808",
+      "titulo": "Tênis New Balance 650 Masculino",
+      "url": "https://www.artwalk.com.br/tenis-new-balance-650-masculino-b50rw-f-100/p",
+      "ref": "B50RW-F-100",
+      "tipo": "/Tênis/Masculino/New Balance/ Tênis",
+      "tags": [],
+      "publicado": "2023-06-06T00:00:00Z",
+      "imagens": [
+        "https://artwalk.vteximg.com.br/arquivos/ids/445700/B50RW-F-100-1.jpg?v=638303143628000000",
+        "https://artwalk.vteximg.com.br/arquivos/ids/445945/B50RW-F-100-2.jpg?v=638303148764730000",
+        "https://artwalk.vteximg.com.br/arquivos/ids/446190/B50RW-F-100-3.jpg?v=638303150754370000",
+        "https://artwalk.vteximg.com.br/arquivos/ids/446421/B50RW-F-100-4.jpg?v=638303153446700000"
+      ],
+      "variantes": [
+        {
+          "t": "38",
+          "p": 479.99,
+          "c": 1199.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "39",
+          "p": 479.99,
+          "c": 1199.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "40",
+          "p": 479.99,
+          "c": 1199.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "41",
+          "p": 479.99,
+          "c": 1199.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "42",
+          "p": 479.99,
+          "c": 1199.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "43",
+          "p": 479.99,
+          "c": 1199.99,
+          "x": null,
+          "a": false
+        }
+      ]
+    },
+    {
+      "id": "2031815",
+      "titulo": "Tênis New Balance 574v2 Masculino",
+      "url": "https://www.artwalk.com.br/tenis-new-balance-574v2-masculino-m74ga-e-600/p",
+      "ref": "M74GA-E-600",
+      "tipo": "/Tênis/Masculino/New Balance/ Tênis",
+      "tags": [],
+      "publicado": "2023-06-06T00:00:00Z",
+      "imagens": [
+        "https://artwalk.vteximg.com.br/arquivos/ids/447897/M74GA-E-600-1.jpg?v=638309279468130000",
+        "https://artwalk.vteximg.com.br/arquivos/ids/448216/M74GA-E-600-2.jpg?v=638309281125000000",
+        "https://artwalk.vteximg.com.br/arquivos/ids/448535/M74GA-E-600-3.jpg?v=638309283327130000",
+        "https://artwalk.vteximg.com.br/arquivos/ids/448835/M74GA-E-600-4.jpg?v=638309285276970000"
+      ],
+      "variantes": [
+        {
+          "t": "38",
+          "p": 600.0,
+          "c": 600.0,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "39",
+          "p": 600.0,
+          "c": 600.0,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "40",
+          "p": 600.0,
+          "c": 600.0,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "41",
+          "p": 600.0,
+          "c": 600.0,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "42",
+          "p": 600.0,
+          "c": 600.0,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "43",
+          "p": 600.0,
+          "c": 600.0,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "44",
+          "p": 600.0,
+          "c": 600.0,
+          "x": null,
+          "a": false
+        }
+      ]
+    },
+    {
       "id": "2031816",
       "titulo": "Tênis New Balance 997r",
       "url": "https://www.artwalk.com.br/tenis-new-balance-997r-u97rh-c-001/p",
@@ -3380,6 +4379,72 @@
           "t": "44",
           "p": 589.99,
           "c": 699.99,
+          "x": null,
+          "a": false
+        }
+      ]
+    },
+    {
+      "id": "2032500",
+      "titulo": "Tênis New Balance Wrpd Runner",
+      "url": "https://www.artwalk.com.br/tenis-new-balance-wrpd-runner-14719-7-100/p",
+      "ref": "14719-7-100",
+      "tipo": "/Tênis/Masculino/New Balance/ Tênis",
+      "tags": [],
+      "publicado": "2023-08-21T00:00:00Z",
+      "imagens": [
+        "https://artwalk.vteximg.com.br/arquivos/ids/443400/14719-7-100-1.jpg?v=638297942655270000",
+        "https://artwalk.vteximg.com.br/arquivos/ids/443884/14719-7-100-2.jpg?v=638297945021600000",
+        "https://artwalk.vteximg.com.br/arquivos/ids/444337/14719-7-100-3.jpg?v=638297948115770000",
+        "https://artwalk.vteximg.com.br/arquivos/ids/444730/14719-7-100-4.jpg?v=638297950809330000"
+      ],
+      "variantes": [
+        {
+          "t": "38",
+          "p": 699.99,
+          "c": 1399.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "39",
+          "p": 699.99,
+          "c": 1399.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "40",
+          "p": 699.99,
+          "c": 1399.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "41",
+          "p": 699.99,
+          "c": 1399.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "42",
+          "p": 699.99,
+          "c": 1399.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "43",
+          "p": 699.99,
+          "c": 1399.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "44",
+          "p": 699.99,
+          "c": 1399.99,
           "x": null,
           "a": false
         }
@@ -3733,57 +4798,6 @@
       ]
     },
     {
-      "id": "2033667",
-      "titulo": "Camiseta New Balance Essentials Masculina",
-      "url": "https://www.artwalk.com.br/camiseta-new-balance-essentials-masculina-m1502-b-001/p",
-      "ref": "M1502-B-001",
-      "tipo": "/Roupas/Masculino/Camisetas/ Camisetas",
-      "tags": [],
-      "publicado": "2023-12-07T00:00:00Z",
-      "imagens": [
-        "https://artwalk.vteximg.com.br/arquivos/ids/529299/M1502-B-001-1-800x1000.jpg?v=638787065970470000",
-        "https://artwalk.vteximg.com.br/arquivos/ids/529300/M1502-B-001-2-800x1000.jpg?v=638787065970600000",
-        "https://artwalk.vteximg.com.br/arquivos/ids/529301/M1502-B-001-3-800x1000.jpg?v=638787065970600000"
-      ],
-      "variantes": [
-        {
-          "t": "G",
-          "p": 59.99,
-          "c": 129.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "GG",
-          "p": 59.99,
-          "c": 129.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "GGG",
-          "p": 59.99,
-          "c": 129.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "M",
-          "p": 59.99,
-          "c": 129.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "P",
-          "p": 59.99,
-          "c": 129.99,
-          "x": null,
-          "a": false
-        }
-      ]
-    },
-    {
       "id": "2033668",
       "titulo": "Blusão New Balance Masculino",
       "url": "https://www.artwalk.com.br/blusao-new-balance-masculino-m1507-b-001/p",
@@ -3974,6 +4988,51 @@
       ]
     },
     {
+      "id": "2033672",
+      "titulo": "Camisa New Balance Baseball Masculina",
+      "url": "https://www.artwalk.com.br/camisa-new-balance-baseball-masculina-m4151-2-400/p",
+      "ref": "M4151-2-400",
+      "tipo": "/Roupas/Masculino/Camisas/ Camisa",
+      "tags": [],
+      "publicado": "2023-12-07T00:00:00Z",
+      "imagens": [
+        "https://artwalk.vteximg.com.br/arquivos/ids/484000/M4151-2-400-1.jpg?v=638459359703330000",
+        "https://artwalk.vteximg.com.br/arquivos/ids/484161/M4151-2-400-2.jpg?v=638459370679970000",
+        "https://artwalk.vteximg.com.br/arquivos/ids/484322/M4151-2-400-3.jpg?v=638459372522970000",
+        "https://artwalk.vteximg.com.br/arquivos/ids/484466/M4151-2-400-4.jpg?v=638459373600300000"
+      ],
+      "variantes": [
+        {
+          "t": "G",
+          "p": 209.99,
+          "c": 429.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "GG",
+          "p": 209.99,
+          "c": 429.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "M",
+          "p": 209.99,
+          "c": 429.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "P",
+          "p": 209.99,
+          "c": 429.99,
+          "x": null,
+          "a": false
+        }
+      ]
+    },
+    {
       "id": "2033673",
       "titulo": "Jaqueta New Balance Masculina",
       "url": "https://www.artwalk.com.br/jaqueta-new-balance-masculina-m4155-3-400/p",
@@ -4015,6 +5074,50 @@
           "c": 799.99,
           "x": 399.99,
           "a": true
+        }
+      ]
+    },
+    {
+      "id": "2033674",
+      "titulo": "Camiseta New Balance Baseball Masculina",
+      "url": "https://www.artwalk.com.br/camiseta-new-balance-baseball-masculina-m4157-7-100/p",
+      "ref": "M4157-7-100",
+      "tipo": "/Roupas/Masculino/Camisetas/ Camisetas",
+      "tags": [],
+      "publicado": "2023-12-07T00:00:00Z",
+      "imagens": [
+        "https://artwalk.vteximg.com.br/arquivos/ids/552773/M4157-7-100-1-AW-800x1000.jpg?v=638628813696700000",
+        "https://artwalk.vteximg.com.br/arquivos/ids/553384/M4157-7-100-2-AW-800x1000.jpg?v=638628818939570000",
+        "https://artwalk.vteximg.com.br/arquivos/ids/554016/M4157-7-100-3-AW-800x1000.jpg?v=638628822516370000"
+      ],
+      "variantes": [
+        {
+          "t": "G",
+          "p": 250.0,
+          "c": 250.0,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "GG",
+          "p": 250.0,
+          "c": 250.0,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "M",
+          "p": 250.0,
+          "c": 250.0,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "P",
+          "p": 250.0,
+          "c": 250.0,
+          "x": null,
+          "a": false
         }
       ]
     },
@@ -4962,70 +6065,18 @@
       ]
     },
     {
-      "id": "2034971",
+      "id": "2034970",
       "titulo": "Tênis New Balance 860V2 Masculino",
-      "url": "https://www.artwalk.com.br/tenis-new-balance-860v2-masculino-21444-1-600/p",
-      "ref": "21444-1-600",
+      "url": "https://www.artwalk.com.br/tenis-new-balance-860v2-masculino-21443-4-001/p",
+      "ref": "21443-4-001",
       "tipo": "/Tênis/Masculino/New Balance/ Tênis",
       "tags": [],
       "publicado": "2024-03-26T00:00:00Z",
       "imagens": [
-        "https://artwalk.vteximg.com.br/arquivos/ids/511729/21444-1-600-1.jpg?v=638487961563300000",
-        "https://artwalk.vteximg.com.br/arquivos/ids/511730/21444-1-600-2.jpg?v=638487961656830000",
-        "https://artwalk.vteximg.com.br/arquivos/ids/511731/21444-1-600-3.jpg?v=638487961754200000",
-        "https://artwalk.vteximg.com.br/arquivos/ids/511732/21444-1-600-4.jpg?v=638487961913770000"
-      ],
-      "variantes": [
-        {
-          "t": "40",
-          "p": 499.99,
-          "c": 899.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "41",
-          "p": 499.99,
-          "c": 899.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "42",
-          "p": 499.99,
-          "c": 899.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "44",
-          "p": 499.99,
-          "c": 899.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "43",
-          "p": 499.99,
-          "c": 899.99,
-          "x": null,
-          "a": false
-        }
-      ]
-    },
-    {
-      "id": "2034972",
-      "titulo": "Tênis New Balance 860V2 Masculino",
-      "url": "https://www.artwalk.com.br/tenis-new-balance-860v2-masculino-21446-6-100/p",
-      "ref": "21446-6-100",
-      "tipo": "/Tênis/Masculino/New Balance/ Tênis",
-      "tags": [],
-      "publicado": "2024-03-26T00:00:00Z",
-      "imagens": [
-        "https://artwalk.vteximg.com.br/arquivos/ids/511736/21446-6-100-1.jpg?v=638487964365000000",
-        "https://artwalk.vteximg.com.br/arquivos/ids/511737/21446-6-100-2.jpg?v=638487964473630000",
-        "https://artwalk.vteximg.com.br/arquivos/ids/511738/21446-6-100-3.jpg?v=638487964875500000",
-        "https://artwalk.vteximg.com.br/arquivos/ids/511739/21446-6-100-4.jpg?v=638487965057030000"
+        "https://artwalk.vteximg.com.br/arquivos/ids/511723/21443-4-001-1.jpg?v=638487959165500000",
+        "https://artwalk.vteximg.com.br/arquivos/ids/511724/21443-4-001-2.jpg?v=638487959271870000",
+        "https://artwalk.vteximg.com.br/arquivos/ids/511725/21443-4-001-3.jpg?v=638487959427970000",
+        "https://artwalk.vteximg.com.br/arquivos/ids/511726/21443-4-001-4.jpg?v=638487959626470000"
       ],
       "variantes": [
         {
@@ -5184,6 +6235,51 @@
       ]
     },
     {
+      "id": "2035651",
+      "titulo": "Calça New Balance Essentials Masculina",
+      "url": "https://www.artwalk.com.br/calca-new-balance-essentials-masculina-m3904-b-001/p",
+      "ref": "M3904-B-001",
+      "tipo": "/Roupas/Masculino/Calças/ Calças",
+      "tags": [],
+      "publicado": "2024-04-30T00:00:00Z",
+      "imagens": [
+        "https://artwalk.vteximg.com.br/arquivos/ids/528108/M3904-B-001-1-800x1000.jpg?v=638526114521270000",
+        "https://artwalk.vteximg.com.br/arquivos/ids/528109/M3904-B-001-2-800x1000.jpg?v=638526114627330000",
+        "https://artwalk.vteximg.com.br/arquivos/ids/528110/M3904-B-001-3-800x1000.jpg?v=638526114750700000",
+        "https://artwalk.vteximg.com.br/arquivos/ids/528111/M3904-B-001-4-800x1000.jpg?v=638526114839830000"
+      ],
+      "variantes": [
+        {
+          "t": "G",
+          "p": 188.99,
+          "c": 269.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "GG",
+          "p": 188.99,
+          "c": 269.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "M",
+          "p": 188.99,
+          "c": 269.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "P",
+          "p": 188.99,
+          "c": 269.99,
+          "x": null,
+          "a": false
+        }
+      ]
+    },
+    {
       "id": "2035702",
       "titulo": "Bermuda New Balance Essentials Masculina",
       "url": "https://www.artwalk.com.br/bermuda-new-balance-essentials-masculina-m1520-b-001/p",
@@ -5236,120 +6332,155 @@
       ]
     },
     {
-      "id": "2035780",
-      "titulo": "Blusão New Balance Small Masculina",
-      "url": "https://www.artwalk.com.br/blusao-new-balance-small-masculina-17757-9-001/p",
-      "ref": "17757-9-001",
+      "id": "2035781",
+      "titulo": "Blusão New Balance Iconic Masculino",
+      "url": "https://www.artwalk.com.br/casaco-new-balance-iconic-masculino-m1517-b-001/p",
+      "ref": "M1517-B-001",
       "tipo": "/Roupas/Masculino/Blusões/ Blusões",
       "tags": [],
       "publicado": "2024-05-14T00:00:00Z",
       "imagens": [
-        "https://artwalk.vteximg.com.br/arquivos/ids/530800/17757-9-001-1-800x1000.jpg?v=638544035587730000",
-        "https://artwalk.vteximg.com.br/arquivos/ids/531008/17757-9-001-2-800x1000.jpg?v=638544036835230000",
-        "https://artwalk.vteximg.com.br/arquivos/ids/531216/17757-9-001-3-800x1000.jpg?v=638544037852970000",
-        "https://artwalk.vteximg.com.br/arquivos/ids/531412/17757-9-001-4-800x1000.jpg?v=638544038765870000"
+        "https://artwalk.vteximg.com.br/arquivos/ids/533194/M1517-B-001-1-800x1000.jpg?v=638545922866670000",
+        "https://artwalk.vteximg.com.br/arquivos/ids/533195/M1517-B-001-2-800x1000.jpg?v=638545923005730000",
+        "https://artwalk.vteximg.com.br/arquivos/ids/533196/M1517-B-001-3-800x1000.jpg?v=638545923133230000",
+        "https://artwalk.vteximg.com.br/arquivos/ids/533197/M1517-B-001-4-800x1000.jpg?v=638545923260700000"
       ],
       "variantes": [
         {
           "t": "G",
-          "p": 299.99,
-          "c": 349.99,
+          "p": 89.99,
+          "c": 299.99,
           "x": null,
           "a": false
         },
         {
           "t": "GG",
-          "p": 299.99,
-          "c": 349.99,
+          "p": 89.99,
+          "c": 299.99,
           "x": null,
           "a": false
         },
         {
           "t": "M",
-          "p": 299.99,
-          "c": 349.99,
+          "p": 89.99,
+          "c": 299.99,
           "x": null,
           "a": false
         },
         {
           "t": "P",
-          "p": 299.99,
-          "c": 349.99,
+          "p": 89.99,
+          "c": 299.99,
           "x": null,
           "a": false
         }
       ]
     },
     {
-      "id": "2036063",
-      "titulo": "Meia New Balance Cano Invisível Kit 3 pares Unissex",
-      "url": "https://www.artwalk.com.br/meia-new-balance-cano-invisivel-kit-3-pares-unissex-33anb-0-001/p",
-      "ref": "33ANB-0-001",
-      "tipo": "/Roupas/Masculino/Meias/ Meias",
+      "id": "2036030",
+      "titulo": "Blusão New Balance Essentials Masculino",
+      "url": "https://www.artwalk.com.br/blusao-new-balance-essentials-masculino-17750-1-001/p",
+      "ref": "17750-1-001",
+      "tipo": "/Roupas/Masculino/Blusões/ Blusões",
       "tags": [],
-      "publicado": "2024-05-17T00:00:00Z",
+      "publicado": "2024-05-16T00:00:00Z",
       "imagens": [
-        "https://artwalk.vteximg.com.br/arquivos/ids/597651/33ANB-0-001-1-AW-800x1000.jpg?v=639056585304430000",
-        "https://artwalk.vteximg.com.br/arquivos/ids/597652/33ANB-0-001-2-AW-800x1000.jpg?v=639056585304900000",
-        "https://artwalk.vteximg.com.br/arquivos/ids/597653/33ANB-0-001-3-AW-800x1000.jpg?v=639056585305070000",
-        "https://artwalk.vteximg.com.br/arquivos/ids/597654/33ANB-0-001-4-AW-800x1000.jpg?v=639056585305200000"
+        "https://artwalk.vteximg.com.br/arquivos/ids/528114/17750-1-001-1-800x1000.jpg?v=638869008643400000",
+        "https://artwalk.vteximg.com.br/arquivos/ids/528115/17750-1-001-2-800x1000.jpg?v=638869008643400000",
+        "https://artwalk.vteximg.com.br/arquivos/ids/528116/17750-1-001-3-800x1000.jpg?v=638869008643400000",
+        "https://artwalk.vteximg.com.br/arquivos/ids/528117/17750-1-001-4-800x1000.jpg?v=638869008643400000"
       ],
       "variantes": [
         {
-          "t": "35 a 38",
-          "p": 29.99,
-          "c": 39.99,
-          "x": 29.99,
-          "a": true
+          "t": "G",
+          "p": 249.99,
+          "c": 329.99,
+          "x": null,
+          "a": false
         },
         {
-          "t": "39 a 42",
-          "p": 29.99,
-          "c": 39.99,
-          "x": 29.99,
-          "a": true
+          "t": "GG",
+          "p": 249.99,
+          "c": 329.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "GGG",
+          "p": 249.99,
+          "c": 329.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "M",
+          "p": 249.99,
+          "c": 329.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "P",
+          "p": 249.99,
+          "c": 329.99,
+          "x": null,
+          "a": false
         }
       ]
     },
     {
-      "id": "2036225",
+      "id": "2036224",
       "titulo": "Tênis New Balance 2002 Masculino",
-      "url": "https://www.artwalk.com.br/tenis-new-balance-2002-masculino-11743-5-002/p",
-      "ref": "11743-5-002",
+      "url": "https://www.artwalk.com.br/tenis-new-balance-2002-masculino-11723-1-200/p",
+      "ref": "11723-1-200",
       "tipo": "/Tênis/Masculino/New Balance/ Tênis",
       "tags": [],
       "publicado": "2024-05-31T00:00:00Z",
       "imagens": [
-        "https://artwalk.vteximg.com.br/arquivos/ids/530828/11743-5-002-1-800x1000.jpg?v=638544035687870000",
-        "https://artwalk.vteximg.com.br/arquivos/ids/531036/11743-5-002-2-800x1000.jpg?v=638544036982100000",
-        "https://artwalk.vteximg.com.br/arquivos/ids/531244/11743-5-002-3-800x1000.jpg?v=638544037973100000",
-        "https://artwalk.vteximg.com.br/arquivos/ids/531436/11743-5-002-4-800x1000.jpg?v=638544038858400000"
+        "https://artwalk.vteximg.com.br/arquivos/ids/530832/11723-1-200-1-800x1000.jpg?v=638544035700830000",
+        "https://artwalk.vteximg.com.br/arquivos/ids/531040/11723-1-200-2-800x1000.jpg?v=638544037015500000",
+        "https://artwalk.vteximg.com.br/arquivos/ids/531248/11723-1-200-3-800x1000.jpg?v=638544037993670000",
+        "https://artwalk.vteximg.com.br/arquivos/ids/531440/11723-1-200-4-800x1000.jpg?v=638544038873700000"
       ],
       "variantes": [
         {
+          "t": "38",
+          "p": 699.99,
+          "c": 999.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "39",
+          "p": 699.99,
+          "c": 999.99,
+          "x": null,
+          "a": false
+        },
+        {
           "t": "40",
-          "p": 999.99,
+          "p": 699.99,
           "c": 999.99,
           "x": null,
           "a": false
         },
         {
           "t": "41",
-          "p": 999.99,
+          "p": 699.99,
           "c": 999.99,
           "x": null,
           "a": false
         },
         {
           "t": "42",
-          "p": 999.99,
+          "p": 699.99,
           "c": 999.99,
           "x": null,
           "a": false
         },
         {
           "t": "43",
-          "p": 999.99,
+          "p": 699.99,
           "c": 999.99,
           "x": null,
           "a": false
@@ -5410,6 +6541,232 @@
           "t": "43",
           "p": 719.99,
           "c": 1199.99,
+          "x": null,
+          "a": false
+        }
+      ]
+    },
+    {
+      "id": "2036235",
+      "titulo": "Tênis New Balance 860V2 Unissex",
+      "url": "https://www.artwalk.com.br/tenis-new-balance-860v2-unissex-24158-6-001/p",
+      "ref": "24158-6-001",
+      "tipo": "/Tênis/Masculino/New Balance/ Tênis",
+      "tags": [],
+      "publicado": "2024-06-05T00:00:00Z",
+      "imagens": [
+        "https://artwalk.vteximg.com.br/arquivos/ids/533275/24158-6-001-1-800x1000.jpg?v=638550076376400000",
+        "https://artwalk.vteximg.com.br/arquivos/ids/533331/24158-6-001-2-800x1000.jpg?v=638550076848270000",
+        "https://artwalk.vteximg.com.br/arquivos/ids/533387/24158-6-001-3-800x1000.jpg?v=638550077324530000",
+        "https://artwalk.vteximg.com.br/arquivos/ids/533443/24158-6-001-4-800x1000.jpg?v=638550077686430000"
+      ],
+      "variantes": [
+        {
+          "t": "36",
+          "p": 359.99,
+          "c": 899.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "37",
+          "p": 359.99,
+          "c": 899.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "38",
+          "p": 359.99,
+          "c": 899.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "39",
+          "p": 359.99,
+          "c": 899.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "40",
+          "p": 359.99,
+          "c": 899.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "41",
+          "p": 359.99,
+          "c": 899.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "42",
+          "p": 359.99,
+          "c": 899.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "43",
+          "p": 359.99,
+          "c": 899.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "44",
+          "p": 359.99,
+          "c": 899.99,
+          "x": null,
+          "a": false
+        }
+      ]
+    },
+    {
+      "id": "2036236",
+      "titulo": "Tênis New Balance 860V2 Unissex",
+      "url": "https://www.artwalk.com.br/tenis-new-balance-860v2-unissex-24161-3-600/p",
+      "ref": "24161-3-600",
+      "tipo": "/Tênis/Masculino/New Balance/ Tênis",
+      "tags": [],
+      "publicado": "2024-06-05T00:00:00Z",
+      "imagens": [
+        "https://artwalk.vteximg.com.br/arquivos/ids/534930/24161-3-600-1-800x1000.jpg?v=638551761321870000",
+        "https://artwalk.vteximg.com.br/arquivos/ids/534931/24161-3-600-2-800x1000.jpg?v=638551761728830000",
+        "https://artwalk.vteximg.com.br/arquivos/ids/534932/24161-3-600-3-800x1000.jpg?v=638551761846700000",
+        "https://artwalk.vteximg.com.br/arquivos/ids/534933/24161-3-600-4-800x1000.jpg?v=638551761984300000"
+      ],
+      "variantes": [
+        {
+          "t": "36",
+          "p": 359.99,
+          "c": 899.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "37",
+          "p": 359.99,
+          "c": 899.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "38",
+          "p": 359.99,
+          "c": 899.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "39",
+          "p": 359.99,
+          "c": 899.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "40",
+          "p": 359.99,
+          "c": 899.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "41",
+          "p": 359.99,
+          "c": 899.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "42",
+          "p": 359.99,
+          "c": 899.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "43",
+          "p": 359.99,
+          "c": 899.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "44",
+          "p": 359.99,
+          "c": 899.99,
+          "x": null,
+          "a": false
+        }
+      ]
+    },
+    {
+      "id": "2036237",
+      "titulo": "Tênis New Balance 860V2 Unissex",
+      "url": "https://www.artwalk.com.br/tenis-new-balance-860v2-unissex-24162-5-300/p",
+      "ref": "24162-5-300",
+      "tipo": "/Tênis/Masculino/New Balance/ Tênis",
+      "tags": [],
+      "publicado": "2024-06-05T00:00:00Z",
+      "imagens": [
+        "https://artwalk.vteximg.com.br/arquivos/ids/533274/24162-5-300-1-800x1000.jpg?v=638550076372000000",
+        "https://artwalk.vteximg.com.br/arquivos/ids/533330/24162-5-300-2-800x1000.jpg?v=638550076842000000",
+        "https://artwalk.vteximg.com.br/arquivos/ids/533386/24162-5-300-3-800x1000.jpg?v=638550077321400000",
+        "https://artwalk.vteximg.com.br/arquivos/ids/533442/24162-5-300-4-800x1000.jpg?v=638550077682870000"
+      ],
+      "variantes": [
+        {
+          "t": "38",
+          "p": 449.99,
+          "c": 899.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "39",
+          "p": 449.99,
+          "c": 899.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "40",
+          "p": 449.99,
+          "c": 899.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "41",
+          "p": 449.99,
+          "c": 899.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "42",
+          "p": 449.99,
+          "c": 899.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "43",
+          "p": 449.99,
+          "c": 899.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "44",
+          "p": 449.99,
+          "c": 899.99,
           "x": null,
           "a": false
         }
@@ -5651,117 +7008,6 @@
       ]
     },
     {
-      "id": "2036824",
-      "titulo": "Tênis New balance 574v2 Masculino",
-      "url": "https://www.artwalk.com.br/tenis-new-balance-574v2-masculino-22616-0-600/p",
-      "ref": "22616-0-600",
-      "tipo": "/Tênis/Masculino/New Balance/ Tênis",
-      "tags": [],
-      "publicado": "2024-07-22T00:00:00Z",
-      "imagens": [
-        "https://artwalk.vteximg.com.br/arquivos/ids/547043/22616-0-600-1-AW-800x1000.jpg?v=638608928435630000",
-        "https://artwalk.vteximg.com.br/arquivos/ids/547318/22616-0-600-2-AW-800x1000.jpg?v=638608929651430000",
-        "https://artwalk.vteximg.com.br/arquivos/ids/547593/22616-0-600-3-AW-800x1000.jpg?v=638608930863800000",
-        "https://artwalk.vteximg.com.br/arquivos/ids/547868/22616-0-600-4-AW-800x1000.jpg?v=638608932159600000"
-      ],
-      "variantes": [
-        {
-          "t": "39",
-          "p": 239.99,
-          "c": 599.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "40",
-          "p": 239.99,
-          "c": 599.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "41",
-          "p": 239.99,
-          "c": 599.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "42",
-          "p": 239.99,
-          "c": 599.99,
-          "x": null,
-          "a": false
-        }
-      ]
-    },
-    {
-      "id": "2036825",
-      "titulo": "Tênis New balance 574v2 Masculino",
-      "url": "https://www.artwalk.com.br/tenis-new-balance-574v2-masculino-22617-7-400/p",
-      "ref": "22617-7-400",
-      "tipo": "/Tênis/Masculino/New Balance/ Tênis",
-      "tags": [],
-      "publicado": "2024-07-22T00:00:00Z",
-      "imagens": [
-        "https://artwalk.vteximg.com.br/arquivos/ids/555940/22617-7-400-1-AW-800x1000.jpg?v=638630604529330000",
-        "https://artwalk.vteximg.com.br/arquivos/ids/555941/22617-7-400-2-AW-800x1000.jpg?v=638630604605600000",
-        "https://artwalk.vteximg.com.br/arquivos/ids/555942/22617-7-400-3-AW-800x1000.jpg?v=638630604679230000",
-        "https://artwalk.vteximg.com.br/arquivos/ids/555943/22617-7-400-4-AW-800x1000.jpg?v=638630604758230000"
-      ],
-      "variantes": [
-        {
-          "t": "38",
-          "p": 199.99,
-          "c": 599.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "39",
-          "p": 199.99,
-          "c": 599.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "40",
-          "p": 199.99,
-          "c": 599.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "41",
-          "p": 199.99,
-          "c": 599.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "42",
-          "p": 199.99,
-          "c": 599.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "43",
-          "p": 199.99,
-          "c": 599.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "44",
-          "p": 199.99,
-          "c": 599.99,
-          "x": null,
-          "a": false
-        }
-      ]
-    },
-    {
       "id": "2036826",
       "titulo": "Tênis New balance 1906n Masculino",
       "url": "https://www.artwalk.com.br/tenis-new-balance-1906n-masculino-22926-1-200/p",
@@ -5937,6 +7183,51 @@
           "t": "38",
           "p": 479.99,
           "c": 1199.99,
+          "x": null,
+          "a": false
+        }
+      ]
+    },
+    {
+      "id": "2036828",
+      "titulo": "Tênis New balance 2002 Masculino",
+      "url": "https://www.artwalk.com.br/tenis-new-balance-2002-masculino-22930-2-001/p",
+      "ref": "22930-2-001",
+      "tipo": "/Tênis/Masculino/New Balance/ Tênis",
+      "tags": [],
+      "publicado": "2024-07-22T00:00:00Z",
+      "imagens": [
+        "https://artwalk.vteximg.com.br/arquivos/ids/571148/22930-2-001-1-AW-800x1000.jpg?v=638699652410700000",
+        "https://artwalk.vteximg.com.br/arquivos/ids/571149/22930-2-001-2-AW-800x1000.jpg?v=638699652484330000",
+        "https://artwalk.vteximg.com.br/arquivos/ids/571150/22930-2-001-3-AW-800x1000.jpg?v=638699652563130000",
+        "https://artwalk.vteximg.com.br/arquivos/ids/571151/22930-2-001-4-AW-800x1000.jpg?v=638699652648230000"
+      ],
+      "variantes": [
+        {
+          "t": "40",
+          "p": 999.99,
+          "c": 999.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "41",
+          "p": 999.99,
+          "c": 999.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "42",
+          "p": 999.99,
+          "c": 999.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "43",
+          "p": 999.99,
+          "c": 999.99,
           "x": null,
           "a": false
         }
@@ -6141,89 +7432,58 @@
       ]
     },
     {
-      "id": "2036833",
-      "titulo": "Tênis New balance 2002 Masculino",
-      "url": "https://www.artwalk.com.br/tenis-new-balance-2002-masculino-22979-9-300/p",
-      "ref": "22979-9-300",
-      "tipo": "/Tênis/Masculino/New Balance/ Tênis",
-      "tags": [],
-      "publicado": "2024-07-22T00:00:00Z",
-      "imagens": [
-        "https://artwalk.vteximg.com.br/arquivos/ids/571804/22979-9-300-1-AW-800x1000.jpg?v=638721371123400000",
-        "https://artwalk.vteximg.com.br/arquivos/ids/571805/22979-9-300-2-AW-800x1000.jpg?v=638721371225100000",
-        "https://artwalk.vteximg.com.br/arquivos/ids/571806/22979-9-300-3-AW-800x1000.jpg?v=638721371309930000",
-        "https://artwalk.vteximg.com.br/arquivos/ids/571807/22979-9-300-4-AW-800x1000.jpg?v=638721371417070000"
-      ],
-      "variantes": [
-        {
-          "t": "40",
-          "p": 699.99,
-          "c": 999.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "41",
-          "p": 699.99,
-          "c": 999.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "42",
-          "p": 699.99,
-          "c": 999.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "43",
-          "p": 699.99,
-          "c": 999.99,
-          "x": null,
-          "a": false
-        }
-      ]
-    },
-    {
-      "id": "2036834",
+      "id": "2036836",
       "titulo": "Tênis New balance 1000 Masculino",
-      "url": "https://www.artwalk.com.br/tenis-new-balance-1000-masculino-23062-3-001/p",
-      "ref": "23062-3-001",
+      "url": "https://www.artwalk.com.br/tenis-new-balance-1000-masculino-23069-6-100/p",
+      "ref": "23069-6-100",
       "tipo": "/Tênis/Masculino/New Balance/ Tênis",
       "tags": [],
       "publicado": "2024-07-22T00:00:00Z",
       "imagens": [
-        "https://artwalk.vteximg.com.br/arquivos/ids/551978/23062-3-001-1-AW-800x1000.jpg?v=638623588526300000",
-        "https://artwalk.vteximg.com.br/arquivos/ids/551979/23062-3-001-2-AW-800x1000.jpg?v=638623598598870000",
-        "https://artwalk.vteximg.com.br/arquivos/ids/551980/23062-3-001-3-AW-800x1000.jpg?v=638623598706670000",
-        "https://artwalk.vteximg.com.br/arquivos/ids/551981/23062-3-001-4-AW-800x1000.jpg?v=638623598891130000"
+        "https://artwalk.vteximg.com.br/arquivos/ids/568547/23069-6-100-1-AW-800x1000.jpg?v=638675307756800000",
+        "https://artwalk.vteximg.com.br/arquivos/ids/568548/23069-6-100-2-AW-800x1000.jpg?v=638675307865500000",
+        "https://artwalk.vteximg.com.br/arquivos/ids/568549/23069-6-100-3-AW-800x1000.jpg?v=638675308260900000",
+        "https://artwalk.vteximg.com.br/arquivos/ids/568550/23069-6-100-4-AW-800x1000.jpg?v=638675308360000000"
       ],
       "variantes": [
         {
+          "t": "39",
+          "p": 599.99,
+          "c": 999.99,
+          "x": null,
+          "a": false
+        },
+        {
           "t": "40",
-          "p": 999.99,
+          "p": 599.99,
           "c": 999.99,
           "x": null,
           "a": false
         },
         {
           "t": "41",
-          "p": 999.99,
+          "p": 599.99,
           "c": 999.99,
           "x": null,
           "a": false
         },
         {
           "t": "42",
-          "p": 999.99,
+          "p": 599.99,
           "c": 999.99,
           "x": null,
           "a": false
         },
         {
           "t": "43",
-          "p": 999.99,
+          "p": 599.99,
+          "c": 999.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "44",
+          "p": 599.99,
           "c": 999.99,
           "x": null,
           "a": false
@@ -6818,51 +8078,6 @@
       ]
     },
     {
-      "id": "2036847",
-      "titulo": "Tênis New balance 997r Masculino",
-      "url": "https://www.artwalk.com.br/tenis-new-balance-997r-masculino-23103-2-400/p",
-      "ref": "23103-2-400",
-      "tipo": "/Tênis/Masculino/New Balance/ Tênis",
-      "tags": [],
-      "publicado": "2024-07-22T00:00:00Z",
-      "imagens": [
-        "https://artwalk.vteximg.com.br/arquivos/ids/571439/23103-2-400-1-AW-800X1000.jpg?v=638702138788470000",
-        "https://artwalk.vteximg.com.br/arquivos/ids/571440/23103-2-400-2-AW-800X1000.jpg?v=638702138883300000",
-        "https://artwalk.vteximg.com.br/arquivos/ids/571442/23103-2-400-3-AW-800X1000.jpg?v=638702139033730000",
-        "https://artwalk.vteximg.com.br/arquivos/ids/571443/23103-2-400-4-AW-800X1000.jpg?v=638702139168000000"
-      ],
-      "variantes": [
-        {
-          "t": "40",
-          "p": 559.99,
-          "c": 699.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "41",
-          "p": 559.99,
-          "c": 699.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "42",
-          "p": 559.99,
-          "c": 699.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "43",
-          "p": 559.99,
-          "c": 699.99,
-          "x": null,
-          "a": false
-        }
-      ]
-    },
-    {
       "id": "2036850",
       "titulo": "Blusão New Balance 550 League Masculino",
       "url": "https://www.artwalk.com.br/blusao-new-balance-550-league-masculino-23304-8-300/p",
@@ -6951,6 +8166,50 @@
       ]
     },
     {
+      "id": "2036882",
+      "titulo": "Camiseta New balance Essentials Masculina",
+      "url": "https://www.artwalk.com.br/camiseta-new-balance-essentials-masculina-17751-2-100/p",
+      "ref": "17751-2-100",
+      "tipo": "/Roupas/Masculino/Camisetas/ Camisetas",
+      "tags": [],
+      "publicado": "2024-07-22T00:00:00Z",
+      "imagens": [
+        "https://artwalk.vteximg.com.br/arquivos/ids/581162/17751-2-100-1-AW-800x1000.jpg?v=638884458841170000",
+        "https://artwalk.vteximg.com.br/arquivos/ids/581163/17751-2-100-2-AW-800x1000.jpg?v=638884458841170000",
+        "https://artwalk.vteximg.com.br/arquivos/ids/581164/17751-2-100-3-AW-800x1000.jpg?v=638884458841170000"
+      ],
+      "variantes": [
+        {
+          "t": "G",
+          "p": 79.99,
+          "c": 129.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "GG",
+          "p": 79.99,
+          "c": 129.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "M",
+          "p": 79.99,
+          "c": 129.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "P",
+          "p": 79.99,
+          "c": 129.99,
+          "x": null,
+          "a": false
+        }
+      ]
+    },
+    {
       "id": "2036889",
       "titulo": "Tênis New balance 530 Unissex",
       "url": "https://www.artwalk.com.br/tenis-new-balance-530-unissex-23101-9-100/p",
@@ -7010,26 +8269,46 @@
       ]
     },
     {
-      "id": "2037016",
-      "titulo": "Meia New Balance Cano Alto Unissex",
-      "url": "https://www.artwalk.com.br/meia-new-balance-cano-alto-unissex-36anb-0-001/p",
-      "ref": "36ANB-0-001",
-      "tipo": "/Roupas/Masculino/Meias/ Meias",
+      "id": "2036905",
+      "titulo": "Camiseta New balance Science Masculina",
+      "url": "https://www.artwalk.com.br/camiseta-new-balance-science-masculina-23394-4-400/p",
+      "ref": "23394-4-400",
+      "tipo": "/Roupas/Masculino/Camisetas/ Camisetas",
       "tags": [],
-      "publicado": "2024-07-25T00:00:00Z",
+      "publicado": "2024-07-22T00:00:00Z",
       "imagens": [
-        "https://artwalk.vteximg.com.br/arquivos/ids/643328/36ANB-0-001-1.jpg?v=639179230059830000",
-        "https://artwalk.vteximg.com.br/arquivos/ids/643329/36ANB-0-001-2.jpg?v=639179230059970000",
-        "https://artwalk.vteximg.com.br/arquivos/ids/643330/36ANB-0-001-3.jpg?v=639179230060300000",
-        "https://artwalk.vteximg.com.br/arquivos/ids/643331/36ANB-0-001-4.jpg?v=639179230060430000"
+        "https://artwalk.vteximg.com.br/arquivos/ids/692306/23394-4-400-1-800X1000.jpg?v=639312988170070000",
+        "https://artwalk.vteximg.com.br/arquivos/ids/692307/23394-4-400-2-800X1000.jpg?v=639312988170230000",
+        "https://artwalk.vteximg.com.br/arquivos/ids/692308/23394-4-400-3-800X1000.jpg?v=639312988170230000"
       ],
       "variantes": [
         {
-          "t": "39 a 42",
-          "p": 29.99,
-          "c": 49.99,
-          "x": 29.99,
-          "a": true
+          "t": "G",
+          "p": 69.99,
+          "c": 149.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "GG",
+          "p": 69.99,
+          "c": 149.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "M",
+          "p": 69.99,
+          "c": 149.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "P",
+          "p": 69.99,
+          "c": 149.99,
+          "x": null,
+          "a": false
         }
       ]
     },
@@ -7064,8 +8343,8 @@
         },
         {
           "t": "37",
-          "p": 1200.0,
-          "c": 1200.0,
+          "p": 1199.99,
+          "c": 1199.99,
           "x": null,
           "a": false
         },
@@ -7085,8 +8364,8 @@
         },
         {
           "t": "40",
-          "p": 1200.0,
-          "c": 1200.0,
+          "p": 1199.99,
+          "c": 1199.99,
           "x": null,
           "a": false
         },
@@ -7099,15 +8378,15 @@
         },
         {
           "t": "42",
-          "p": 1200.0,
-          "c": 1200.0,
+          "p": 1199.99,
+          "c": 1199.99,
           "x": null,
           "a": false
         },
         {
           "t": "43",
-          "p": 1200.0,
-          "c": 1200.0,
+          "p": 1199.99,
+          "c": 1199.99,
           "x": null,
           "a": false
         },
@@ -7278,8 +8557,8 @@
           "t": "42",
           "p": 399.99,
           "c": 579.99,
-          "x": 399.99,
-          "a": true
+          "x": null,
+          "a": false
         },
         {
           "t": "43",
@@ -8372,6 +9651,100 @@
       ]
     },
     {
+      "id": "2040655",
+      "titulo": "Tênis New Balance 1000 Unissex",
+      "url": "https://www.artwalk.com.br/tenis-new-balance-1000-unissex-27336-7-200/p",
+      "ref": "27336-7-200",
+      "tipo": "/Tênis/Masculino/New Balance/ Tênis",
+      "tags": [],
+      "publicado": "2024-12-27T00:00:00Z",
+      "imagens": [
+        "https://artwalk.vteximg.com.br/arquivos/ids/692318/27336-7-200-1-AW-800x1000.jpg?v=639312988972830000",
+        "https://artwalk.vteximg.com.br/arquivos/ids/692319/27336-7-200-2-AW-800x1000.jpg?v=639312988972970000",
+        "https://artwalk.vteximg.com.br/arquivos/ids/692320/27336-7-200-3-AW-800x1000.jpg?v=639312988972970000",
+        "https://artwalk.vteximg.com.br/arquivos/ids/692321/27336-7-200-4-AW-800x1000.jpg?v=639312988972970000"
+      ],
+      "variantes": [
+        {
+          "t": "34",
+          "p": 499.99,
+          "c": 999.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "35",
+          "p": 499.99,
+          "c": 999.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "36",
+          "p": 499.99,
+          "c": 999.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "37",
+          "p": 499.99,
+          "c": 999.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "38",
+          "p": 499.99,
+          "c": 999.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "39",
+          "p": 499.99,
+          "c": 999.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "43",
+          "p": 499.99,
+          "c": 999.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "44",
+          "p": 499.99,
+          "c": 999.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "40",
+          "p": 499.99,
+          "c": 999.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "41",
+          "p": 499.99,
+          "c": 999.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "42",
+          "p": 499.99,
+          "c": 999.99,
+          "x": null,
+          "a": false
+        }
+      ]
+    },
+    {
       "id": "2040657",
       "titulo": "Tênis New Balance 725 Unissex",
       "url": "https://www.artwalk.com.br/tenis-new-balance-725-unissex-27352-9-100/p",
@@ -8438,6 +9811,183 @@
       ]
     },
     {
+      "id": "2040658",
+      "titulo": "Tênis New Balance 725 Masculino",
+      "url": "https://www.artwalk.com.br/tenis-new-balance-725-masculino-29679-4-001/p",
+      "ref": "29679-4-001",
+      "tipo": "/Tênis/Masculino/New Balance/ Tênis",
+      "tags": [],
+      "publicado": "2024-12-27T00:00:00Z",
+      "imagens": [
+        "https://artwalk.vteximg.com.br/arquivos/ids/579608/29679-4-001-1-AW-800x1000.jpg?v=638852648637630000",
+        "https://artwalk.vteximg.com.br/arquivos/ids/579609/29679-4-001-2-AW-800x1000.jpg?v=638852649668870000",
+        "https://artwalk.vteximg.com.br/arquivos/ids/579610/29679-4-001-3-AW-800x1000.jpg?v=638852649755700000",
+        "https://artwalk.vteximg.com.br/arquivos/ids/579611/29679-4-001-4-AW-800x1000.jpg?v=638852649835400000"
+      ],
+      "variantes": [
+        {
+          "t": "38",
+          "p": 539.99,
+          "c": 899.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "39",
+          "p": 539.99,
+          "c": 899.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "40",
+          "p": 539.99,
+          "c": 899.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "41",
+          "p": 539.99,
+          "c": 899.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "42",
+          "p": 539.99,
+          "c": 899.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "43",
+          "p": 539.99,
+          "c": 899.99,
+          "x": null,
+          "a": false
+        }
+      ]
+    },
+    {
+      "id": "2040659",
+      "titulo": "Tênis New Balance 1000 Masculino",
+      "url": "https://www.artwalk.com.br/tenis-new-balance-1000-masculino-27337-7-300/p",
+      "ref": "27337-7-300",
+      "tipo": "/Tênis/Masculino/New Balance/ Tênis",
+      "tags": [],
+      "publicado": "2024-12-27T00:00:00Z",
+      "imagens": [
+        "https://artwalk.vteximg.com.br/arquivos/ids/576834/27337-7-300-1-AW-800X1000.jpg?v=638811146834530000",
+        "https://artwalk.vteximg.com.br/arquivos/ids/576836/27337-7-300-2-AW-800X1000.jpg?v=638811147975370000",
+        "https://artwalk.vteximg.com.br/arquivos/ids/576837/27337-7-300-3-AW-800X1000.jpg?v=638811148271300000",
+        "https://artwalk.vteximg.com.br/arquivos/ids/576838/27337-7-300-4-AW-800X1000.jpg?v=638811148356630000"
+      ],
+      "variantes": [
+        {
+          "t": "38",
+          "p": 599.99,
+          "c": 999.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "39",
+          "p": 599.99,
+          "c": 999.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "40",
+          "p": 599.99,
+          "c": 999.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "41",
+          "p": 599.99,
+          "c": 999.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "42",
+          "p": 599.99,
+          "c": 999.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "43",
+          "p": 599.99,
+          "c": 999.99,
+          "x": null,
+          "a": false
+        }
+      ]
+    },
+    {
+      "id": "2040660",
+      "titulo": "Tênis New Balance 1000 Masculino",
+      "url": "https://www.artwalk.com.br/tenis-new-balance-1000-masculino-27337-8-001/p",
+      "ref": "27337-8-001",
+      "tipo": "/Tênis/Masculino/New Balance/ Tênis",
+      "tags": [],
+      "publicado": "2024-12-27T00:00:00Z",
+      "imagens": [
+        "https://artwalk.vteximg.com.br/arquivos/ids/576842/27337-8-001-1-AW-800X1000.jpg?v=638811150434770000",
+        "https://artwalk.vteximg.com.br/arquivos/ids/576843/27337-8-001-2-AW-800X1000.jpg?v=638811150590000000",
+        "https://artwalk.vteximg.com.br/arquivos/ids/576844/27337-8-001-3-AW-800X1000.jpg?v=638811150750100000",
+        "https://artwalk.vteximg.com.br/arquivos/ids/576845/27337-8-001-4-AW-800X1000.jpg?v=638811150847970000"
+      ],
+      "variantes": [
+        {
+          "t": "38",
+          "p": 649.99,
+          "c": 999.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "39",
+          "p": 649.99,
+          "c": 999.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "40",
+          "p": 649.99,
+          "c": 999.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "41",
+          "p": 649.99,
+          "c": 999.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "42",
+          "p": 649.99,
+          "c": 999.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "43",
+          "p": 649.99,
+          "c": 999.99,
+          "x": null,
+          "a": false
+        }
+      ]
+    },
+    {
       "id": "2040661",
       "titulo": "Tênis New Balance 1000 Masculino",
       "url": "https://www.artwalk.com.br/tenis-new-balance-1000-masculino-27336-3-200/p",
@@ -8490,152 +10040,6 @@
         {
           "t": "43",
           "p": 999.99,
-          "c": 999.99,
-          "x": null,
-          "a": false
-        }
-      ]
-    },
-    {
-      "id": "2040662",
-      "titulo": "Tênis New Balance 1000 Masculino",
-      "url": "https://www.artwalk.com.br/tenis-new-balance-1000-masculino-27467-7-001/p",
-      "ref": "27467-7-001",
-      "tipo": "/Tênis/Masculino/New Balance/ Tênis",
-      "tags": [],
-      "publicado": "2024-12-27T00:00:00Z",
-      "imagens": [
-        "https://artwalk.vteximg.com.br/arquivos/ids/578057/27467-7-001-1-AW-800x1000.jpg?v=638824099582830000",
-        "https://artwalk.vteximg.com.br/arquivos/ids/578058/27467-7-001-2-AW-800x1000.jpg?v=638824099662230000",
-        "https://artwalk.vteximg.com.br/arquivos/ids/578063/27467-7-001-3-AW-800x1000.jpg?v=638824100656530000",
-        "https://artwalk.vteximg.com.br/arquivos/ids/578064/27467-7-001-4-AW-800x1000.jpg?v=638824100752070000"
-      ],
-      "variantes": [
-        {
-          "t": "38",
-          "p": 799.99,
-          "c": 999.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "39",
-          "p": 799.99,
-          "c": 999.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "40",
-          "p": 799.99,
-          "c": 999.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "41",
-          "p": 799.99,
-          "c": 999.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "42",
-          "p": 799.99,
-          "c": 999.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "43",
-          "p": 799.99,
-          "c": 999.99,
-          "x": null,
-          "a": false
-        }
-      ]
-    },
-    {
-      "id": "2040663",
-      "titulo": "Tênis New Balance 1000 Masculino",
-      "url": "https://www.artwalk.com.br/tenis-new-balance-1000-masculino-27468-3-200/p",
-      "ref": "27468-3-200",
-      "tipo": "/Tênis/Masculino/New Balance/ Tênis",
-      "tags": [],
-      "publicado": "2024-12-27T00:00:00Z",
-      "imagens": [
-        "https://artwalk.vteximg.com.br/arquivos/ids/576152/27468-3-200-1-AW-800x1000.jpg?v=639215294953300000",
-        "https://artwalk.vteximg.com.br/arquivos/ids/576153/27468-3-200-2-AW-800x1000.jpg?v=639215294953470000",
-        "https://artwalk.vteximg.com.br/arquivos/ids/576154/27468-3-200-3-AW-800x1000.jpg?v=639215294953470000",
-        "https://artwalk.vteximg.com.br/arquivos/ids/576155/27468-3-200-4-AW-800x1000.jpg?v=639215294953470000"
-      ],
-      "variantes": [
-        {
-          "t": "34",
-          "p": 599.99,
-          "c": 999.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "35",
-          "p": 599.99,
-          "c": 999.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "36",
-          "p": 599.99,
-          "c": 999.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "37",
-          "p": 599.99,
-          "c": 999.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "38",
-          "p": 599.99,
-          "c": 999.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "39",
-          "p": 599.99,
-          "c": 999.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "40",
-          "p": 599.99,
-          "c": 999.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "41",
-          "p": 599.99,
-          "c": 999.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "42",
-          "p": 599.99,
-          "c": 999.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "43",
-          "p": 599.99,
           "c": 999.99,
           "x": null,
           "a": false
@@ -8948,6 +10352,51 @@
       ]
     },
     {
+      "id": "2040722",
+      "titulo": "Camiseta New Balance Athletics Masculina",
+      "url": "https://www.artwalk.com.br/camiseta-new-balance-athletics-masculina-28321-0-100/p",
+      "ref": "28321-0-100",
+      "tipo": "/Roupas/Masculino/Camisetas/ Camisetas",
+      "tags": [],
+      "publicado": "2024-12-28T00:00:00Z",
+      "imagens": [
+        "https://artwalk.vteximg.com.br/arquivos/ids/586271/28321-0-100-1-800x1000.jpg?v=638980558575830000",
+        "https://artwalk.vteximg.com.br/arquivos/ids/586272/28321-0-100-2-800x1000.jpg?v=638980558661600000",
+        "https://artwalk.vteximg.com.br/arquivos/ids/586273/28321-0-100-3-800x1000.jpg?v=638980558777500000",
+        "https://artwalk.vteximg.com.br/arquivos/ids/586274/28321-0-100-4-800x1000.jpg?v=638980558883400000"
+      ],
+      "variantes": [
+        {
+          "t": "G",
+          "p": 89.99,
+          "c": 169.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "GG",
+          "p": 89.99,
+          "c": 169.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "M",
+          "p": 89.99,
+          "c": 169.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "P",
+          "p": 89.99,
+          "c": 169.99,
+          "x": null,
+          "a": false
+        }
+      ]
+    },
+    {
       "id": "2040723",
       "titulo": "Camiseta New Balance Athletics Masculina",
       "url": "https://www.artwalk.com.br/camiseta-new-balance-athletics-masculina-28322-3-001/p",
@@ -8993,44 +10442,44 @@
       ]
     },
     {
-      "id": "2040725",
+      "id": "2040724",
       "titulo": "Camiseta New Balance Athletics Masculina",
-      "url": "https://www.artwalk.com.br/camiseta-new-balance-athletics-masculina-28322-5-001/p",
-      "ref": "28322-5-001",
+      "url": "https://www.artwalk.com.br/camiseta-new-balance-athletics-masculina-28322-4-100/p",
+      "ref": "28322-4-100",
       "tipo": "/Roupas/Masculino/Camisetas/ Camisetas",
       "tags": [],
       "publicado": "2024-12-28T00:00:00Z",
       "imagens": [
-        "https://artwalk.vteximg.com.br/arquivos/ids/586278/28322-5-001-1-800X1000.jpg?v=638980562398170000",
-        "https://artwalk.vteximg.com.br/arquivos/ids/586279/28322-5-001-2-800X1000.jpg?v=638980562515900000",
-        "https://artwalk.vteximg.com.br/arquivos/ids/586280/28322-5-001-3-800X1000.jpg?v=638980562683030000"
+        "https://artwalk.vteximg.com.br/arquivos/ids/586275/28322-4-100-1-800X1000.jpg?v=638980560461600000",
+        "https://artwalk.vteximg.com.br/arquivos/ids/586276/28322-4-100-2-800X1000.jpg?v=638980560560900000",
+        "https://artwalk.vteximg.com.br/arquivos/ids/586277/28322-4-100-3-800X1000.jpg?v=638980560665170000"
       ],
       "variantes": [
         {
           "t": "G",
           "p": 69.99,
-          "c": 119.99,
+          "c": 149.99,
           "x": null,
           "a": false
         },
         {
           "t": "GG",
           "p": 69.99,
-          "c": 119.99,
+          "c": 149.99,
           "x": null,
           "a": false
         },
         {
           "t": "M",
           "p": 69.99,
-          "c": 119.99,
+          "c": 149.99,
           "x": null,
           "a": false
         },
         {
           "t": "P",
           "p": 69.99,
-          "c": 119.99,
+          "c": 149.99,
           "x": null,
           "a": false
         }
@@ -9076,50 +10525,6 @@
           "t": "P",
           "p": 79.99,
           "c": 119.99,
-          "x": null,
-          "a": false
-        }
-      ]
-    },
-    {
-      "id": "2040730",
-      "titulo": "Camiseta New Balance Essentials Masculina",
-      "url": "https://www.artwalk.com.br/camiseta-new-balance-essentials-masculina-17751-0-001/p",
-      "ref": "17751-0-001",
-      "tipo": "/Roupas/Masculino/Camisetas/ Camisetas",
-      "tags": [],
-      "publicado": "2024-12-28T00:00:00Z",
-      "imagens": [
-        "https://artwalk.vteximg.com.br/arquivos/ids/581165/17751-0-001-1-AW-800X1000.jpg?v=638884464110070000",
-        "https://artwalk.vteximg.com.br/arquivos/ids/581166/17751-0-001-2-AW-800X1000.jpg?v=638884464110230000",
-        "https://artwalk.vteximg.com.br/arquivos/ids/581167/17751-0-001-3-AW-800X1000.jpg?v=638884464110230000"
-      ],
-      "variantes": [
-        {
-          "t": "G",
-          "p": 79.99,
-          "c": 129.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "GG",
-          "p": 79.99,
-          "c": 129.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "M",
-          "p": 79.99,
-          "c": 129.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "P",
-          "p": 79.99,
-          "c": 129.99,
           "x": null,
           "a": false
         }
@@ -9401,6 +10806,51 @@
       ]
     },
     {
+      "id": "2040742",
+      "titulo": "Calça New Balance Athletics Masculina",
+      "url": "https://www.artwalk.com.br/calca-new-balance-athletics-masculina-28246-1-001/p",
+      "ref": "28246-1-001",
+      "tipo": "/Roupas/Masculino/Calças/ Calças",
+      "tags": [],
+      "publicado": "2024-12-28T00:00:00Z",
+      "imagens": [
+        "https://artwalk.vteximg.com.br/arquivos/ids/582102/28246-1-001-1-AW-800x1000.jpg?v=638902786722130000",
+        "https://artwalk.vteximg.com.br/arquivos/ids/582103/28246-1-001-2-AW-800x1000.jpg?v=638902786827570000",
+        "https://artwalk.vteximg.com.br/arquivos/ids/582104/28246-1-001-3-AW-800x1000.jpg?v=638902786904330000",
+        "https://artwalk.vteximg.com.br/arquivos/ids/582105/28246-1-001-4-AW-800x1000.jpg?v=638902786998800000"
+      ],
+      "variantes": [
+        {
+          "t": "G",
+          "p": 159.99,
+          "c": 329.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "GG",
+          "p": 159.99,
+          "c": 329.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "M",
+          "p": 159.99,
+          "c": 329.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "P",
+          "p": 159.99,
+          "c": 329.99,
+          "x": null,
+          "a": false
+        }
+      ]
+    },
+    {
       "id": "2040743",
       "titulo": "Calça New Balance Athletics Masculina",
       "url": "https://www.artwalk.com.br/calca-new-balance-athletics-masculina-28246-2-600/p",
@@ -9661,6 +11111,95 @@
           "t": "P",
           "p": 179.99,
           "c": 299.99,
+          "x": null,
+          "a": false
+        }
+      ]
+    },
+    {
+      "id": "2040766",
+      "titulo": "Shorts New Balance Sport Masculino",
+      "url": "https://www.artwalk.com.br/shorts-new-balance-sport-masculino-28113-2-600/p",
+      "ref": "28113-2-600",
+      "tipo": "/Roupas/Masculino/Bermudas e Shorts/ Shorts",
+      "tags": [],
+      "publicado": "2024-12-28T00:00:00Z",
+      "imagens": [
+        "https://artwalk.vteximg.com.br/arquivos/ids/583189/28113-2-600-1-AW-800X1000.jpg?v=638926153154370000",
+        "https://artwalk.vteximg.com.br/arquivos/ids/583190/28113-2-600-2-AW-800X1000.jpg?v=638926153235870000",
+        "https://artwalk.vteximg.com.br/arquivos/ids/583191/28113-2-600-3-AW-800X1000.jpg?v=638926153340730000"
+      ],
+      "variantes": [
+        {
+          "t": "G",
+          "p": 79.99,
+          "c": 159.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "GG",
+          "p": 79.99,
+          "c": 159.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "M",
+          "p": 79.99,
+          "c": 159.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "P",
+          "p": 79.99,
+          "c": 159.99,
+          "x": null,
+          "a": false
+        }
+      ]
+    },
+    {
+      "id": "2040769",
+      "titulo": "Shorts New Balance Sport Masculino",
+      "url": "https://www.artwalk.com.br/shorts-new-balance-sport-masculino-23365-2-001/p",
+      "ref": "23365-2-001",
+      "tipo": "/Roupas/Masculino/Bermudas e Shorts/ Shorts",
+      "tags": [],
+      "publicado": "2024-12-28T00:00:00Z",
+      "imagens": [
+        "https://artwalk.vteximg.com.br/arquivos/ids/586150/23365-2-001-1-AW-800x1000.jpg?v=638979740234870000",
+        "https://artwalk.vteximg.com.br/arquivos/ids/586151/23365-2-001-2-AW-800x1000.jpg?v=638979740288330000",
+        "https://artwalk.vteximg.com.br/arquivos/ids/586152/23365-2-001-3-AW-800x1000.jpg?v=638979740355200000",
+        "https://artwalk.vteximg.com.br/arquivos/ids/586153/23365-2-001-4-AW-800x1000.jpg?v=638979740423830000"
+      ],
+      "variantes": [
+        {
+          "t": "G",
+          "p": 89.99,
+          "c": 159.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "GG",
+          "p": 89.99,
+          "c": 159.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "M",
+          "p": 89.99,
+          "c": 159.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "P",
+          "p": 89.99,
+          "c": 159.99,
           "x": null,
           "a": false
         }
@@ -10257,7 +11796,7 @@
         },
         {
           "t": "43",
-          "p": 499.99,
+          "p": 599.99,
           "c": 999.99,
           "x": null,
           "a": false
@@ -10578,6 +12117,65 @@
         {
           "t": "44",
           "p": 769.99,
+          "c": 1099.99,
+          "x": null,
+          "a": false
+        }
+      ]
+    },
+    {
+      "id": "2043195",
+      "titulo": "Tênis New Balance 1000 Masculino",
+      "url": "https://www.artwalk.com.br/tenis-new-balance-1000-masculino-32467-0-900/p",
+      "ref": "32467-0-900",
+      "tipo": "/Tênis/Masculino/New Balance/ Tênis",
+      "tags": [],
+      "publicado": "2025-06-17T00:00:00Z",
+      "imagens": [
+        "https://artwalk.vteximg.com.br/arquivos/ids/583117/32467-0-900-1-AW-800x1000.jpg?v=639179132196130000",
+        "https://artwalk.vteximg.com.br/arquivos/ids/583118/32467-0-900-2-AW-800x1000.jpg?v=639179132196270000",
+        "https://artwalk.vteximg.com.br/arquivos/ids/583119/32467-0-900-3-AW-800x1000.jpg?v=639179132196270000",
+        "https://artwalk.vteximg.com.br/arquivos/ids/583120/32467-0-900-4-AW-800x1000.jpg?v=639179132196270000"
+      ],
+      "variantes": [
+        {
+          "t": "38",
+          "p": 549.99,
+          "c": 1099.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "39",
+          "p": 549.99,
+          "c": 1099.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "40",
+          "p": 549.99,
+          "c": 1099.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "41",
+          "p": 549.99,
+          "c": 1099.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "42",
+          "p": 549.99,
+          "c": 1099.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "43",
+          "p": 549.99,
           "c": 1099.99,
           "x": null,
           "a": false
@@ -11300,77 +12898,77 @@
       "variantes": [
         {
           "t": "34",
-          "p": 479.99,
+          "p": 749.99,
           "c": 749.99,
           "x": null,
           "a": false
         },
         {
           "t": "35",
-          "p": 479.99,
+          "p": 749.99,
           "c": 749.99,
-          "x": 479.99,
+          "x": 712.49,
           "a": true
         },
         {
           "t": "36",
-          "p": 479.99,
+          "p": 749.99,
           "c": 749.99,
           "x": null,
           "a": false
         },
         {
           "t": "37",
-          "p": 479.99,
+          "p": 749.99,
           "c": 749.99,
           "x": null,
           "a": false
         },
         {
           "t": "38",
-          "p": 479.99,
+          "p": 749.99,
           "c": 749.99,
           "x": null,
           "a": false
         },
         {
           "t": "39",
-          "p": 479.99,
+          "p": 749.99,
           "c": 749.99,
           "x": null,
           "a": false
         },
         {
           "t": "40",
-          "p": 479.99,
+          "p": 749.99,
           "c": 749.99,
           "x": null,
           "a": false
         },
         {
           "t": "41",
-          "p": 479.99,
+          "p": 749.99,
           "c": 749.99,
           "x": null,
           "a": false
         },
         {
           "t": "42",
-          "p": 479.99,
+          "p": 749.99,
           "c": 749.99,
           "x": null,
           "a": false
         },
         {
           "t": "43",
-          "p": 479.99,
+          "p": 749.99,
           "c": 749.99,
           "x": null,
           "a": false
         },
         {
           "t": "44",
-          "p": 479.99,
+          "p": 749.99,
           "c": 749.99,
           "x": null,
           "a": false
@@ -11625,6 +13223,100 @@
         {
           "t": "44",
           "p": 489.99,
+          "c": 749.99,
+          "x": null,
+          "a": false
+        }
+      ]
+    },
+    {
+      "id": "2043210",
+      "titulo": "Tênis New Balance 740 Unissex",
+      "url": "https://www.artwalk.com.br/tenis-new-balance-740-unissex-32507-7-100/p",
+      "ref": "32507-7-100",
+      "tipo": "/Tênis/Masculino/New Balance/ Tênis",
+      "tags": [],
+      "publicado": "2025-06-17T00:00:00Z",
+      "imagens": [
+        "https://artwalk.vteximg.com.br/arquivos/ids/585296/32507-7-100-1-AW-800x1000.jpg?v=638973401392230000",
+        "https://artwalk.vteximg.com.br/arquivos/ids/585297/32507-7-100-2-AW-800x1000.jpg?v=638973401442930000",
+        "https://artwalk.vteximg.com.br/arquivos/ids/585298/32507-7-100-3-AW-800x1000.jpg?v=638973401509400000",
+        "https://artwalk.vteximg.com.br/arquivos/ids/585299/32507-7-100-4-AW-800x1000.jpg?v=638973401597970000"
+      ],
+      "variantes": [
+        {
+          "t": "34",
+          "p": 369.99,
+          "c": 749.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "35",
+          "p": 369.99,
+          "c": 749.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "36",
+          "p": 369.99,
+          "c": 749.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "37",
+          "p": 369.99,
+          "c": 749.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "38",
+          "p": 369.99,
+          "c": 749.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "39",
+          "p": 369.99,
+          "c": 749.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "40",
+          "p": 369.99,
+          "c": 749.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "41",
+          "p": 369.99,
+          "c": 749.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "42",
+          "p": 369.99,
+          "c": 749.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "43",
+          "p": 369.99,
+          "c": 749.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "44",
+          "p": 369.99,
           "c": 749.99,
           "x": null,
           "a": false
@@ -12676,6 +14368,65 @@
       ]
     },
     {
+      "id": "2043949",
+      "titulo": "Tênis New Balance 9060 Unissex",
+      "url": "https://www.artwalk.com.br/tenis-new-balance-9060-unissex-29512-5-900/p",
+      "ref": "29512-5-900",
+      "tipo": "/Tênis/Masculino/New Balance/ Tênis",
+      "tags": [],
+      "publicado": "2025-07-03T00:00:00Z",
+      "imagens": [
+        "https://artwalk.vteximg.com.br/arquivos/ids/581618/29512-5-900-1-AW-800x1000.jpg?v=638893194412130000",
+        "https://artwalk.vteximg.com.br/arquivos/ids/581619/29512-5-900-2-AW-800x1000.jpg?v=638893194412130000",
+        "https://artwalk.vteximg.com.br/arquivos/ids/581620/29512-5-900-3-AW-800x1000.jpg?v=638893194412300000",
+        "https://artwalk.vteximg.com.br/arquivos/ids/581621/29512-5-900-4-AW-800x1000.jpg?v=638893194412300000"
+      ],
+      "variantes": [
+        {
+          "t": "34",
+          "p": 1299.99,
+          "c": 1299.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "35",
+          "p": 1299.99,
+          "c": 1299.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "36",
+          "p": 1299.99,
+          "c": 1299.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "37",
+          "p": 1299.99,
+          "c": 1299.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "38",
+          "p": 1299.99,
+          "c": 1299.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "39",
+          "p": 1299.99,
+          "c": 1299.99,
+          "x": null,
+          "a": false
+        }
+      ]
+    },
+    {
       "id": "2043951",
       "titulo": "Meia New Balance Invisivel Unissex",
       "url": "https://www.artwalk.com.br/meia-new-balance-invisivel-unissex-4a009-1-001/p",
@@ -12694,6 +14445,65 @@
           "c": 24.99,
           "x": 23.74,
           "a": true
+        }
+      ]
+    },
+    {
+      "id": "2044067",
+      "titulo": "Tênis New Balance 471 Unissex",
+      "url": "https://www.artwalk.com.br/tenis-new-balance-471-unissex-32348-8-900/p",
+      "ref": "32348-8-900",
+      "tipo": "/Tênis/Masculino/New Balance/ Tênis",
+      "tags": [],
+      "publicado": "2025-07-25T00:00:00Z",
+      "imagens": [
+        "https://artwalk.vteximg.com.br/arquivos/ids/691091/32348-8-900-1-AF-800x1000.jpg?v=639311392003730000",
+        "https://artwalk.vteximg.com.br/arquivos/ids/691092/32348-8-900-2-AF-800x1000.jpg?v=639311392004030000",
+        "https://artwalk.vteximg.com.br/arquivos/ids/691093/32348-8-900-3-AF-800x1000.jpg?v=639311392004030000",
+        "https://artwalk.vteximg.com.br/arquivos/ids/691094/32348-8-900-4-AF-800x1000.jpg?v=639311392004200000"
+      ],
+      "variantes": [
+        {
+          "t": "34",
+          "p": 269.99,
+          "c": 549.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "35",
+          "p": 269.99,
+          "c": 549.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "36",
+          "p": 269.99,
+          "c": 549.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "37",
+          "p": 269.99,
+          "c": 549.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "38",
+          "p": 269.99,
+          "c": 549.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "39",
+          "p": 269.99,
+          "c": 549.99,
+          "x": null,
+          "a": false
         }
       ]
     },
@@ -13629,8 +15439,8 @@
           "t": "41",
           "p": 649.99,
           "c": 999.99,
-          "x": null,
-          "a": false
+          "x": 649.99,
+          "a": true
         },
         {
           "t": "42",
@@ -13716,8 +15526,8 @@
           "t": "40",
           "p": 649.99,
           "c": 999.99,
-          "x": 649.99,
-          "a": true
+          "x": null,
+          "a": false
         },
         {
           "t": "41",
@@ -13775,8 +15585,8 @@
           "t": "35",
           "p": 649.99,
           "c": 999.99,
-          "x": null,
-          "a": false
+          "x": 649.99,
+          "a": true
         },
         {
           "t": "36",
@@ -13796,22 +15606,22 @@
           "t": "38",
           "p": 649.99,
           "c": 999.99,
-          "x": 649.99,
-          "a": true
+          "x": null,
+          "a": false
         },
         {
           "t": "39",
           "p": 649.99,
           "c": 999.99,
-          "x": null,
-          "a": false
+          "x": 649.99,
+          "a": true
         },
         {
           "t": "40",
           "p": 649.99,
           "c": 999.99,
-          "x": null,
-          "a": false
+          "x": 649.99,
+          "a": true
         },
         {
           "t": "41",
@@ -13833,6 +15643,65 @@
           "c": 999.99,
           "x": 649.99,
           "a": true
+        },
+        {
+          "t": "44",
+          "p": 649.99,
+          "c": 999.99,
+          "x": null,
+          "a": false
+        }
+      ]
+    },
+    {
+      "id": "2046425",
+      "titulo": "Tênis New Balance 1000 Unissex",
+      "url": "https://www.artwalk.com.br/tenis-new-balance-1000-unissex-34885-8-001/p",
+      "ref": "34885-8-001",
+      "tipo": "/Tênis/Masculino/New Balance/ Tênis",
+      "tags": [],
+      "publicado": "2025-12-26T00:00:00Z",
+      "imagens": [
+        "https://artwalk.vteximg.com.br/arquivos/ids/603619/34885-8-001-1-800x1000.jpg?v=639081427338000000",
+        "https://artwalk.vteximg.com.br/arquivos/ids/603620/34885-8-001-2-800x1000.jpg?v=639081427338270000",
+        "https://artwalk.vteximg.com.br/arquivos/ids/603621/34885-8-001-3-800x1000.jpg?v=639081427338430000",
+        "https://artwalk.vteximg.com.br/arquivos/ids/603622/34885-8-001-4-800x1000.jpg?v=639081427338430000"
+      ],
+      "variantes": [
+        {
+          "t": "39",
+          "p": 649.99,
+          "c": 999.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "40",
+          "p": 649.99,
+          "c": 999.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "41",
+          "p": 649.99,
+          "c": 999.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "42",
+          "p": 649.99,
+          "c": 999.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "43",
+          "p": 649.99,
+          "c": 999.99,
+          "x": null,
+          "a": false
         },
         {
           "t": "44",
@@ -13876,8 +15745,8 @@
           "t": "36",
           "p": 649.99,
           "c": 999.99,
-          "x": null,
-          "a": false
+          "x": 649.99,
+          "a": true
         },
         {
           "t": "37",
@@ -13949,36 +15818,36 @@
           "t": "34",
           "p": 749.99,
           "c": 749.99,
-          "x": null,
-          "a": false
+          "x": 712.49,
+          "a": true
         },
         {
           "t": "35",
           "p": 749.99,
           "c": 749.99,
-          "x": null,
-          "a": false
+          "x": 712.49,
+          "a": true
         },
         {
           "t": "36",
           "p": 749.99,
           "c": 749.99,
-          "x": null,
-          "a": false
+          "x": 712.49,
+          "a": true
         },
         {
           "t": "37",
           "p": 749.99,
           "c": 749.99,
-          "x": null,
-          "a": false
+          "x": 712.49,
+          "a": true
         },
         {
           "t": "38",
           "p": 749.99,
           "c": 749.99,
-          "x": null,
-          "a": false
+          "x": 712.49,
+          "a": true
         },
         {
           "t": "39",
@@ -13991,8 +15860,8 @@
           "t": "40",
           "p": 749.99,
           "c": 749.99,
-          "x": null,
-          "a": false
+          "x": 712.49,
+          "a": true
         }
       ]
     },
@@ -14715,44 +16584,44 @@
       "variantes": [
         {
           "t": "34",
-          "p": 599.99,
+          "p": 749.99,
           "c": 749.99,
-          "x": 599.99,
+          "x": 712.49,
           "a": true
         },
         {
           "t": "35",
-          "p": 599.99,
+          "p": 749.99,
           "c": 749.99,
-          "x": 599.99,
+          "x": 712.49,
           "a": true
         },
         {
           "t": "36",
-          "p": 599.99,
+          "p": 749.99,
           "c": 749.99,
-          "x": 599.99,
+          "x": 712.49,
           "a": true
         },
         {
           "t": "37",
-          "p": 599.99,
+          "p": 749.99,
           "c": 749.99,
-          "x": 599.99,
+          "x": 712.49,
           "a": true
         },
         {
           "t": "38",
-          "p": 599.99,
+          "p": 749.99,
           "c": 749.99,
-          "x": 599.99,
+          "x": 712.49,
           "a": true
         },
         {
           "t": "39",
-          "p": 599.99,
+          "p": 749.99,
           "c": 749.99,
-          "x": 599.99,
+          "x": 712.49,
           "a": true
         }
       ]
@@ -14774,42 +16643,42 @@
       "variantes": [
         {
           "t": "34",
-          "p": 479.99,
+          "p": 749.99,
           "c": 749.99,
           "x": null,
           "a": false
         },
         {
           "t": "35",
-          "p": 479.99,
+          "p": 749.99,
           "c": 749.99,
           "x": null,
           "a": false
         },
         {
           "t": "36",
-          "p": 479.99,
+          "p": 749.99,
           "c": 749.99,
           "x": null,
           "a": false
         },
         {
           "t": "37",
-          "p": 479.99,
+          "p": 749.99,
           "c": 749.99,
           "x": null,
           "a": false
         },
         {
           "t": "38",
-          "p": 479.99,
+          "p": 749.99,
           "c": 749.99,
           "x": null,
           "a": false
         },
         {
           "t": "39",
-          "p": 479.99,
+          "p": 749.99,
           "c": 749.99,
           "x": null,
           "a": false
@@ -15415,6 +17284,29 @@
       ]
     },
     {
+      "id": "2047358",
+      "titulo": "Meia New Balance Performance Run Cano Longo Masculina",
+      "url": "https://www.artwalk.com.br/meia-new-balance-performance-run-cano-longo-masculina-7b014-1-100/p",
+      "ref": "7B014-1-100",
+      "tipo": "/Roupas/Masculino/Meias/ Meias",
+      "tags": [],
+      "publicado": "2022-04-02T00:00:00Z",
+      "imagens": [
+        "https://artwalk.vteximg.com.br/arquivos/ids/666720/7B014-1-100-1-800x1000.jpg?v=639245566732900000",
+        "https://artwalk.vteximg.com.br/arquivos/ids/666721/7B014-1-100-2-800x1000.jpg?v=639245566733370000",
+        "https://artwalk.vteximg.com.br/arquivos/ids/666722/7B014-1-100-3-800x1000.jpg?v=639245566733370000"
+      ],
+      "variantes": [
+        {
+          "t": "39 a 43",
+          "p": 29.99,
+          "c": 49.99,
+          "x": 29.99,
+          "a": true
+        }
+      ]
+    },
+    {
       "id": "2047359",
       "titulo": "Meia New Balance Performance Run Cano Longo Masculina",
       "url": "https://www.artwalk.com.br/meia-new-balance-performance-run-cano-longo-masculina-7b014-8-001/p",
@@ -15646,8 +17538,8 @@
           "t": "44",
           "p": 699.99,
           "c": 1099.99,
-          "x": null,
-          "a": false
+          "x": 699.99,
+          "a": true
         }
       ]
     },
@@ -16902,6 +18794,100 @@
           "c": 1499.99,
           "x": 1424.99,
           "a": true
+        }
+      ]
+    },
+    {
+      "id": "2048265",
+      "titulo": "Tênis New Balance 9060 Unissex",
+      "url": "https://www.artwalk.com.br/tenis-new-balance-9060-unissex-39640-7-300/p",
+      "ref": "39640-7-300",
+      "tipo": "/Tênis/Masculino/New Balance/ Tênis",
+      "tags": [],
+      "publicado": "2026-06-23T00:00:00Z",
+      "imagens": [
+        "https://artwalk.vteximg.com.br/arquivos/ids/651750/39640-7-300-1-800x1000.jpg?v=639216289165270000",
+        "https://artwalk.vteximg.com.br/arquivos/ids/651751/39640-7-300-2-800x1000.jpg?v=639216289165570000",
+        "https://artwalk.vteximg.com.br/arquivos/ids/651752/39640-7-300-3-800x1000.jpg?v=639216289165570000",
+        "https://artwalk.vteximg.com.br/arquivos/ids/651753/39640-7-300-4-800x1000.jpg?v=639216289165570000"
+      ],
+      "variantes": [
+        {
+          "t": "34",
+          "p": 1299.99,
+          "c": 1299.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "35",
+          "p": 1299.99,
+          "c": 1299.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "36",
+          "p": 1299.99,
+          "c": 1299.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "37",
+          "p": 1299.99,
+          "c": 1299.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "38",
+          "p": 1299.99,
+          "c": 1299.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "39",
+          "p": 1299.99,
+          "c": 1299.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "40",
+          "p": 1299.99,
+          "c": 1299.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "41",
+          "p": 1299.99,
+          "c": 1299.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "42",
+          "p": 1299.99,
+          "c": 1299.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "43",
+          "p": 1299.99,
+          "c": 1299.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "44",
+          "p": 1299.99,
+          "c": 1299.99,
+          "x": null,
+          "a": false
         }
       ]
     },
@@ -18190,8 +20176,8 @@
           "t": "41",
           "p": 749.99,
           "c": 749.99,
-          "x": null,
-          "a": false
+          "x": 712.49,
+          "a": true
         },
         {
           "t": "42",
@@ -18242,8 +20228,8 @@
           "t": "35",
           "p": 749.99,
           "c": 749.99,
-          "x": 712.49,
-          "a": true
+          "x": null,
+          "a": false
         },
         {
           "t": "36",
@@ -19291,6 +21277,100 @@
         },
         {
           "t": "44",
+          "p": 1299.99,
+          "c": 1299.99,
+          "x": null,
+          "a": false
+        }
+      ]
+    },
+    {
+      "id": "2049310",
+      "titulo": "Tênis New Balance 9060 Unissex",
+      "url": "https://www.artwalk.com.br/tenis-new-balance-9060-unissex-39641-6-100/p",
+      "ref": "39641-6-100",
+      "tipo": "/Tênis/Masculino/New Balance/ Tênis",
+      "tags": [],
+      "publicado": "2026-09-17T00:00:00Z",
+      "imagens": [
+        "https://artwalk.vteximg.com.br/arquivos/ids/678809/39641-6-100-1-800x1000.jpg?v=639268952025570000",
+        "https://artwalk.vteximg.com.br/arquivos/ids/678810/39641-6-100-2-800x1000.jpg?v=639268952025700000",
+        "https://artwalk.vteximg.com.br/arquivos/ids/678811/39641-6-100-3-800x1000.jpg?v=639268952025870000",
+        "https://artwalk.vteximg.com.br/arquivos/ids/678812/39641-6-100-4-800x1000.jpg?v=639268952025870000"
+      ],
+      "variantes": [
+        {
+          "t": "43",
+          "p": 1299.99,
+          "c": 1299.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "44",
+          "p": 1299.99,
+          "c": 1299.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "34",
+          "p": 1299.99,
+          "c": 1299.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "35",
+          "p": 1299.99,
+          "c": 1299.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "36",
+          "p": 1299.99,
+          "c": 1299.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "37",
+          "p": 1299.99,
+          "c": 1299.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "38",
+          "p": 1299.99,
+          "c": 1299.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "39",
+          "p": 1299.99,
+          "c": 1299.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "40",
+          "p": 1299.99,
+          "c": 1299.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "41",
+          "p": 1299.99,
+          "c": 1299.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "42",
           "p": 1299.99,
           "c": 1299.99,
           "x": null,
