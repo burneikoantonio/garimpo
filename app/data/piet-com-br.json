@@ -2,8 +2,75 @@
   "marca": "Piet",
   "loja": "Site Piet",
   "site": "piet.com.br",
-  "atualizado": "2026-12-08T12:07:06Z",
+  "atualizado": "2026-12-08T21:59:01Z",
   "produtos": [
+    {
+      "id": "9790868979941",
+      "titulo": "Camisa Rugby Manga Longa",
+      "url": "https://piet.com.br/products/long-sleeve-rugby-shirt-striped",
+      "ref": "",
+      "tipo": "",
+      "tags": [
+        "FW26"
+      ],
+      "publicado": "2026-12-08T15:07:56-03:00",
+      "imagens": [
+        "https://cdn.shopify.com/s/files/1/0628/0999/7541/files/Polo_Listrado_Verde_e_Marinho.png?v=1796753249",
+        "https://cdn.shopify.com/s/files/1/0628/0999/7541/files/Piet_494.jpg?v=1796385683",
+        "https://cdn.shopify.com/s/files/1/0628/0999/7541/files/Piet_232.jpg?v=1796385683",
+        "https://cdn.shopify.com/s/files/1/0628/0999/7541/files/Camisa_Rugby_Listrada_com_Patches_Vintage.png?v=1796753250"
+      ],
+      "variantes": [
+        {
+          "t": "PP | XS",
+          "p": 699.90,
+          "c": 699.90,
+          "a": false
+        },
+        {
+          "t": "P | S",
+          "p": 699.90,
+          "c": 699.90,
+          "a": false
+        },
+        {
+          "t": "M | M",
+          "p": 699.90,
+          "c": 699.90,
+          "a": false
+        },
+        {
+          "t": "G | L",
+          "p": 699.90,
+          "c": 699.90,
+          "a": false
+        },
+        {
+          "t": "XG | XL",
+          "p": 699.90,
+          "c": 699.90,
+          "a": false
+        },
+        {
+          "t": "2XG | 2XL",
+          "p": 699.90,
+          "c": 699.90,
+          "a": false
+        },
+        {
+          "t": "3XG | 3XL",
+          "p": 699.90,
+          "c": 699.90,
+          "a": false
+        },
+        {
+          "t": "4XG | 4XL",
+          "p": 699.90,
+          "c": 699.90,
+          "a": false
+        }
+      ]
+    },
     {
       "id": "9790869438693",
       "titulo": "Camiseta Dialog - Bone White",
@@ -427,7 +494,7 @@
           "t": "PP | XS",
           "p": 299.90,
           "c": 299.90,
-          "a": false
+          "a": true
         },
         {
           "t": "P | S",
@@ -579,7 +646,7 @@
           "t": "G | L",
           "p": 299.90,
           "c": 299.90,
-          "a": true
+          "a": false
         },
         {
           "t": "XG | XL",
@@ -762,7 +829,7 @@
           "t": "PP | XS",
           "p": 349.90,
           "c": 349.90,
-          "a": true
+          "a": false
         },
         {
           "t": "P | S",
@@ -1437,7 +1504,7 @@
           "t": "4XG | 4XL",
           "p": 299.90,
           "c": 299.90,
-          "a": false
+          "a": true
         }
       ]
     },
@@ -1507,7 +1574,7 @@
           "t": "4XG | 4XL",
           "p": 319.90,
           "c": 319.90,
-          "a": false
+          "a": true
         }
       ]
     },
@@ -1765,7 +1832,7 @@
           "t": "Default Title",
           "p": 249.90,
           "c": 249.90,
-          "a": false
+          "a": true
         }
       ]
     },
@@ -2184,7 +2251,7 @@
           "t": "G | L",
           "p": 629.90,
           "c": 629.90,
-          "a": false
+          "a": true
         },
         {
           "t": "XG | XL",
@@ -2240,7 +2307,7 @@
           "t": "P | S",
           "p": 279.90,
           "c": 279.90,
-          "a": false
+          "a": true
         },
         {
           "t": "M | M",
@@ -2252,7 +2319,7 @@
           "t": "G | L",
           "p": 279.90,
           "c": 279.90,
-          "a": false
+          "a": true
         },
         {
           "t": "XG | XL",
@@ -2320,7 +2387,7 @@
           "t": "G | L",
           "p": 279.90,
           "c": 279.90,
-          "a": false
+          "a": true
         },
         {
           "t": "XG | XL",
@@ -2460,7 +2527,7 @@
           "t": "G | L",
           "p": 349.90,
           "c": 349.90,
-          "a": false
+          "a": true
         },
         {
           "t": "XG | XL",
@@ -2793,7 +2860,7 @@
           "t": "P | S",
           "p": 549.90,
           "c": 549.90,
-          "a": false
+          "a": true
         },
         {
           "t": "M | M",
@@ -2935,7 +3002,7 @@
           "t": "40BR | 30US",
           "p": 1399.90,
           "c": 1399.90,
-          "a": false
+          "a": true
         },
         {
           "t": "42BR | 32US",
@@ -3133,7 +3200,7 @@
           "t": "36BR | 26US",
           "p": 899.90,
           "c": 899.90,
-          "a": false
+          "a": true
         },
         {
           "t": "38BR | 28US",
@@ -4073,7 +4140,7 @@
           "t": "Default Title",
           "p": 249.90,
           "c": 249.90,
-          "a": false
+          "a": true
         }
       ]
     },
@@ -4097,7 +4164,7 @@
           "t": "Default Title",
           "p": 249.90,
           "c": 249.90,
-          "a": false
+          "a": true
         }
       ]
     },
@@ -4128,19 +4195,19 @@
           "t": "M",
           "p": 599.90,
           "c": 599.90,
-          "a": false
+          "a": true
         },
         {
           "t": "G | L",
           "p": 599.90,
           "c": 599.90,
-          "a": false
+          "a": true
         },
         {
           "t": "XG | XL",
           "p": 599.90,
           "c": 599.90,
-          "a": false
+          "a": true
         },
         {
           "t": "2XG | 2XL",
@@ -4252,7 +4319,7 @@
           "t": "XG | XL",
           "p": 599.90,
           "c": 599.90,
-          "a": false
+          "a": true
         },
         {
           "t": "2XG | 2XL",
@@ -4295,7 +4362,7 @@
           "t": "M | M",
           "p": 279.90,
           "c": 279.90,
-          "a": false
+          "a": true
         },
         {
           "t": "G | L",
@@ -4307,7 +4374,7 @@
           "t": "XG | XL",
           "p": 279.90,
           "c": 279.90,
-          "a": false
+          "a": true
         },
         {
           "t": "2XG | 2XL",
@@ -4360,19 +4427,19 @@
           "t": "M | M",
           "p": 279.90,
           "c": 279.90,
-          "a": false
+          "a": true
         },
         {
           "t": "G | L",
           "p": 279.90,
           "c": 279.90,
-          "a": false
+          "a": true
         },
         {
           "t": "XG | XL",
           "p": 279.90,
           "c": 279.90,
-          "a": false
+          "a": true
         },
         {
           "t": "2XG | 2XL",
@@ -4437,7 +4504,7 @@
           "t": "XG | XL",
           "p": 299.90,
           "c": 299.90,
-          "a": false
+          "a": true
         },
         {
           "t": "2XG | 2XL",
@@ -6398,7 +6465,7 @@
           "t": "G | L",
           "p": 279.90,
           "c": 279.90,
-          "a": false
+          "a": true
         },
         {
           "t": "XG | XL",
@@ -6486,7 +6553,7 @@
           "t": "3XG | 3XL",
           "p": 399.90,
           "c": 399.90,
-          "a": false
+          "a": true
         },
         {
           "t": "4XG | 4XL",
@@ -7099,7 +7166,7 @@
           "t": "XG | XL",
           "p": 799.90,
           "c": 799.90,
-          "a": false
+          "a": true
         },
         {
           "t": "2XG | 2XL",
@@ -7450,7 +7517,7 @@
           "t": "XG | XL",
           "p": 2199.90,
           "c": 2199.90,
-          "a": false
+          "a": true
         },
         {
           "t": "2XG | 2XL",
@@ -7462,7 +7529,7 @@
           "t": "PP/XS",
           "p": 2199.90,
           "c": 2199.90,
-          "a": false
+          "a": true
         }
       ]
     },

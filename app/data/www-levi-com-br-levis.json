@@ -2,7 +2,7 @@
   "marca": "Levi's",
   "loja": "Site Levi's",
   "site": "www.levi.com.br",
-  "atualizado": "2026-12-08T11:57:12Z",
+  "atualizado": "2026-12-08T21:49:06Z",
   "produtos": [
     {
       "id": "10121",
@@ -196,10 +196,10 @@
         },
         {
           "t": "38X32 USA | 48 BR",
-          "p": 140.97,
+          "p": 469.9,
           "c": 469.9,
-          "x": 140.97,
-          "a": true
+          "x": null,
+          "a": false
         },
         {
           "t": "42X34 USA | 52 BR",
@@ -1049,8 +1049,8 @@
           "t": " 33X34 USA | 42 BR",
           "p": 429.9,
           "c": 429.9,
-          "x": null,
-          "a": false
+          "x": 429.9,
+          "a": true
         },
         {
           "t": " 34X34 USA | 44 BR",
@@ -1283,8 +1283,8 @@
           "t": "36X34 USA | 46 BR",
           "p": 399.95,
           "c": 799.9,
-          "x": null,
-          "a": false
+          "x": 399.95,
+          "a": true
         },
         {
           "t": "38X34 USA | 48 BR",

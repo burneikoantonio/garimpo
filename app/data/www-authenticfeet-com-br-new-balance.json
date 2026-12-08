@@ -2,7 +2,7 @@
   "marca": "New Balance",
   "loja": "Authentic Feet",
   "site": "www.authenticfeet.com.br",
-  "atualizado": "2026-12-08T11:59:09Z",
+  "atualizado": "2026-12-08T21:51:03Z",
   "produtos": [
     {
       "id": "48602",
@@ -387,6 +387,124 @@
         {
           "t": "40",
           "p": 499.99,
+          "c": 499.99,
+          "x": null,
+          "a": false
+        }
+      ]
+    },
+    {
+      "id": "52325",
+      "titulo": "Tênis New Balance Ct302 Unissex",
+      "url": "https://www.authenticfeet.com.br/tenis-new-balance-ct302-unissex-c302v-a-100/p",
+      "ref": "C302V-A-100",
+      "tipo": "/Tênis/Masculino/New Balance/ Tênis",
+      "tags": [],
+      "publicado": "2023-12-15T00:00:00Z",
+      "imagens": [
+        "https://authenticfeet.vteximg.com.br/arquivos/ids/418220/C302V-A-100-1.png?v=638481818175930000",
+        "https://authenticfeet.vteximg.com.br/arquivos/ids/418221/C302V-A-100-2.jpg?v=638481818444670000",
+        "https://authenticfeet.vteximg.com.br/arquivos/ids/418222/C302V-A-100-3.jpg?v=638481818973230000",
+        "https://authenticfeet.vteximg.com.br/arquivos/ids/418223/C302V-A-100-4.jpg?v=638481819412230000"
+      ],
+      "variantes": [
+        {
+          "t": "36",
+          "p": 329.99,
+          "c": 329.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "37",
+          "p": 329.99,
+          "c": 329.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "38",
+          "p": 329.99,
+          "c": 329.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "39",
+          "p": 329.99,
+          "c": 329.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "40",
+          "p": 329.99,
+          "c": 329.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "41",
+          "p": 329.99,
+          "c": 329.99,
+          "x": null,
+          "a": false
+        }
+      ]
+    },
+    {
+      "id": "52326",
+      "titulo": "Tênis New Balance Ct302 Unissex",
+      "url": "https://www.authenticfeet.com.br/tenis-new-balance-ct302-c302v-b-100/p",
+      "ref": "C302V-B-100",
+      "tipo": "/Tênis/Masculino/New Balance/ Tênis",
+      "tags": [],
+      "publicado": "2023-12-15T00:00:00Z",
+      "imagens": [
+        "https://authenticfeet.vteximg.com.br/arquivos/ids/418214/C302V-B-100-1.png?v=638481790952170000",
+        "https://authenticfeet.vteximg.com.br/arquivos/ids/418215/C302V-B-100-2.jpg?v=638481791153030000",
+        "https://authenticfeet.vteximg.com.br/arquivos/ids/418216/C302V-B-100-3.jpg?v=638481791264730000",
+        "https://authenticfeet.vteximg.com.br/arquivos/ids/418217/C302V-B-100-4.jpg?v=638481791434770000"
+      ],
+      "variantes": [
+        {
+          "t": "36",
+          "p": 249.99,
+          "c": 499.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "37",
+          "p": 249.99,
+          "c": 499.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "38",
+          "p": 249.99,
+          "c": 499.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "39",
+          "p": 249.99,
+          "c": 499.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "40",
+          "p": 249.99,
+          "c": 499.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "41",
+          "p": 249.99,
           "c": 499.99,
           "x": null,
           "a": false
@@ -5650,8 +5768,8 @@
           "t": "42",
           "p": 799.99,
           "c": 1099.99,
-          "x": 799.99,
-          "a": true
+          "x": null,
+          "a": false
         },
         {
           "t": "43",
@@ -5714,7 +5832,7 @@
       "variantes": [
         {
           "t": "38",
-          "p": 549.99,
+          "p": 699.99,
           "c": 1099.99,
           "x": null,
           "a": false
@@ -5728,10 +5846,10 @@
         },
         {
           "t": "40",
-          "p": 549.99,
+          "p": 699.99,
           "c": 1099.99,
-          "x": null,
-          "a": false
+          "x": 699.99,
+          "a": true
         },
         {
           "t": "41",
@@ -5968,7 +6086,7 @@
         },
         {
           "t": "43",
-          "p": 499.99,
+          "p": 599.99,
           "c": 999.99,
           "x": null,
           "a": false
@@ -7078,7 +7196,7 @@
         },
         {
           "t": "40",
-          "p": 599.99,
+          "p": 499.99,
           "c": 999.99,
           "x": null,
           "a": false
@@ -10080,8 +10198,8 @@
           "t": "45",
           "p": 699.99,
           "c": 1099.99,
-          "x": null,
-          "a": false
+          "x": 699.99,
+          "a": true
         },
         {
           "t": "46",
@@ -11222,7 +11340,7 @@
         },
         {
           "t": "41",
-          "p": 399.99,
+          "p": 599.99,
           "c": 799.99,
           "x": null,
           "a": false
@@ -12266,8 +12384,8 @@
           "t": "36",
           "p": 1299.99,
           "c": 1299.99,
-          "x": null,
-          "a": false
+          "x": 1234.99,
+          "a": true
         },
         {
           "t": "37",
@@ -13015,8 +13133,8 @@
           "t": "41",
           "p": 749.99,
           "c": 749.99,
-          "x": null,
-          "a": false
+          "x": 712.49,
+          "a": true
         },
         {
           "t": "42",
@@ -14294,8 +14412,8 @@
           "t": "37",
           "p": 1299.99,
           "c": 1299.99,
-          "x": 1234.99,
-          "a": true
+          "x": null,
+          "a": false
         },
         {
           "t": "38",
