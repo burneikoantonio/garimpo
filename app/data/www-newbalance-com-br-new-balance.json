@@ -2,7 +2,7 @@
   "marca": "New Balance",
   "loja": "Site New Balance",
   "site": "www.newbalance.com.br",
-  "atualizado": "2026-12-07T21:53:55Z",
+  "atualizado": "2026-12-08T11:57:09Z",
   "produtos": [
     {
       "id": "1100319",
@@ -30,8 +30,8 @@
           "t": "35",
           "p": 1299.99,
           "c": 1299.99,
-          "x": null,
-          "a": false
+          "x": 1299.99,
+          "a": true
         },
         {
           "t": "36",
@@ -59,7 +59,7 @@
           "p": 1299.99,
           "c": 1299.99,
           "x": 1299.99,
-          "a": false
+          "a": true
         },
         {
           "t": "40",
@@ -853,6 +853,110 @@
       ]
     },
     {
+      "id": "1177166",
+      "titulo": "Shorts Run Club - 7\" Masculino",
+      "url": "https://www.newbalance.com.br/shorts-run-club---7--masculino-1177166/p",
+      "ref": "MS41283_GT_1177166",
+      "tipo": "/Confecção/Shorts/ ",
+      "tags": [],
+      "publicado": "2024-01-01T00:00:00Z",
+      "imagens": [
+        "https://newbrasil.vteximg.com.br/arquivos/ids/213489/MS41283_GT.jpg?v=639186769319870000",
+        "https://newbrasil.vteximg.com.br/arquivos/ids/213490/MS41283_GT.jpg?v=639186769319870000",
+        "https://newbrasil.vteximg.com.br/arquivos/ids/213491/MS41283_GT.jpg?v=639186769319870000",
+        "https://newbrasil.vteximg.com.br/arquivos/ids/213492/MS41283_GT.jpg?v=639186769319870000"
+      ],
+      "variantes": [
+        {
+          "t": "G",
+          "p": 349.99,
+          "c": 349.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "GG",
+          "p": 349.99,
+          "c": 349.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "M",
+          "p": 349.99,
+          "c": 349.99,
+          "x": 349.99,
+          "a": true
+        },
+        {
+          "t": "P",
+          "p": 349.99,
+          "c": 349.99,
+          "x": 349.99,
+          "a": false
+        },
+        {
+          "t": "2GG",
+          "p": 349.99,
+          "c": 349.99,
+          "x": null,
+          "a": false
+        }
+      ]
+    },
+    {
+      "id": "1177520",
+      "titulo": "Bermuda Essentials Masculina",
+      "url": "https://www.newbalance.com.br/bermuda-essentials-masculina-1177520/p",
+      "ref": "MS41520B_BK_1177520",
+      "tipo": "/Confecção/Bermuda/ ",
+      "tags": [],
+      "publicado": "2024-01-01T00:00:00Z",
+      "imagens": [
+        "https://newbrasil.vteximg.com.br/arquivos/ids/175103/MS41520B_BK.jpg?v=638810997123870000",
+        "https://newbrasil.vteximg.com.br/arquivos/ids/175104/MS41520B_BK.jpg?v=638810997123870000",
+        "https://newbrasil.vteximg.com.br/arquivos/ids/175105/MS41520B_BK.jpg?v=638810997123870000",
+        "https://newbrasil.vteximg.com.br/arquivos/ids/175106/MS41520B_BK.jpg?v=638810997123870000"
+      ],
+      "variantes": [
+        {
+          "t": "2GG",
+          "p": 139.99,
+          "c": 219.99,
+          "x": 139.99,
+          "a": false
+        },
+        {
+          "t": "G",
+          "p": 139.99,
+          "c": 219.99,
+          "x": 139.99,
+          "a": true
+        },
+        {
+          "t": "GG",
+          "p": 139.99,
+          "c": 219.99,
+          "x": 139.99,
+          "a": true
+        },
+        {
+          "t": "M",
+          "p": 139.99,
+          "c": 219.99,
+          "x": 139.99,
+          "a": true
+        },
+        {
+          "t": "P",
+          "p": 139.99,
+          "c": 219.99,
+          "x": 139.99,
+          "a": true
+        }
+      ]
+    },
+    {
       "id": "1180382",
       "titulo": "Tênis New Balance Bb80 Unisex",
       "url": "https://www.newbalance.com.br/tenis-new-balance-bb80-unisex-1180382/p",
@@ -871,8 +975,8 @@
           "t": "38",
           "p": 399.99,
           "c": 399.99,
-          "x": 399.99,
-          "a": true
+          "x": null,
+          "a": false
         },
         {
           "t": "39",
@@ -892,8 +996,8 @@
           "t": "41",
           "p": 399.99,
           "c": 399.99,
-          "x": 399.99,
-          "a": true
+          "x": null,
+          "a": false
         },
         {
           "t": "42",
@@ -973,7 +1077,7 @@
           "p": 549.99,
           "c": 549.99,
           "x": 549.99,
-          "a": true
+          "a": false
         },
         {
           "t": "40",
@@ -1080,8 +1184,8 @@
           "t": "41",
           "p": 399.99,
           "c": 549.99,
-          "x": 399.99,
-          "a": true
+          "x": null,
+          "a": false
         },
         {
           "t": "42",
@@ -1279,6 +1383,110 @@
           "p": 299.99,
           "c": 299.99,
           "x": 299.99,
+          "a": true
+        }
+      ]
+    },
+    {
+      "id": "1234707",
+      "titulo": "Calça Athletics Tapared Masculina",
+      "url": "https://www.newbalance.com.br/calca-athletics-tapared-masculina-1234707/p",
+      "ref": "MP43554_SOT_1234707",
+      "tipo": "/Confecção/Calça/ ",
+      "tags": [],
+      "publicado": "2024-07-01T00:00:00Z",
+      "imagens": [
+        "https://newbrasil.vteximg.com.br/arquivos/ids/173718/MP43554_SOT.jpg?v=638814718711670000",
+        "https://newbrasil.vteximg.com.br/arquivos/ids/173719/MP43554_SOT.jpg?v=638814718711670000",
+        "https://newbrasil.vteximg.com.br/arquivos/ids/173720/MP43554_SOT.jpg?v=638814718711800000",
+        "https://newbrasil.vteximg.com.br/arquivos/ids/173721/MP43554_SOT.jpg?v=638814718711800000"
+      ],
+      "variantes": [
+        {
+          "t": "2GG",
+          "p": 449.99,
+          "c": 599.99,
+          "x": 449.99,
+          "a": true
+        },
+        {
+          "t": "G",
+          "p": 449.99,
+          "c": 599.99,
+          "x": 449.99,
+          "a": true
+        },
+        {
+          "t": "GG",
+          "p": 449.99,
+          "c": 599.99,
+          "x": 449.99,
+          "a": true
+        },
+        {
+          "t": "M",
+          "p": 449.99,
+          "c": 599.99,
+          "x": 449.99,
+          "a": true
+        },
+        {
+          "t": "P",
+          "p": 449.99,
+          "c": 599.99,
+          "x": 449.99,
+          "a": true
+        }
+      ]
+    },
+    {
+      "id": "1234722",
+      "titulo": "Calça Athletics Tapared Masculina",
+      "url": "https://www.newbalance.com.br/calca-athletics-tapared-masculina-1234722/p",
+      "ref": "MP43554_BK_1234722",
+      "tipo": "/Confecção/Calça/ ",
+      "tags": [],
+      "publicado": "2024-07-01T00:00:00Z",
+      "imagens": [
+        "https://newbrasil.vteximg.com.br/arquivos/ids/173021/MP43554_BK.jpg?v=638814717209330000",
+        "https://newbrasil.vteximg.com.br/arquivos/ids/173022/MP43554_BK.jpg?v=638814717209330000",
+        "https://newbrasil.vteximg.com.br/arquivos/ids/173023/MP43554_BK.jpg?v=638814717209330000",
+        "https://newbrasil.vteximg.com.br/arquivos/ids/173024/MP43554_BK.jpg?v=638814717209500000"
+      ],
+      "variantes": [
+        {
+          "t": "2GG",
+          "p": 599.99,
+          "c": 599.99,
+          "x": 599.99,
+          "a": true
+        },
+        {
+          "t": "G",
+          "p": 599.99,
+          "c": 599.99,
+          "x": 599.99,
+          "a": true
+        },
+        {
+          "t": "GG",
+          "p": 599.99,
+          "c": 599.99,
+          "x": 599.99,
+          "a": true
+        },
+        {
+          "t": "M",
+          "p": 599.99,
+          "c": 599.99,
+          "x": 599.99,
+          "a": true
+        },
+        {
+          "t": "P",
+          "p": 599.99,
+          "c": 599.99,
+          "x": 599.99,
           "a": true
         }
       ]
@@ -2029,8 +2237,8 @@
           "t": "41",
           "p": 1899.99,
           "c": 1899.99,
-          "x": null,
-          "a": false
+          "x": 1899.99,
+          "a": true
         },
         {
           "t": "42",
@@ -2895,7 +3103,7 @@
           "p": 399.99,
           "c": 549.99,
           "x": 399.99,
-          "a": true
+          "a": false
         },
         {
           "t": "39",
@@ -3794,100 +4002,6 @@
       ]
     },
     {
-      "id": "1323540",
-      "titulo": "Tênis New Balance 370v1 Unisex",
-      "url": "https://www.newbalance.com.br/tenis-new-balance-370v1-unisex-1323540/p",
-      "ref": "370_U370BCT_1323540",
-      "tipo": "/Calçado/Tênis/ ",
-      "tags": [],
-      "publicado": "2025-07-01T00:00:00Z",
-      "imagens": [
-        "https://newbrasil.vteximg.com.br/arquivos/ids/190942/370_U370BCT.jpg?v=639282767407430000",
-        "https://newbrasil.vteximg.com.br/arquivos/ids/190943/370_U370BCT.jpg?v=639282767407570000",
-        "https://newbrasil.vteximg.com.br/arquivos/ids/190944/370_U370BCT.jpg?v=639282767407570000",
-        "https://newbrasil.vteximg.com.br/arquivos/ids/190945/370_U370BCT.jpg?v=639282767407570000"
-      ],
-      "variantes": [
-        {
-          "t": "34",
-          "p": 429.99,
-          "c": 499.99,
-          "x": 429.99,
-          "a": true
-        },
-        {
-          "t": "35",
-          "p": 429.99,
-          "c": 499.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "36",
-          "p": 429.99,
-          "c": 499.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "37",
-          "p": 429.99,
-          "c": 499.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "38",
-          "p": 429.99,
-          "c": 499.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "39",
-          "p": 429.99,
-          "c": 499.99,
-          "x": 429.99,
-          "a": true
-        },
-        {
-          "t": "40",
-          "p": 429.99,
-          "c": 499.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "41",
-          "p": 429.99,
-          "c": 499.99,
-          "x": 429.99,
-          "a": true
-        },
-        {
-          "t": "42",
-          "p": 429.99,
-          "c": 499.99,
-          "x": 429.99,
-          "a": true
-        },
-        {
-          "t": "43",
-          "p": 429.99,
-          "c": 499.99,
-          "x": 429.99,
-          "a": true
-        },
-        {
-          "t": "44",
-          "p": 429.99,
-          "c": 499.99,
-          "x": 429.99,
-          "a": true
-        }
-      ]
-    },
-    {
       "id": "1323588",
       "titulo": "Tênis New Balance 480 Low Unisex",
       "url": "https://www.newbalance.com.br/tenis-new-balance-480-low-unisex-1323588/p",
@@ -4730,7 +4844,7 @@
           "t": "40",
           "p": 1299.99,
           "c": 1299.99,
-          "x": null,
+          "x": 1299.99,
           "a": false
         },
         {
@@ -5760,8 +5874,8 @@
           "t": "39",
           "p": 999.99,
           "c": 2299.99,
-          "x": null,
-          "a": false
+          "x": 999.99,
+          "a": true
         },
         {
           "t": "40",
@@ -6097,100 +6211,6 @@
       ]
     },
     {
-      "id": "1348033",
-      "titulo": "Tênis New Balance 530 Unisex",
-      "url": "https://www.newbalance.com.br/tenis-new-balance-530-unisex-1348033/p",
-      "ref": "UR530_U5302NU_1348033",
-      "tipo": "/Calçado/Tênis/ ",
-      "tags": [],
-      "publicado": "2026-01-01T00:00:00Z",
-      "imagens": [
-        "https://newbrasil.vteximg.com.br/arquivos/ids/212195/UR530_U5302NU.jpg?v=639240640248000000",
-        "https://newbrasil.vteximg.com.br/arquivos/ids/212196/UR530_U5302NU.jpg?v=639240640248000000",
-        "https://newbrasil.vteximg.com.br/arquivos/ids/212197/UR530_U5302NU.jpg?v=639240640248000000",
-        "https://newbrasil.vteximg.com.br/arquivos/ids/212198/UR530_U5302NU.jpg?v=639240640248130000"
-      ],
-      "variantes": [
-        {
-          "t": "34",
-          "p": 749.99,
-          "c": 749.99,
-          "x": 749.99,
-          "a": true
-        },
-        {
-          "t": "35",
-          "p": 749.99,
-          "c": 749.99,
-          "x": 749.99,
-          "a": true
-        },
-        {
-          "t": "36",
-          "p": 749.99,
-          "c": 749.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "37",
-          "p": 749.99,
-          "c": 749.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "38",
-          "p": 749.99,
-          "c": 749.99,
-          "x": 749.99,
-          "a": true
-        },
-        {
-          "t": "39",
-          "p": 749.99,
-          "c": 749.99,
-          "x": 749.99,
-          "a": true
-        },
-        {
-          "t": "40",
-          "p": 749.99,
-          "c": 749.99,
-          "x": 749.99,
-          "a": true
-        },
-        {
-          "t": "41",
-          "p": 749.99,
-          "c": 749.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "42",
-          "p": 749.99,
-          "c": 749.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "43",
-          "p": 749.99,
-          "c": 749.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "44",
-          "p": 749.99,
-          "c": 749.99,
-          "x": 749.99,
-          "a": true
-        }
-      ]
-    },
-    {
       "id": "1348038",
       "titulo": "Tênis New Balance 530 Unisex",
       "url": "https://www.newbalance.com.br/tenis-new-balance-530-unisex-1348038/p",
@@ -6453,8 +6473,8 @@
           "t": "42",
           "p": 749.99,
           "c": 749.99,
-          "x": null,
-          "a": false
+          "x": 749.99,
+          "a": true
         },
         {
           "t": "43",
@@ -6837,7 +6857,7 @@
           "p": 1299.99,
           "c": 1299.99,
           "x": 1299.99,
-          "a": true
+          "a": false
         },
         {
           "t": "44",
@@ -7793,8 +7813,8 @@
           "t": "40",
           "p": 799.99,
           "c": 999.99,
-          "x": 799.99,
-          "a": true
+          "x": null,
+          "a": false
         },
         {
           "t": "41",
@@ -8949,8 +8969,8 @@
           "t": "38",
           "p": 499.99,
           "c": 699.99,
-          "x": 499.99,
-          "a": true
+          "x": null,
+          "a": false
         },
         {
           "t": "39",
@@ -8963,8 +8983,8 @@
           "t": "40",
           "p": 499.99,
           "c": 699.99,
-          "x": 499.99,
-          "a": true
+          "x": null,
+          "a": false
         },
         {
           "t": "41",
@@ -8984,15 +9004,15 @@
           "t": "43",
           "p": 499.99,
           "c": 699.99,
-          "x": 499.99,
-          "a": true
+          "x": null,
+          "a": false
         },
         {
           "t": "44",
           "p": 499.99,
           "c": 699.99,
-          "x": 499.99,
-          "a": true
+          "x": null,
+          "a": false
         }
       ]
     },
@@ -9877,6 +9897,100 @@
       ]
     },
     {
+      "id": "1349058",
+      "titulo": "Tênis New Balance 1890 Unisex",
+      "url": "https://www.newbalance.com.br/tenis-new-balance-1890-unisex-1349058/p",
+      "ref": "U1890_U18907NG_1349058",
+      "tipo": "/Calçado/Tênis/ ",
+      "tags": [],
+      "publicado": "2026-04-06T00:00:00Z",
+      "imagens": [
+        "https://newbrasil.vteximg.com.br/arquivos/ids/218947/U1890_U18907NG.jpg?v=639166017698600000",
+        "https://newbrasil.vteximg.com.br/arquivos/ids/218948/U1890_U18907NG.jpg?v=639166017729630000",
+        "https://newbrasil.vteximg.com.br/arquivos/ids/218949/U1890_U18907NG.jpg?v=639166017771200000",
+        "https://newbrasil.vteximg.com.br/arquivos/ids/218950/U1890_U18907NG.jpg?v=639166017802400000"
+      ],
+      "variantes": [
+        {
+          "t": "34",
+          "p": 1299.99,
+          "c": 1399.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "35",
+          "p": 1299.99,
+          "c": 1399.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "36",
+          "p": 1299.99,
+          "c": 1399.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "37",
+          "p": 1299.99,
+          "c": 1399.99,
+          "x": 1299.99,
+          "a": true
+        },
+        {
+          "t": "38",
+          "p": 1299.99,
+          "c": 1399.99,
+          "x": 1299.99,
+          "a": true
+        },
+        {
+          "t": "39",
+          "p": 1299.99,
+          "c": 1399.99,
+          "x": 1299.99,
+          "a": true
+        },
+        {
+          "t": "40",
+          "p": 1299.99,
+          "c": 1399.99,
+          "x": 1299.99,
+          "a": true
+        },
+        {
+          "t": "41",
+          "p": 1299.99,
+          "c": 1399.99,
+          "x": 1299.99,
+          "a": true
+        },
+        {
+          "t": "42",
+          "p": 1299.99,
+          "c": 1399.99,
+          "x": 1299.99,
+          "a": true
+        },
+        {
+          "t": "43",
+          "p": 1299.99,
+          "c": 1399.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "44",
+          "p": 1299.99,
+          "c": 1399.99,
+          "x": 1299.99,
+          "a": true
+        }
+      ]
+    },
+    {
       "id": "1349202",
       "titulo": "Tênis New Balance 5030 Unisex",
       "url": "https://www.newbalance.com.br/tenis-new-balance-5030-unisex-1349202/p",
@@ -10347,8 +10461,8 @@
           "t": "38",
           "p": 329.99,
           "c": 399.99,
-          "x": 329.99,
-          "a": true
+          "x": null,
+          "a": false
         },
         {
           "t": "39",
@@ -10549,8 +10663,8 @@
           "t": "44",
           "p": 599.99,
           "c": 599.99,
-          "x": null,
-          "a": false
+          "x": 599.99,
+          "a": true
         }
       ]
     },
@@ -10856,7 +10970,7 @@
           "p": 499.99,
           "c": 499.99,
           "x": 499.99,
-          "a": true
+          "a": false
         },
         {
           "t": "43",
@@ -10864,6 +10978,100 @@
           "c": 499.99,
           "x": 499.99,
           "a": true
+        },
+        {
+          "t": "44",
+          "p": 499.99,
+          "c": 499.99,
+          "x": 499.99,
+          "a": true
+        }
+      ]
+    },
+    {
+      "id": "1349948",
+      "titulo": "Tênis New Balance 471 Unisex",
+      "url": "https://www.newbalance.com.br/tenis-new-balance-471-unisex-1349948/p",
+      "ref": "U471V1_U47125B_1349948",
+      "tipo": "/Calçado/Tênis/ ",
+      "tags": [],
+      "publicado": "2026-01-01T00:00:00Z",
+      "imagens": [
+        "https://newbrasil.vteximg.com.br/arquivos/ids/223441/U471V1_U47125B.jpg?v=639201550100630000",
+        "https://newbrasil.vteximg.com.br/arquivos/ids/223442/U471V1_U47125B.jpg?v=639201550100800000",
+        "https://newbrasil.vteximg.com.br/arquivos/ids/223443/U471V1_U47125B.jpg?v=639201550101100000",
+        "https://newbrasil.vteximg.com.br/arquivos/ids/223444/U471V1_U47125B.jpg?v=639201550101400000"
+      ],
+      "variantes": [
+        {
+          "t": "34",
+          "p": 499.99,
+          "c": 499.99,
+          "x": 499.99,
+          "a": true
+        },
+        {
+          "t": "35",
+          "p": 499.99,
+          "c": 499.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "36",
+          "p": 499.99,
+          "c": 499.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "37",
+          "p": 499.99,
+          "c": 499.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "38",
+          "p": 499.99,
+          "c": 499.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "39",
+          "p": 499.99,
+          "c": 499.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "40",
+          "p": 499.99,
+          "c": 499.99,
+          "x": 499.99,
+          "a": true
+        },
+        {
+          "t": "41",
+          "p": 499.99,
+          "c": 499.99,
+          "x": 499.99,
+          "a": true
+        },
+        {
+          "t": "42",
+          "p": 499.99,
+          "c": 499.99,
+          "x": 499.99,
+          "a": true
+        },
+        {
+          "t": "43",
+          "p": 499.99,
+          "c": 499.99,
+          "x": 499.99,
+          "a": false
         },
         {
           "t": "44",
@@ -11224,8 +11432,8 @@
           "t": "41",
           "p": 599.99,
           "c": 599.99,
-          "x": 599.99,
-          "a": true
+          "x": null,
+          "a": false
         },
         {
           "t": "42",
@@ -11246,100 +11454,6 @@
           "p": 599.99,
           "c": 599.99,
           "x": 599.99,
-          "a": true
-        }
-      ]
-    },
-    {
-      "id": "1350022",
-      "titulo": "Tênis New Balance 370v1 Unisex",
-      "url": "https://www.newbalance.com.br/tenis-new-balance-370v1-unisex-1350022/p",
-      "ref": "370_U370895_1350022",
-      "tipo": "/Calçado/Tênis/ ",
-      "tags": [],
-      "publicado": "2026-01-01T00:00:00Z",
-      "imagens": [
-        "https://newbrasil.vteximg.com.br/arquivos/ids/223289/370_U370895.jpg?v=639201550614600000",
-        "https://newbrasil.vteximg.com.br/arquivos/ids/223290/370_U370895.jpg?v=639201550614930000",
-        "https://newbrasil.vteximg.com.br/arquivos/ids/223291/370_U370895.jpg?v=639201550615100000",
-        "https://newbrasil.vteximg.com.br/arquivos/ids/223292/370_U370895.jpg?v=639201550615400000"
-      ],
-      "variantes": [
-        {
-          "t": "34",
-          "p": 429.99,
-          "c": 499.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "35",
-          "p": 429.99,
-          "c": 499.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "36",
-          "p": 429.99,
-          "c": 499.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "37",
-          "p": 429.99,
-          "c": 499.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "38",
-          "p": 429.99,
-          "c": 499.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "39",
-          "p": 429.99,
-          "c": 499.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "40",
-          "p": 429.99,
-          "c": 499.99,
-          "x": 429.99,
-          "a": true
-        },
-        {
-          "t": "41",
-          "p": 429.99,
-          "c": 499.99,
-          "x": 429.99,
-          "a": true
-        },
-        {
-          "t": "42",
-          "p": 429.99,
-          "c": 499.99,
-          "x": 429.99,
-          "a": true
-        },
-        {
-          "t": "43",
-          "p": 429.99,
-          "c": 499.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "44",
-          "p": 429.99,
-          "c": 499.99,
-          "x": 429.99,
           "a": true
         }
       ]
@@ -12115,8 +12229,8 @@
           "t": "42",
           "p": 399.99,
           "c": 499.99,
-          "x": null,
-          "a": false
+          "x": 399.99,
+          "a": true
         },
         {
           "t": "43",
@@ -12226,8 +12340,8 @@
           "t": "39",
           "p": 449.99,
           "c": 449.99,
-          "x": null,
-          "a": false
+          "x": 449.99,
+          "a": true
         },
         {
           "t": "40",
@@ -13819,6 +13933,58 @@
       ]
     },
     {
+      "id": "1355745",
+      "titulo": "Shorts Athletics Small Logo 5\" Masculino",
+      "url": "https://www.newbalance.com.br/shorts-athletics-small-logo-5--masculino-1355745/p",
+      "ref": "MS41511B_ABJ_1355745",
+      "tipo": "/Confecção/Shorts/ ",
+      "tags": [],
+      "publicado": "2026-02-01T00:00:00Z",
+      "imagens": [
+        "https://newbrasil.vteximg.com.br/arquivos/ids/226637/MS41511B_ABJ.jpg?v=639209329842130000",
+        "https://newbrasil.vteximg.com.br/arquivos/ids/226638/MS41511B_ABJ.jpg?v=639209329886130000",
+        "https://newbrasil.vteximg.com.br/arquivos/ids/226639/MS41511B_ABJ.jpg?v=639209329924830000",
+        "https://newbrasil.vteximg.com.br/arquivos/ids/226640/MS41511B_ABJ.jpg?v=639209329959730000"
+      ],
+      "variantes": [
+        {
+          "t": "2GG",
+          "p": 279.99,
+          "c": 279.99,
+          "x": 279.99,
+          "a": true
+        },
+        {
+          "t": "G",
+          "p": 279.99,
+          "c": 279.99,
+          "x": 279.99,
+          "a": true
+        },
+        {
+          "t": "GG",
+          "p": 279.99,
+          "c": 279.99,
+          "x": 279.99,
+          "a": true
+        },
+        {
+          "t": "M",
+          "p": 279.99,
+          "c": 279.99,
+          "x": 279.99,
+          "a": true
+        },
+        {
+          "t": "P",
+          "p": 279.99,
+          "c": 279.99,
+          "x": 279.99,
+          "a": true
+        }
+      ]
+    },
+    {
       "id": "1355746",
       "titulo": "Camiseta Track Masculina",
       "url": "https://www.newbalance.com.br/camiseta-track-masculina-1355746/p",
@@ -14209,7 +14375,7 @@
           "p": 399.99,
           "c": 399.99,
           "x": 399.99,
-          "a": true
+          "a": false
         },
         {
           "t": "GG",
@@ -14231,6 +14397,57 @@
           "c": 399.99,
           "x": 399.99,
           "a": true
+        }
+      ]
+    },
+    {
+      "id": "1356113",
+      "titulo": "Shorts Fast Days 7\" Masculino",
+      "url": "https://www.newbalance.com.br/shorts-fast-days-7--masculino-1356113/p",
+      "ref": "MB61I9X6B_GYM_1356113",
+      "tipo": "/Confecção/Shorts/ ",
+      "tags": [],
+      "publicado": "2026-03-01T00:00:00Z",
+      "imagens": [
+        "https://newbrasil.vteximg.com.br/arquivos/ids/220438/MB61I9X6B_GYM.jpg?v=639184202719170000",
+        "https://newbrasil.vteximg.com.br/arquivos/ids/220439/MB61I9X6B_GYM.jpg?v=639184202754730000",
+        "https://newbrasil.vteximg.com.br/arquivos/ids/220440/MB61I9X6B_GYM.jpg?v=639184202797700000"
+      ],
+      "variantes": [
+        {
+          "t": "2GG",
+          "p": 149.99,
+          "c": 249.99,
+          "x": 149.99,
+          "a": true
+        },
+        {
+          "t": "G",
+          "p": 149.99,
+          "c": 249.99,
+          "x": 149.99,
+          "a": true
+        },
+        {
+          "t": "GG",
+          "p": 149.99,
+          "c": 249.99,
+          "x": 149.99,
+          "a": true
+        },
+        {
+          "t": "M",
+          "p": 149.99,
+          "c": 249.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "P",
+          "p": 149.99,
+          "c": 249.99,
+          "x": null,
+          "a": false
         }
       ]
     },
@@ -14465,7 +14682,7 @@
           "p": 339.99,
           "c": 469.99,
           "x": 339.99,
-          "a": true
+          "a": false
         },
         {
           "t": "GG",
@@ -15185,8 +15402,8 @@
           "t": "G",
           "p": 599.99,
           "c": 599.99,
-          "x": 599.99,
-          "a": true
+          "x": null,
+          "a": false
         },
         {
           "t": "GG",
@@ -15422,7 +15639,7 @@
           "p": 749.99,
           "c": 749.99,
           "x": 749.99,
-          "a": true
+          "a": false
         },
         {
           "t": "40",
@@ -15488,7 +15705,7 @@
           "p": 249.99,
           "c": 249.99,
           "x": 249.99,
-          "a": true
+          "a": false
         },
         {
           "t": "GG",
@@ -15509,7 +15726,7 @@
           "p": 249.99,
           "c": 249.99,
           "x": 249.99,
-          "a": true
+          "a": false
         }
       ]
     },
@@ -15607,6 +15824,58 @@
           "c": 369.99,
           "x": 369.99,
           "a": true
+        },
+        {
+          "t": "P",
+          "p": 369.99,
+          "c": 369.99,
+          "x": 369.99,
+          "a": true
+        }
+      ]
+    },
+    {
+      "id": "1356580",
+      "titulo": "Shorts Rc Essential 5\" Masculino",
+      "url": "https://www.newbalance.com.br/shorts-rc-essential-5--masculino-1356580/p",
+      "ref": "MB6180TA_AA5_1356580",
+      "tipo": "/Confecção/Shorts/ ",
+      "tags": [],
+      "publicado": "2026-01-01T00:00:00Z",
+      "imagens": [
+        "https://newbrasil.vteximg.com.br/arquivos/ids/226346/MB6180TA_AA5.jpg?v=639207804181100000",
+        "https://newbrasil.vteximg.com.br/arquivos/ids/226347/MB6180TA_AA5.jpg?v=639207804220930000",
+        "https://newbrasil.vteximg.com.br/arquivos/ids/226348/MB6180TA_AA5.jpg?v=639207804263100000",
+        "https://newbrasil.vteximg.com.br/arquivos/ids/226349/MB6180TA_AA5.jpg?v=639207804305530000"
+      ],
+      "variantes": [
+        {
+          "t": "2GG",
+          "p": 369.99,
+          "c": 369.99,
+          "x": 369.99,
+          "a": false
+        },
+        {
+          "t": "G",
+          "p": 369.99,
+          "c": 369.99,
+          "x": 369.99,
+          "a": true
+        },
+        {
+          "t": "GG",
+          "p": 369.99,
+          "c": 369.99,
+          "x": 369.99,
+          "a": true
+        },
+        {
+          "t": "M",
+          "p": 369.99,
+          "c": 369.99,
+          "x": 369.99,
+          "a": false
         },
         {
           "t": "P",
@@ -15775,8 +16044,8 @@
           "t": "39",
           "p": 749.99,
           "c": 749.99,
-          "x": 749.99,
-          "a": true
+          "x": null,
+          "a": false
         },
         {
           "t": "40",
@@ -16545,21 +16814,21 @@
           "p": 1299.99,
           "c": 1299.99,
           "x": 1299.99,
-          "a": true
+          "a": false
         },
         {
           "t": "41",
           "p": 1299.99,
           "c": 1299.99,
-          "x": 1299.99,
-          "a": true
+          "x": null,
+          "a": false
         },
         {
           "t": "42",
           "p": 1299.99,
           "c": 1299.99,
           "x": 1299.99,
-          "a": true
+          "a": false
         },
         {
           "t": "43",
@@ -17332,50 +17601,50 @@
           "t": "38",
           "p": 699.99,
           "c": 699.99,
-          "x": 699.99,
-          "a": true
+          "x": null,
+          "a": false
         },
         {
           "t": "39",
           "p": 699.99,
           "c": 699.99,
-          "x": 699.99,
-          "a": true
+          "x": null,
+          "a": false
         },
         {
           "t": "40",
           "p": 699.99,
           "c": 699.99,
-          "x": 699.99,
-          "a": true
+          "x": null,
+          "a": false
         },
         {
           "t": "41",
           "p": 699.99,
           "c": 699.99,
-          "x": 699.99,
-          "a": true
+          "x": null,
+          "a": false
         },
         {
           "t": "42",
           "p": 699.99,
           "c": 699.99,
-          "x": 699.99,
-          "a": true
+          "x": null,
+          "a": false
         },
         {
           "t": "43",
           "p": 699.99,
           "c": 699.99,
-          "x": 699.99,
-          "a": true
+          "x": null,
+          "a": false
         },
         {
           "t": "44",
           "p": 699.99,
           "c": 699.99,
-          "x": 699.99,
-          "a": true
+          "x": null,
+          "a": false
         }
       ]
     },
@@ -17464,50 +17733,50 @@
           "t": "38",
           "p": 699.99,
           "c": 699.99,
-          "x": 699.99,
-          "a": true
+          "x": null,
+          "a": false
         },
         {
           "t": "39",
           "p": 699.99,
           "c": 699.99,
-          "x": 699.99,
-          "a": true
+          "x": null,
+          "a": false
         },
         {
           "t": "40",
           "p": 699.99,
           "c": 699.99,
-          "x": 699.99,
-          "a": true
+          "x": null,
+          "a": false
         },
         {
           "t": "41",
           "p": 699.99,
           "c": 699.99,
-          "x": 699.99,
-          "a": true
+          "x": null,
+          "a": false
         },
         {
           "t": "42",
           "p": 699.99,
           "c": 699.99,
-          "x": 699.99,
-          "a": true
+          "x": null,
+          "a": false
         },
         {
           "t": "43",
           "p": 699.99,
           "c": 699.99,
-          "x": 699.99,
-          "a": true
+          "x": null,
+          "a": false
         },
         {
           "t": "44",
           "p": 699.99,
           "c": 699.99,
-          "x": 699.99,
-          "a": true
+          "x": null,
+          "a": false
         }
       ]
     },
@@ -17530,50 +17799,50 @@
           "t": "38",
           "p": 599.99,
           "c": 599.99,
-          "x": 599.99,
-          "a": true
+          "x": null,
+          "a": false
         },
         {
           "t": "39",
           "p": 599.99,
           "c": 599.99,
-          "x": 599.99,
-          "a": true
+          "x": null,
+          "a": false
         },
         {
           "t": "40",
           "p": 599.99,
           "c": 599.99,
-          "x": 599.99,
-          "a": true
+          "x": null,
+          "a": false
         },
         {
           "t": "41",
           "p": 599.99,
           "c": 599.99,
-          "x": 599.99,
-          "a": true
+          "x": null,
+          "a": false
         },
         {
           "t": "42",
           "p": 599.99,
           "c": 599.99,
-          "x": 599.99,
-          "a": true
+          "x": null,
+          "a": false
         },
         {
           "t": "43",
           "p": 599.99,
           "c": 599.99,
-          "x": 599.99,
-          "a": true
+          "x": null,
+          "a": false
         },
         {
           "t": "44",
           "p": 599.99,
           "c": 599.99,
-          "x": 599.99,
-          "a": true
+          "x": null,
+          "a": false
         }
       ]
     },
@@ -19185,7 +19454,7 @@
           "p": 499.99,
           "c": 499.99,
           "x": 499.99,
-          "a": true
+          "a": false
         },
         {
           "t": "36",
@@ -19365,7 +19634,7 @@
           "t": "34",
           "p": 499.99,
           "c": 499.99,
-          "x": 499.99,
+          "x": null,
           "a": false
         },
         {
@@ -19535,6 +19804,100 @@
       ]
     },
     {
+      "id": "1393607",
+      "titulo": "Tênis New Balance Bb80 Unisex",
+      "url": "https://www.newbalance.com.br/tenis-new-balance-bb80-unisex-1393607/p",
+      "ref": "BB80_U0808T1_1393607",
+      "tipo": "/Calçado/Tênis/ ",
+      "tags": [],
+      "publicado": "2026-08-01T00:00:00Z",
+      "imagens": [
+        "https://newbrasil.vteximg.com.br/arquivos/ids/228058/BB80_U0808T1.jpg?v=639222284565330000",
+        "https://newbrasil.vteximg.com.br/arquivos/ids/228059/BB80_U0808T1.jpg?v=639222284606400000",
+        "https://newbrasil.vteximg.com.br/arquivos/ids/228060/BB80_U0808T1.jpg?v=639222284647070000",
+        "https://newbrasil.vteximg.com.br/arquivos/ids/228061/BB80_U0808T1.jpg?v=639222284682530000"
+      ],
+      "variantes": [
+        {
+          "t": "34",
+          "p": 399.99,
+          "c": 399.99,
+          "x": 399.99,
+          "a": true
+        },
+        {
+          "t": "35",
+          "p": 399.99,
+          "c": 399.99,
+          "x": 399.99,
+          "a": true
+        },
+        {
+          "t": "36",
+          "p": 399.99,
+          "c": 399.99,
+          "x": 399.99,
+          "a": true
+        },
+        {
+          "t": "37",
+          "p": 399.99,
+          "c": 399.99,
+          "x": 399.99,
+          "a": true
+        },
+        {
+          "t": "38",
+          "p": 399.99,
+          "c": 399.99,
+          "x": 399.99,
+          "a": true
+        },
+        {
+          "t": "39",
+          "p": 399.99,
+          "c": 399.99,
+          "x": 399.99,
+          "a": true
+        },
+        {
+          "t": "40",
+          "p": 399.99,
+          "c": 399.99,
+          "x": 399.99,
+          "a": true
+        },
+        {
+          "t": "41",
+          "p": 399.99,
+          "c": 399.99,
+          "x": 399.99,
+          "a": true
+        },
+        {
+          "t": "42",
+          "p": 399.99,
+          "c": 399.99,
+          "x": 399.99,
+          "a": true
+        },
+        {
+          "t": "43",
+          "p": 399.99,
+          "c": 399.99,
+          "x": 399.99,
+          "a": true
+        },
+        {
+          "t": "44",
+          "p": 399.99,
+          "c": 399.99,
+          "x": 399.99,
+          "a": true
+        }
+      ]
+    },
+    {
       "id": "1393608",
       "titulo": "Tênis New Balance Bb80 Unisex",
       "url": "https://www.newbalance.com.br/tenis-new-balance-bb80-unisex-1393608/p",
@@ -19616,8 +19979,8 @@
           "t": "43",
           "p": 399.99,
           "c": 399.99,
-          "x": 399.99,
-          "a": true
+          "x": null,
+          "a": false
         },
         {
           "t": "44",
@@ -21377,8 +21740,8 @@
           "t": "46",
           "p": 799.99,
           "c": 999.99,
-          "x": 799.99,
-          "a": true
+          "x": null,
+          "a": false
         },
         {
           "t": "47",
@@ -21718,8 +22081,8 @@
           "t": "44",
           "p": 799.99,
           "c": 999.99,
-          "x": null,
-          "a": false
+          "x": 799.99,
+          "a": true
         }
       ]
     },
@@ -22201,29 +22564,29 @@
           "t": "40",
           "p": 799.99,
           "c": 799.99,
-          "x": 799.99,
-          "a": true
+          "x": null,
+          "a": false
         },
         {
           "t": "41",
           "p": 799.99,
           "c": 799.99,
-          "x": 799.99,
-          "a": true
+          "x": null,
+          "a": false
         },
         {
           "t": "42",
           "p": 799.99,
           "c": 799.99,
-          "x": 799.99,
-          "a": true
+          "x": null,
+          "a": false
         },
         {
           "t": "43",
           "p": 799.99,
           "c": 799.99,
-          "x": 799.99,
-          "a": true
+          "x": null,
+          "a": false
         },
         {
           "t": "44",
@@ -25098,8 +25461,8 @@
           "t": "41",
           "p": 1899.99,
           "c": 1899.99,
-          "x": null,
-          "a": false
+          "x": 1899.99,
+          "a": true
         },
         {
           "t": "42",
@@ -25285,100 +25648,6 @@
       ]
     },
     {
-      "id": "1395765",
-      "titulo": "Tênis New Balance 1954r Unissex",
-      "url": "https://www.newbalance.com.br/tenis-new-balance-1954r-unissex-1395765/p",
-      "ref": "U1954R_U195438R_1395765",
-      "tipo": "/Calçado/Tênis/ ",
-      "tags": [],
-      "publicado": "2026-07-01T00:00:00Z",
-      "imagens": [
-        "https://newbrasil.vteximg.com.br/arquivos/ids/236275/U1954R_U195438R.jpg?v=639275163003400000",
-        "https://newbrasil.vteximg.com.br/arquivos/ids/236276/U1954R_U195438R.jpg?v=639275163046400000",
-        "https://newbrasil.vteximg.com.br/arquivos/ids/236277/U1954R_U195438R.jpg?v=639275163084430000",
-        "https://newbrasil.vteximg.com.br/arquivos/ids/236278/U1954R_U195438R.jpg?v=639275163124570000"
-      ],
-      "variantes": [
-        {
-          "t": "34",
-          "p": 1299.99,
-          "c": 1499.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "35",
-          "p": 1299.99,
-          "c": 1499.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "36",
-          "p": 1299.99,
-          "c": 1499.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "37",
-          "p": 1299.99,
-          "c": 1499.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "38",
-          "p": 1299.99,
-          "c": 1499.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "39",
-          "p": 1299.99,
-          "c": 1499.99,
-          "x": 1299.99,
-          "a": true
-        },
-        {
-          "t": "40",
-          "p": 1299.99,
-          "c": 1499.99,
-          "x": 1299.99,
-          "a": true
-        },
-        {
-          "t": "41",
-          "p": 1299.99,
-          "c": 1499.99,
-          "x": 1299.99,
-          "a": true
-        },
-        {
-          "t": "42",
-          "p": 1299.99,
-          "c": 1499.99,
-          "x": 1299.99,
-          "a": true
-        },
-        {
-          "t": "43",
-          "p": 1299.99,
-          "c": 1499.99,
-          "x": 1299.99,
-          "a": true
-        },
-        {
-          "t": "44",
-          "p": 1299.99,
-          "c": 1499.99,
-          "x": 1299.99,
-          "a": true
-        }
-      ]
-    },
-    {
       "id": "1395768",
       "titulo": "Tênis New Balance 530 Unisex",
       "url": "https://www.newbalance.com.br/tenis-new-balance-530-unisex-1395768/p",
@@ -25533,36 +25802,36 @@
           "t": "40",
           "p": 999.99,
           "c": 999.99,
-          "x": 999.99,
-          "a": true
+          "x": null,
+          "a": false
         },
         {
           "t": "41",
           "p": 999.99,
           "c": 999.99,
-          "x": 999.99,
-          "a": true
+          "x": null,
+          "a": false
         },
         {
           "t": "42",
           "p": 999.99,
           "c": 999.99,
-          "x": 999.99,
-          "a": true
+          "x": null,
+          "a": false
         },
         {
           "t": "43",
           "p": 999.99,
           "c": 999.99,
-          "x": 999.99,
-          "a": true
+          "x": null,
+          "a": false
         },
         {
           "t": "44",
           "p": 999.99,
           "c": 999.99,
-          "x": 999.99,
-          "a": true
+          "x": null,
+          "a": false
         }
       ]
     },
@@ -25951,43 +26220,43 @@
           "t": "38",
           "p": 999.99,
           "c": 999.99,
-          "x": 999.99,
-          "a": true
+          "x": null,
+          "a": false
         },
         {
           "t": "39",
           "p": 999.99,
           "c": 999.99,
-          "x": 999.99,
-          "a": true
+          "x": null,
+          "a": false
         },
         {
           "t": "40",
           "p": 999.99,
           "c": 999.99,
-          "x": 999.99,
-          "a": true
+          "x": null,
+          "a": false
         },
         {
           "t": "41",
           "p": 999.99,
           "c": 999.99,
-          "x": 999.99,
-          "a": true
+          "x": null,
+          "a": false
         },
         {
           "t": "42",
           "p": 999.99,
           "c": 999.99,
-          "x": 999.99,
-          "a": true
+          "x": null,
+          "a": false
         },
         {
           "t": "43",
           "p": 999.99,
           "c": 999.99,
-          "x": 999.99,
-          "a": true
+          "x": null,
+          "a": false
         },
         {
           "t": "44",
@@ -27284,36 +27553,36 @@
           "t": "34",
           "p": 899.99,
           "c": 899.99,
-          "x": 899.99,
-          "a": true
+          "x": null,
+          "a": false
         },
         {
           "t": "35",
           "p": 899.99,
           "c": 899.99,
-          "x": 899.99,
-          "a": true
+          "x": null,
+          "a": false
         },
         {
           "t": "36",
           "p": 899.99,
           "c": 899.99,
-          "x": 899.99,
-          "a": true
+          "x": null,
+          "a": false
         },
         {
           "t": "37",
           "p": 899.99,
           "c": 899.99,
-          "x": 899.99,
-          "a": true
+          "x": null,
+          "a": false
         },
         {
           "t": "38",
           "p": 899.99,
           "c": 899.99,
           "x": 899.99,
-          "a": true
+          "a": false
         },
         {
           "t": "39",
@@ -27520,7 +27789,7 @@
           "p": 749.99,
           "c": 749.99,
           "x": 749.99,
-          "a": false
+          "a": true
         },
         {
           "t": "42",
@@ -28065,100 +28334,6 @@
       ]
     },
     {
-      "id": "1396374",
-      "titulo": "Tênis New Balance 9060r Unisex",
-      "url": "https://www.newbalance.com.br/tenis-new-balance-9060r-unisex-1396374/p",
-      "ref": "U9060R_U90605HS_1396374",
-      "tipo": "/Calçado/Tênis/ ",
-      "tags": [],
-      "publicado": "2026-07-01T00:00:00Z",
-      "imagens": [
-        "https://newbrasil.vteximg.com.br/arquivos/ids/225189/U9060R_U90605HS_00--1-.jpg?v=639201545711830000",
-        "https://newbrasil.vteximg.com.br/arquivos/ids/225190/U9060R_U90605HS.jpg?v=639201545601270000",
-        "https://newbrasil.vteximg.com.br/arquivos/ids/225191/U9060R_U90605HS.jpg?v=639201545601400000",
-        "https://newbrasil.vteximg.com.br/arquivos/ids/225192/U9060R_U90605HS.jpg?v=639201545601570000"
-      ],
-      "variantes": [
-        {
-          "t": "34",
-          "p": 1299.99,
-          "c": 1299.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "35",
-          "p": 1299.99,
-          "c": 1299.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "36",
-          "p": 1299.99,
-          "c": 1299.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "37",
-          "p": 1299.99,
-          "c": 1299.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "38",
-          "p": 1299.99,
-          "c": 1299.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "39",
-          "p": 1299.99,
-          "c": 1299.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "40",
-          "p": 1299.99,
-          "c": 1299.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "41",
-          "p": 1299.99,
-          "c": 1299.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "42",
-          "p": 1299.99,
-          "c": 1299.99,
-          "x": 1299.99,
-          "a": true
-        },
-        {
-          "t": "43",
-          "p": 1299.99,
-          "c": 1299.99,
-          "x": 1299.99,
-          "a": true
-        },
-        {
-          "t": "44",
-          "p": 1299.99,
-          "c": 1299.99,
-          "x": 1299.99,
-          "a": true
-        }
-      ]
-    },
-    {
       "id": "1396380",
       "titulo": "Tênis New Balance 9060 Unissex",
       "url": "https://www.newbalance.com.br/tenis-new-balance-9060-unissex-1396380/p",
@@ -28629,100 +28804,6 @@
       ]
     },
     {
-      "id": "1396410",
-      "titulo": "Tênis New Balance 9060 Unisex",
-      "url": "https://www.newbalance.com.br/tenis-new-balance-9060-unisex-1396410/p",
-      "ref": "U9060_U90609XS_1396410",
-      "tipo": "/Calçado/Tênis/ ",
-      "tags": [],
-      "publicado": "2026-07-01T00:00:00Z",
-      "imagens": [
-        "https://newbrasil.vteximg.com.br/arquivos/ids/226775/U9060_U90609XS_00.jpg?v=639213744076400000",
-        "https://newbrasil.vteximg.com.br/arquivos/ids/226776/U9060_U90609XS.jpg?v=639213744076470000",
-        "https://newbrasil.vteximg.com.br/arquivos/ids/226777/U9060_U90609XS.jpg?v=639213744076530000",
-        "https://newbrasil.vteximg.com.br/arquivos/ids/226778/U9060_U90609XS.jpg?v=639213744076600000"
-      ],
-      "variantes": [
-        {
-          "t": "34",
-          "p": 1299.99,
-          "c": 1299.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "35",
-          "p": 1299.99,
-          "c": 1299.99,
-          "x": 1299.99,
-          "a": false
-        },
-        {
-          "t": "36",
-          "p": 1299.99,
-          "c": 1299.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "37",
-          "p": 1299.99,
-          "c": 1299.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "38",
-          "p": 1299.99,
-          "c": 1299.99,
-          "x": 1299.99,
-          "a": false
-        },
-        {
-          "t": "39",
-          "p": 1299.99,
-          "c": 1299.99,
-          "x": 1299.99,
-          "a": true
-        },
-        {
-          "t": "40",
-          "p": 1299.99,
-          "c": 1299.99,
-          "x": 1299.99,
-          "a": false
-        },
-        {
-          "t": "41",
-          "p": 1299.99,
-          "c": 1299.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "42",
-          "p": 1299.99,
-          "c": 1299.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "43",
-          "p": 1299.99,
-          "c": 1299.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "44",
-          "p": 1299.99,
-          "c": 1299.99,
-          "x": null,
-          "a": false
-        }
-      ]
-    },
-    {
       "id": "1396411",
       "titulo": "Tênis New Balance 9060 Unisex",
       "url": "https://www.newbalance.com.br/tenis-new-balance-9060-unisex-1396411/p",
@@ -28856,8 +28937,8 @@
           "t": "37",
           "p": 1299.99,
           "c": 1299.99,
-          "x": null,
-          "a": false
+          "x": 1299.99,
+          "a": true
         },
         {
           "t": "38",
@@ -29013,15 +29094,15 @@
           "t": "43",
           "p": 1299.99,
           "c": 1299.99,
-          "x": 1299.99,
-          "a": true
+          "x": null,
+          "a": false
         },
         {
           "t": "44",
           "p": 1299.99,
           "c": 1299.99,
-          "x": 1299.99,
-          "a": true
+          "x": null,
+          "a": false
         }
       ]
     },
@@ -29604,7 +29685,7 @@
           "p": 289.99,
           "c": 449.99,
           "x": 289.99,
-          "a": true
+          "a": false
         }
       ]
     },
@@ -29708,6 +29789,58 @@
           "p": 289.99,
           "c": 419.99,
           "x": 289.99,
+          "a": true
+        }
+      ]
+    },
+    {
+      "id": "1400806",
+      "titulo": "Jaqueta Corta Vento Packable Rc Masculino",
+      "url": "https://www.newbalance.com.br/jaqueta-corta-vento-packable-rc-masculino-1400806/p",
+      "ref": "MJ61U1I9_STS_1400806",
+      "tipo": "/Confecção/Jaqueta Corta Vento/ ",
+      "tags": [],
+      "publicado": "2026-07-01T00:00:00Z",
+      "imagens": [
+        "https://newbrasil.vteximg.com.br/arquivos/ids/221600/MJ61U1I9_STS.jpg?v=639187267987330000",
+        "https://newbrasil.vteximg.com.br/arquivos/ids/221601/MJ61U1I9_STS.jpg?v=639187268030330000",
+        "https://newbrasil.vteximg.com.br/arquivos/ids/221602/MJ61U1I9_STS.jpg?v=639187268061800000",
+        "https://newbrasil.vteximg.com.br/arquivos/ids/221603/MJ61U1I9_STS.jpg?v=639187268091400000"
+      ],
+      "variantes": [
+        {
+          "t": "2GG",
+          "p": 849.99,
+          "c": 849.99,
+          "x": 849.99,
+          "a": true
+        },
+        {
+          "t": "G",
+          "p": 849.99,
+          "c": 849.99,
+          "x": 849.99,
+          "a": true
+        },
+        {
+          "t": "GG",
+          "p": 849.99,
+          "c": 849.99,
+          "x": 849.99,
+          "a": true
+        },
+        {
+          "t": "M",
+          "p": 849.99,
+          "c": 849.99,
+          "x": 849.99,
+          "a": true
+        },
+        {
+          "t": "P",
+          "p": 849.99,
+          "c": 849.99,
+          "x": 849.99,
           "a": true
         }
       ]
@@ -29829,6 +29962,55 @@
         "https://newbrasil.vteximg.com.br/arquivos/ids/224071/MB61C99E_BIL.jpg?v=639239450936300000",
         "https://newbrasil.vteximg.com.br/arquivos/ids/224072/MB61C99E_BIL.jpg?v=639239450936300000",
         "https://newbrasil.vteximg.com.br/arquivos/ids/224073/MB61C99E_BIL.jpg?v=639239450936470000"
+      ],
+      "variantes": [
+        {
+          "t": "2GG",
+          "p": 399.99,
+          "c": 399.99,
+          "x": 399.99,
+          "a": true
+        },
+        {
+          "t": "G",
+          "p": 399.99,
+          "c": 399.99,
+          "x": 399.99,
+          "a": true
+        },
+        {
+          "t": "GG",
+          "p": 399.99,
+          "c": 399.99,
+          "x": 399.99,
+          "a": true
+        },
+        {
+          "t": "M",
+          "p": 399.99,
+          "c": 399.99,
+          "x": 399.99,
+          "a": true
+        },
+        {
+          "t": "P",
+          "p": 399.99,
+          "c": 399.99,
+          "x": 399.99,
+          "a": true
+        }
+      ]
+    },
+    {
+      "id": "1402791",
+      "titulo": "Jaqueta Corta Vento Fast Days Masculino",
+      "url": "https://www.newbalance.com.br/jaqueta-corta-vento-fast-days-masculino-1402791/p",
+      "ref": "MJ6126S5B_STS_1402791",
+      "tipo": "/Confecção/Jaqueta Corta Vento/ ",
+      "tags": [],
+      "publicado": "2026-07-01T00:00:00Z",
+      "imagens": [
+        "https://newbrasil.vteximg.com.br/arquivos/ids/224061/MJ6126S5B_STS.jpg?v=639193038823770000"
       ],
       "variantes": [
         {
@@ -31025,6 +31207,58 @@
       ]
     },
     {
+      "id": "1404520",
+      "titulo": "Shorts Sport Essentials 5\" Masculino",
+      "url": "https://www.newbalance.com.br/shorts-sport-essentials-5--masculino-1404520/p",
+      "ref": "MS41227BR_BK_1404520",
+      "tipo": "/Confecção/Shorts/ ",
+      "tags": [],
+      "publicado": "2026-07-01T00:00:00Z",
+      "imagens": [
+        "https://newbrasil.vteximg.com.br/arquivos/ids/241014/MS41227BR_BK.jpg?v=639310584990700000",
+        "https://newbrasil.vteximg.com.br/arquivos/ids/241015/MS41227BR_BK.jpg?v=639310585033470000",
+        "https://newbrasil.vteximg.com.br/arquivos/ids/241016/MS41227BR_BK.jpg?v=639310585061500000",
+        "https://newbrasil.vteximg.com.br/arquivos/ids/241017/MS41227BR_BK.jpg?v=639310585089700000"
+      ],
+      "variantes": [
+        {
+          "t": "2GG",
+          "p": 109.99,
+          "c": 179.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "G",
+          "p": 109.99,
+          "c": 179.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "GG",
+          "p": 109.99,
+          "c": 179.99,
+          "x": 109.99,
+          "a": false
+        },
+        {
+          "t": "M",
+          "p": 109.99,
+          "c": 179.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "P",
+          "p": 109.99,
+          "c": 179.99,
+          "x": 109.99,
+          "a": true
+        }
+      ]
+    },
+    {
       "id": "1404521",
       "titulo": "Shorts Sport Essentials 5\" Masculino",
       "url": "https://www.newbalance.com.br/shorts-sport-essentials-5--masculino-1404521/p",
@@ -31146,6 +31380,58 @@
           "c": 189.99,
           "x": null,
           "a": false
+        },
+        {
+          "t": "G",
+          "p": 189.99,
+          "c": 189.99,
+          "x": 189.99,
+          "a": true
+        },
+        {
+          "t": "GG",
+          "p": 189.99,
+          "c": 189.99,
+          "x": 189.99,
+          "a": true
+        },
+        {
+          "t": "M",
+          "p": 189.99,
+          "c": 189.99,
+          "x": 189.99,
+          "a": true
+        },
+        {
+          "t": "P",
+          "p": 189.99,
+          "c": 189.99,
+          "x": 189.99,
+          "a": true
+        }
+      ]
+    },
+    {
+      "id": "1404528",
+      "titulo": "Shorts Sport Essentials 7\" Masculino",
+      "url": "https://www.newbalance.com.br/shorts-sport-essentials-7--masculino-1404528/p",
+      "ref": "MS41232BR_OFG_1404528",
+      "tipo": "/Confecção/Shorts/ ",
+      "tags": [],
+      "publicado": "2026-09-01T00:00:00Z",
+      "imagens": [
+        "https://newbrasil.vteximg.com.br/arquivos/ids/241114/MS41232BR_OFG.jpg?v=639310601927970000",
+        "https://newbrasil.vteximg.com.br/arquivos/ids/241115/MS41232BR_OFG.jpg?v=639310601966070000",
+        "https://newbrasil.vteximg.com.br/arquivos/ids/241116/MS41232BR_OFG.jpg?v=639310602005230000",
+        "https://newbrasil.vteximg.com.br/arquivos/ids/241117/MS41232BR_OFG.jpg?v=639310602033400000"
+      ],
+      "variantes": [
+        {
+          "t": "2GG",
+          "p": 189.99,
+          "c": 189.99,
+          "x": 189.99,
+          "a": true
         },
         {
           "t": "G",
@@ -31530,50 +31816,50 @@
           "t": "38",
           "p": 399.99,
           "c": 399.99,
-          "x": 399.99,
-          "a": true
+          "x": null,
+          "a": false
         },
         {
           "t": "39",
           "p": 399.99,
           "c": 399.99,
-          "x": 399.99,
-          "a": true
+          "x": null,
+          "a": false
         },
         {
           "t": "40",
           "p": 399.99,
           "c": 399.99,
-          "x": 399.99,
-          "a": true
+          "x": null,
+          "a": false
         },
         {
           "t": "41",
           "p": 399.99,
           "c": 399.99,
-          "x": 399.99,
-          "a": true
+          "x": null,
+          "a": false
         },
         {
           "t": "42",
           "p": 399.99,
           "c": 399.99,
-          "x": 399.99,
-          "a": true
+          "x": null,
+          "a": false
         },
         {
           "t": "43",
           "p": 399.99,
           "c": 399.99,
-          "x": 399.99,
-          "a": true
+          "x": null,
+          "a": false
         },
         {
           "t": "44",
           "p": 399.99,
           "c": 399.99,
-          "x": 399.99,
-          "a": true
+          "x": null,
+          "a": false
         }
       ]
     },
@@ -32156,8 +32442,8 @@
           "t": "35",
           "p": 1199.99,
           "c": 1199.99,
-          "x": null,
-          "a": false
+          "x": 1199.99,
+          "a": true
         },
         {
           "t": "36",
@@ -32264,8 +32550,8 @@
           "t": "37",
           "p": 799.99,
           "c": 799.99,
-          "x": null,
-          "a": false
+          "x": 799.99,
+          "a": true
         },
         {
           "t": "38",
@@ -32731,7 +33017,7 @@
           "p": 899.99,
           "c": 899.99,
           "x": 899.99,
-          "a": false
+          "a": true
         },
         {
           "t": "44",

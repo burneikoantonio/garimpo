@@ -2,7 +2,7 @@
   "marca": "Adidas Originals",
   "loja": "Artwalk",
   "site": "www.artwalk.com.br",
-  "atualizado": "2026-12-07T21:50:20Z",
+  "atualizado": "2026-12-08T11:53:45Z",
   "produtos": [
     {
       "id": "2010893",
@@ -235,22 +235,22 @@
         },
         {
           "t": "M",
-          "p": 59.99,
-          "c": 249.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "G",
           "p": 250.0,
           "c": 250.0,
           "x": null,
           "a": false
         },
         {
-          "t": "GG",
+          "t": "G",
           "p": 59.99,
           "c": 249.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "GG",
+          "p": 250.0,
+          "c": 250.0,
           "x": null,
           "a": false
         }
@@ -512,56 +512,6 @@
           "t": "45",
           "p": 324.99,
           "c": 499.99,
-          "x": null,
-          "a": false
-        }
-      ]
-    },
-    {
-      "id": "2014543",
-      "titulo": "Camiseta adidas Outline TRF Masculina",
-      "url": "https://www.artwalk.com.br/camiseta-adidas-outline-trf-masculina-ed470-0-100/p",
-      "ref": "ED470-0-100",
-      "tipo": "/Roupas/Masculino/Camisetas/ Camisetas",
-      "tags": [],
-      "publicado": "2019-06-19T00:00:00Z",
-      "imagens": [
-        "https://artwalk.vteximg.com.br/arquivos/ids/217576/Camiseta-adidas-Originals-Trefoil-Masculina-Branca.jpg?v=637072839077500000",
-        "https://artwalk.vteximg.com.br/arquivos/ids/217577/Camiseta-adidas-Originals-Trefoil-Masculina-Branca-2.jpg?v=637072839265000000"
-      ],
-      "variantes": [
-        {
-          "t": "PP",
-          "p": 79.99,
-          "c": 149.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "P",
-          "p": 79.99,
-          "c": 149.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "M",
-          "p": 79.99,
-          "c": 149.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "G",
-          "p": 79.99,
-          "c": 149.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "GG",
-          "p": 79.99,
-          "c": 149.99,
           "x": null,
           "a": false
         }
@@ -1730,79 +1680,6 @@
       ]
     },
     {
-      "id": "2021154",
-      "titulo": "Tênis adidas Niteball Masculino",
-      "url": "https://www.artwalk.com.br/tenis-adidas-niteball-masculino-fw331-7-100/p",
-      "ref": "FW331-7-100",
-      "tipo": "/Tênis/Masculino/adidas/ Tênis",
-      "tags": [],
-      "publicado": "2024-04-17T00:00:00Z",
-      "imagens": [
-        "https://artwalk.vteximg.com.br/arquivos/ids/229338/Tenis-adidas-Niteball-Masculino-Multicolor.jpg?v=637447700958400000",
-        "https://artwalk.vteximg.com.br/arquivos/ids/229340/Tenis-adidas-Niteball-Masculino-Multicolor-2.jpg?v=637447701824170000",
-        "https://artwalk.vteximg.com.br/arquivos/ids/229341/Tenis-adidas-Niteball-Masculino-Multicolor-3.jpg?v=637447702241370000",
-        "https://artwalk.vteximg.com.br/arquivos/ids/229342/Tenis-adidas-Niteball-Masculino-Multicolor-4.jpg?v=637447702486530000"
-      ],
-      "variantes": [
-        {
-          "t": "37",
-          "p": 399.99,
-          "c": 649.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "38",
-          "p": 399.99,
-          "c": 649.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "39",
-          "p": 399.99,
-          "c": 649.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "40",
-          "p": 399.99,
-          "c": 649.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "41",
-          "p": 399.99,
-          "c": 649.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "42",
-          "p": 399.99,
-          "c": 649.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "43",
-          "p": 399.99,
-          "c": 649.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "44",
-          "p": 399.99,
-          "c": 649.99,
-          "x": null,
-          "a": false
-        }
-      ]
-    },
-    {
       "id": "2021714",
       "titulo": "Tênis adidas Superstar x RUN DMC Masculino",
       "url": "https://www.artwalk.com.br/tenis-adidas-superstar-x-run-dmc-masculino-fx761-6-100/p",
@@ -2177,8 +2054,8 @@
       "variantes": [
         {
           "t": "37",
-          "p": 289.99,
-          "c": 449.99,
+          "p": 450.0,
+          "c": 450.0,
           "x": null,
           "a": false
         },
@@ -2219,8 +2096,8 @@
         },
         {
           "t": "43",
-          "p": 450.0,
-          "c": 450.0,
+          "p": 289.99,
+          "c": 449.99,
           "x": null,
           "a": false
         },
@@ -2554,79 +2431,6 @@
       ]
     },
     {
-      "id": "2022143",
-      "titulo": "Tênis adidas Ozweego Masculino",
-      "url": "https://www.artwalk.com.br/tenis-adidas-ozweego-masculino-ee699-9-001/p",
-      "ref": "EE699-9-001",
-      "tipo": "/Tênis/Masculino/adidas/ Tênis",
-      "tags": [],
-      "publicado": "2020-12-10T00:00:00Z",
-      "imagens": [
-        "https://artwalk.vteximg.com.br/arquivos/ids/230086/Tenis-adidas-Ozweego-Masculino-Preto.jpg?v=637468337751570000",
-        "https://artwalk.vteximg.com.br/arquivos/ids/230087/Tenis-adidas-Ozweego-Masculino-Preto-2.jpg?v=637468337840670000",
-        "https://artwalk.vteximg.com.br/arquivos/ids/230088/Tenis-adidas-Ozweego-Masculino-Preto-3.jpg?v=637468337930900000",
-        "https://artwalk.vteximg.com.br/arquivos/ids/230089/Tenis-adidas-Ozweego-Masculino-Preto-4.jpg?v=637468338043400000"
-      ],
-      "variantes": [
-        {
-          "t": "37",
-          "p": 399.99,
-          "c": 599.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "38",
-          "p": 399.99,
-          "c": 599.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "39",
-          "p": 399.99,
-          "c": 599.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "40",
-          "p": 399.99,
-          "c": 599.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "41",
-          "p": 399.99,
-          "c": 599.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "42",
-          "p": 399.99,
-          "c": 599.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "43",
-          "p": 399.99,
-          "c": 599.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "44",
-          "p": 399.99,
-          "c": 599.99,
-          "x": null,
-          "a": false
-        }
-      ]
-    },
-    {
       "id": "2022152",
       "titulo": "Tênis adidas Superstar Ns Masculino",
       "url": "https://www.artwalk.com.br/tenis-adidas-superstar-ns-masculino-fx554-4-100/p",
@@ -2824,8 +2628,8 @@
         },
         {
           "t": "40",
-          "p": 449.99,
-          "c": 699.99,
+          "p": 700.0,
+          "c": 700.0,
           "x": null,
           "a": false
         },
@@ -3043,7 +2847,7 @@
         },
         {
           "t": "46",
-          "p": 499.99,
+          "p": 399.99,
           "c": 499.99,
           "x": null,
           "a": false
@@ -3442,6 +3246,65 @@
           "t": "GGG",
           "p": 39.99,
           "c": 149.99,
+          "x": null,
+          "a": false
+        }
+      ]
+    },
+    {
+      "id": "2023906",
+      "titulo": "Camiseta adidas Adicolor Classic Masculina",
+      "url": "https://www.artwalk.com.br/camiseta-adidas-adicolor-classic-masculina-h0664-4-100/p",
+      "ref": "H0664-4-100",
+      "tipo": "/Roupas/Masculino/Camisetas/ Camisetas",
+      "tags": [],
+      "publicado": "2021-09-24T00:00:00Z",
+      "imagens": [
+        "https://artwalk.vteximg.com.br/arquivos/ids/367735/H0664-4-100-1.jpg?v=638161358822470000",
+        "https://artwalk.vteximg.com.br/arquivos/ids/367867/H0664-4-100-2.jpg?v=638161361485670000",
+        "https://artwalk.vteximg.com.br/arquivos/ids/367989/H0664-4-100-3.jpg?v=638161364291670000",
+        "https://artwalk.vteximg.com.br/arquivos/ids/368093/H0664-4-100-4.jpg?v=638161367100130000"
+      ],
+      "variantes": [
+        {
+          "t": "PP",
+          "p": 14.99,
+          "c": 129.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "P",
+          "p": 14.99,
+          "c": 129.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "M",
+          "p": 14.99,
+          "c": 129.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "G",
+          "p": 14.99,
+          "c": 129.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "GG",
+          "p": 14.99,
+          "c": 129.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "GGG",
+          "p": 14.99,
+          "c": 129.99,
           "x": null,
           "a": false
         }
@@ -4538,7 +4401,7 @@
       "variantes": [
         {
           "t": "33",
-          "p": 379.99,
+          "p": 599.99,
           "c": 599.99,
           "x": null,
           "a": false
@@ -5004,8 +4867,8 @@
         },
         {
           "t": "39.5",
-          "p": 700.0,
-          "c": 700.0,
+          "p": 279.99,
+          "c": 699.99,
           "x": null,
           "a": false
         },
@@ -5025,8 +4888,8 @@
         },
         {
           "t": "41",
-          "p": 279.99,
-          "c": 699.99,
+          "p": 700.0,
+          "c": 700.0,
           "x": null,
           "a": false
         },
@@ -5046,8 +4909,8 @@
         },
         {
           "t": "43",
-          "p": 279.99,
-          "c": 699.99,
+          "p": 700.0,
+          "c": 700.0,
           "x": null,
           "a": false
         },
@@ -5360,8 +5223,8 @@
         },
         {
           "t": "45",
-          "p": 550.0,
-          "c": 550.0,
+          "p": 209.99,
+          "c": 549.99,
           "x": null,
           "a": false
         },
@@ -5425,177 +5288,6 @@
           "t": "46.5",
           "p": 209.99,
           "c": 549.99,
-          "x": null,
-          "a": false
-        }
-      ]
-    },
-    {
-      "id": "2025757",
-      "titulo": "Tênis adidas Oznova Masculino",
-      "url": "https://www.artwalk.com.br/tenis-adidas-oznova-masculino-gy306-6-300/p",
-      "ref": "GY306-6-300",
-      "tipo": "/Tênis/Masculino/adidas/ Tênis",
-      "tags": [],
-      "publicado": "2022-03-28T00:00:00Z",
-      "imagens": [
-        "https://artwalk.vteximg.com.br/arquivos/ids/322622/GY306-6-300-1.jpg?v=638060298764100000",
-        "https://artwalk.vteximg.com.br/arquivos/ids/327434/GY306-6-300-2.jpg?v=638060309646130000",
-        "https://artwalk.vteximg.com.br/arquivos/ids/332784/GY306-6-300-3.jpg?v=638060331528230000",
-        "https://artwalk.vteximg.com.br/arquivos/ids/336717/GY306-6-300-4.jpg?v=638060340200070000"
-      ],
-      "variantes": [
-        {
-          "t": "33",
-          "p": 900.0,
-          "c": 900.0,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "33.5",
-          "p": 900.0,
-          "c": 900.0,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "34",
-          "p": 319.99,
-          "c": 899.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "35",
-          "p": 319.99,
-          "c": 899.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "35.5",
-          "p": 900.0,
-          "c": 900.0,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "36",
-          "p": 900.0,
-          "c": 900.0,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "37",
-          "p": 319.99,
-          "c": 899.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "38",
-          "p": 900.0,
-          "c": 900.0,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "39",
-          "p": 319.99,
-          "c": 899.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "39.5",
-          "p": 900.0,
-          "c": 900.0,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "40",
-          "p": 319.99,
-          "c": 899.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "40.5",
-          "p": 319.99,
-          "c": 899.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "41",
-          "p": 319.99,
-          "c": 899.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "42",
-          "p": 900.0,
-          "c": 900.0,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "42.5",
-          "p": 319.99,
-          "c": 899.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "43",
-          "p": 900.0,
-          "c": 900.0,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "43.5",
-          "p": 900.0,
-          "c": 900.0,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "44",
-          "p": 319.99,
-          "c": 899.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "45",
-          "p": 900.0,
-          "c": 900.0,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "45.5",
-          "p": 319.99,
-          "c": 899.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "46",
-          "p": 900.0,
-          "c": 900.0,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "46.5",
-          "p": 900.0,
-          "c": 900.0,
           "x": null,
           "a": false
         }
@@ -5713,65 +5405,6 @@
           "t": "GGG",
           "p": 89.99,
           "c": 349.99,
-          "x": null,
-          "a": false
-        }
-      ]
-    },
-    {
-      "id": "2025875",
-      "titulo": "Shorts adidas Waffle Masculino",
-      "url": "https://www.artwalk.com.br/shorts-adidas-waffle-masculino-hp042-3-001/p",
-      "ref": "HP042-3-001",
-      "tipo": "/Roupas/Masculino/Bermudas e Shorts/ Shorts",
-      "tags": [],
-      "publicado": "2022-04-08T00:00:00Z",
-      "imagens": [
-        "https://artwalk.vteximg.com.br/arquivos/ids/246143/HP042-3-001-1.jpg?v=637871846530530000",
-        "https://artwalk.vteximg.com.br/arquivos/ids/246362/HP042-3-001-2.jpg?v=637871850988500000",
-        "https://artwalk.vteximg.com.br/arquivos/ids/246554/HP042-3-001-3.jpg?v=637871853360530000",
-        "https://artwalk.vteximg.com.br/arquivos/ids/246719/HP042-3-001-4.jpg?v=637871855260530000"
-      ],
-      "variantes": [
-        {
-          "t": "PP",
-          "p": 99.99,
-          "c": 399.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "P",
-          "p": 99.99,
-          "c": 399.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "M",
-          "p": 99.99,
-          "c": 399.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "G",
-          "p": 99.99,
-          "c": 399.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "GG",
-          "p": 99.99,
-          "c": 399.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "GGG",
-          "p": 99.99,
-          "c": 399.99,
           "x": null,
           "a": false
         }
@@ -6016,7 +5649,7 @@
         },
         {
           "t": "35.5",
-          "p": 699.99,
+          "p": 489.99,
           "c": 699.99,
           "x": null,
           "a": false
@@ -6037,7 +5670,7 @@
         },
         {
           "t": "38",
-          "p": 489.99,
+          "p": 699.99,
           "c": 699.99,
           "x": null,
           "a": false
@@ -6107,14 +5740,14 @@
         },
         {
           "t": "44",
-          "p": 489.99,
+          "p": 699.99,
           "c": 699.99,
           "x": null,
           "a": false
         },
         {
           "t": "45",
-          "p": 699.99,
+          "p": 489.99,
           "c": 699.99,
           "x": null,
           "a": false
@@ -6648,236 +6281,6 @@
       ]
     },
     {
-      "id": "2027712",
-      "titulo": "Tênis adidas Nizza Masculino",
-      "url": "https://www.artwalk.com.br/tenis-adidas-nizza-masculino-cq233-2-001/p",
-      "ref": "CQ233-2-001",
-      "tipo": "/Tênis/Masculino/adidas/ Tênis",
-      "tags": [],
-      "publicado": "2022-06-15T00:00:00Z",
-      "imagens": [
-        "https://artwalk.vteximg.com.br/arquivos/ids/293255/CQ233-2-001-1.jpg?v=638029187230470000",
-        "https://artwalk.vteximg.com.br/arquivos/ids/293452/CQ233-2-001-2.jpg?v=638029189400300000",
-        "https://artwalk.vteximg.com.br/arquivos/ids/293595/CQ233-2-001-3.jpg?v=638029190014700000",
-        "https://artwalk.vteximg.com.br/arquivos/ids/293846/CQ233-2-001-4.jpg?v=638029193143670000"
-      ],
-      "variantes": [
-        {
-          "t": "33",
-          "p": 149.99,
-          "c": 499.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "34",
-          "p": 149.99,
-          "c": 499.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "35",
-          "p": 149.99,
-          "c": 499.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "36",
-          "p": 149.99,
-          "c": 499.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "37",
-          "p": 149.99,
-          "c": 499.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "38",
-          "p": 149.99,
-          "c": 499.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "39",
-          "p": 149.99,
-          "c": 499.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "40",
-          "p": 149.99,
-          "c": 499.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "41",
-          "p": 149.99,
-          "c": 499.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "42",
-          "p": 149.99,
-          "c": 499.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "43",
-          "p": 149.99,
-          "c": 499.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "44",
-          "p": 149.99,
-          "c": 499.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "45",
-          "p": 149.99,
-          "c": 499.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "46",
-          "p": 149.99,
-          "c": 499.99,
-          "x": null,
-          "a": false
-        }
-      ]
-    },
-    {
-      "id": "2027714",
-      "titulo": "Tênis adidas Nizza Masculino",
-      "url": "https://www.artwalk.com.br/tenis-adidas-nizza-masculino-cq233-3-001/p",
-      "ref": "CQ233-3-001",
-      "tipo": "/Tênis/Masculino/adidas/ Tênis",
-      "tags": [],
-      "publicado": "2022-06-15T00:00:00Z",
-      "imagens": [
-        "https://artwalk.vteximg.com.br/arquivos/ids/287930/CQ233-3-001-1.jpg?v=638023180373200000",
-        "https://artwalk.vteximg.com.br/arquivos/ids/288325/CQ233-3-001-2.jpg?v=638023183459000000",
-        "https://artwalk.vteximg.com.br/arquivos/ids/288481/CQ233-3-001-3.jpg?v=638023184191900000",
-        "https://artwalk.vteximg.com.br/arquivos/ids/288952/CQ233-3-001-4.jpg?v=638023185258700000"
-      ],
-      "variantes": [
-        {
-          "t": "33",
-          "p": 500.0,
-          "c": 500.0,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "34",
-          "p": 199.99,
-          "c": 499.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "35",
-          "p": 500.0,
-          "c": 500.0,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "36",
-          "p": 199.99,
-          "c": 499.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "37",
-          "p": 500.0,
-          "c": 500.0,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "38",
-          "p": 500.0,
-          "c": 500.0,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "39",
-          "p": 199.99,
-          "c": 499.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "40",
-          "p": 199.99,
-          "c": 499.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "41",
-          "p": 500.0,
-          "c": 500.0,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "42",
-          "p": 500.0,
-          "c": 500.0,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "43",
-          "p": 199.99,
-          "c": 499.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "44",
-          "p": 500.0,
-          "c": 500.0,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "45",
-          "p": 500.0,
-          "c": 500.0,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "46",
-          "p": 199.99,
-          "c": 499.99,
-          "x": null,
-          "a": false
-        }
-      ]
-    },
-    {
       "id": "2027720",
       "titulo": "Tênis adidas Ozelia Masculino",
       "url": "https://www.artwalk.com.br/tenis-adidas-ozelia-masculino-gx434-5-001/p",
@@ -6987,236 +6390,6 @@
           "t": "45",
           "p": 459.99,
           "c": 699.99,
-          "x": null,
-          "a": false
-        }
-      ]
-    },
-    {
-      "id": "2027727",
-      "titulo": "Tênis adidas Oznova Masculino",
-      "url": "https://www.artwalk.com.br/tenis-adidas-oznova-masculino-gx450-6-001/p",
-      "ref": "GX450-6-001",
-      "tipo": "/Tênis/Masculino/adidas/ Tênis",
-      "tags": [],
-      "publicado": "2024-04-17T00:00:00Z",
-      "imagens": [
-        "https://artwalk.vteximg.com.br/arquivos/ids/324292/GX450-6-001-1.jpg?v=638060303106700000",
-        "https://artwalk.vteximg.com.br/arquivos/ids/328739/GX450-6-001-2.jpg?v=638060313773470000",
-        "https://artwalk.vteximg.com.br/arquivos/ids/334546/GX450-6-001-3.jpg?v=638060335542700000",
-        "https://artwalk.vteximg.com.br/arquivos/ids/338034/GX450-6-001-4.jpg?v=638060344303330000"
-      ],
-      "variantes": [
-        {
-          "t": "33",
-          "p": 599.99,
-          "c": 899.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "34",
-          "p": 599.99,
-          "c": 899.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "35",
-          "p": 599.99,
-          "c": 899.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "36",
-          "p": 599.99,
-          "c": 899.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "37",
-          "p": 599.99,
-          "c": 899.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "38",
-          "p": 599.99,
-          "c": 899.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "39",
-          "p": 599.99,
-          "c": 899.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "43",
-          "p": 599.99,
-          "c": 899.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "44",
-          "p": 599.99,
-          "c": 899.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "45",
-          "p": 599.99,
-          "c": 899.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "46",
-          "p": 599.99,
-          "c": 899.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "40",
-          "p": 599.99,
-          "c": 899.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "41",
-          "p": 599.99,
-          "c": 899.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "42",
-          "p": 599.99,
-          "c": 899.99,
-          "x": null,
-          "a": false
-        }
-      ]
-    },
-    {
-      "id": "2027730",
-      "titulo": "Tênis adidas Oznova Masculino",
-      "url": "https://www.artwalk.com.br/tenis-adidas-oznova-masculino-gx450-7-001/p",
-      "ref": "GX450-7-001",
-      "tipo": "/Tênis/Masculino/adidas/ Tênis",
-      "tags": [],
-      "publicado": "2022-06-15T00:00:00Z",
-      "imagens": [
-        "https://artwalk.vteximg.com.br/arquivos/ids/279314/GX450-7-001-1.jpg?v=638004179397330000",
-        "https://artwalk.vteximg.com.br/arquivos/ids/279388/GX450-7-001-2.jpg?v=638961340569600000",
-        "https://artwalk.vteximg.com.br/arquivos/ids/279462/GX450-7-001-3.jpg?v=638961340569730000",
-        "https://artwalk.vteximg.com.br/arquivos/ids/279536/GX450-7-001-4.jpg?v=638961340569730000"
-      ],
-      "variantes": [
-        {
-          "t": "37",
-          "p": 299.99,
-          "c": 899.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "38",
-          "p": 299.99,
-          "c": 899.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "39",
-          "p": 299.99,
-          "c": 899.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "40",
-          "p": 299.99,
-          "c": 899.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "41",
-          "p": 299.99,
-          "c": 899.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "42",
-          "p": 299.99,
-          "c": 899.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "43",
-          "p": 299.99,
-          "c": 899.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "44",
-          "p": 299.99,
-          "c": 899.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "45",
-          "p": 299.99,
-          "c": 899.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "46",
-          "p": 299.99,
-          "c": 899.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "33",
-          "p": 299.99,
-          "c": 899.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "34",
-          "p": 299.99,
-          "c": 899.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "35",
-          "p": 299.99,
-          "c": 899.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "36",
-          "p": 299.99,
-          "c": 899.99,
           "x": null,
           "a": false
         }
@@ -7338,121 +6511,6 @@
       ]
     },
     {
-      "id": "2027746",
-      "titulo": "Tênis adidas Ozelia Masculino",
-      "url": "https://www.artwalk.com.br/tenis-adidas-ozelia-masculino-gw938-1-001/p",
-      "ref": "GW938-1-001",
-      "tipo": "/Tênis/Masculino/adidas/ Tênis",
-      "tags": [],
-      "publicado": "2022-06-15T00:00:00Z",
-      "imagens": [
-        "https://artwalk.vteximg.com.br/arquivos/ids/288000/GW938-1-001-1.jpg?v=638023180675970000",
-        "https://artwalk.vteximg.com.br/arquivos/ids/288395/GW938-1-001-2.jpg?v=638023183775370000",
-        "https://artwalk.vteximg.com.br/arquivos/ids/288615/GW938-1-001-3.jpg?v=638023184500900000",
-        "https://artwalk.vteximg.com.br/arquivos/ids/289147/GW938-1-001-4.jpg?v=638023185749100000"
-      ],
-      "variantes": [
-        {
-          "t": "33",
-          "p": 259.99,
-          "c": 899.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "34",
-          "p": 259.99,
-          "c": 899.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "35",
-          "p": 259.99,
-          "c": 899.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "36",
-          "p": 259.99,
-          "c": 899.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "37",
-          "p": 259.99,
-          "c": 899.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "38",
-          "p": 259.99,
-          "c": 899.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "39",
-          "p": 259.99,
-          "c": 899.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "40",
-          "p": 259.99,
-          "c": 899.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "41",
-          "p": 259.99,
-          "c": 899.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "42",
-          "p": 259.99,
-          "c": 899.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "43",
-          "p": 259.99,
-          "c": 899.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "44",
-          "p": 259.99,
-          "c": 899.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "45",
-          "p": 259.99,
-          "c": 899.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "46",
-          "p": 259.99,
-          "c": 899.99,
-          "x": null,
-          "a": false
-        }
-      ]
-    },
-    {
       "id": "2027748",
       "titulo": "Tênis adidas Oznova Masculino",
       "url": "https://www.artwalk.com.br/tenis-adidas-oznova-masculino-gw939-9-001/p",
@@ -7562,121 +6620,6 @@
           "t": "46",
           "p": 399.99,
           "c": 899.99,
-          "x": null,
-          "a": false
-        }
-      ]
-    },
-    {
-      "id": "2027754",
-      "titulo": "Tênis adidas Ozrah Masculino",
-      "url": "https://www.artwalk.com.br/tenis-adidas-ozrah-masculino-gx187-4-001/p",
-      "ref": "GX187-4-001",
-      "tipo": "/Tênis/Masculino/adidas/ Tênis",
-      "tags": [],
-      "publicado": "2024-04-17T00:00:00Z",
-      "imagens": [
-        "https://artwalk.vteximg.com.br/arquivos/ids/262451/GX187-4-001-1.jpg?v=637934082110170000",
-        "https://artwalk.vteximg.com.br/arquivos/ids/262666/GX187-4-001-2.jpg?v=637934082695230000",
-        "https://artwalk.vteximg.com.br/arquivos/ids/262911/GX187-4-001-3.jpg?v=637934083452370000",
-        "https://artwalk.vteximg.com.br/arquivos/ids/263137/GX187-4-001-4.jpg?v=637934084093000000"
-      ],
-      "variantes": [
-        {
-          "t": "33",
-          "p": 599.99,
-          "c": 999.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "34",
-          "p": 599.99,
-          "c": 999.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "35",
-          "p": 599.99,
-          "c": 999.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "36",
-          "p": 599.99,
-          "c": 999.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "37",
-          "p": 599.99,
-          "c": 999.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "38",
-          "p": 599.99,
-          "c": 999.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "39",
-          "p": 599.99,
-          "c": 999.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "40",
-          "p": 599.99,
-          "c": 999.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "41",
-          "p": 599.99,
-          "c": 999.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "42",
-          "p": 599.99,
-          "c": 999.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "43",
-          "p": 599.99,
-          "c": 999.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "44",
-          "p": 599.99,
-          "c": 999.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "45",
-          "p": 599.99,
-          "c": 999.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "46",
-          "p": 599.99,
-          "c": 999.99,
           "x": null,
           "a": false
         }
@@ -8221,8 +7164,8 @@
       "variantes": [
         {
           "t": "PP",
-          "p": 500.0,
-          "c": 500.0,
+          "p": 199.99,
+          "c": 499.99,
           "x": null,
           "a": false
         },
@@ -8381,63 +7324,6 @@
           "t": "GGGG",
           "p": 69.99,
           "c": 249.99,
-          "x": null,
-          "a": false
-        }
-      ]
-    },
-    {
-      "id": "2027806",
-      "titulo": "Shorts adidas 3-Stripes Masculino",
-      "url": "https://www.artwalk.com.br/shorts-adidas-3-stripes-masculino-hk739-0-001/p",
-      "ref": "HK739-0-001",
-      "tipo": "/Roupas/Masculino/Bermudas e Shorts/ Shorts",
-      "tags": [],
-      "publicado": "2022-06-15T00:00:00Z",
-      "imagens": [
-        "https://artwalk.vteximg.com.br/arquivos/ids/492445/HK739-0-001-1-800x1000.jpg?v=638483533794330000",
-        "https://artwalk.vteximg.com.br/arquivos/ids/493070/HK739-0-001-2-800x1000.jpg?v=639104812155930000"
-      ],
-      "variantes": [
-        {
-          "t": "PP",
-          "p": 300.0,
-          "c": 300.0,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "P",
-          "p": 119.99,
-          "c": 299.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "M",
-          "p": 119.99,
-          "c": 299.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "G",
-          "p": 119.99,
-          "c": 299.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "GG",
-          "p": 119.99,
-          "c": 299.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "GGG",
-          "p": 300.0,
-          "c": 300.0,
           "x": null,
           "a": false
         }
@@ -8789,121 +7675,6 @@
       ]
     },
     {
-      "id": "2027838",
-      "titulo": "Tênis adidas Ozelia Masculino",
-      "url": "https://www.artwalk.com.br/tenis-adidas-ozelia-masculino-h0425-0-001/p",
-      "ref": "H0425-0-001",
-      "tipo": "/Tênis/Masculino/adidas/ Tênis",
-      "tags": [],
-      "publicado": "2022-06-15T00:00:00Z",
-      "imagens": [
-        "https://artwalk.vteximg.com.br/arquivos/ids/288085/H0425-0-001-1.jpg?v=638023181046570000",
-        "https://artwalk.vteximg.com.br/arquivos/ids/288480/H0425-0-001-2.jpg?v=638023184190170000",
-        "https://artwalk.vteximg.com.br/arquivos/ids/288778/H0425-0-001-3.jpg?v=638023184869470000",
-        "https://artwalk.vteximg.com.br/arquivos/ids/289342/H0425-0-001-4.jpg?v=638023186329770000"
-      ],
-      "variantes": [
-        {
-          "t": "33",
-          "p": 800.0,
-          "c": 800.0,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "34",
-          "p": 800.0,
-          "c": 800.0,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "35",
-          "p": 800.0,
-          "c": 800.0,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "36",
-          "p": 489.99,
-          "c": 799.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "37",
-          "p": 800.0,
-          "c": 800.0,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "38",
-          "p": 489.99,
-          "c": 799.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "39",
-          "p": 800.0,
-          "c": 800.0,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "40",
-          "p": 800.0,
-          "c": 800.0,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "41",
-          "p": 489.99,
-          "c": 799.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "42",
-          "p": 800.0,
-          "c": 800.0,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "43",
-          "p": 800.0,
-          "c": 800.0,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "44",
-          "p": 800.0,
-          "c": 800.0,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "45",
-          "p": 489.99,
-          "c": 799.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "46",
-          "p": 800.0,
-          "c": 800.0,
-          "x": null,
-          "a": false
-        }
-      ]
-    },
-    {
       "id": "2027840",
       "titulo": "Tênis adidas Ozelia Masculino",
       "url": "https://www.artwalk.com.br/tenis-adidas-ozelia-masculino-h0425-1-001/p",
@@ -9141,180 +7912,6 @@
           "t": "GGGG",
           "p": 49.99,
           "c": 129.99,
-          "x": null,
-          "a": false
-        }
-      ]
-    },
-    {
-      "id": "2027867",
-      "titulo": "Shorts adidas Essentials Masculino",
-      "url": "https://www.artwalk.com.br/shorts-adidas-essentials-masculino-hk017-9-001/p",
-      "ref": "HK017-9-001",
-      "tipo": "/Roupas/Masculino/Bermudas e Shorts/ Shorts",
-      "tags": [],
-      "publicado": "2022-06-15T00:00:00Z",
-      "imagens": [
-        "https://artwalk.vteximg.com.br/arquivos/ids/492370/HK017-9-001-1-800x1000.jpg?v=638483533539330000",
-        "https://artwalk.vteximg.com.br/arquivos/ids/492995/HK017-9-001-2-800x1000.jpg?v=638483536790570000",
-        "https://artwalk.vteximg.com.br/arquivos/ids/493584/HK017-9-001-3-800x1000.jpg?v=638483539922430000",
-        "https://artwalk.vteximg.com.br/arquivos/ids/494047/HK017-9-001-4-800x1000.jpg?v=638483542923100000"
-      ],
-      "variantes": [
-        {
-          "t": "PP",
-          "p": 69.99,
-          "c": 229.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "P",
-          "p": 69.99,
-          "c": 229.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "M",
-          "p": 69.99,
-          "c": 229.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "G",
-          "p": 69.99,
-          "c": 229.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "GG",
-          "p": 69.99,
-          "c": 229.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "GGG",
-          "p": 69.99,
-          "c": 229.99,
-          "x": null,
-          "a": false
-        }
-      ]
-    },
-    {
-      "id": "2027874",
-      "titulo": "Tênis adidas ADI2000 Masculino",
-      "url": "https://www.artwalk.com.br/tenis-adidas-adi2000-masculino-hq633-6-001/p",
-      "ref": "HQ633-6-001",
-      "tipo": "/Tênis/Masculino/adidas/ Tênis",
-      "tags": [],
-      "publicado": "2024-04-18T00:00:00Z",
-      "imagens": [
-        "https://artwalk.vteximg.com.br/arquivos/ids/276820/HQ633-6-001-1.jpg?v=637979880937530000",
-        "https://artwalk.vteximg.com.br/arquivos/ids/277095/HQ633-6-001-2.jpg?v=637979884390800000",
-        "https://artwalk.vteximg.com.br/arquivos/ids/277369/HQ633-6-001-3.jpg?v=637979884978330000",
-        "https://artwalk.vteximg.com.br/arquivos/ids/277524/HQ633-6-001-4.jpg?v=637979885322000000"
-      ],
-      "variantes": [
-        {
-          "t": "33",
-          "p": 519.99,
-          "c": 699.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "34",
-          "p": 519.99,
-          "c": 699.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "35",
-          "p": 519.99,
-          "c": 699.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "36",
-          "p": 519.99,
-          "c": 699.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "37",
-          "p": 519.99,
-          "c": 699.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "38",
-          "p": 519.99,
-          "c": 699.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "39",
-          "p": 519.99,
-          "c": 699.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "40",
-          "p": 519.99,
-          "c": 699.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "41",
-          "p": 519.99,
-          "c": 699.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "42",
-          "p": 519.99,
-          "c": 699.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "43",
-          "p": 519.99,
-          "c": 699.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "44",
-          "p": 519.99,
-          "c": 699.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "45",
-          "p": 519.99,
-          "c": 699.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "46",
-          "p": 519.99,
-          "c": 699.99,
           "x": null,
           "a": false
         }
@@ -9642,58 +8239,6 @@
           "t": "46",
           "p": 499.99,
           "c": 699.99,
-          "x": null,
-          "a": false
-        }
-      ]
-    },
-    {
-      "id": "2028285",
-      "titulo": "Camiseta adidas Trefoil Tree Masculina",
-      "url": "https://www.artwalk.com.br/camiseta-adidas-trefoil-tree-masculina-hi296-1-200/p",
-      "ref": "HI296-1-200",
-      "tipo": "/Roupas/Masculino/Camisetas/ Camisetas",
-      "tags": [],
-      "publicado": "2022-07-05T03:00:00Z",
-      "imagens": [
-        "https://artwalk.vteximg.com.br/arquivos/ids/260853/Camiseta-adidas-Trefoil-Tree-Masculina-Branco-1.jpg?v=637928086421330000",
-        "https://artwalk.vteximg.com.br/arquivos/ids/260854/Camiseta-adidas-Trefoil-Tree-Masculina-Branco-2.jpg?v=637928086491000000",
-        "https://artwalk.vteximg.com.br/arquivos/ids/260855/Camiseta-adidas-Trefoil-Tree-Masculina-Branco-3.jpg?v=637928086558370000",
-        "https://artwalk.vteximg.com.br/arquivos/ids/260856/Camiseta-adidas-Trefoil-Tree-Masculina-Branco-4.jpg?v=637928086646000000"
-      ],
-      "variantes": [
-        {
-          "t": "P",
-          "p": 49.99,
-          "c": 179.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "M",
-          "p": 49.99,
-          "c": 179.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "GGG",
-          "p": 49.99,
-          "c": 179.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "G",
-          "p": 49.99,
-          "c": 179.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "GG",
-          "p": 49.99,
-          "c": 179.99,
           "x": null,
           "a": false
         }
@@ -10782,8 +9327,8 @@
         },
         {
           "t": "39",
-          "p": 700.0,
-          "c": 700.0,
+          "p": 489.99,
+          "c": 699.99,
           "x": null,
           "a": false
         },
@@ -10817,15 +9362,15 @@
         },
         {
           "t": "42",
-          "p": 489.99,
-          "c": 699.99,
+          "p": 700.0,
+          "c": 700.0,
           "x": null,
           "a": false
         },
         {
           "t": "42.5",
-          "p": 489.99,
-          "c": 699.99,
+          "p": 700.0,
+          "c": 700.0,
           "x": null,
           "a": false
         },
@@ -11047,15 +9592,15 @@
         },
         {
           "t": "35",
-          "p": 700.0,
-          "c": 700.0,
+          "p": 429.99,
+          "c": 699.99,
           "x": null,
           "a": false
         },
         {
           "t": "36",
-          "p": 429.99,
-          "c": 699.99,
+          "p": 700.0,
+          "c": 700.0,
           "x": null,
           "a": false
         },
@@ -11096,8 +9641,8 @@
         },
         {
           "t": "42",
-          "p": 429.99,
-          "c": 699.99,
+          "p": 700.0,
+          "c": 700.0,
           "x": null,
           "a": false
         },
@@ -11124,8 +9669,8 @@
         },
         {
           "t": "46",
-          "p": 429.99,
-          "c": 699.99,
+          "p": 700.0,
+          "c": 700.0,
           "x": null,
           "a": false
         },
@@ -11211,8 +9756,8 @@
         },
         {
           "t": "39",
-          "p": 499.99,
-          "c": 699.99,
+          "p": 700.0,
+          "c": 700.0,
           "x": null,
           "a": false
         },
@@ -11253,8 +9798,8 @@
         },
         {
           "t": "45",
-          "p": 499.99,
-          "c": 699.99,
+          "p": 700.0,
+          "c": 700.0,
           "x": null,
           "a": false
         },
@@ -12216,121 +10761,6 @@
       ]
     },
     {
-      "id": "2029877",
-      "titulo": "Tênis adidas Ozweego Masculino",
-      "url": "https://www.artwalk.com.br/tenis-adidas-ozweego-masculino-hq437-6-001/p",
-      "ref": "HQ437-6-001",
-      "tipo": "/Tênis/Masculino/adidas/ Tênis",
-      "tags": [],
-      "publicado": "2022-11-28T00:00:00Z",
-      "imagens": [
-        "https://artwalk.vteximg.com.br/arquivos/ids/400815/HQ437-6-001-1.jpg?v=638219290508400000",
-        "https://artwalk.vteximg.com.br/arquivos/ids/401152/HQ437-6-001-2.jpg?v=638219292731300000",
-        "https://artwalk.vteximg.com.br/arquivos/ids/401489/HQ437-6-001-3.jpg?v=638219294729730000",
-        "https://artwalk.vteximg.com.br/arquivos/ids/401826/HQ437-6-001-4.jpg?v=638219296219130000"
-      ],
-      "variantes": [
-        {
-          "t": "33",
-          "p": 349.99,
-          "c": 799.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "34",
-          "p": 349.99,
-          "c": 799.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "35",
-          "p": 349.99,
-          "c": 799.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "36",
-          "p": 349.99,
-          "c": 799.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "37",
-          "p": 349.99,
-          "c": 799.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "38",
-          "p": 349.99,
-          "c": 799.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "39",
-          "p": 349.99,
-          "c": 799.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "40",
-          "p": 349.99,
-          "c": 799.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "41",
-          "p": 349.99,
-          "c": 799.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "42",
-          "p": 349.99,
-          "c": 799.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "43",
-          "p": 349.99,
-          "c": 799.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "44",
-          "p": 349.99,
-          "c": 799.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "45",
-          "p": 349.99,
-          "c": 799.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "46",
-          "p": 349.99,
-          "c": 799.99,
-          "x": null,
-          "a": false
-        }
-      ]
-    },
-    {
       "id": "2029887",
       "titulo": "Tênis adidas NMD_R1 Masculino",
       "url": "https://www.artwalk.com.br/tenis-adidas-nmd_r1-masculino-hq446-2-400/p",
@@ -12389,8 +10819,8 @@
         },
         {
           "t": "39",
-          "p": 579.99,
-          "c": 999.99,
+          "p": 1000.0,
+          "c": 1000.0,
           "x": null,
           "a": false
         },
@@ -12476,8 +10906,8 @@
         },
         {
           "t": "35",
-          "p": 309.99,
-          "c": 499.99,
+          "p": 500.0,
+          "c": 500.0,
           "x": null,
           "a": false
         },
@@ -12511,8 +10941,8 @@
         },
         {
           "t": "40",
-          "p": 500.0,
-          "c": 500.0,
+          "p": 309.99,
+          "c": 499.99,
           "x": null,
           "a": false
         },
@@ -12555,351 +10985,6 @@
           "t": "46",
           "p": 500.0,
           "c": 500.0,
-          "x": null,
-          "a": false
-        }
-      ]
-    },
-    {
-      "id": "2029900",
-      "titulo": "Tênis adidas Adimatic Masculino",
-      "url": "https://www.artwalk.com.br/tenis-adidas-adimatic-masculino-hq690-0-001/p",
-      "ref": "HQ690-0-001",
-      "tipo": "/Tênis/Masculino/adidas/ Tênis",
-      "tags": [],
-      "publicado": "2022-11-28T00:00:00Z",
-      "imagens": [
-        "https://artwalk.vteximg.com.br/arquivos/ids/394874/HQ690-0-001-1.jpg?v=638195263901330000",
-        "https://artwalk.vteximg.com.br/arquivos/ids/394996/HQ690-0-001-2.jpg?v=638195265735130000",
-        "https://artwalk.vteximg.com.br/arquivos/ids/395118/HQ690-0-001-3.jpg?v=638195266275400000",
-        "https://artwalk.vteximg.com.br/arquivos/ids/395239/HQ690-0-001-4.jpg?v=638195266833800000"
-      ],
-      "variantes": [
-        {
-          "t": "33",
-          "p": 349.99,
-          "c": 699.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "34",
-          "p": 349.99,
-          "c": 699.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "35",
-          "p": 349.99,
-          "c": 699.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "36",
-          "p": 349.99,
-          "c": 699.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "37",
-          "p": 349.99,
-          "c": 699.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "38",
-          "p": 349.99,
-          "c": 699.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "39",
-          "p": 349.99,
-          "c": 699.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "40",
-          "p": 349.99,
-          "c": 699.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "41",
-          "p": 349.99,
-          "c": 699.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "42",
-          "p": 349.99,
-          "c": 699.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "43",
-          "p": 349.99,
-          "c": 699.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "44",
-          "p": 349.99,
-          "c": 699.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "45",
-          "p": 349.99,
-          "c": 699.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "46",
-          "p": 349.99,
-          "c": 699.99,
-          "x": null,
-          "a": false
-        }
-      ]
-    },
-    {
-      "id": "2029901",
-      "titulo": "Tênis adidas Adimatic Masculino",
-      "url": "https://www.artwalk.com.br/tenis-adidas-adimatic-masculino-hq690-9-200/p",
-      "ref": "HQ690-9-200",
-      "tipo": "/Tênis/Masculino/adidas/ Tênis",
-      "tags": [],
-      "publicado": "2022-11-28T00:00:00Z",
-      "imagens": [
-        "https://artwalk.vteximg.com.br/arquivos/ids/394888/HQ690-9-200-1.jpg?v=638195263951170000",
-        "https://artwalk.vteximg.com.br/arquivos/ids/395010/HQ690-9-200-2.jpg?v=638195265781900000",
-        "https://artwalk.vteximg.com.br/arquivos/ids/395132/HQ690-9-200-3.jpg?v=638195266324530000",
-        "https://artwalk.vteximg.com.br/arquivos/ids/395253/HQ690-9-200-4.jpg?v=638195266889400000"
-      ],
-      "variantes": [
-        {
-          "t": "33",
-          "p": 229.99,
-          "c": 699.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "34",
-          "p": 229.99,
-          "c": 699.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "35",
-          "p": 229.99,
-          "c": 699.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "36",
-          "p": 229.99,
-          "c": 699.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "37",
-          "p": 229.99,
-          "c": 699.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "38",
-          "p": 229.99,
-          "c": 699.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "39",
-          "p": 229.99,
-          "c": 699.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "40",
-          "p": 229.99,
-          "c": 699.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "41",
-          "p": 229.99,
-          "c": 699.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "42",
-          "p": 229.99,
-          "c": 699.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "43",
-          "p": 229.99,
-          "c": 699.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "44",
-          "p": 229.99,
-          "c": 699.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "45",
-          "p": 229.99,
-          "c": 699.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "46",
-          "p": 229.99,
-          "c": 699.99,
-          "x": null,
-          "a": false
-        }
-      ]
-    },
-    {
-      "id": "2029902",
-      "titulo": "Tênis adidas Adi2000 Masculino",
-      "url": "https://www.artwalk.com.br/tenis-adidas-adi2000-masculino-hq691-7-400/p",
-      "ref": "HQ691-7-400",
-      "tipo": "/Tênis/Masculino/adidas/ Tênis",
-      "tags": [],
-      "publicado": "2022-11-28T03:00:00Z",
-      "imagens": [
-        "https://artwalk.vteximg.com.br/arquivos/ids/420638/HQ691-7-400-1.jpg?v=638252172775200000",
-        "https://artwalk.vteximg.com.br/arquivos/ids/421035/HQ691-7-400-2.jpg?v=638252175016770000",
-        "https://artwalk.vteximg.com.br/arquivos/ids/421432/HQ691-7-400-3.jpg?v=638252176968530000",
-        "https://artwalk.vteximg.com.br/arquivos/ids/421822/HQ691-7-400-4.jpg?v=638252179457300000"
-      ],
-      "variantes": [
-        {
-          "t": "33",
-          "p": 529.99,
-          "c": 699.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "34",
-          "p": 529.99,
-          "c": 699.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "35",
-          "p": 529.99,
-          "c": 699.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "36",
-          "p": 529.99,
-          "c": 699.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "37",
-          "p": 529.99,
-          "c": 699.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "38",
-          "p": 529.99,
-          "c": 699.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "39",
-          "p": 529.99,
-          "c": 699.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "40",
-          "p": 529.99,
-          "c": 699.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "41",
-          "p": 529.99,
-          "c": 699.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "42",
-          "p": 529.99,
-          "c": 699.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "43",
-          "p": 529.99,
-          "c": 699.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "44",
-          "p": 529.99,
-          "c": 699.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "45",
-          "p": 529.99,
-          "c": 699.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "46",
-          "p": 529.99,
-          "c": 699.99,
           "x": null,
           "a": false
         }
@@ -13254,59 +11339,58 @@
       ]
     },
     {
-      "id": "2029922",
-      "titulo": "Shorts adidas Essentials+ Masculino",
-      "url": "https://www.artwalk.com.br/shorts-adidas-essentials--masculino-hr861-7-001/p",
-      "ref": "HR861-7-001",
-      "tipo": "/Roupas/Masculino/Bermudas e Shorts/ Shorts",
+      "id": "2029924",
+      "titulo": "Camiseta adidas Graphic Planet Masculina",
+      "url": "https://www.artwalk.com.br/camiseta-adidas-graphic-planet-masculina-hz115-5-200/p",
+      "ref": "HZ115-5-200",
+      "tipo": "/Roupas/Masculino/Camisetas/ Camisetas",
       "tags": [],
-      "publicado": "2022-11-28T00:00:00Z",
+      "publicado": "2024-04-18T00:00:00Z",
       "imagens": [
-        "https://artwalk.vteximg.com.br/arquivos/ids/491908/HR861-7-001-1-800x1000.jpg?v=638483531911770000",
-        "https://artwalk.vteximg.com.br/arquivos/ids/492533/HR861-7-001-2-800x1000.jpg?v=638483535063870000",
-        "https://artwalk.vteximg.com.br/arquivos/ids/493158/HR861-7-001-3-800x1000.jpg?v=638483538151170000",
-        "https://artwalk.vteximg.com.br/arquivos/ids/493729/HR861-7-001-4-800x1000.jpg?v=638483541472900000"
+        "https://artwalk.vteximg.com.br/arquivos/ids/474483/HZ115-5-200-1.jpg?v=638398015321800000",
+        "https://artwalk.vteximg.com.br/arquivos/ids/474484/HZ115-5-200-2.jpg?v=638398015416900000",
+        "https://artwalk.vteximg.com.br/arquivos/ids/474485/HZ115-5-200-3.jpg?v=638398015497930000"
       ],
       "variantes": [
         {
           "t": "M",
-          "p": 149.99,
-          "c": 349.99,
+          "p": 179.99,
+          "c": 249.99,
           "x": null,
           "a": false
         },
         {
           "t": "PP",
-          "p": 149.99,
-          "c": 349.99,
+          "p": 179.99,
+          "c": 249.99,
           "x": null,
           "a": false
         },
         {
           "t": "P",
-          "p": 149.99,
-          "c": 349.99,
+          "p": 179.99,
+          "c": 249.99,
           "x": null,
           "a": false
         },
         {
           "t": "G",
-          "p": 149.99,
-          "c": 349.99,
+          "p": 179.99,
+          "c": 249.99,
           "x": null,
           "a": false
         },
         {
           "t": "GG",
-          "p": 149.99,
-          "c": 349.99,
+          "p": 179.99,
+          "c": 249.99,
           "x": null,
           "a": false
         },
         {
           "t": "GGGG",
-          "p": 149.99,
-          "c": 349.99,
+          "p": 179.99,
+          "c": 249.99,
           "x": null,
           "a": false
         }
@@ -13907,8 +11991,8 @@
       "variantes": [
         {
           "t": "33",
-          "p": 800.0,
-          "c": 800.0,
+          "p": 449.99,
+          "c": 799.99,
           "x": null,
           "a": false
         },
@@ -13949,15 +12033,15 @@
         },
         {
           "t": "39",
-          "p": 449.99,
-          "c": 799.99,
+          "p": 800.0,
+          "c": 800.0,
           "x": null,
           "a": false
         },
         {
           "t": "40",
-          "p": 800.0,
-          "c": 800.0,
+          "p": 449.99,
+          "c": 799.99,
           "x": null,
           "a": false
         },
@@ -13970,8 +12054,8 @@
         },
         {
           "t": "42",
-          "p": 449.99,
-          "c": 799.99,
+          "p": 800.0,
+          "c": 800.0,
           "x": null,
           "a": false
         },
@@ -14315,15 +12399,15 @@
         },
         {
           "t": "41",
-          "p": 349.99,
-          "c": 699.99,
+          "p": 700.0,
+          "c": 700.0,
           "x": null,
           "a": false
         },
         {
           "t": "42",
-          "p": 349.99,
-          "c": 699.99,
+          "p": 700.0,
+          "c": 700.0,
           "x": null,
           "a": false
         },
@@ -14343,8 +12427,8 @@
         },
         {
           "t": "45",
-          "p": 349.99,
-          "c": 699.99,
+          "p": 700.0,
+          "c": 700.0,
           "x": null,
           "a": false
         },
@@ -15177,208 +13261,6 @@
       ]
     },
     {
-      "id": "2030820",
-      "titulo": "Tênis adidas Nucombe Masculino",
-      "url": "https://www.artwalk.com.br/tenis-adidas-nucombe-masculino-h0638-3-001/p",
-      "ref": "H0638-3-001",
-      "tipo": "/Tênis/Masculino/adidas/ Tênis",
-      "tags": [],
-      "publicado": "2023-03-02T00:00:00Z",
-      "imagens": [
-        "https://artwalk.vteximg.com.br/arquivos/ids/357298/H0638-3-001-1.jpg?v=638137108796400000",
-        "https://artwalk.vteximg.com.br/arquivos/ids/357689/H0638-3-001-2.jpg?v=638779241330430000",
-        "https://artwalk.vteximg.com.br/arquivos/ids/358062/H0638-3-001-3.jpg?v=638779241330430000",
-        "https://artwalk.vteximg.com.br/arquivos/ids/358431/H0638-3-001-4.jpg?v=638779241330430000"
-      ],
-      "variantes": [
-        {
-          "t": "34",
-          "p": 489.99,
-          "c": 699.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "35",
-          "p": 489.99,
-          "c": 699.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "36",
-          "p": 489.99,
-          "c": 699.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "37",
-          "p": 489.99,
-          "c": 699.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "38",
-          "p": 489.99,
-          "c": 699.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "39",
-          "p": 489.99,
-          "c": 699.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "40",
-          "p": 489.99,
-          "c": 699.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "41",
-          "p": 489.99,
-          "c": 699.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "42",
-          "p": 489.99,
-          "c": 699.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "43",
-          "p": 489.99,
-          "c": 699.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "44",
-          "p": 489.99,
-          "c": 699.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "45",
-          "p": 489.99,
-          "c": 699.99,
-          "x": null,
-          "a": false
-        }
-      ]
-    },
-    {
-      "id": "2030821",
-      "titulo": "Tênis adidas Nucombe Masculino",
-      "url": "https://www.artwalk.com.br/tenis-adidas-nucombe-masculino-h0638-5-100/p",
-      "ref": "H0638-5-100",
-      "tipo": "/Tênis/Masculino/adidas/ Tênis",
-      "tags": [],
-      "publicado": "2023-03-02T00:00:00Z",
-      "imagens": [
-        "https://artwalk.vteximg.com.br/arquivos/ids/357301/H0638-5-100-1.jpg?v=638137108807870000",
-        "https://artwalk.vteximg.com.br/arquivos/ids/357696/H0638-5-100-2.jpg?v=638779140903370000",
-        "https://artwalk.vteximg.com.br/arquivos/ids/358065/H0638-5-100-3.jpg?v=638779140903370000",
-        "https://artwalk.vteximg.com.br/arquivos/ids/358434/H0638-5-100-4.jpg?v=638779140903370000"
-      ],
-      "variantes": [
-        {
-          "t": "34",
-          "p": 339.99,
-          "c": 699.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "35",
-          "p": 339.99,
-          "c": 699.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "36",
-          "p": 339.99,
-          "c": 699.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "37",
-          "p": 339.99,
-          "c": 699.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "38",
-          "p": 339.99,
-          "c": 699.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "39",
-          "p": 339.99,
-          "c": 699.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "40",
-          "p": 339.99,
-          "c": 699.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "41",
-          "p": 339.99,
-          "c": 699.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "42",
-          "p": 339.99,
-          "c": 699.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "43",
-          "p": 339.99,
-          "c": 699.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "44",
-          "p": 339.99,
-          "c": 699.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "45",
-          "p": 339.99,
-          "c": 699.99,
-          "x": null,
-          "a": false
-        }
-      ]
-    },
-    {
       "id": "2030823",
       "titulo": "Tênis adidas Nucombe Masculino",
       "url": "https://www.artwalk.com.br/tenis-adidas-nucombe-masculino-hp645-9-100/p",
@@ -15665,6 +13547,135 @@
       ]
     },
     {
+      "id": "2030849",
+      "titulo": "Tênis adidas Superstar X Hanami Masculino",
+      "url": "https://www.artwalk.com.br/tenis-adidas-superstar-x-hanami-masculino-ig964-8-100/p",
+      "ref": "IG964-8-100",
+      "tipo": "/Tênis/Masculino/adidas/ Tênis",
+      "tags": [],
+      "publicado": "2023-03-09T00:00:00Z",
+      "imagens": [
+        "https://artwalk.vteximg.com.br/arquivos/ids/376016/IG964-8-100-1.jpg?v=638175331224070000",
+        "https://artwalk.vteximg.com.br/arquivos/ids/376017/IG964-8-100-2.jpg?v=638175331341970000",
+        "https://artwalk.vteximg.com.br/arquivos/ids/376018/IG964-8-100-3.jpg?v=638175331456700000",
+        "https://artwalk.vteximg.com.br/arquivos/ids/376019/IG964-8-100-4.jpg?v=638175331604000000"
+      ],
+      "variantes": [
+        {
+          "t": "33",
+          "p": 700.0,
+          "c": 700.0,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "34",
+          "p": 700.0,
+          "c": 700.0,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "35",
+          "p": 700.0,
+          "c": 700.0,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "36",
+          "p": 700.0,
+          "c": 700.0,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "37",
+          "p": 700.0,
+          "c": 700.0,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "38",
+          "p": 700.0,
+          "c": 700.0,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "39",
+          "p": 700.0,
+          "c": 700.0,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "40",
+          "p": 700.0,
+          "c": 700.0,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "41",
+          "p": 700.0,
+          "c": 700.0,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "42",
+          "p": 700.0,
+          "c": 700.0,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "43",
+          "p": 349.99,
+          "c": 699.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "44",
+          "p": 700.0,
+          "c": 700.0,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "45",
+          "p": 700.0,
+          "c": 700.0,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "46",
+          "p": 700.0,
+          "c": 700.0,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "47",
+          "p": 700.0,
+          "c": 700.0,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "48",
+          "p": 700.0,
+          "c": 700.0,
+          "x": null,
+          "a": false
+        }
+      ]
+    },
+    {
       "id": "2030986",
       "titulo": "Tênis adidas Samba Vegan Masculino",
       "url": "https://www.artwalk.com.br/tenis-adidas-samba-vegan-masculino-h0187-7-100/p",
@@ -15709,8 +13720,8 @@
         },
         {
           "t": "37",
-          "p": 309.99,
-          "c": 499.99,
+          "p": 500.0,
+          "c": 500.0,
           "x": null,
           "a": false
         },
@@ -15723,8 +13734,8 @@
         },
         {
           "t": "39",
-          "p": 500.0,
-          "c": 500.0,
+          "p": 309.99,
+          "c": 499.99,
           "x": null,
           "a": false
         },
@@ -15803,8 +13814,8 @@
         },
         {
           "t": "35",
-          "p": 500.0,
-          "c": 500.0,
+          "p": 309.99,
+          "c": 499.99,
           "x": null,
           "a": false
         },
@@ -15873,8 +13884,8 @@
         },
         {
           "t": "45",
-          "p": 500.0,
-          "c": 500.0,
+          "p": 309.99,
+          "c": 499.99,
           "x": null,
           "a": false
         }
@@ -15939,8 +13950,8 @@
         },
         {
           "t": "39",
-          "p": 349.99,
-          "c": 699.99,
+          "p": 700.0,
+          "c": 700.0,
           "x": null,
           "a": false
         },
@@ -15960,8 +13971,8 @@
         },
         {
           "t": "42",
-          "p": 349.99,
-          "c": 699.99,
+          "p": 700.0,
+          "c": 700.0,
           "x": null,
           "a": false
         },
@@ -15995,8 +14006,8 @@
         },
         {
           "t": "39.5",
-          "p": 349.99,
-          "c": 699.99,
+          "p": 700.0,
+          "c": 700.0,
           "x": null,
           "a": false
         },
@@ -16009,8 +14020,8 @@
         },
         {
           "t": "42.5",
-          "p": 700.0,
-          "c": 700.0,
+          "p": 349.99,
+          "c": 699.99,
           "x": null,
           "a": false
         },
@@ -16587,8 +14598,8 @@
       "variantes": [
         {
           "t": "33",
-          "p": 700.0,
-          "c": 700.0,
+          "p": 699.99,
+          "c": 699.99,
           "x": null,
           "a": false
         },
@@ -16615,15 +14626,15 @@
         },
         {
           "t": "37",
-          "p": 700.0,
-          "c": 700.0,
+          "p": 699.99,
+          "c": 699.99,
           "x": null,
           "a": false
         },
         {
           "t": "38",
-          "p": 700.0,
-          "c": 700.0,
+          "p": 699.99,
+          "c": 699.99,
           "x": null,
           "a": false
         },
@@ -16678,8 +14689,8 @@
         },
         {
           "t": "46",
-          "p": 699.99,
-          "c": 699.99,
+          "p": 700.0,
+          "c": 700.0,
           "x": null,
           "a": false
         }
@@ -17061,8 +15072,8 @@
         },
         {
           "t": "35",
-          "p": 799.99,
-          "c": 799.99,
+          "p": 800.0,
+          "c": 800.0,
           "x": null,
           "a": false
         },
@@ -17082,8 +15093,8 @@
         },
         {
           "t": "38",
-          "p": 800.0,
-          "c": 800.0,
+          "p": 799.99,
+          "c": 799.99,
           "x": null,
           "a": false
         },
@@ -17110,8 +15121,8 @@
         },
         {
           "t": "42",
-          "p": 800.0,
-          "c": 800.0,
+          "p": 799.99,
+          "c": 799.99,
           "x": null,
           "a": false
         },
@@ -17124,8 +15135,8 @@
         },
         {
           "t": "44",
-          "p": 799.99,
-          "c": 799.99,
+          "p": 800.0,
+          "c": 800.0,
           "x": null,
           "a": false
         },
@@ -17138,8 +15149,8 @@
         },
         {
           "t": "46",
-          "p": 799.99,
-          "c": 799.99,
+          "p": 800.0,
+          "c": 800.0,
           "x": null,
           "a": false
         }
@@ -17162,8 +15173,8 @@
       "variantes": [
         {
           "t": "33",
-          "p": 800.0,
-          "c": 800.0,
+          "p": 799.99,
+          "c": 799.99,
           "x": null,
           "a": false
         },
@@ -17342,8 +15353,8 @@
         },
         {
           "t": "PP",
-          "p": 209.99,
-          "c": 299.99,
+          "p": 300.0,
+          "c": 300.0,
           "x": null,
           "a": false
         },
@@ -17377,8 +15388,8 @@
         },
         {
           "t": "GGG",
-          "p": 209.99,
-          "c": 299.99,
+          "p": 300.0,
+          "c": 300.0,
           "x": null,
           "a": false
         },
@@ -18052,236 +16063,6 @@
           "t": "46",
           "p": 399.99,
           "c": 999.99,
-          "x": null,
-          "a": false
-        }
-      ]
-    },
-    {
-      "id": "2031196",
-      "titulo": "Tênis adidas Adimatic Masculino",
-      "url": "https://www.artwalk.com.br/tenis-adidas-adimatic-masculino-ie986-2-600/p",
-      "ref": "IE986-2-600",
-      "tipo": "/Tênis/Masculino/adidas/ Tênis",
-      "tags": [],
-      "publicado": "2023-04-06T00:00:00Z",
-      "imagens": [
-        "https://artwalk.vteximg.com.br/arquivos/ids/429193/IE986-2-600-1.jpg?v=638254759997870000",
-        "https://artwalk.vteximg.com.br/arquivos/ids/429323/IE986-2-600-2.jpg?v=638254760879400000",
-        "https://artwalk.vteximg.com.br/arquivos/ids/429453/IE986-2-600-3.jpg?v=638254764606670000",
-        "https://artwalk.vteximg.com.br/arquivos/ids/429572/IE986-2-600-4.jpg?v=638254765542300000"
-      ],
-      "variantes": [
-        {
-          "t": "33",
-          "p": 700.0,
-          "c": 700.0,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "34",
-          "p": 700.0,
-          "c": 700.0,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "35",
-          "p": 700.0,
-          "c": 700.0,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "36",
-          "p": 700.0,
-          "c": 700.0,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "37",
-          "p": 700.0,
-          "c": 700.0,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "38",
-          "p": 700.0,
-          "c": 700.0,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "39",
-          "p": 700.0,
-          "c": 700.0,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "40",
-          "p": 700.0,
-          "c": 700.0,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "41",
-          "p": 700.0,
-          "c": 700.0,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "42",
-          "p": 700.0,
-          "c": 700.0,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "43",
-          "p": 700.0,
-          "c": 700.0,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "44",
-          "p": 700.0,
-          "c": 700.0,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "45",
-          "p": 700.0,
-          "c": 700.0,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "46",
-          "p": 700.0,
-          "c": 700.0,
-          "x": null,
-          "a": false
-        }
-      ]
-    },
-    {
-      "id": "2031197",
-      "titulo": "Tênis adidas Adimatic Masculino",
-      "url": "https://www.artwalk.com.br/tenis-adidas-adimatic-masculino-ie986-4-200/p",
-      "ref": "IE986-4-200",
-      "tipo": "/Tênis/Masculino/adidas/ Tênis",
-      "tags": [],
-      "publicado": "2023-04-06T00:00:00Z",
-      "imagens": [
-        "https://artwalk.vteximg.com.br/arquivos/ids/425108/IE986-4-200-1.jpg?v=638252200834200000",
-        "https://artwalk.vteximg.com.br/arquivos/ids/425507/IE986-4-200-2.jpg?v=638252203257330000",
-        "https://artwalk.vteximg.com.br/arquivos/ids/425906/IE986-4-200-3.jpg?v=638252205243330000",
-        "https://artwalk.vteximg.com.br/arquivos/ids/426264/IE986-4-200-4.jpg?v=638252207204100000"
-      ],
-      "variantes": [
-        {
-          "t": "33",
-          "p": 700.0,
-          "c": 700.0,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "34",
-          "p": 700.0,
-          "c": 700.0,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "35",
-          "p": 700.0,
-          "c": 700.0,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "36",
-          "p": 449.99,
-          "c": 699.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "37",
-          "p": 700.0,
-          "c": 700.0,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "38",
-          "p": 449.99,
-          "c": 699.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "39",
-          "p": 700.0,
-          "c": 700.0,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "40",
-          "p": 449.99,
-          "c": 699.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "41",
-          "p": 700.0,
-          "c": 700.0,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "42",
-          "p": 449.99,
-          "c": 699.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "43",
-          "p": 700.0,
-          "c": 700.0,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "44",
-          "p": 449.99,
-          "c": 699.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "45",
-          "p": 700.0,
-          "c": 700.0,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "46",
-          "p": 449.99,
-          "c": 699.99,
           "x": null,
           "a": false
         }
@@ -19202,122 +16983,6 @@
       ]
     },
     {
-      "id": "2031229",
-      "titulo": "Camiseta adidas 3 Stripes Masculina",
-      "url": "https://www.artwalk.com.br/camiseta-adidas-3-stripes-masculina-ir263-9-001/p",
-      "ref": "IR263-9-001",
-      "tipo": "/Roupas/Masculino/Camisetas/ Camisetas",
-      "tags": [],
-      "publicado": "2023-04-06T00:00:00Z",
-      "imagens": [
-        "https://artwalk.vteximg.com.br/arquivos/ids/502556/IR263-9-001-1-800x1000.jpg?v=638484402063670000",
-        "https://artwalk.vteximg.com.br/arquivos/ids/503909/IR263-9-001-2-800x1000.jpg?v=638484414131470000",
-        "https://artwalk.vteximg.com.br/arquivos/ids/505252/IR263-9-001-3-800x1000.jpg?v=638484425571570000"
-      ],
-      "variantes": [
-        {
-          "t": "PP",
-          "p": 69.99,
-          "c": 149.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "P",
-          "p": 69.99,
-          "c": 149.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "M",
-          "p": 69.99,
-          "c": 149.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "G",
-          "p": 69.99,
-          "c": 149.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "GG",
-          "p": 69.99,
-          "c": 149.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "GGG",
-          "p": 69.99,
-          "c": 149.99,
-          "x": null,
-          "a": false
-        }
-      ]
-    },
-    {
-      "id": "2031230",
-      "titulo": "Camiseta adidas 3 Stripes Masculina",
-      "url": "https://www.artwalk.com.br/camiseta-adidas-3-stripes-masculina-ir264-0-100/p",
-      "ref": "IR264-0-100",
-      "tipo": "/Roupas/Masculino/Camisetas/ Camisetas",
-      "tags": [],
-      "publicado": "2023-04-06T00:00:00Z",
-      "imagens": [
-        "https://artwalk.vteximg.com.br/arquivos/ids/502550/IR264-0-100-1-800x1000.jpg?v=638484401988070000",
-        "https://artwalk.vteximg.com.br/arquivos/ids/503903/IR264-0-100-2-800x1000.jpg?v=638484414107630000",
-        "https://artwalk.vteximg.com.br/arquivos/ids/505246/IR264-0-100-3-800x1000.jpg?v=638484425513670000"
-      ],
-      "variantes": [
-        {
-          "t": "PP",
-          "p": 109.99,
-          "c": 149.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "P",
-          "p": 109.99,
-          "c": 149.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "M",
-          "p": 109.99,
-          "c": 149.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "G",
-          "p": 109.99,
-          "c": 149.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "GG",
-          "p": 109.99,
-          "c": 149.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "GGG",
-          "p": 109.99,
-          "c": 149.99,
-          "x": null,
-          "a": false
-        }
-      ]
-    },
-    {
       "id": "2031232",
       "titulo": "Shorts adidas CL Masculino",
       "url": "https://www.artwalk.com.br/shorts-adidas-cl-masculino-ii578-1-100/p",
@@ -19502,7 +17167,7 @@
           "t": "M",
           "p": 149.99,
           "c": 379.99,
-          "x": null,
+          "x": 149.99,
           "a": false
         },
         {
@@ -19587,8 +17252,8 @@
         },
         {
           "t": "38",
-          "p": 700.0,
-          "c": 700.0,
+          "p": 399.99,
+          "c": 699.99,
           "x": null,
           "a": false
         },
@@ -19601,8 +17266,8 @@
         },
         {
           "t": "39.5",
-          "p": 399.99,
-          "c": 699.99,
+          "p": 700.0,
+          "c": 700.0,
           "x": null,
           "a": false
         },
@@ -19664,8 +17329,8 @@
         },
         {
           "t": "45",
-          "p": 700.0,
-          "c": 700.0,
+          "p": 399.99,
+          "c": 699.99,
           "x": null,
           "a": false
         },
@@ -19685,8 +17350,8 @@
         },
         {
           "t": "46.5",
-          "p": 399.99,
-          "c": 699.99,
+          "p": 700.0,
+          "c": 700.0,
           "x": null,
           "a": false
         }
@@ -20128,8 +17793,8 @@
         },
         {
           "t": "41",
-          "p": 700.0,
-          "c": 700.0,
+          "p": 399.99,
+          "c": 699.99,
           "x": null,
           "a": false
         },
@@ -20191,8 +17856,8 @@
         },
         {
           "t": "46.5",
-          "p": 399.99,
-          "c": 699.99,
+          "p": 700.0,
+          "c": 700.0,
           "x": null,
           "a": false
         }
@@ -20407,8 +18072,8 @@
         },
         {
           "t": "36",
-          "p": 700.0,
-          "c": 700.0,
+          "p": 449.99,
+          "c": 699.99,
           "x": null,
           "a": false
         },
@@ -20498,8 +18163,8 @@
         },
         {
           "t": "45",
-          "p": 449.99,
-          "c": 699.99,
+          "p": 700.0,
+          "c": 700.0,
           "x": null,
           "a": false
         },
@@ -20512,8 +18177,8 @@
         },
         {
           "t": "46",
-          "p": 700.0,
-          "c": 700.0,
+          "p": 449.99,
+          "c": 699.99,
           "x": null,
           "a": false
         },
@@ -20557,8 +18222,8 @@
         },
         {
           "t": "35",
-          "p": 700.0,
-          "c": 700.0,
+          "p": 399.99,
+          "c": 699.99,
           "x": null,
           "a": false
         },
@@ -20592,8 +18257,8 @@
         },
         {
           "t": "39",
-          "p": 700.0,
-          "c": 700.0,
+          "p": 399.99,
+          "c": 699.99,
           "x": null,
           "a": false
         },
@@ -20669,8 +18334,8 @@
         },
         {
           "t": "45.5",
-          "p": 700.0,
-          "c": 700.0,
+          "p": 399.99,
+          "c": 699.99,
           "x": null,
           "a": false
         },
@@ -21841,8 +19506,8 @@
         },
         {
           "t": "35",
-          "p": 799.99,
-          "c": 799.99,
+          "p": 800.0,
+          "c": 800.0,
           "x": null,
           "a": false
         },
@@ -21883,8 +19548,8 @@
         },
         {
           "t": "39.5",
-          "p": 799.99,
-          "c": 799.99,
+          "p": 800.0,
+          "c": 800.0,
           "x": null,
           "a": false
         },
@@ -21897,8 +19562,8 @@
         },
         {
           "t": "40.5",
-          "p": 799.99,
-          "c": 799.99,
+          "p": 800.0,
+          "c": 800.0,
           "x": null,
           "a": false
         },
@@ -21925,8 +19590,8 @@
         },
         {
           "t": "43",
-          "p": 799.99,
-          "c": 799.99,
+          "p": 800.0,
+          "c": 800.0,
           "x": null,
           "a": false
         },
@@ -21953,8 +19618,8 @@
         },
         {
           "t": "45.5",
-          "p": 799.99,
-          "c": 799.99,
+          "p": 800.0,
+          "c": 800.0,
           "x": null,
           "a": false
         },
@@ -23020,6 +20685,64 @@
       ]
     },
     {
+      "id": "2032280",
+      "titulo": "Camiseta adidas Camo Tongue Masculina",
+      "url": "https://www.artwalk.com.br/camiseta-adidas-camo-tongue-masculina-il511-9-100/p",
+      "ref": "IL511-9-100",
+      "tipo": "/Roupas/Masculino/Camisetas/ Camisetas",
+      "tags": [],
+      "publicado": "2023-07-12T00:00:00Z",
+      "imagens": [
+        "https://artwalk.vteximg.com.br/arquivos/ids/494576/IL511-9-100-1.jpg?v=638483679324330000",
+        "https://artwalk.vteximg.com.br/arquivos/ids/495294/IL511-9-100-2.jpg?v=638483683924830000",
+        "https://artwalk.vteximg.com.br/arquivos/ids/496012/IL511-9-100-3.jpg?v=638483687860930000"
+      ],
+      "variantes": [
+        {
+          "t": "PP",
+          "p": 89.99,
+          "c": 179.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "P",
+          "p": 89.99,
+          "c": 179.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "M",
+          "p": 89.99,
+          "c": 179.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "G",
+          "p": 89.99,
+          "c": 179.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "GG",
+          "p": 89.99,
+          "c": 179.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "GGG",
+          "p": 89.99,
+          "c": 179.99,
+          "x": null,
+          "a": false
+        }
+      ]
+    },
+    {
       "id": "2032282",
       "titulo": "Camiseta adidas Fewo Masculina",
       "url": "https://www.artwalk.com.br/camiseta-adidas-fewo-masculina-ij063-1-100/p",
@@ -23234,8 +20957,8 @@
       "variantes": [
         {
           "t": "33",
-          "p": 800.0,
-          "c": 800.0,
+          "p": 479.99,
+          "c": 799.99,
           "x": null,
           "a": false
         },
@@ -23304,8 +21027,8 @@
         },
         {
           "t": "43",
-          "p": 800.0,
-          "c": 800.0,
+          "p": 479.99,
+          "c": 799.99,
           "x": null,
           "a": false
         },
@@ -23318,8 +21041,8 @@
         },
         {
           "t": "45",
-          "p": 800.0,
-          "c": 800.0,
+          "p": 479.99,
+          "c": 799.99,
           "x": null,
           "a": false
         },
@@ -23671,177 +21394,6 @@
       ]
     },
     {
-      "id": "2032519",
-      "titulo": "Tênis adidas Adimatic Masculino",
-      "url": "https://www.artwalk.com.br/tenis-adidas-adimatic-masculino-ie222-4-001/p",
-      "ref": "IE222-4-001",
-      "tipo": "/Tênis/Masculino/adidas/ Tênis",
-      "tags": [],
-      "publicado": "2023-08-24T00:00:00Z",
-      "imagens": [
-        "https://artwalk.vteximg.com.br/arquivos/ids/463597/IE222-4-001-1.jpg?v=638339496066370000",
-        "https://artwalk.vteximg.com.br/arquivos/ids/463598/IE222-4-001-2.jpg?v=638339496170130000",
-        "https://artwalk.vteximg.com.br/arquivos/ids/463599/IE222-4-001-3.jpg?v=638339496249600000",
-        "https://artwalk.vteximg.com.br/arquivos/ids/463600/IE222-4-001-4.jpg?v=638339496318800000"
-      ],
-      "variantes": [
-        {
-          "t": "33",
-          "p": 349.99,
-          "c": 699.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "33.5",
-          "p": 349.99,
-          "c": 699.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "34",
-          "p": 349.99,
-          "c": 699.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "35",
-          "p": 349.99,
-          "c": 699.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "35.5",
-          "p": 349.99,
-          "c": 699.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "36",
-          "p": 349.99,
-          "c": 699.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "37",
-          "p": 349.99,
-          "c": 699.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "38",
-          "p": 349.99,
-          "c": 699.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "39",
-          "p": 349.99,
-          "c": 699.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "39.5",
-          "p": 349.99,
-          "c": 699.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "40",
-          "p": 349.99,
-          "c": 699.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "40.5",
-          "p": 349.99,
-          "c": 699.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "41",
-          "p": 349.99,
-          "c": 699.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "42",
-          "p": 349.99,
-          "c": 699.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "42.5",
-          "p": 349.99,
-          "c": 699.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "43",
-          "p": 349.99,
-          "c": 699.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "43.5",
-          "p": 349.99,
-          "c": 699.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "44",
-          "p": 349.99,
-          "c": 699.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "45",
-          "p": 349.99,
-          "c": 699.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "45.5",
-          "p": 349.99,
-          "c": 699.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "46",
-          "p": 349.99,
-          "c": 699.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "46.5",
-          "p": 349.99,
-          "c": 699.99,
-          "x": null,
-          "a": false
-        }
-      ]
-    },
-    {
       "id": "2032553",
       "titulo": "Tênis adidas Adimatic Masculino",
       "url": "https://www.artwalk.com.br/tenis-adidas-adimatic-masculino-ie222-6-100/p",
@@ -24050,8 +21602,8 @@
         },
         {
           "t": "45",
-          "p": 429.99,
-          "c": 699.99,
+          "p": 700.0,
+          "c": 700.0,
           "x": null,
           "a": false
         },
@@ -24670,15 +22222,15 @@
         },
         {
           "t": "35",
-          "p": 699.99,
-          "c": 699.99,
+          "p": 700.0,
+          "c": 700.0,
           "x": null,
           "a": false
         },
         {
           "t": "36",
-          "p": 699.99,
-          "c": 699.99,
+          "p": 700.0,
+          "c": 700.0,
           "x": null,
           "a": false
         },
@@ -24740,8 +22292,8 @@
         },
         {
           "t": "45",
-          "p": 699.99,
-          "c": 699.99,
+          "p": 700.0,
+          "c": 700.0,
           "x": null,
           "a": false
         },
@@ -24806,114 +22358,6 @@
         },
         {
           "t": "38",
-          "p": 799.99,
-          "c": 799.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "39",
-          "p": 800.0,
-          "c": 800.0,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "40",
-          "p": 800.0,
-          "c": 800.0,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "41",
-          "p": 800.0,
-          "c": 800.0,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "42",
-          "p": 800.0,
-          "c": 800.0,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "43",
-          "p": 799.99,
-          "c": 799.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "44",
-          "p": 799.99,
-          "c": 799.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "45",
-          "p": 800.0,
-          "c": 800.0,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "46",
-          "p": 800.0,
-          "c": 800.0,
-          "x": null,
-          "a": false
-        }
-      ]
-    },
-    {
-      "id": "2032574",
-      "titulo": "Tênis adidas Adi2000 Masculino",
-      "url": "https://www.artwalk.com.br/tenis-adidas-adi2000-masculino-id209-5-001/p",
-      "ref": "ID209-5-001",
-      "tipo": "/Tênis/Masculino/adidas/ Tênis",
-      "tags": [],
-      "publicado": "2023-08-29T00:00:00Z",
-      "imagens": [
-        "https://artwalk.vteximg.com.br/arquivos/ids/461837/ID209-5-001-1.jpg?v=638339452486000000",
-        "https://artwalk.vteximg.com.br/arquivos/ids/462160/ID209-5-001-2.jpg?v=638339455200470000",
-        "https://artwalk.vteximg.com.br/arquivos/ids/462483/ID209-5-001-3.jpg?v=638339457275330000",
-        "https://artwalk.vteximg.com.br/arquivos/ids/462800/ID209-5-001-4.jpg?v=638339459062770000"
-      ],
-      "variantes": [
-        {
-          "t": "34",
-          "p": 800.0,
-          "c": 800.0,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "35",
-          "p": 800.0,
-          "c": 800.0,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "36",
-          "p": 800.0,
-          "c": 800.0,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "37",
-          "p": 800.0,
-          "c": 800.0,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "38",
           "p": 800.0,
           "c": 800.0,
           "x": null,
@@ -24935,7 +22379,7 @@
         },
         {
           "t": "41",
-          "p": 639.99,
+          "p": 799.99,
           "c": 799.99,
           "x": null,
           "a": false
@@ -24956,8 +22400,8 @@
         },
         {
           "t": "44",
-          "p": 800.0,
-          "c": 800.0,
+          "p": 799.99,
+          "c": 799.99,
           "x": null,
           "a": false
         },
@@ -24994,8 +22438,8 @@
       "variantes": [
         {
           "t": "33",
-          "p": 539.99,
-          "c": 799.99,
+          "p": 800.0,
+          "c": 800.0,
           "x": null,
           "a": false
         },
@@ -25008,8 +22452,8 @@
         },
         {
           "t": "35",
-          "p": 539.99,
-          "c": 799.99,
+          "p": 800.0,
+          "c": 800.0,
           "x": null,
           "a": false
         },
@@ -25202,65 +22646,6 @@
           "t": "46",
           "p": 559.99,
           "c": 699.99,
-          "x": null,
-          "a": false
-        }
-      ]
-    },
-    {
-      "id": "2032606",
-      "titulo": "Camiseta adidas Mono Aop Masculina",
-      "url": "https://www.artwalk.com.br/camiseta-adidas-mono-aop-masculina-ii816-7-001/p",
-      "ref": "II816-7-001",
-      "tipo": "/Roupas/Masculino/Camisetas/ Camisetas",
-      "tags": [],
-      "publicado": "2023-08-29T00:00:00Z",
-      "imagens": [
-        "https://artwalk.vteximg.com.br/arquivos/ids/552581/II816-7-001-1-AW-800x1000.jpg?v=638628813004600000",
-        "https://artwalk.vteximg.com.br/arquivos/ids/553189/II816-7-001-2-AW-800x1000.jpg?v=638628818215670000",
-        "https://artwalk.vteximg.com.br/arquivos/ids/553781/II816-7-001-3-AW-800x1000.jpg?v=638628821750000000",
-        "https://artwalk.vteximg.com.br/arquivos/ids/554268/II816-7-001-4-AW-800x1000.jpg?v=638628823464170000"
-      ],
-      "variantes": [
-        {
-          "t": "G",
-          "p": 600.0,
-          "c": 600.0,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "GG",
-          "p": 600.0,
-          "c": 600.0,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "GGG",
-          "p": 600.0,
-          "c": 600.0,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "M",
-          "p": 600.0,
-          "c": 600.0,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "P",
-          "p": 600.0,
-          "c": 600.0,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "PP",
-          "p": 600.0,
-          "c": 600.0,
           "x": null,
           "a": false
         }
@@ -26028,8 +23413,8 @@
         },
         {
           "t": "42",
-          "p": 800.0,
-          "c": 800.0,
+          "p": 799.99,
+          "c": 799.99,
           "x": null,
           "a": false
         },
@@ -26042,8 +23427,8 @@
         },
         {
           "t": "44",
-          "p": 800.0,
-          "c": 800.0,
+          "p": 799.99,
+          "c": 799.99,
           "x": null,
           "a": false
         },
@@ -27689,121 +25074,6 @@
       ]
     },
     {
-      "id": "2033821",
-      "titulo": "Tênis Adidas Adi2000 Masculino",
-      "url": "https://www.artwalk.com.br/tenis-adidas-adi2000-masculino-if882-3-001/p",
-      "ref": "IF882-3-001",
-      "tipo": "/Tênis/Masculino/adidas/ Tênis",
-      "tags": [],
-      "publicado": "2023-12-20T00:00:00Z",
-      "imagens": [
-        "https://artwalk.vteximg.com.br/arquivos/ids/474651/IF882-3-001-1.jpg?v=638400847205330000",
-        "https://artwalk.vteximg.com.br/arquivos/ids/474785/IF882-3-001-2.jpg?v=638923415938700000",
-        "https://artwalk.vteximg.com.br/arquivos/ids/474919/IF882-3-001-3.jpg?v=638923415938700000",
-        "https://artwalk.vteximg.com.br/arquivos/ids/475037/IF882-3-001-4.jpg?v=638923415938830000"
-      ],
-      "variantes": [
-        {
-          "t": "33",
-          "p": 399.99,
-          "c": 799.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "34",
-          "p": 399.99,
-          "c": 799.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "35",
-          "p": 399.99,
-          "c": 799.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "36",
-          "p": 399.99,
-          "c": 799.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "37",
-          "p": 399.99,
-          "c": 799.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "38",
-          "p": 399.99,
-          "c": 799.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "39",
-          "p": 399.99,
-          "c": 799.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "40",
-          "p": 399.99,
-          "c": 799.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "41",
-          "p": 399.99,
-          "c": 799.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "42",
-          "p": 399.99,
-          "c": 799.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "43",
-          "p": 399.99,
-          "c": 799.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "44",
-          "p": 399.99,
-          "c": 799.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "45",
-          "p": 399.99,
-          "c": 799.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "46",
-          "p": 399.99,
-          "c": 799.99,
-          "x": null,
-          "a": false
-        }
-      ]
-    },
-    {
       "id": "2033822",
       "titulo": "Tênis Adidas Crazy 8 Masculino",
       "url": "https://www.artwalk.com.br/tenis-adidas-crazy-8-unissex-ig390-4-200/p",
@@ -27947,6 +25217,79 @@
       ]
     },
     {
+      "id": "2033826",
+      "titulo": "Camiseta Adidas Essential Tee Masculina",
+      "url": "https://www.artwalk.com.br/camiseta-adidas-essential-tee-masculina-ir969-0-001/p",
+      "ref": "IR969-0-001",
+      "tipo": "/Roupas/Masculino/Camisetas/ Camisetas",
+      "tags": [],
+      "publicado": "2023-12-20T00:00:00Z",
+      "imagens": [
+        "https://artwalk.vteximg.com.br/arquivos/ids/503099/IR969-0-001-1-800x1000.jpg?v=638484406225200000",
+        "https://artwalk.vteximg.com.br/arquivos/ids/504460/IR969-0-001-2-800x1000.jpg?v=638484417217870000",
+        "https://artwalk.vteximg.com.br/arquivos/ids/505718/IR969-0-001-3-800x1000.jpg?v=638484429011700000",
+        "https://artwalk.vteximg.com.br/arquivos/ids/506713/IR969-0-001-4-800x1000.jpg?v=638484435873400000"
+      ],
+      "variantes": [
+        {
+          "t": "G",
+          "p": 69.99,
+          "c": 119.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "GG",
+          "p": 69.99,
+          "c": 119.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "GGG",
+          "p": 69.99,
+          "c": 119.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "GGGG",
+          "p": 69.99,
+          "c": 119.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "GGGGG",
+          "p": 69.99,
+          "c": 119.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "M",
+          "p": 69.99,
+          "c": 119.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "P",
+          "p": 69.99,
+          "c": 119.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "PP",
+          "p": 69.99,
+          "c": 119.99,
+          "x": null,
+          "a": false
+        }
+      ]
+    },
+    {
       "id": "2033839",
       "titulo": "Shorts adidas Essential Masculino",
       "url": "https://www.artwalk.com.br/shorts-adidas-essential-masculino-ir782-0-200/p",
@@ -28014,6 +25357,65 @@
           "t": "PP",
           "p": 119.99,
           "c": 249.99,
+          "x": null,
+          "a": false
+        }
+      ]
+    },
+    {
+      "id": "2033840",
+      "titulo": "Camiseta Adidas Mono Tee Masculina",
+      "url": "https://www.artwalk.com.br/camiseta-adidas-mono-tee-masculina-is293-2-100/p",
+      "ref": "IS293-2-100",
+      "tipo": "/Roupas/Masculino/Camisetas/ Camisetas",
+      "tags": [],
+      "publicado": "2023-12-29T00:00:00Z",
+      "imagens": [
+        "https://artwalk.vteximg.com.br/arquivos/ids/503107/IS293-2-100-1-800x1000.jpg?v=638484406278030000",
+        "https://artwalk.vteximg.com.br/arquivos/ids/504468/IS293-2-100-2-800x1000.jpg?v=638484417252770000",
+        "https://artwalk.vteximg.com.br/arquivos/ids/505726/IS293-2-100-3-800x1000.jpg?v=638484429050300000",
+        "https://artwalk.vteximg.com.br/arquivos/ids/506721/IS293-2-100-4-800x1000.jpg?v=638484435969530000"
+      ],
+      "variantes": [
+        {
+          "t": "G",
+          "p": 79.99,
+          "c": 179.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "GG",
+          "p": 79.99,
+          "c": 179.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "GGG",
+          "p": 79.99,
+          "c": 179.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "M",
+          "p": 79.99,
+          "c": 179.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "P",
+          "p": 79.99,
+          "c": 179.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "PP",
+          "p": 79.99,
+          "c": 179.99,
           "x": null,
           "a": false
         }
@@ -29350,121 +26752,6 @@
       ]
     },
     {
-      "id": "2034424",
-      "titulo": "Tênis adidas Adimatic Masculino",
-      "url": "https://www.artwalk.com.br/tenis-adidas-adimatic-masculino-id393-8-001/p",
-      "ref": "ID393-8-001",
-      "tipo": "/Tênis/Masculino/adidas/ Tênis",
-      "tags": [],
-      "publicado": "2024-02-02T00:00:00Z",
-      "imagens": [
-        "https://artwalk.vteximg.com.br/arquivos/ids/546719/ID393-8-001-1-AW-800X1000.jpg?v=638604685120270000",
-        "https://artwalk.vteximg.com.br/arquivos/ids/546720/ID393-8-001-2-AW-800X1000.jpg?v=638604685278200000",
-        "https://artwalk.vteximg.com.br/arquivos/ids/546721/ID393-8-001-3-AW-800X1000.jpg?v=638604685400130000",
-        "https://artwalk.vteximg.com.br/arquivos/ids/546722/ID393-8-001-4-AW-800X1000.jpg?v=638604685746800000"
-      ],
-      "variantes": [
-        {
-          "t": "38",
-          "p": 379.99,
-          "c": 699.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "39",
-          "p": 379.99,
-          "c": 699.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "40",
-          "p": 379.99,
-          "c": 699.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "41",
-          "p": 379.99,
-          "c": 699.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "42",
-          "p": 379.99,
-          "c": 699.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "43",
-          "p": 379.99,
-          "c": 699.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "33",
-          "p": 379.99,
-          "c": 699.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "34",
-          "p": 379.99,
-          "c": 699.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "35",
-          "p": 379.99,
-          "c": 699.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "36",
-          "p": 379.99,
-          "c": 699.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "37",
-          "p": 379.99,
-          "c": 699.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "44",
-          "p": 379.99,
-          "c": 699.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "45",
-          "p": 379.99,
-          "c": 699.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "46",
-          "p": 379.99,
-          "c": 699.99,
-          "x": null,
-          "a": false
-        }
-      ]
-    },
-    {
       "id": "2034438",
       "titulo": "Tênis adidas Samba XLG Unissex",
       "url": "https://www.artwalk.com.br/tenis-adidas-samba-xlg-unissex-ie137-7-100/p",
@@ -30438,15 +27725,15 @@
         },
         {
           "t": "41",
-          "p": 639.99,
-          "c": 799.99,
+          "p": 800.0,
+          "c": 800.0,
           "x": null,
           "a": false
         },
         {
           "t": "42",
-          "p": 639.99,
-          "c": 799.99,
+          "p": 800.0,
+          "c": 800.0,
           "x": null,
           "a": false
         },
@@ -32342,8 +29629,8 @@
         },
         {
           "t": "36",
-          "p": 500.0,
-          "c": 500.0,
+          "p": 499.99,
+          "c": 499.99,
           "x": null,
           "a": false
         },
@@ -32841,78 +30128,6 @@
       ]
     },
     {
-      "id": "2034562",
-      "titulo": "Shorts adidas Fbird Masculino",
-      "url": "https://www.artwalk.com.br/shorts-adidas-fbird-masculino-im942-2-400/p",
-      "ref": "IM942-2-400",
-      "tipo": "/Roupas/Masculino/Bermudas e Shorts/ Shorts",
-      "tags": [],
-      "publicado": "2024-02-02T00:00:00Z",
-      "imagens": [
-        "https://artwalk.vteximg.com.br/arquivos/ids/578409/IM942-2-400-1-AF-800x1000.jpg?v=638828395742300000",
-        "https://artwalk.vteximg.com.br/arquivos/ids/578410/IM942-2-400-2-AF-800x1000.jpg?v=638828395923900000",
-        "https://artwalk.vteximg.com.br/arquivos/ids/578411/IM942-2-400-4-AF-800x1000.jpg?v=638828396669930000"
-      ],
-      "variantes": [
-        {
-          "t": "G",
-          "p": 200.0,
-          "c": 200.0,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "GG",
-          "p": 200.0,
-          "c": 200.0,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "M",
-          "p": 200.0,
-          "c": 200.0,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "P",
-          "p": 200.0,
-          "c": 200.0,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "GGG",
-          "p": 200.0,
-          "c": 200.0,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "GGGG",
-          "p": 200.0,
-          "c": 200.0,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "GGGGG",
-          "p": 200.0,
-          "c": 200.0,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "PP",
-          "p": 200.0,
-          "c": 200.0,
-          "x": null,
-          "a": false
-        }
-      ]
-    },
-    {
       "id": "2034567",
       "titulo": "Calça adidas Beckenbauer Tp Masculina",
       "url": "https://www.artwalk.com.br/calca-adidas-beckenbauer-tp-masculina-ip042-1-400/p",
@@ -32986,45 +30201,45 @@
       ]
     },
     {
-      "id": "2034584",
-      "titulo": "Shorts adidas Adibreak Masculino",
-      "url": "https://www.artwalk.com.br/shorts-adidas-adibreak-masculino-iu237-2-400/p",
-      "ref": "IU237-2-400",
-      "tipo": "/Roupas/Masculino/Bermudas e Shorts/ Shorts",
+      "id": "2034573",
+      "titulo": "Camiseta adidas Leisure Note Masculina",
+      "url": "https://www.artwalk.com.br/camiseta-adidas-leisure-note-masculina-is021-4-100/p",
+      "ref": "IS021-4-100",
+      "tipo": "/Roupas/Masculino/Camisetas/ Camisetas",
       "tags": [],
       "publicado": "2024-02-02T00:00:00Z",
       "imagens": [
-        "https://artwalk.vteximg.com.br/arquivos/ids/568835/IU237-2-400-1-AF-800x1000.jpg?v=638679019259400000",
-        "https://artwalk.vteximg.com.br/arquivos/ids/568836/IU237-2-400-2-AF-800x1000.jpg?v=638679019338770000",
-        "https://artwalk.vteximg.com.br/arquivos/ids/568837/IU237-2-400-3-AF-800x1000.jpg?v=638679019447900000",
-        "https://artwalk.vteximg.com.br/arquivos/ids/568838/IU237-2-400-4-AF-800x1000.jpg?v=638679019556700000"
+        "https://artwalk.vteximg.com.br/arquivos/ids/586224/IS021-4-100-1-800X1000.jpg?v=639010826794800000",
+        "https://artwalk.vteximg.com.br/arquivos/ids/586225/IS021-4-100-2-800X1000.jpg?v=639010826794970000",
+        "https://artwalk.vteximg.com.br/arquivos/ids/586226/IS021-4-100-3-800X1000.jpg?v=639010826794970000",
+        "https://artwalk.vteximg.com.br/arquivos/ids/586227/IS021-4-100-4-800X1000.jpg?v=639010826794970000"
       ],
       "variantes": [
         {
           "t": "G",
-          "p": 169.99,
-          "c": 349.99,
+          "p": 99.99,
+          "c": 249.99,
           "x": null,
           "a": false
         },
         {
           "t": "GG",
-          "p": 169.99,
-          "c": 349.99,
+          "p": 99.99,
+          "c": 249.99,
           "x": null,
           "a": false
         },
         {
           "t": "M",
-          "p": 169.99,
-          "c": 349.99,
+          "p": 99.99,
+          "c": 249.99,
           "x": null,
           "a": false
         },
         {
           "t": "P",
-          "p": 169.99,
-          "c": 349.99,
+          "p": 99.99,
+          "c": 249.99,
           "x": null,
           "a": false
         }
@@ -33172,6 +30387,86 @@
           "t": "PP",
           "p": 149.99,
           "c": 199.99,
+          "x": null,
+          "a": false
+        }
+      ]
+    },
+    {
+      "id": "2034592",
+      "titulo": "Camiseta adidas 3-Stripe Polo Masculina",
+      "url": "https://www.artwalk.com.br/camiseta-adidas-3-stripe-polo-masculina-iz307-0-100/p",
+      "ref": "IZ307-0-100",
+      "tipo": "/Roupas/Masculino/Camisetas/ Camisetas",
+      "tags": [],
+      "publicado": "2024-02-02T00:00:00Z",
+      "imagens": [
+        "https://artwalk.vteximg.com.br/arquivos/ids/545887/IZ307-0-100-1-AW-800X1000.jpg?v=638600404804800000",
+        "https://artwalk.vteximg.com.br/arquivos/ids/545888/IZ307-0-100-2-AW-800X1000.jpg?v=638600404987470000",
+        "https://artwalk.vteximg.com.br/arquivos/ids/545889/IZ307-0-100-3-AW-800X1000.jpg?v=638600405141730000",
+        "https://artwalk.vteximg.com.br/arquivos/ids/545890/IZ307-0-100-4-AW-800X1000.jpg?v=638600405272200000"
+      ],
+      "variantes": [
+        {
+          "t": "G",
+          "p": 160.99,
+          "c": 229.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "GG",
+          "p": 160.99,
+          "c": 229.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "M",
+          "p": 160.99,
+          "c": 229.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "P",
+          "p": 160.99,
+          "c": 229.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "GGG",
+          "p": 160.99,
+          "c": 229.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "GGGG",
+          "p": 160.99,
+          "c": 229.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "GGGGG",
+          "p": 160.99,
+          "c": 229.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "PP",
+          "p": 160.99,
+          "c": 229.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "PPP",
+          "p": 160.99,
+          "c": 229.99,
           "x": null,
           "a": false
         }
@@ -33408,114 +30703,6 @@
       ]
     },
     {
-      "id": "2034692",
-      "titulo": "Tênis adidas Shelltoe Masculino",
-      "url": "https://www.artwalk.com.br/tenis-adidas-shelltoe-masculino-if928-0-300/p",
-      "ref": "IF928-0-300",
-      "tipo": "/Tênis/Masculino/adidas/ Tênis",
-      "tags": [],
-      "publicado": "2024-03-01T00:00:00Z",
-      "imagens": [
-        "https://artwalk.vteximg.com.br/arquivos/ids/491490/IF928-0-300-1.jpg?v=638475743174370000",
-        "https://artwalk.vteximg.com.br/arquivos/ids/491491/IF928-0-300-2.jpg?v=638475743532070000",
-        "https://artwalk.vteximg.com.br/arquivos/ids/491492/IF928-0-300-3.jpg?v=638475743731770000",
-        "https://artwalk.vteximg.com.br/arquivos/ids/491493/IF928-0-300-4.jpg?v=638475743908070000"
-      ],
-      "variantes": [
-        {
-          "t": "34",
-          "p": 639.99,
-          "c": 799.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "35",
-          "p": 639.99,
-          "c": 799.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "36",
-          "p": 639.99,
-          "c": 799.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "37",
-          "p": 639.99,
-          "c": 799.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "38",
-          "p": 639.99,
-          "c": 799.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "39",
-          "p": 639.99,
-          "c": 799.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "40",
-          "p": 639.99,
-          "c": 799.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "41",
-          "p": 639.99,
-          "c": 799.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "42",
-          "p": 639.99,
-          "c": 799.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "43",
-          "p": 639.99,
-          "c": 799.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "44",
-          "p": 639.99,
-          "c": 799.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "45",
-          "p": 639.99,
-          "c": 799.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "46",
-          "p": 639.99,
-          "c": 799.99,
-          "x": null,
-          "a": false
-        }
-      ]
-    },
-    {
       "id": "2034891",
       "titulo": "Shorts adidas Sprinter Masculino",
       "url": "https://www.artwalk.com.br/shorts-adidas-sprinter-masculino-hs206-9-001/p",
@@ -33596,118 +30783,59 @@
       ]
     },
     {
-      "id": "2034907",
+      "id": "2034947",
       "titulo": "Camiseta adidas Trefoil Essentials Masculina",
-      "url": "https://www.artwalk.com.br/camiseta-adidas-trefoil-essentials-masculina-iy547-7-600/p",
-      "ref": "IY547-7-600",
+      "url": "https://www.artwalk.com.br/camiseta-adidas-trefoil-essentials-masculina-jh123-3-600/p",
+      "ref": "JH123-3-600",
       "tipo": "/Roupas/Masculino/Camisetas/ Camisetas",
       "tags": [],
       "publicado": "2024-03-25T00:00:00Z",
       "imagens": [
-        "https://artwalk.vteximg.com.br/arquivos/ids/580619/IY547-7-600-1-AW-800x1000.jpg?v=639150587877900000",
-        "https://artwalk.vteximg.com.br/arquivos/ids/580620/IY547-7-600-2-AW-800x1000.jpg?v=639150587877900000",
-        "https://artwalk.vteximg.com.br/arquivos/ids/580621/IY547-7-600-3-AW-800x1000.jpg?v=639150587877900000",
-        "https://artwalk.vteximg.com.br/arquivos/ids/580622/IY547-7-600-4-AW-800x1000.jpg?v=639150587878070000"
+        "https://artwalk.vteximg.com.br/arquivos/ids/575161/JH123-3-600-1-AW-800x1000.jpg?v=639150589139630000",
+        "https://artwalk.vteximg.com.br/arquivos/ids/575162/JH123-3-600-2-AW-800x1000.jpg?v=639150589139800000",
+        "https://artwalk.vteximg.com.br/arquivos/ids/575163/JH123-3-600-3-AW-800x1000.jpg?v=639150589139800000",
+        "https://artwalk.vteximg.com.br/arquivos/ids/575164/JH123-3-600-4-AW-800x1000.jpg?v=639150589139800000"
       ],
       "variantes": [
         {
           "t": "G",
-          "p": 79.99,
+          "p": 83.99,
           "c": 119.99,
           "x": null,
           "a": false
         },
         {
           "t": "GG",
-          "p": 79.99,
+          "p": 83.99,
           "c": 119.99,
           "x": null,
           "a": false
         },
         {
           "t": "M",
-          "p": 79.99,
+          "p": 83.99,
           "c": 119.99,
           "x": null,
           "a": false
         },
         {
           "t": "P",
-          "p": 79.99,
+          "p": 83.99,
           "c": 119.99,
           "x": null,
           "a": false
         },
         {
           "t": "GGG",
-          "p": 79.99,
+          "p": 83.99,
           "c": 119.99,
           "x": null,
           "a": false
         },
         {
           "t": "PP",
-          "p": 79.99,
+          "p": 83.99,
           "c": 119.99,
-          "x": null,
-          "a": false
-        }
-      ]
-    },
-    {
-      "id": "2034983",
-      "titulo": "Camiseta adidas Training Supply Masculina",
-      "url": "https://www.artwalk.com.br/camiseta-adidas-training-supply-masculina-is291-1-100/p",
-      "ref": "IS291-1-100",
-      "tipo": "/Roupas/Masculino/Camisetas/ Camisetas",
-      "tags": [],
-      "publicado": "2024-03-27T00:00:00Z",
-      "imagens": [
-        "https://artwalk.vteximg.com.br/arquivos/ids/503222/IS291-1-100-1-800x1000.jpg?v=638484406943200000",
-        "https://artwalk.vteximg.com.br/arquivos/ids/504583/IS291-1-100-2-800x1000.jpg?v=639150622371570000",
-        "https://artwalk.vteximg.com.br/arquivos/ids/505841/IS291-1-100-3-800x1000.jpg?v=639150622371900000",
-        "https://artwalk.vteximg.com.br/arquivos/ids/506836/IS291-1-100-4-800x1000.jpg?v=639150622371900000"
-      ],
-      "variantes": [
-        {
-          "t": "G",
-          "p": 89.99,
-          "c": 179.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "GG",
-          "p": 89.99,
-          "c": 179.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "GGG",
-          "p": 89.99,
-          "c": 179.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "M",
-          "p": 89.99,
-          "c": 179.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "P",
-          "p": 89.99,
-          "c": 179.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "PP",
-          "p": 89.99,
-          "c": 179.99,
           "x": null,
           "a": false
         }
@@ -33873,8 +31001,8 @@
         },
         {
           "t": "37",
-          "p": 699.99,
-          "c": 699.99,
+          "p": 700.0,
+          "c": 700.0,
           "x": null,
           "a": false
         },
@@ -33894,8 +31022,8 @@
         },
         {
           "t": "41",
-          "p": 699.99,
-          "c": 699.99,
+          "p": 700.0,
+          "c": 700.0,
           "x": null,
           "a": false
         },
@@ -34059,79 +31187,6 @@
       ]
     },
     {
-      "id": "2035568",
-      "titulo": "Camiseta adidas Classics Alemanha Masculina",
-      "url": "https://www.artwalk.com.br/camiseta-adidas-classics-alemanha-masculina-iu210-2-100/p",
-      "ref": "IU210-2-100",
-      "tipo": "/Roupas/Masculino/Camisetas/ Camisetas",
-      "tags": [],
-      "publicado": "2024-04-18T00:00:00Z",
-      "imagens": [
-        "https://artwalk.vteximg.com.br/arquivos/ids/518801/IU210-2-100-1-800x1000.jpg?v=638500924164700000",
-        "https://artwalk.vteximg.com.br/arquivos/ids/518802/IU210-2-100-2-800x1000.jpg?v=638500924232830000",
-        "https://artwalk.vteximg.com.br/arquivos/ids/518803/IU210-2-100-3-800x1000.jpg?v=638500924304730000",
-        "https://artwalk.vteximg.com.br/arquivos/ids/518804/IU210-2-100-4-800x1000.jpg?v=638500924380500000"
-      ],
-      "variantes": [
-        {
-          "t": "G",
-          "p": 329.99,
-          "c": 329.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "GG",
-          "p": 330.0,
-          "c": 330.0,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "GGG",
-          "p": 330.0,
-          "c": 330.0,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "GGGG",
-          "p": 330.0,
-          "c": 330.0,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "GGGGG",
-          "p": 330.0,
-          "c": 330.0,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "M",
-          "p": 330.0,
-          "c": 330.0,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "P",
-          "p": 330.0,
-          "c": 330.0,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "PP",
-          "p": 330.0,
-          "c": 330.0,
-          "x": null,
-          "a": false
-        }
-      ]
-    },
-    {
       "id": "2035642",
       "titulo": "Tênis adidas Samba Xlg Unissex",
       "url": "https://www.artwalk.com.br/tenis-adidas-samba-xlg-unissex-jh922-6-100/p",
@@ -34284,7 +31339,7 @@
         },
         {
           "t": "35",
-          "p": 419.99,
+          "p": 499.99,
           "c": 699.99,
           "x": null,
           "a": false
@@ -34363,65 +31418,6 @@
           "t": "46",
           "p": 499.99,
           "c": 699.99,
-          "x": null,
-          "a": false
-        }
-      ]
-    },
-    {
-      "id": "2035691",
-      "titulo": "Camiseta adidas Training Supply Masculina",
-      "url": "https://www.artwalk.com.br/camiseta-adidas-training-supply-masculina-is291-2-100/p",
-      "ref": "IS291-2-100",
-      "tipo": "/Roupas/Masculino/Camisetas/ Camisetas",
-      "tags": [],
-      "publicado": "2024-04-30T00:00:00Z",
-      "imagens": [
-        "https://artwalk.vteximg.com.br/arquivos/ids/580425/IS291-2-100-1-AW-800x1000.jpg?v=638871604334030000",
-        "https://artwalk.vteximg.com.br/arquivos/ids/580426/IS291-2-100-2-AW-800x1000.jpg?v=638871604405070000",
-        "https://artwalk.vteximg.com.br/arquivos/ids/580428/IS291-2-100-3-AW-800x1000.jpg?v=638871604521930000",
-        "https://artwalk.vteximg.com.br/arquivos/ids/580429/IS291-2-100-4-AW-800x1000.jpg?v=638871604612430000"
-      ],
-      "variantes": [
-        {
-          "t": "G",
-          "p": 89.99,
-          "c": 179.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "GG",
-          "p": 89.99,
-          "c": 179.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "M",
-          "p": 89.99,
-          "c": 179.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "P",
-          "p": 89.99,
-          "c": 179.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "GGG",
-          "p": 89.99,
-          "c": 179.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "PP",
-          "p": 89.99,
-          "c": 179.99,
           "x": null,
           "a": false
         }
@@ -34517,8 +31513,8 @@
       "variantes": [
         {
           "t": "33",
-          "p": 1099.99,
-          "c": 1099.99,
+          "p": 1100.0,
+          "c": 1100.0,
           "x": null,
           "a": false
         },
@@ -34601,8 +31597,8 @@
         },
         {
           "t": "45",
-          "p": 1099.99,
-          "c": 1099.99,
+          "p": 1100.0,
+          "c": 1100.0,
           "x": null,
           "a": false
         },
@@ -34688,8 +31684,8 @@
         },
         {
           "t": "41",
-          "p": 800.0,
-          "c": 800.0,
+          "p": 799.99,
+          "c": 799.99,
           "x": null,
           "a": false
         },
@@ -35699,65 +32695,6 @@
       ]
     },
     {
-      "id": "2035946",
-      "titulo": "Camiseta adidas Trefoil Essentials Masculina",
-      "url": "https://www.artwalk.com.br/camiseta-adidas-masculina-iz210-6-300/p",
-      "ref": "IZ210-6-300",
-      "tipo": "/Roupas/Masculino/Camisetas/ Camisetas",
-      "tags": [],
-      "publicado": "2024-07-16T00:00:00Z",
-      "imagens": [
-        "https://artwalk.vteximg.com.br/arquivos/ids/575155/IZ210-6-300-1-AW-800x1000.jpg?v=638781031119300000",
-        "https://artwalk.vteximg.com.br/arquivos/ids/575156/IZ210-6-300-2--AW-800x1000.jpg?v=638781031194530000",
-        "https://artwalk.vteximg.com.br/arquivos/ids/575157/IZ210-6-300-3-AW-800x1000.jpg?v=638781031266900000",
-        "https://artwalk.vteximg.com.br/arquivos/ids/575158/IZ210-6-300-4-AW-800x1000.jpg?v=638781031342870000"
-      ],
-      "variantes": [
-        {
-          "t": "G",
-          "p": 69.99,
-          "c": 119.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "GG",
-          "p": 69.99,
-          "c": 119.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "GGG",
-          "p": 69.99,
-          "c": 119.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "M",
-          "p": 69.99,
-          "c": 119.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "P",
-          "p": 69.99,
-          "c": 119.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "PP",
-          "p": 69.99,
-          "c": 119.99,
-          "x": null,
-          "a": false
-        }
-      ]
-    },
-    {
       "id": "2035947",
       "titulo": "Camiseta adidas 3-Stripes Masculina",
       "url": "https://www.artwalk.com.br/camiseta-adidas-3-stripes-masculina-iz236-6-200/p",
@@ -35912,121 +32849,6 @@
           "t": "PPP",
           "p": 99.99,
           "c": 149.99,
-          "x": null,
-          "a": false
-        }
-      ]
-    },
-    {
-      "id": "2035960",
-      "titulo": "Tênis adidas Samba OG Masculino",
-      "url": "https://www.artwalk.com.br/tenis-adidas-samba-og-masculino-ji200-3-100/p",
-      "ref": "JI200-3-100",
-      "tipo": "/Tênis/Masculino/adidas/ Tênis",
-      "tags": [],
-      "publicado": "2024-07-16T00:00:00Z",
-      "imagens": [
-        "https://artwalk.vteximg.com.br/arquivos/ids/584131/JI200-3-100-1-AW-800x1000.jpg?v=638956161113530000",
-        "https://artwalk.vteximg.com.br/arquivos/ids/584132/JI200-3-100-2-AW-800x1000.jpg?v=638956161458400000",
-        "https://artwalk.vteximg.com.br/arquivos/ids/584133/JI200-3-100-3-AW-800x1000.jpg?v=638956161694800000",
-        "https://artwalk.vteximg.com.br/arquivos/ids/584134/JI200-3-100-4-AW-800x1000.jpg?v=638956161816470000"
-      ],
-      "variantes": [
-        {
-          "t": "33",
-          "p": 399.99,
-          "c": 799.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "34",
-          "p": 399.99,
-          "c": 799.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "35",
-          "p": 399.99,
-          "c": 799.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "36",
-          "p": 399.99,
-          "c": 799.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "37",
-          "p": 399.99,
-          "c": 799.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "38",
-          "p": 399.99,
-          "c": 799.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "39",
-          "p": 399.99,
-          "c": 799.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "40",
-          "p": 399.99,
-          "c": 799.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "41",
-          "p": 399.99,
-          "c": 799.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "42",
-          "p": 399.99,
-          "c": 799.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "43",
-          "p": 399.99,
-          "c": 799.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "44",
-          "p": 399.99,
-          "c": 799.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "45",
-          "p": 399.99,
-          "c": 799.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "46",
-          "p": 399.99,
-          "c": 799.99,
           "x": null,
           "a": false
         }
@@ -38740,58 +35562,58 @@
       ]
     },
     {
-      "id": "2036700",
+      "id": "2036699",
       "titulo": "Camiseta adidas Sport 3 Masculina",
-      "url": "https://www.artwalk.com.br/camiseta-adidas-sport-3-masculina-iz257-3-100/p",
-      "ref": "IZ257-3-100",
+      "url": "https://www.artwalk.com.br/camiseta-adidas-sport-3-masculina-ix671-7-300/p",
+      "ref": "IX671-7-300",
       "tipo": "/Roupas/Masculino/Camisetas/ Camisetas",
       "tags": [],
       "publicado": "2024-07-17T00:00:00Z",
       "imagens": [
-        "https://artwalk.vteximg.com.br/arquivos/ids/551501/IZ257-3-100-1-AW-800x1000.jpg?v=638623498594970000",
-        "https://artwalk.vteximg.com.br/arquivos/ids/551579/IZ257-3-100-2-AW-800x1000.jpg?v=638623499377770000",
-        "https://artwalk.vteximg.com.br/arquivos/ids/551657/IZ257-3-100-3-AW-800x1000.jpg?v=638623500614230000",
-        "https://artwalk.vteximg.com.br/arquivos/ids/551735/IZ257-3-100-4-AW-800x1000.jpg?v=638623501782970000"
+        "https://artwalk.vteximg.com.br/arquivos/ids/586254/IX671-7-300-1-800X1000.jpg?v=638980539065370000",
+        "https://artwalk.vteximg.com.br/arquivos/ids/586255/IX671-7-300-2-800X1000.jpg?v=638980539147130000",
+        "https://artwalk.vteximg.com.br/arquivos/ids/586256/IX671-7-300-3-800X1000.jpg?v=638980539243330000",
+        "https://artwalk.vteximg.com.br/arquivos/ids/586257/IX671-7-300-4-800X1000.jpg?v=638980539335500000"
       ],
       "variantes": [
         {
           "t": "G",
-          "p": 109.99,
+          "p": 99.99,
           "c": 179.99,
           "x": null,
           "a": false
         },
         {
           "t": "GG",
-          "p": 109.99,
+          "p": 99.99,
           "c": 179.99,
           "x": null,
           "a": false
         },
         {
           "t": "GGG",
-          "p": 109.99,
+          "p": 99.99,
           "c": 179.99,
           "x": null,
           "a": false
         },
         {
           "t": "M",
-          "p": 109.99,
+          "p": 99.99,
           "c": 179.99,
           "x": null,
           "a": false
         },
         {
           "t": "P",
-          "p": 109.99,
+          "p": 99.99,
           "c": 179.99,
           "x": null,
           "a": false
         },
         {
           "t": "PP",
-          "p": 109.99,
+          "p": 99.99,
           "c": 179.99,
           "x": null,
           "a": false
@@ -39074,8 +35896,8 @@
           "t": "G",
           "p": 69.99,
           "c": 179.99,
-          "x": 69.99,
-          "a": true
+          "x": null,
+          "a": false
         },
         {
           "t": "GG",
@@ -39241,121 +36063,6 @@
           "t": "PP",
           "p": 369.99,
           "c": 499.99,
-          "x": null,
-          "a": false
-        }
-      ]
-    },
-    {
-      "id": "2037518",
-      "titulo": "Tênis adidas Samba OG Masculino",
-      "url": "https://www.artwalk.com.br/tenis-adidas-samba-og-feminino-id147-9-100/p",
-      "ref": "ID147-9-100",
-      "tipo": "/Tênis/Masculino/adidas/ Tênis",
-      "tags": [],
-      "publicado": "2024-08-15T00:00:00Z",
-      "imagens": [
-        "https://artwalk.vteximg.com.br/arquivos/ids/552224/ID147-9-100-1-AW-800X1000.jpg?v=638735777185300000",
-        "https://artwalk.vteximg.com.br/arquivos/ids/552225/ID147-9-100-2-AW-800X1000.jpg?v=638735777185470000",
-        "https://artwalk.vteximg.com.br/arquivos/ids/552226/ID147-9-100-3-AW-800X1000.jpg?v=638735777185470000",
-        "https://artwalk.vteximg.com.br/arquivos/ids/552227/ID147-9-100-4-AW-800X1000.jpg?v=638735777185470000"
-      ],
-      "variantes": [
-        {
-          "t": "33",
-          "p": 249.99,
-          "c": 799.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "34",
-          "p": 249.99,
-          "c": 799.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "35",
-          "p": 249.99,
-          "c": 799.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "36",
-          "p": 249.99,
-          "c": 799.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "37",
-          "p": 249.99,
-          "c": 799.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "38",
-          "p": 249.99,
-          "c": 799.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "39",
-          "p": 249.99,
-          "c": 799.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "40",
-          "p": 249.99,
-          "c": 799.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "41",
-          "p": 249.99,
-          "c": 799.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "42",
-          "p": 249.99,
-          "c": 799.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "43",
-          "p": 249.99,
-          "c": 799.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "44",
-          "p": 249.99,
-          "c": 799.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "45",
-          "p": 249.99,
-          "c": 799.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "46",
-          "p": 249.99,
-          "c": 799.99,
           "x": null,
           "a": false
         }
@@ -41486,8 +38193,8 @@
           "t": "34",
           "p": 499.99,
           "c": 699.99,
-          "x": 499.99,
-          "a": true
+          "x": null,
+          "a": false
         },
         {
           "t": "35",
@@ -41505,7 +38212,7 @@
         },
         {
           "t": "37",
-          "p": 449.99,
+          "p": 499.99,
           "c": 699.99,
           "x": null,
           "a": false
@@ -42175,107 +38882,6 @@
       ]
     },
     {
-      "id": "2039735",
-      "titulo": "Tênis adidas Samba Xlg Masculino",
-      "url": "https://www.artwalk.com.br/tenis-adidas-samba-xlg-masculino-jq288-5-400/p",
-      "ref": "JQ288-5-400",
-      "tipo": "/Tênis/Masculino/adidas/ Tênis",
-      "tags": [],
-      "publicado": "2024-12-11T00:00:00Z",
-      "imagens": [
-        "https://artwalk.vteximg.com.br/arquivos/ids/573711/JQ288-5-400-1-AW-800X1000.jpg?v=638754215186100000",
-        "https://artwalk.vteximg.com.br/arquivos/ids/573712/JQ288-5-400-2-AW-800X1000.jpg?v=638754215295470000",
-        "https://artwalk.vteximg.com.br/arquivos/ids/573713/JQ288-5-400-3-AW-800X1000.jpg?v=638754215397900000",
-        "https://artwalk.vteximg.com.br/arquivos/ids/573714/JQ288-5-400-4-AW-800X1000.jpg?v=638754215502130000"
-      ],
-      "variantes": [
-        {
-          "t": "34",
-          "p": 399.99,
-          "c": 799.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "35",
-          "p": 399.99,
-          "c": 799.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "36",
-          "p": 399.99,
-          "c": 799.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "37",
-          "p": 399.99,
-          "c": 799.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "38",
-          "p": 399.99,
-          "c": 799.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "39",
-          "p": 399.99,
-          "c": 799.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "40",
-          "p": 399.99,
-          "c": 799.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "41",
-          "p": 399.99,
-          "c": 799.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "42",
-          "p": 399.99,
-          "c": 799.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "43",
-          "p": 399.99,
-          "c": 799.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "44",
-          "p": 399.99,
-          "c": 799.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "45",
-          "p": 399.99,
-          "c": 799.99,
-          "x": null,
-          "a": false
-        }
-      ]
-    },
-    {
       "id": "2039748",
       "titulo": "Tênis adidas Forum 2000 Masculino",
       "url": "https://www.artwalk.com.br/tenis-adidas-forum-2000-masculino-js316-0-100/p",
@@ -42631,86 +39237,6 @@
       ]
     },
     {
-      "id": "2039759",
-      "titulo": "Camiseta adidas Trefoil Series Masculina",
-      "url": "https://www.artwalk.com.br/camiseta-adidas-masculina-jd068-0-300/p",
-      "ref": "JD068-0-300",
-      "tipo": "/Roupas/Masculino/Camisetas/ Camisetas",
-      "tags": [],
-      "publicado": "2024-12-11T00:00:00Z",
-      "imagens": [
-        "https://artwalk.vteximg.com.br/arquivos/ids/572532/JD068-0-300-1-AW-800x1000.jpg?v=638737838256030000",
-        "https://artwalk.vteximg.com.br/arquivos/ids/572533/JD068-0-300-2-AW-800x1000.jpg?v=638737838447900000",
-        "https://artwalk.vteximg.com.br/arquivos/ids/572534/JD068-0-300-3-AW-800x1000.jpg?v=638737838553830000",
-        "https://artwalk.vteximg.com.br/arquivos/ids/572535/JD068-0-300-4-AW-800x1000.jpg?v=638737838676130000"
-      ],
-      "variantes": [
-        {
-          "t": "G",
-          "p": 89.99,
-          "c": 179.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "GG",
-          "p": 89.99,
-          "c": 179.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "GGG",
-          "p": 89.99,
-          "c": 179.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "GGGG",
-          "p": 89.99,
-          "c": 179.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "GGGGG",
-          "p": 89.99,
-          "c": 179.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "M",
-          "p": 89.99,
-          "c": 179.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "P",
-          "p": 89.99,
-          "c": 179.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "PP",
-          "p": 89.99,
-          "c": 179.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "PPP",
-          "p": 89.99,
-          "c": 179.99,
-          "x": null,
-          "a": false
-        }
-      ]
-    },
-    {
       "id": "2039760",
       "titulo": "Camiseta adidas Originals Masculina",
       "url": "https://www.artwalk.com.br/camiseta-adidas-originals-masculina-jd070-6-100/p",
@@ -42924,6 +39450,72 @@
           "t": "PPP",
           "p": 109.99,
           "c": 279.99,
+          "x": null,
+          "a": false
+        }
+      ]
+    },
+    {
+      "id": "2039778",
+      "titulo": "Camiseta adidas México Gold Masculina",
+      "url": "https://www.artwalk.com.br/camiseta-adidas-masculina-je533-6-001/p",
+      "ref": "JE533-6-001",
+      "tipo": "/Roupas/Masculino/Camisetas/ Camisetas",
+      "tags": [],
+      "publicado": "2024-12-11T00:00:00Z",
+      "imagens": [
+        "https://artwalk.vteximg.com.br/arquivos/ids/576733/JE533-6-001-1-AW-800x1000.jpg?v=638809525803500000",
+        "https://artwalk.vteximg.com.br/arquivos/ids/576734/JE533-6-001-2-AW-800x1000.jpg?v=638809525924000000",
+        "https://artwalk.vteximg.com.br/arquivos/ids/576735/JE533-6-001-3-AW-800x1000.jpg?v=638809526023530000",
+        "https://artwalk.vteximg.com.br/arquivos/ids/576736/JE533-6-001-4-AW-800x1000.jpg?v=638809526111900000"
+      ],
+      "variantes": [
+        {
+          "t": "G",
+          "p": 179.99,
+          "c": 299.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "GG",
+          "p": 179.99,
+          "c": 299.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "GGG",
+          "p": 179.99,
+          "c": 299.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "GGGG",
+          "p": 179.99,
+          "c": 299.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "M",
+          "p": 179.99,
+          "c": 299.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "P",
+          "p": 179.99,
+          "c": 299.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "PP",
+          "p": 179.99,
+          "c": 299.99,
           "x": null,
           "a": false
         }
@@ -46729,6 +43321,84 @@
       ]
     },
     {
+      "id": "2042728",
+      "titulo": "Camiseta adidas Trefoil Essentials Masculina",
+      "url": "https://www.artwalk.com.br/camiseta-adidas-trefoil-essentials-masculina-jk280-6-100/p",
+      "ref": "JK280-6-100",
+      "tipo": "/Roupas/Masculino/Camisetas/ Camisetas",
+      "tags": [],
+      "publicado": "2025-05-05T00:00:00Z",
+      "imagens": [
+        "https://artwalk.vteximg.com.br/arquivos/ids/658257/JK280-6-100.jpg?v=639227421961770000",
+        "https://artwalk.vteximg.com.br/arquivos/ids/658258/JK280-6-100-1-AW-800X1000.jpg?v=639227421961930000"
+      ],
+      "variantes": [
+        {
+          "t": "G",
+          "p": 59.99,
+          "c": 119.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "GG",
+          "p": 59.99,
+          "c": 119.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "GGG",
+          "p": 59.99,
+          "c": 119.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "GGGG",
+          "p": 59.99,
+          "c": 119.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "GGGGG",
+          "p": 59.99,
+          "c": 119.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "M",
+          "p": 59.99,
+          "c": 119.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "P",
+          "p": 59.99,
+          "c": 119.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "PP",
+          "p": 59.99,
+          "c": 119.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "PPP",
+          "p": 59.99,
+          "c": 119.99,
+          "x": null,
+          "a": false
+        }
+      ]
+    },
+    {
       "id": "2042729",
       "titulo": "Camiseta adidas Trefoil Essentials Masculina",
       "url": "https://www.artwalk.com.br/camiseta-adidas-trefoil-essentials-masculina-jk280-7-001/p",
@@ -47492,7 +44162,7 @@
         },
         {
           "t": "37",
-          "p": 499.99,
+          "p": 419.99,
           "c": 699.99,
           "x": null,
           "a": false
@@ -48096,121 +44766,6 @@
       ]
     },
     {
-      "id": "2042792",
-      "titulo": "Tênis adidas Samba XLG Masculino",
-      "url": "https://www.artwalk.com.br/tenis-adidas-samba-xlg-masculino-js382-7-400/p",
-      "ref": "JS382-7-400",
-      "tipo": "/Tênis/Masculino/adidas/ Tênis",
-      "tags": [],
-      "publicado": "2025-05-05T00:00:00Z",
-      "imagens": [
-        "https://artwalk.vteximg.com.br/arquivos/ids/582630/JS382-7-400-1-AW-800x1000.jpg?v=638914920672500000",
-        "https://artwalk.vteximg.com.br/arquivos/ids/582631/JS382-7-400-2-AW-800x1000.jpg?v=638914920752400000",
-        "https://artwalk.vteximg.com.br/arquivos/ids/582632/JS382-7-400-3-AW-800x1000.jpg?v=638914920845270000",
-        "https://artwalk.vteximg.com.br/arquivos/ids/582633/JS382-7-400-4-AF-800x1000.jpg?v=638914920937670000"
-      ],
-      "variantes": [
-        {
-          "t": "33",
-          "p": 299.99,
-          "c": 799.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "34",
-          "p": 299.99,
-          "c": 799.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "35",
-          "p": 299.99,
-          "c": 799.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "36",
-          "p": 299.99,
-          "c": 799.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "37",
-          "p": 299.99,
-          "c": 799.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "38",
-          "p": 299.99,
-          "c": 799.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "39",
-          "p": 299.99,
-          "c": 799.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "40",
-          "p": 299.99,
-          "c": 799.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "41",
-          "p": 299.99,
-          "c": 799.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "42",
-          "p": 299.99,
-          "c": 799.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "43",
-          "p": 299.99,
-          "c": 799.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "44",
-          "p": 299.99,
-          "c": 799.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "45",
-          "p": 299.99,
-          "c": 799.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "46",
-          "p": 299.99,
-          "c": 799.99,
-          "x": null,
-          "a": false
-        }
-      ]
-    },
-    {
       "id": "2042793",
       "titulo": "Tênis adidas Samba XLG Unissex",
       "url": "https://www.artwalk.com.br/tenis-adidas-samba-xlg-unissex-js382-8-900/p",
@@ -48716,15 +45271,15 @@
           "t": "39",
           "p": 349.99,
           "c": 699.99,
-          "x": 349.99,
-          "a": true
+          "x": null,
+          "a": false
         },
         {
           "t": "40",
           "p": 349.99,
           "c": 699.99,
-          "x": 349.99,
-          "a": true
+          "x": null,
+          "a": false
         },
         {
           "t": "41",
@@ -48758,107 +45313,6 @@
           "t": "45",
           "p": 349.99,
           "c": 699.99,
-          "x": null,
-          "a": false
-        }
-      ]
-    },
-    {
-      "id": "2043022",
-      "titulo": "Tênis adidas Samba OG Masculino",
-      "url": "https://www.artwalk.com.br/tenis-adidas-samba-og-masculino-jk337-1-300/p",
-      "ref": "JK337-1-300",
-      "tipo": "/Tênis/Masculino/adidas/ Tênis",
-      "tags": [],
-      "publicado": "2025-05-19T00:00:00Z",
-      "imagens": [
-        "https://artwalk.vteximg.com.br/arquivos/ids/579841/JK337-1-300-1-AW-800X1000.jpg?v=638856908365770000",
-        "https://artwalk.vteximg.com.br/arquivos/ids/579842/JK337-1-300-2-AW-800X1000.jpg?v=638856908450100000",
-        "https://artwalk.vteximg.com.br/arquivos/ids/579844/JK337-1-300-3-AW-800X1000.jpg?v=638856908591230000",
-        "https://artwalk.vteximg.com.br/arquivos/ids/579845/JK337-1-300-4-AW-800X1000.jpg?v=638856908698470000"
-      ],
-      "variantes": [
-        {
-          "t": "34",
-          "p": 299.99,
-          "c": 799.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "35",
-          "p": 299.99,
-          "c": 799.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "36",
-          "p": 299.99,
-          "c": 799.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "37",
-          "p": 299.99,
-          "c": 799.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "38",
-          "p": 299.99,
-          "c": 799.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "39",
-          "p": 299.99,
-          "c": 799.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "40",
-          "p": 299.99,
-          "c": 799.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "41",
-          "p": 299.99,
-          "c": 799.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "42",
-          "p": 299.99,
-          "c": 799.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "43",
-          "p": 299.99,
-          "c": 799.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "44",
-          "p": 299.99,
-          "c": 799.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "45",
-          "p": 299.99,
-          "c": 799.99,
           "x": null,
           "a": false
         }
@@ -50106,8 +46560,8 @@
           "t": "GGG",
           "p": 119.99,
           "c": 249.99,
-          "x": 119.99,
-          "a": true
+          "x": null,
+          "a": false
         },
         {
           "t": "M",
@@ -50499,8 +46953,8 @@
           "t": "38",
           "p": 399.99,
           "c": 799.99,
-          "x": 399.99,
-          "a": true
+          "x": null,
+          "a": false
         },
         {
           "t": "39",
@@ -50671,7 +47125,7 @@
         },
         {
           "t": "35",
-          "p": 649.99,
+          "p": 899.99,
           "c": 1299.99,
           "x": null,
           "a": false
@@ -50916,51 +47370,6 @@
       ]
     },
     {
-      "id": "2043990",
-      "titulo": "Camiseta adidas Leo Oversized Masculina",
-      "url": "https://www.artwalk.com.br/camiseta-adidas-leo-oversized-masculina-jv757-0-100/p",
-      "ref": "JV757-0-100",
-      "tipo": "/Roupas/Masculino/Camisetas/ Camisetas",
-      "tags": [],
-      "publicado": "2025-07-21T00:00:00Z",
-      "imagens": [
-        "https://artwalk.vteximg.com.br/arquivos/ids/581387/JV757-0-100-1-AW-800X1000.jpg?v=638889834651700000",
-        "https://artwalk.vteximg.com.br/arquivos/ids/581388/JV757-0-100-2-AW-800X1000.jpg?v=638889834728700000",
-        "https://artwalk.vteximg.com.br/arquivos/ids/581389/JV757-0-100-3-AW-800X1000.jpg?v=638889834822870000",
-        "https://artwalk.vteximg.com.br/arquivos/ids/581390/JV757-0-100-4-AW-800X1000.jpg?v=638889834929830000"
-      ],
-      "variantes": [
-        {
-          "t": "G",
-          "p": 119.99,
-          "c": 249.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "GG",
-          "p": 119.99,
-          "c": 249.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "GGG",
-          "p": 119.99,
-          "c": 249.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "M",
-          "p": 119.99,
-          "c": 249.99,
-          "x": null,
-          "a": false
-        }
-      ]
-    },
-    {
       "id": "2044000",
       "titulo": "Camiseta adidas Futebol 25 Masculina",
       "url": "https://www.artwalk.com.br/camiseta-adidas-futebol-25-masculina-jy276-2-100/p",
@@ -51000,8 +47409,8 @@
           "t": "P",
           "p": 239.99,
           "c": 599.99,
-          "x": 239.99,
-          "a": true
+          "x": null,
+          "a": false
         }
       ]
     },
@@ -51281,8 +47690,8 @@
           "t": "M",
           "p": 79.99,
           "c": 199.99,
-          "x": 79.99,
-          "a": true
+          "x": null,
+          "a": false
         },
         {
           "t": "P",
@@ -51391,100 +47800,6 @@
           "c": 799.99,
           "x": 759.99,
           "a": true
-        }
-      ]
-    },
-    {
-      "id": "2044139",
-      "titulo": "Tênis adidas Megaride 01 Unissex",
-      "url": "https://www.artwalk.com.br/tenis-adidas-megaride-01-unissex-jh792-5-001/p",
-      "ref": "JH792-5-001",
-      "tipo": "/Tênis/Masculino/adidas/ Tênis",
-      "tags": [],
-      "publicado": "2025-08-05T00:00:00Z",
-      "imagens": [
-        "https://artwalk.vteximg.com.br/arquivos/ids/582561/JH792-5-001-1-AW-800x1000.jpg?v=639062528420200000",
-        "https://artwalk.vteximg.com.br/arquivos/ids/582562/JH792-5-001-2-AW-800x1000.jpg?v=639062528420370000",
-        "https://artwalk.vteximg.com.br/arquivos/ids/582563/JH792-5-001-3-AW-800x1000.jpg?v=639062528420370000",
-        "https://artwalk.vteximg.com.br/arquivos/ids/582564/JH792-5-001-4-AW-800x1000.jpg?v=639062528420500000"
-      ],
-      "variantes": [
-        {
-          "t": "34",
-          "p": 599.99,
-          "c": 1199.99,
-          "x": 599.99,
-          "a": true
-        },
-        {
-          "t": "35",
-          "p": 599.99,
-          "c": 1199.99,
-          "x": 599.99,
-          "a": true
-        },
-        {
-          "t": "36",
-          "p": 599.99,
-          "c": 1199.99,
-          "x": 599.99,
-          "a": true
-        },
-        {
-          "t": "37",
-          "p": 599.99,
-          "c": 1199.99,
-          "x": 599.99,
-          "a": true
-        },
-        {
-          "t": "38",
-          "p": 599.99,
-          "c": 1199.99,
-          "x": 599.99,
-          "a": true
-        },
-        {
-          "t": "39",
-          "p": 599.99,
-          "c": 1199.99,
-          "x": 599.99,
-          "a": true
-        },
-        {
-          "t": "40",
-          "p": 599.99,
-          "c": 1199.99,
-          "x": 599.99,
-          "a": true
-        },
-        {
-          "t": "41",
-          "p": 599.99,
-          "c": 1199.99,
-          "x": 599.99,
-          "a": true
-        },
-        {
-          "t": "42",
-          "p": 599.99,
-          "c": 1199.99,
-          "x": 599.99,
-          "a": true
-        },
-        {
-          "t": "43",
-          "p": 599.99,
-          "c": 1199.99,
-          "x": 599.99,
-          "a": true
-        },
-        {
-          "t": "44",
-          "p": 599.99,
-          "c": 1199.99,
-          "x": null,
-          "a": false
         }
       ]
     },
@@ -51705,6 +48020,51 @@
       ]
     },
     {
+      "id": "2044222",
+      "titulo": "Camiseta adidas Wabash Loose Masculina",
+      "url": "https://www.artwalk.com.br/camiseta-adidas-wabash-loose-masculina-jw016-0-700/p",
+      "ref": "JW016-0-700",
+      "tipo": "/Roupas/Masculino/Camisetas/ Camisetas",
+      "tags": [],
+      "publicado": "2025-08-11T00:00:00Z",
+      "imagens": [
+        "https://artwalk.vteximg.com.br/arquivos/ids/583791/JW016-0-700-1-AW-800x1000.jpg?v=638947609154670000",
+        "https://artwalk.vteximg.com.br/arquivos/ids/583792/JW016-0-700-2-AW-800x1000.jpg?v=638947609219270000",
+        "https://artwalk.vteximg.com.br/arquivos/ids/583793/JW016-0-700-3-AW-800x1000.jpg?v=638947609296200000",
+        "https://artwalk.vteximg.com.br/arquivos/ids/583794/JW016-0-700-4-AW-800x1000.jpg?v=638947609399670000"
+      ],
+      "variantes": [
+        {
+          "t": "G",
+          "p": 229.99,
+          "c": 229.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "GG",
+          "p": 229.99,
+          "c": 229.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "M",
+          "p": 229.99,
+          "c": 229.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "P",
+          "p": 229.99,
+          "c": 229.99,
+          "x": null,
+          "a": false
+        }
+      ]
+    },
+    {
       "id": "2044243",
       "titulo": "Camiseta adidas Monogram Masculina",
       "url": "https://www.artwalk.com.br/camiseta-adidas-monogram-masculina-jy297-0-200/p",
@@ -51904,8 +48264,8 @@
           "t": "41",
           "p": 399.99,
           "c": 1199.99,
-          "x": 399.99,
-          "a": true
+          "x": null,
+          "a": false
         },
         {
           "t": "42",
@@ -52259,8 +48619,8 @@
           "t": "M",
           "p": 149.99,
           "c": 249.99,
-          "x": 149.99,
-          "a": true
+          "x": null,
+          "a": false
         },
         {
           "t": "P",
@@ -52389,7 +48749,7 @@
         },
         {
           "t": "PP",
-          "p": 129.99,
+          "p": 159.99,
           "c": 229.99,
           "x": null,
           "a": false
@@ -52861,7 +49221,7 @@
         },
         {
           "t": "41",
-          "p": 499.99,
+          "p": 279.99,
           "c": 699.99,
           "x": null,
           "a": false
@@ -53171,8 +49531,8 @@
           "t": "G",
           "p": 129.99,
           "c": 249.99,
-          "x": 129.99,
-          "a": true
+          "x": null,
+          "a": false
         },
         {
           "t": "GG",
@@ -53424,8 +49784,8 @@
           "t": "G",
           "p": 199.99,
           "c": 299.99,
-          "x": 199.99,
-          "a": true
+          "x": null,
+          "a": false
         },
         {
           "t": "GG",
@@ -53749,51 +50109,6 @@
       ]
     },
     {
-      "id": "2045911",
-      "titulo": "Camiseta adidas Jabbar GFX Unissex",
-      "url": "https://www.artwalk.com.br/camiseta-adidas-jabbar-gfx-unissex-jz114-6-001/p",
-      "ref": "JZ114-6-001",
-      "tipo": "/Roupas/Masculino/Camisetas/ Camisetas",
-      "tags": [],
-      "publicado": "2025-12-13T00:00:00Z",
-      "imagens": [
-        "https://artwalk.vteximg.com.br/arquivos/ids/602670/JZ114-6-001-1-800x1000.jpg?v=639077341930130000",
-        "https://artwalk.vteximg.com.br/arquivos/ids/602671/JZ114-6-001-2-800x1000.jpg?v=639077341930130000",
-        "https://artwalk.vteximg.com.br/arquivos/ids/602672/JZ114-6-001-3-800x1000.jpg?v=639077341930300000",
-        "https://artwalk.vteximg.com.br/arquivos/ids/602673/JZ114-6-001-4-800x1000.jpg?v=639077341930300000"
-      ],
-      "variantes": [
-        {
-          "t": "G",
-          "p": 129.99,
-          "c": 249.99,
-          "x": 129.99,
-          "a": true
-        },
-        {
-          "t": "GG",
-          "p": 129.99,
-          "c": 249.99,
-          "x": 129.99,
-          "a": true
-        },
-        {
-          "t": "M",
-          "p": 129.99,
-          "c": 249.99,
-          "x": 129.99,
-          "a": true
-        },
-        {
-          "t": "P",
-          "p": 129.99,
-          "c": 249.99,
-          "x": 129.99,
-          "a": true
-        }
-      ]
-    },
-    {
       "id": "2045913",
       "titulo": "Camiseta adidas Mascote Footix Fifa 2026 Masculina",
       "url": "https://www.artwalk.com.br/camiseta-adidas-mascote-footix-fifa-2026-masculina-kc383-3-100/p",
@@ -53959,7 +50274,7 @@
       "variantes": [
         {
           "t": "G",
-          "p": 239.99,
+          "p": 299.99,
           "c": 399.99,
           "x": null,
           "a": false
@@ -54467,8 +50782,8 @@
           "t": "GGG",
           "p": 799.99,
           "c": 1499.99,
-          "x": null,
-          "a": false
+          "x": 799.99,
+          "a": true
         },
         {
           "t": "M",
@@ -54823,6 +51138,58 @@
       ]
     },
     {
+      "id": "2046048",
+      "titulo": "Camiseta adidas Futebol Graphic Masculina",
+      "url": "https://www.artwalk.com.br/camiseta-adidas-futebol-graphic-masculina-kc790-6-001/p",
+      "ref": "KC790-6-001",
+      "tipo": "/Roupas/Masculino/Camisetas/ Camisetas",
+      "tags": [],
+      "publicado": "2025-12-15T00:00:00Z",
+      "imagens": [
+        "https://artwalk.vteximg.com.br/arquivos/ids/607163/KC790-6-001-1-AF-800x1000.jpg?v=639096271142970000",
+        "https://artwalk.vteximg.com.br/arquivos/ids/607164/KC790-6-001-2-AF-800x1000.jpg?v=639096271143430000",
+        "https://artwalk.vteximg.com.br/arquivos/ids/607165/KC790-6-001-3-AF-800x1000.jpg?v=639096271143430000",
+        "https://artwalk.vteximg.com.br/arquivos/ids/607166/KC790-6-001-4-AF-800x1000.jpg?v=639096271143430000"
+      ],
+      "variantes": [
+        {
+          "t": "G",
+          "p": 129.99,
+          "c": 249.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "GG",
+          "p": 129.99,
+          "c": 249.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "GGG",
+          "p": 129.99,
+          "c": 249.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "M",
+          "p": 129.99,
+          "c": 249.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "P",
+          "p": 129.99,
+          "c": 249.99,
+          "x": null,
+          "a": false
+        }
+      ]
+    },
+    {
       "id": "2046050",
       "titulo": "Camiseta adidas 3 Stripes Oversized Masculina",
       "url": "https://www.artwalk.com.br/camiseta-adidas-3-stripes-oversized-masculina-ke290-5-200/p",
@@ -54862,8 +51229,8 @@
           "t": "P",
           "p": 159.99,
           "c": 229.99,
-          "x": 159.99,
-          "a": true
+          "x": null,
+          "a": false
         }
       ]
     },
@@ -54886,8 +51253,8 @@
           "t": "G",
           "p": 179.99,
           "c": 299.99,
-          "x": 179.99,
-          "a": true
+          "x": null,
+          "a": false
         },
         {
           "t": "GG",
@@ -55267,8 +51634,8 @@
           "t": "GG",
           "p": 249.99,
           "c": 599.99,
-          "x": 249.99,
-          "a": true
+          "x": null,
+          "a": false
         },
         {
           "t": "M",
@@ -55522,72 +51889,6 @@
           "c": 399.99,
           "x": 299.99,
           "a": true
-        }
-      ]
-    },
-    {
-      "id": "2046123",
-      "titulo": "Tênis adidas Samba XLG Masculino",
-      "url": "https://www.artwalk.com.br/tenis-adidas-samba-xlg-masculino-ki091-7-200/p",
-      "ref": "KI091-7-200",
-      "tipo": "/Tênis/Masculino/adidas/ Tênis",
-      "tags": [],
-      "publicado": "2025-12-15T00:00:00Z",
-      "imagens": [
-        "https://artwalk.vteximg.com.br/arquivos/ids/609683/KI091-7-200-1-800x1000.jpg?v=639102349232130000",
-        "https://artwalk.vteximg.com.br/arquivos/ids/609684/KI091-7-200-2-800x1000.jpg?v=639102349232900000",
-        "https://artwalk.vteximg.com.br/arquivos/ids/609685/KI091-7-200-3-800x1000.jpg?v=639102349232900000",
-        "https://artwalk.vteximg.com.br/arquivos/ids/609686/KI091-7-200-4-800x1000.jpg?v=639102349233070000"
-      ],
-      "variantes": [
-        {
-          "t": "38",
-          "p": 599.99,
-          "c": 799.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "39",
-          "p": 599.99,
-          "c": 799.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "40",
-          "p": 599.99,
-          "c": 799.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "41",
-          "p": 599.99,
-          "c": 799.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "42",
-          "p": 599.99,
-          "c": 799.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "43",
-          "p": 599.99,
-          "c": 799.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "44",
-          "p": 599.99,
-          "c": 799.99,
-          "x": null,
-          "a": false
         }
       ]
     },
@@ -55889,6 +52190,65 @@
         "https://artwalk.vteximg.com.br/arquivos/ids/614094/KJ896-8-100-2-800X1000.jpg?v=639126589321130000",
         "https://artwalk.vteximg.com.br/arquivos/ids/614095/KJ896-8-100-3-800X1000.jpg?v=639126589321300000",
         "https://artwalk.vteximg.com.br/arquivos/ids/614096/KJ896-8-100-4-800X1000.jpg?v=639126589321430000"
+      ],
+      "variantes": [
+        {
+          "t": "34",
+          "p": 999.99,
+          "c": 1499.99,
+          "x": 999.99,
+          "a": true
+        },
+        {
+          "t": "37",
+          "p": 999.99,
+          "c": 1499.99,
+          "x": 999.99,
+          "a": true
+        },
+        {
+          "t": "39",
+          "p": 999.99,
+          "c": 1499.99,
+          "x": 999.99,
+          "a": true
+        },
+        {
+          "t": "40",
+          "p": 999.99,
+          "c": 1499.99,
+          "x": 999.99,
+          "a": true
+        },
+        {
+          "t": "41",
+          "p": 999.99,
+          "c": 1499.99,
+          "x": 999.99,
+          "a": true
+        },
+        {
+          "t": "45",
+          "p": 999.99,
+          "c": 1499.99,
+          "x": 999.99,
+          "a": true
+        }
+      ]
+    },
+    {
+      "id": "2046132",
+      "titulo": "Tênis adidas Climacool Laced Unissex",
+      "url": "https://www.artwalk.com.br/tenis-adidas-climacool-laced-unissex-kj896-9-100/p",
+      "ref": "KJ896-9-100",
+      "tipo": "/Tênis/Masculino/adidas/ Tênis",
+      "tags": [],
+      "publicado": "2025-12-15T00:00:00Z",
+      "imagens": [
+        "https://artwalk.vteximg.com.br/arquivos/ids/614039/KJ896-9-100-1-800x1000.jpg?v=639126551154600000",
+        "https://artwalk.vteximg.com.br/arquivos/ids/614040/KJ896-9-100-9-800x1000.jpg?v=639126551155070000",
+        "https://artwalk.vteximg.com.br/arquivos/ids/614041/KJ896-9-100-2-800x1000.jpg?v=639126551155070000",
+        "https://artwalk.vteximg.com.br/arquivos/ids/614042/KJ896-9-100-3-800x1000.jpg?v=639126551155200000"
       ],
       "variantes": [
         {
@@ -57383,65 +53743,6 @@
       ]
     },
     {
-      "id": "2047334",
-      "titulo": "Camiseta adidas Bad Bunny Unissex",
-      "url": "https://www.artwalk.com.br/camiseta-adidas-bad-bunny-unissex-kf179-9-100/p",
-      "ref": "KF179-9-100",
-      "tipo": "/Roupas/Masculino/Camisetas/ Camisetas",
-      "tags": [],
-      "publicado": "2026-04-02T00:00:00Z",
-      "imagens": [
-        "https://artwalk.vteximg.com.br/arquivos/ids/616610/KF179-9-100-1-800x1000.jpg?v=639131536636800000",
-        "https://artwalk.vteximg.com.br/arquivos/ids/616611/KF179-9-100-2-800x1000.jpg?v=639131536637270000",
-        "https://artwalk.vteximg.com.br/arquivos/ids/616612/KF179-9-100-3-800x1000.jpg?v=639131536637270000",
-        "https://artwalk.vteximg.com.br/arquivos/ids/616613/KF179-9-100-4-800x1000.jpg?v=639131536637270000"
-      ],
-      "variantes": [
-        {
-          "t": "G",
-          "p": 249.99,
-          "c": 249.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "GG",
-          "p": 249.99,
-          "c": 249.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "GGG",
-          "p": 249.99,
-          "c": 249.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "M",
-          "p": 249.99,
-          "c": 249.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "P",
-          "p": 249.99,
-          "c": 249.99,
-          "x": 237.49,
-          "a": true
-        },
-        {
-          "t": "PP",
-          "p": 249.99,
-          "c": 249.99,
-          "x": 237.49,
-          "a": true
-        }
-      ]
-    },
-    {
       "id": "2047473",
       "titulo": "Tênis adidas F50 Spider Sala x Class Masculino",
       "url": "https://www.artwalk.com.br/tenis-adidas-f50-spider-sala-x-class-masculino-kj182-1-001/p",
@@ -57509,8 +53810,8 @@
           "t": "41",
           "p": 499.99,
           "c": 899.99,
-          "x": 499.99,
-          "a": true
+          "x": null,
+          "a": false
         },
         {
           "t": "42",
@@ -57721,8 +54022,8 @@
           "t": "M",
           "p": 399.99,
           "c": 799.99,
-          "x": 399.99,
-          "a": true
+          "x": null,
+          "a": false
         },
         {
           "t": "P",
@@ -58139,7 +54440,7 @@
       "ref": "HQ560-1-200",
       "tipo": "/Tênis/Masculino/adidas/ Tênis",
       "tags": [],
-      "publicado": "2026-05-21T17:35:00Z",
+      "publicado": "2026-05-21T00:00:00Z",
       "imagens": [
         "https://artwalk.vteximg.com.br/arquivos/ids/682582/HQ560-1-200-1-800x1000.jpg?v=639282803121970000",
         "https://artwalk.vteximg.com.br/arquivos/ids/682583/HQ560-1-200-2-800x1000.jpg?v=639282803122270000",
@@ -61843,6 +58144,65 @@
       ]
     },
     {
+      "id": "2047776",
+      "titulo": "Camiseta adidas Pokémon Gengar Masculina",
+      "url": "https://www.artwalk.com.br/camiseta-adidas-pokemon-gengar-masculina-ks430-3-600/p",
+      "ref": "KS430-3-600",
+      "tipo": "/Roupas/Masculino/Camisetas/ Camisetas",
+      "tags": [],
+      "publicado": "2026-10-06T09:52:00Z",
+      "imagens": [
+        "https://artwalk.vteximg.com.br/arquivos/ids/678217/KS430-3-600-1-800x1000.jpg?v=639268879058230000",
+        "https://artwalk.vteximg.com.br/arquivos/ids/678218/KS430-3-600-2-800x1000.jpg?v=639268879058400000",
+        "https://artwalk.vteximg.com.br/arquivos/ids/678219/KS430-3-600-3-800x1000.jpg?v=639268879058400000",
+        "https://artwalk.vteximg.com.br/arquivos/ids/678220/KS430-3-600-4-800x1000.jpg?v=639268879058530000"
+      ],
+      "variantes": [
+        {
+          "t": "G",
+          "p": 399.99,
+          "c": 399.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "GG",
+          "p": 399.99,
+          "c": 399.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "GGG",
+          "p": 399.99,
+          "c": 399.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "M",
+          "p": 399.99,
+          "c": 399.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "P",
+          "p": 399.99,
+          "c": 399.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "PP",
+          "p": 399.99,
+          "c": 399.99,
+          "x": null,
+          "a": false
+        }
+      ]
+    },
+    {
       "id": "2047777",
       "titulo": "Camiseta adidas Pokémon Charizard Masculina",
       "url": "https://www.artwalk.com.br/camiseta-adidas-pokemon-charizard-masculina-ib706-4-800/p",
@@ -63575,8 +59935,8 @@
           "t": "GG",
           "p": 549.99,
           "c": 799.99,
-          "x": 549.99,
-          "a": true
+          "x": null,
+          "a": false
         },
         {
           "t": "M",
