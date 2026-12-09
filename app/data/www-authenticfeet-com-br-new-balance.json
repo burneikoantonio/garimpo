@@ -2,7 +2,7 @@
   "marca": "New Balance",
   "loja": "Authentic Feet",
   "site": "www.authenticfeet.com.br",
-  "atualizado": "2026-12-08T21:51:03Z",
+  "atualizado": "2026-12-09T12:32:43Z",
   "produtos": [
     {
       "id": "48602",
@@ -4188,7 +4188,7 @@
       "variantes": [
         {
           "t": "38",
-          "p": 499.99,
+          "p": 599.99,
           "c": 999.99,
           "x": null,
           "a": false
@@ -4291,8 +4291,8 @@
           "t": "44",
           "p": 899.99,
           "c": 899.99,
-          "x": 854.99,
-          "a": true
+          "x": null,
+          "a": false
         }
       ]
     },
@@ -6086,7 +6086,7 @@
         },
         {
           "t": "43",
-          "p": 599.99,
+          "p": 499.99,
           "c": 999.99,
           "x": null,
           "a": false
@@ -7584,8 +7584,8 @@
           "t": "37",
           "p": 1299.99,
           "c": 1299.99,
-          "x": null,
-          "a": false
+          "x": 1234.99,
+          "a": true
         },
         {
           "t": "38",
@@ -8119,65 +8119,6 @@
           "c": 59.99,
           "x": 29.99,
           "a": true
-        }
-      ]
-    },
-    {
-      "id": "62958",
-      "titulo": "Tênis New Balance 1080 V14 Fresh Foam Masculino",
-      "url": "https://www.authenticfeet.com.br/tenis-new-balance-1080-v14-fresh-foam-masculino-22922-2-001/p",
-      "ref": "22922-2-001",
-      "tipo": "/Tênis/Masculino/New Balance/ Tênis",
-      "tags": [],
-      "publicado": "2025-09-25T00:00:00Z",
-      "imagens": [
-        "https://authenticfeet.vteximg.com.br/arquivos/ids/505281/22922-2-001-1-AF-800X1000.jpg?v=638965917416570000",
-        "https://authenticfeet.vteximg.com.br/arquivos/ids/505282/22922-2-001-2-AF-800X1000.jpg?v=638965917416570000",
-        "https://authenticfeet.vteximg.com.br/arquivos/ids/505283/22922-2-001-3-AF-800X1000.jpg?v=638965917416570000",
-        "https://authenticfeet.vteximg.com.br/arquivos/ids/505284/22922-2-001-4-AF-800X1000.jpg?v=638965917416730000"
-      ],
-      "variantes": [
-        {
-          "t": "38",
-          "p": 649.99,
-          "c": 1299.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "39",
-          "p": 649.99,
-          "c": 1299.99,
-          "x": 649.99,
-          "a": true
-        },
-        {
-          "t": "40",
-          "p": 649.99,
-          "c": 1299.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "41",
-          "p": 649.99,
-          "c": 1299.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "42",
-          "p": 649.99,
-          "c": 1299.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "43",
-          "p": 649.99,
-          "c": 1299.99,
-          "x": null,
-          "a": false
         }
       ]
     },
@@ -10006,6 +9947,72 @@
       ]
     },
     {
+      "id": "64615",
+      "titulo": "Tênis New Balance Fresh Foam X More V6 Masculino",
+      "url": "https://www.authenticfeet.com.br/tenis-new-balance-fresh-foam-x-more-v6-masculino-31537-4-001/p",
+      "ref": "31537-4-001",
+      "tipo": "/Tênis/Masculino/New Balance/ Tênis",
+      "tags": [],
+      "publicado": "2025-12-29T00:00:00Z",
+      "imagens": [
+        "https://authenticfeet.vteximg.com.br/arquivos/ids/529685/31537-4-001-1-AF-800x1000.jpg?v=639082399013830000",
+        "https://authenticfeet.vteximg.com.br/arquivos/ids/529686/31537-4-001-2-AF-800x1000.jpg?v=639082399013830000",
+        "https://authenticfeet.vteximg.com.br/arquivos/ids/529687/31537-4-001-3-AF-800x1000.jpg?v=639082399013830000",
+        "https://authenticfeet.vteximg.com.br/arquivos/ids/529688/31537-4-001-4-AF-800x1000.jpg?v=639082399014000000"
+      ],
+      "variantes": [
+        {
+          "t": "38",
+          "p": 699.99,
+          "c": 1099.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "39",
+          "p": 549.99,
+          "c": 1099.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "40",
+          "p": 699.99,
+          "c": 1099.99,
+          "x": 699.99,
+          "a": true
+        },
+        {
+          "t": "41",
+          "p": 549.99,
+          "c": 1099.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "42",
+          "p": 699.99,
+          "c": 1099.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "43",
+          "p": 699.99,
+          "c": 1099.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "44",
+          "p": 699.99,
+          "c": 1099.99,
+          "x": null,
+          "a": false
+        }
+      ]
+    },
+    {
       "id": "64616",
       "titulo": "Tênis New Balance 1080 V15 Infinion Masculino",
       "url": "https://www.authenticfeet.com.br/tenis-new-balance-1080-v15-infinion-masculino-34826-3-001/p",
@@ -10065,72 +10072,6 @@
         {
           "t": "44",
           "p": 749.99,
-          "c": 1199.99,
-          "x": null,
-          "a": false
-        }
-      ]
-    },
-    {
-      "id": "64617",
-      "titulo": "Tênis New Balance 1080 V15 Infinion Masculino",
-      "url": "https://www.authenticfeet.com.br/tenis-new-balance-1080-v15-infinion-masculino-34826-5-001/p",
-      "ref": "34826-5-001",
-      "tipo": "/Tênis/Masculino/New Balance/ Tênis",
-      "tags": [],
-      "publicado": "2025-12-29T00:00:00Z",
-      "imagens": [
-        "https://authenticfeet.vteximg.com.br/arquivos/ids/554694/34826-5-001-1-800x1000.jpg?v=639171251251800000",
-        "https://authenticfeet.vteximg.com.br/arquivos/ids/554695/34826-5-001-2-800x1000.jpg?v=639171251251970000",
-        "https://authenticfeet.vteximg.com.br/arquivos/ids/554696/34826-5-001-3-800x1000.jpg?v=639171251251970000",
-        "https://authenticfeet.vteximg.com.br/arquivos/ids/554697/34826-5-001-4-800x1000.jpg?v=639171251252170000"
-      ],
-      "variantes": [
-        {
-          "t": "38",
-          "p": 599.99,
-          "c": 1199.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "39",
-          "p": 599.99,
-          "c": 1199.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "40",
-          "p": 599.99,
-          "c": 1199.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "41",
-          "p": 599.99,
-          "c": 1199.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "42",
-          "p": 599.99,
-          "c": 1199.99,
-          "x": 599.99,
-          "a": true
-        },
-        {
-          "t": "43",
-          "p": 599.99,
-          "c": 1199.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "44",
-          "p": 599.99,
           "c": 1199.99,
           "x": null,
           "a": false
@@ -11340,7 +11281,7 @@
         },
         {
           "t": "41",
-          "p": 599.99,
+          "p": 399.99,
           "c": 799.99,
           "x": null,
           "a": false
@@ -12384,8 +12325,8 @@
           "t": "36",
           "p": 1299.99,
           "c": 1299.99,
-          "x": 1234.99,
-          "a": true
+          "x": null,
+          "a": false
         },
         {
           "t": "37",
@@ -13140,8 +13081,8 @@
           "t": "42",
           "p": 749.99,
           "c": 749.99,
-          "x": null,
-          "a": false
+          "x": 712.49,
+          "a": true
         },
         {
           "t": "43",
@@ -14043,8 +13984,8 @@
           "t": "38",
           "p": 1299.99,
           "c": 1299.99,
-          "x": 1234.99,
-          "a": true
+          "x": null,
+          "a": false
         },
         {
           "t": "39",
