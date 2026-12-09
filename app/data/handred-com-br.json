@@ -2,7 +2,7 @@
   "marca": "Handred",
   "loja": "Site Handred",
   "site": "handred.com.br",
-  "atualizado": "2026-12-09T12:42:56Z",
+  "atualizado": "2026-12-09T22:16:15Z",
   "produtos": [
     {
       "id": "10719157649589",
@@ -63,7 +63,9 @@
       "publicado": "2026-12-03T17:58:14-03:00",
       "imagens": [
         "https://cdn.shopify.com/s/files/1/0593/7115/9733/files/SUNGACINZA_1038_c0a4b276-3d28-40f8-8dd2-4ea3a2b2b528.webp?v=1796330805",
-        "https://cdn.shopify.com/s/files/1/0593/7115/9733/files/SUNGACINZA_1039_af5cac4b-e9f9-43d4-8ca1-73fc2d0f471e.webp?v=1796330805"
+        "https://cdn.shopify.com/s/files/1/0593/7115/9733/files/SUNGACINZA_1039_af5cac4b-e9f9-43d4-8ca1-73fc2d0f471e.webp?v=1796330805",
+        "https://cdn.shopify.com/s/files/1/0593/7115/9733/files/sunga_marrom_070.webp?v=1796830814",
+        "https://cdn.shopify.com/s/files/1/0593/7115/9733/files/sunga_marrom_069.webp?v=1796830816"
       ],
       "variantes": [
         {
@@ -95,6 +97,36 @@
           "p": 297.00,
           "c": 0,
           "a": true
+        },
+        {
+          "t": "MARROM / PP",
+          "p": 297.00,
+          "c": 0,
+          "a": false
+        },
+        {
+          "t": "MARROM / P",
+          "p": 297.00,
+          "c": 0,
+          "a": false
+        },
+        {
+          "t": "MARROM / M",
+          "p": 297.00,
+          "c": 0,
+          "a": false
+        },
+        {
+          "t": "MARROM / GG",
+          "p": 297.00,
+          "c": 0,
+          "a": false
+        },
+        {
+          "t": "MARROM / G",
+          "p": 297.00,
+          "c": 0,
+          "a": false
         }
       ]
     },
@@ -2619,7 +2651,7 @@
           "t": "OFF / O2",
           "p": 2247.00,
           "c": 0,
-          "a": true
+          "a": false
         }
       ]
     },
@@ -2763,7 +2795,7 @@
           "t": "ESTAMPADO / O1",
           "p": 847.00,
           "c": 0,
-          "a": true
+          "a": false
         },
         {
           "t": "ESTAMPADO / O2",
@@ -4741,7 +4773,7 @@
           "t": "OFF WHITE / M",
           "p": 1497.00,
           "c": 0,
-          "a": true
+          "a": false
         },
         {
           "t": "OFF WHITE / G",

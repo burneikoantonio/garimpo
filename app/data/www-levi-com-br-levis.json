@@ -2,95 +2,8 @@
   "marca": "Levi's",
   "loja": "Site Levi's",
   "site": "www.levi.com.br",
-  "atualizado": "2026-12-09T12:30:35Z",
+  "atualizado": "2026-12-09T22:02:50Z",
   "produtos": [
-    {
-      "id": "10050",
-      "titulo": "Calça Jeans Levi's® 501® Original Lavagem Média",
-      "url": "https://www.levi.com.br/calca-jeans-501-original-levis-masculino-0050131493149-/p",
-      "ref": "005013149",
-      "tipo": "/Masculino/Roupas/Jeans/ ",
-      "tags": [],
-      "publicado": "2026-05-29T00:00:00Z",
-      "imagens": [
-        "https://lojalevis.vteximg.com.br/arquivos/ids/424283/005013149_1.jpg?v=637642027223870000",
-        "https://lojalevis.vteximg.com.br/arquivos/ids/425566/005013149_2.jpg?v=638755950653630000",
-        "https://lojalevis.vteximg.com.br/arquivos/ids/426696/005013149_3.jpg?v=638755950653630000",
-        "https://lojalevis.vteximg.com.br/arquivos/ids/427578/005013149_4.jpg?v=638755950653630000"
-      ],
-      "variantes": [
-        {
-          "t": "32X34 USA | 40 BR",
-          "p": 244.95,
-          "c": 489.9,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "36X34 USA | 46 BR",
-          "p": 244.95,
-          "c": 489.9,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "28X34 USA | 36 BR",
-          "p": 244.95,
-          "c": 489.9,
-          "x": 244.95,
-          "a": true
-        },
-        {
-          "t": "38X34 USA | 48 BR",
-          "p": 244.95,
-          "c": 489.9,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "44X34 USA | 54 BR",
-          "p": 244.95,
-          "c": 489.9,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "42X34 USA | 52 BR",
-          "p": 244.95,
-          "c": 489.9,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "33X34 USA | 42 BR",
-          "p": 244.95,
-          "c": 489.9,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "34X34 USA | 44 BR",
-          "p": 244.95,
-          "c": 489.9,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "40X34 USA | 50 BR",
-          "p": 244.95,
-          "c": 489.9,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "30X34 USA | 38 BR",
-          "p": 244.95,
-          "c": 489.9,
-          "x": null,
-          "a": false
-        }
-      ]
-    },
     {
       "id": "10121",
       "titulo": "Calça Chino Masculina Tam Adulto",
@@ -933,8 +846,8 @@
           "t": " 28X32 USA | 36 BR",
           "p": 369.9,
           "c": 369.9,
-          "x": null,
-          "a": false
+          "x": 369.9,
+          "a": true
         },
         {
           "t": " 30X32 USA | 38 BR",
@@ -1436,8 +1349,8 @@
           "t": "32X34 USA | 40 BR",
           "p": 399.95,
           "c": 799.9,
-          "x": 399.95,
-          "a": true
+          "x": null,
+          "a": false
         },
         {
           "t": "33X34 USA | 42 BR",
@@ -1457,8 +1370,8 @@
           "t": "36X34 USA | 46 BR",
           "p": 399.95,
           "c": 799.9,
-          "x": 399.95,
-          "a": true
+          "x": null,
+          "a": false
         },
         {
           "t": "38X34 USA | 48 BR",
@@ -2288,10 +2201,10 @@
         },
         {
           "t": "33X34 USA | 42 BR",
-          "p": 1299.9,
+          "p": 779.94,
           "c": 1299.9,
-          "x": null,
-          "a": false
+          "x": 779.94,
+          "a": true
         },
         {
           "t": "34X34 USA | 44 BR",
@@ -2473,6 +2386,142 @@
           "t": "XXL USA | EGG BR",
           "p": 119.9,
           "c": 119.9,
+          "x": null,
+          "a": false
+        }
+      ]
+    },
+    {
+      "id": "5482",
+      "titulo": "Calça Jeans Levi's® 510® Skinny Lavagem Escura",
+      "url": "https://www.levi.com.br/calca-jeans-levis-510-skinny-0551003360336/p",
+      "ref": "055100336",
+      "tipo": "/Masculino/Roupas/Jeans/ ",
+      "tags": [],
+      "publicado": "2026-05-29T00:00:00Z",
+      "imagens": [
+        "https://lojalevis.vteximg.com.br/arquivos/ids/508569/055100336_1.jpg?v=638375589402500000",
+        "https://lojalevis.vteximg.com.br/arquivos/ids/394460/055100336_1.jpg?v=638882729078000000",
+        "https://lojalevis.vteximg.com.br/arquivos/ids/396521/055100336_2.jpg?v=638882729078000000",
+        "https://lojalevis.vteximg.com.br/arquivos/ids/398360/055100336_3.jpg?v=638882729078000000"
+      ],
+      "variantes": [
+        {
+          "t": "34X34",
+          "p": 199.95,
+          "c": 399.9,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "33X34",
+          "p": 199.95,
+          "c": 399.9,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "32X34",
+          "p": 199.95,
+          "c": 399.9,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "36X34",
+          "p": 199.95,
+          "c": 399.9,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "40X34",
+          "p": 199.95,
+          "c": 399.9,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "30X34",
+          "p": 199.95,
+          "c": 399.9,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "38X34",
+          "p": 199.95,
+          "c": 399.9,
+          "x": 199.95,
+          "a": true
+        },
+        {
+          "t": "28X34 USA | 36 BR",
+          "p": 199.95,
+          "c": 399.9,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "Calça Jeans Levi's® 510® Skinny Lavagem Escura 38X32 USA | 48 BR",
+          "p": 199.95,
+          "c": 399.9,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "Calça Jeans Levi's® 510® Skinny Lavagem Escura 30X32 USA | 38 BR",
+          "p": 199.95,
+          "c": 399.9,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "Calça Jeans Levi's® 510® Skinny Lavagem Escura 32X32 USA | 40 BR",
+          "p": 199.95,
+          "c": 399.9,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "Calça Jeans Levi's® 510® Skinny Lavagem Escura 36X32 USA | 46 BR",
+          "p": 199.95,
+          "c": 399.9,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "Calça Jeans Levi's® 510® Skinny Lavagem Escura 40X32 USA | 50 BR",
+          "p": 199.95,
+          "c": 399.9,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "Calça Jeans Levi's® 510® Skinny Lavagem Escura 34X32 USA | 44 BR",
+          "p": 199.95,
+          "c": 399.9,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "Calça Jeans Levi's® 510® Skinny Lavagem Escura 31X32 USA | 39 BR",
+          "p": 199.95,
+          "c": 399.9,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "Calça Jeans Levi's® 510® Skinny Lavagem Escura 33X32 USA | 42 BR",
+          "p": 199.95,
+          "c": 399.9,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "Calça Jeans Levi's® 510® Skinny Lavagem Escura 28X32 USA | 39 BR",
+          "p": 199.95,
+          "c": 399.9,
           "x": null,
           "a": false
         }
@@ -3515,8 +3564,8 @@
           "t": "erro",
           "p": 369.9,
           "c": 369.9,
-          "x": 369.9,
-          "a": true
+          "x": null,
+          "a": false
         },
         {
           "t": "M",
@@ -3595,8 +3644,8 @@
           "t": "33X34 USA | 42 BR",
           "p": 379.9,
           "c": 379.9,
-          "x": 379.9,
-          "a": true
+          "x": null,
+          "a": false
         },
         {
           "t": "34X34 USA | 44 BR",
@@ -3871,8 +3920,8 @@
           "t": "40X34 USA | 50 BR",
           "p": 449.9,
           "c": 449.9,
-          "x": null,
-          "a": false
+          "x": 449.9,
+          "a": true
         },
         {
           "t": "28X34 USA | 36 BR",
@@ -4590,8 +4639,8 @@
           "t": "30X9",
           "p": 184.95,
           "c": 369.9,
-          "x": null,
-          "a": false
+          "x": 184.95,
+          "a": true
         },
         {
           "t": "32X9",
