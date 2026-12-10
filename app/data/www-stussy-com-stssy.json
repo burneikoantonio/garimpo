@@ -2,7 +2,7 @@
   "marca": "Stüssy",
   "loja": "Site Stüssy",
   "site": "www.stussy.com",
-  "atualizado": "2026-12-10T12:42:10Z",
+  "atualizado": "2026-12-10T22:20:22Z",
   "intl": {
     "moeda": "USD",
     "frete": 20,
@@ -322,7 +322,9 @@
       "tipo": "TOPS",
       "tags": [
         "COLORSWATCHES",
+        "NEWCOLLECTION",
         "product-family:1925103",
+        "SWEATSCOLLECTION",
         "UNISEX"
       ],
       "publicado": "2026-11-20T09:39:11-08:00",
@@ -377,7 +379,9 @@
       "tipo": "TOPS",
       "tags": [
         "COLORSWATCHES",
+        "NEWCOLLECTION",
         "product-family:1925103",
+        "SWEATSCOLLECTION",
         "UNISEX"
       ],
       "publicado": "2026-11-20T09:39:12-08:00",
@@ -4617,6 +4621,37 @@
       ]
     },
     {
+      "id": "7461244338272",
+      "titulo": "BASIC STÜSSY CUFF BEANIE",
+      "url": "https://www.stussy.com/products/1321262-basic-stussy-cuff-beanie-cloud",
+      "ref": "",
+      "tipo": "HEADWEAR",
+      "tags": [
+        "1-6-26-LAUNCH",
+        "ACCESSORIES",
+        "bis-active",
+        "COLORSWATCHES",
+        "DRAFT-SP26-D1",
+        "ONE-SIZE",
+        "PRE-SP26",
+        "product-family:1321262",
+        "SP26-TEST-SITE-BUILD-121125"
+      ],
+      "publicado": "2026-12-10T11:18:20-08:00",
+      "imagens": [
+        "https://cdn.shopify.com/s/files/1/0087/6193/3920/files/1321262_CLOU_1.jpg?v=1767726463",
+        "https://cdn.shopify.com/s/files/1/0087/6193/3920/files/1321262_CLOU_2.jpg?v=1767726463"
+      ],
+      "variantes": [
+        {
+          "t": "Cloud / ONE SIZE",
+          "p": 45.00,
+          "c": 0,
+          "a": true
+        }
+      ]
+    },
+    {
       "id": "7627497767008",
       "titulo": "BASIC STÜSSY CUFF BEANIE",
       "url": "https://www.stussy.com/products/1321262-basic-stussy-cuff-beanie-blueberry",
@@ -4766,7 +4801,7 @@
           "t": "Violet / ONE SIZE",
           "p": 45.00,
           "c": 0,
-          "a": true
+          "a": false
         }
       ]
     },
@@ -5471,7 +5506,7 @@
           "t": "White / S",
           "p": 55.00,
           "c": 0,
-          "a": true
+          "a": false
         },
         {
           "t": "White / M",
@@ -6705,7 +6740,7 @@
           "t": "Clay / XL",
           "p": 45.00,
           "c": 0,
-          "a": true
+          "a": false
         },
         {
           "t": "Clay / XXL",
@@ -6938,7 +6973,7 @@
           "t": "ASH HEATHER/BLUE / XL",
           "p": 45.00,
           "c": 0,
-          "a": true
+          "a": false
         },
         {
           "t": "ASH HEATHER/BLUE / XXL",
@@ -7769,7 +7804,7 @@
           "t": "Ash Heather / XL",
           "p": 150.00,
           "c": 0,
-          "a": true
+          "a": false
         },
         {
           "t": "Ash Heather / XXL",
@@ -10365,7 +10400,7 @@
           "t": "Black / XXL",
           "p": 50.00,
           "c": 0,
-          "a": true
+          "a": false
         }
       ]
     },
@@ -12116,7 +12151,7 @@
           "t": "Black / M",
           "p": 150.00,
           "c": 0,
-          "a": true
+          "a": false
         },
         {
           "t": "Black / L",
@@ -16912,7 +16947,7 @@
           "t": "White / L",
           "p": 55.00,
           "c": 0,
-          "a": true
+          "a": false
         },
         {
           "t": "White / XL",
@@ -17078,7 +17113,7 @@
           "t": "Orange / XXL",
           "p": 275.00,
           "c": 0,
-          "a": true
+          "a": false
         }
       ]
     },
@@ -18190,7 +18225,7 @@
           "t": "White / M",
           "p": 45.00,
           "c": 0,
-          "a": true
+          "a": false
         },
         {
           "t": "White / L",
@@ -18364,7 +18399,7 @@
           "t": "Navy / L",
           "p": 150.00,
           "c": 0,
-          "a": true
+          "a": false
         },
         {
           "t": "Navy / XL",
@@ -18710,7 +18745,7 @@
           "t": "Black / S",
           "p": 45.00,
           "c": 0,
-          "a": true
+          "a": false
         },
         {
           "t": "Black / M",
@@ -20193,7 +20228,7 @@
           "t": "Rock / L",
           "p": 55.00,
           "c": 0,
-          "a": true
+          "a": false
         },
         {
           "t": "Rock / XL",
@@ -21274,7 +21309,7 @@
           "t": "Brown / L",
           "p": 110.00,
           "c": 0,
-          "a": true
+          "a": false
         },
         {
           "t": "Brown / XL",
@@ -22082,7 +22117,7 @@
           "t": "Red / XL",
           "p": 130.00,
           "c": 0,
-          "a": true
+          "a": false
         },
         {
           "t": "Red / XXL",
@@ -22135,7 +22170,7 @@
           "t": "Faded Black / L",
           "p": 45.00,
           "c": 0,
-          "a": true
+          "a": false
         },
         {
           "t": "Faded Black / XL",
@@ -25640,7 +25675,7 @@
           "t": "Pink / XL",
           "p": 85.00,
           "c": 0,
-          "a": true
+          "a": false
         },
         {
           "t": "Pink / XXL",
@@ -27578,7 +27613,7 @@
           "t": "Brown / S/M",
           "p": 80.00,
           "c": 0,
-          "a": true
+          "a": false
         },
         {
           "t": "Brown / L/XL",
@@ -29458,7 +29493,7 @@
           "t": "White / L",
           "p": 85.00,
           "c": 0,
-          "a": true
+          "a": false
         },
         {
           "t": "White / XL",
@@ -32806,7 +32841,7 @@
           "t": "Dark Wash Indigo / 38",
           "p": 160.00,
           "c": 0,
-          "a": true
+          "a": false
         }
       ]
     },
@@ -36801,7 +36836,7 @@
           "t": "Grey / XL",
           "p": 190.00,
           "c": 0,
-          "a": true
+          "a": false
         },
         {
           "t": "Grey / XXL",
@@ -37086,7 +37121,7 @@
           "t": "Black / XS",
           "p": 325.00,
           "c": 0,
-          "a": true
+          "a": false
         },
         {
           "t": "Black / S",
@@ -38607,7 +38642,7 @@
           "t": "Black / S",
           "p": 200.00,
           "c": 0,
-          "a": true
+          "a": false
         },
         {
           "t": "Black / M",
@@ -40557,6 +40592,69 @@
       ]
     },
     {
+      "id": "7461102747744",
+      "titulo": "SPORT SHORT",
+      "url": "https://www.stussy.com/products/112345-sport-short-red-orange",
+      "ref": "",
+      "tipo": "BOTTOMS",
+      "tags": [
+        "bis-active",
+        "COLORSWATCHES",
+        "MENS",
+        "product-family:112345",
+        "REMOVE-NEW-SP26-D2",
+        "RETIRE-FALL26-D1",
+        "shortscollection",
+        "SP26-DELIVERY-1",
+        "SP26-TEST-SITE-BUILD-121125"
+      ],
+      "publicado": "2026-12-10T13:55:04-08:00",
+      "imagens": [
+        "https://cdn.shopify.com/s/files/1/0087/6193/3920/files/112345_REOR_6.jpg?v=1785170328",
+        "https://cdn.shopify.com/s/files/1/0087/6193/3920/files/112345_REOR_3.jpg?v=1785170328",
+        "https://cdn.shopify.com/s/files/1/0087/6193/3920/files/112345_REOR_4.jpg?v=1785170328",
+        "https://cdn.shopify.com/s/files/1/0087/6193/3920/files/112345_REOR_7.jpg?v=1785170328"
+      ],
+      "variantes": [
+        {
+          "t": "Red Orange / XS",
+          "p": 80.00,
+          "c": 0,
+          "a": true
+        },
+        {
+          "t": "Red Orange / S",
+          "p": 80.00,
+          "c": 0,
+          "a": true
+        },
+        {
+          "t": "Red Orange / M",
+          "p": 80.00,
+          "c": 0,
+          "a": true
+        },
+        {
+          "t": "Red Orange / L",
+          "p": 80.00,
+          "c": 0,
+          "a": true
+        },
+        {
+          "t": "Red Orange / XL",
+          "p": 80.00,
+          "c": 0,
+          "a": true
+        },
+        {
+          "t": "Red Orange / XXL",
+          "p": 80.00,
+          "c": 0,
+          "a": false
+        }
+      ]
+    },
+    {
       "id": "7627396251744",
       "titulo": "SPORT SHORT",
       "url": "https://www.stussy.com/products/112345-sport-short-navy",
@@ -40632,6 +40730,7 @@
         "MENS",
         "PRE-FA26",
         "product-family:112345",
+        "shortscollection",
         "TEST-SITE-BUILD-PREFA26"
       ],
       "publicado": "2026-07-31T10:02:48-07:00",
@@ -41854,7 +41953,7 @@
           "t": "Black / L",
           "p": 125.00,
           "c": 0,
-          "a": true
+          "a": false
         },
         {
           "t": "Black / XL",
@@ -42069,7 +42168,7 @@
           "t": "NAVY / S",
           "p": 135.00,
           "c": 0,
-          "a": true
+          "a": false
         },
         {
           "t": "NAVY / M",
@@ -44995,7 +45094,7 @@
           "t": "Plaid / L",
           "p": 100.00,
           "c": 0,
-          "a": true
+          "a": false
         },
         {
           "t": "Plaid / XL",
@@ -47137,7 +47236,7 @@
           "t": "Midnight / S",
           "p": 45.00,
           "c": 0,
-          "a": true
+          "a": false
         },
         {
           "t": "Midnight / M",
@@ -47578,7 +47677,7 @@
           "t": "Black / 34",
           "p": 155.00,
           "c": 0,
-          "a": true
+          "a": false
         },
         {
           "t": "Black / 36",
@@ -48128,7 +48227,7 @@
           "t": "Grey Heather / S",
           "p": 150.00,
           "c": 0,
-          "a": true
+          "a": false
         },
         {
           "t": "Grey Heather / M",

@@ -1,5 +1,5 @@
 {
-  "atualizado": "10/12/2026 09:46",
+  "atualizado": "10/12/2026 19:24",
   "marcas": [
     {
       "nome": "Carnan",
@@ -7,7 +7,9 @@
       "relacao": "segue",
       "obs": "",
       "liberada": "",
-      "arquivos": []
+      "arquivos": [
+        "data/carnan-com-br.json"
+      ]
     },
     {
       "nome": "Piet",
@@ -16,7 +18,8 @@
       "obs": "",
       "liberada": "",
       "arquivos": [
-        "extra/shop2gether-piet.json"
+        "extra/shop2gether-piet.json",
+        "data/piet-com-br.json"
       ]
     },
     {
@@ -25,7 +28,9 @@
       "relacao": "segue",
       "obs": "",
       "liberada": "",
-      "arquivos": []
+      "arquivos": [
+        "data/pacecompany-com-br.json"
+      ]
     },
     {
       "nome": "À La Garçonne",
@@ -106,7 +111,8 @@
       "obs": "Loja brasileira da marca australiana de surf e moto",
       "liberada": "",
       "arquivos": [
-        "extra/shop2gether-deus-ex-machina.json"
+        "extra/shop2gether-deus-ex-machina.json",
+        "data/deusexmachina-com-br.json"
       ]
     },
     {
@@ -165,7 +171,9 @@
       "relacao": "sugerida",
       "obs": "Streetwear de SP, camisetas e moletons pesados",
       "liberada": "2026-11-13",
-      "arquivos": []
+      "arquivos": [
+        "data/sufgang-com-br.json"
+      ]
     },
     {
       "nome": "Disturb",
@@ -181,7 +189,9 @@
       "relacao": "sugerida",
       "obs": "Streetwear de SP, referência entre boleiros e artistas",
       "liberada": "2026-11-14",
-      "arquivos": []
+      "arquivos": [
+        "data/thesaint-com-br.json"
+      ]
     },
     {
       "nome": "Overcome",
@@ -189,7 +199,9 @@
       "relacao": "sugerida",
       "obs": "Streetwear, moletons e calças cargo",
       "liberada": "2026-11-14",
-      "arquivos": []
+      "arquivos": [
+        "data/www-overcome-com-br.json"
+      ]
     },
     {
       "nome": "Bolovo",
@@ -197,7 +209,9 @@
       "relacao": "sugerida",
       "obs": "Casual e workwear paulistano, peças duráveis",
       "liberada": "2026-11-14",
-      "arquivos": []
+      "arquivos": [
+        "data/bolovo-com-br.json"
+      ]
     },
     {
       "nome": "Osklen",
@@ -216,7 +230,9 @@
       "relacao": "sugerida",
       "obs": "Streetwear paulistano de estampas provocativas",
       "liberada": "2026-11-14",
-      "arquivos": []
+      "arquivos": [
+        "data/madenlatados-com-br.json"
+      ]
     },
     {
       "nome": "Nama Denim",
@@ -224,7 +240,9 @@
       "relacao": "sugerida",
       "obs": "Jeans selvedge premium feito no Brasil",
       "liberada": "2026-11-14",
-      "arquivos": []
+      "arquivos": [
+        "data/namadenim-com.json"
+      ]
     },
     {
       "nome": "Levi's",
@@ -244,7 +262,8 @@
       "obs": "Autoral brasileira, alfaiataria leve em linho e seda, no clima de João Pimenta",
       "liberada": "2026-11-14",
       "arquivos": [
-        "extra/shop2gether-handred.json"
+        "extra/shop2gether-handred.json",
+        "data/handred-com-br.json"
       ]
     },
     {
@@ -283,7 +302,9 @@
       "relacao": "sugerida",
       "obs": "Moletons, flanelas e peças de inverno com cara de marca independente",
       "liberada": "2026-11-15",
-      "arquivos": []
+      "arquivos": [
+        "data/amenbreak-com-br.json"
+      ]
     },
     {
       "nome": "Dendezeiro",
@@ -291,7 +312,9 @@
       "relacao": "sugerida",
       "obs": "Moda autoral de Salvador, destaque no Rio Fashion Week",
       "liberada": "2026-11-15",
-      "arquivos": []
+      "arquivos": [
+        "data/dendezeiro-com-br.json"
+      ]
     },
     {
       "nome": "Insider",
@@ -299,7 +322,9 @@
       "relacao": "sugerida",
       "obs": "Básicos de tecido tecnológico, bom para o dia a dia",
       "liberada": "2026-11-15",
-      "arquivos": []
+      "arquivos": [
+        "data/insiderstore-com-br.json"
+      ]
     },
     {
       "nome": "Blck Brasil",
@@ -307,7 +332,9 @@
       "relacao": "sugerida",
       "obs": "Bonés e acessórios streetwear",
       "liberada": "2026-11-15",
-      "arquivos": []
+      "arquivos": [
+        "data/blckbrasil-com-br.json"
+      ]
     },
     {
       "nome": "ASICS",

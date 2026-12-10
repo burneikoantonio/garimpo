@@ -2,7 +2,7 @@
   "marca": "Adidas Originals",
   "loja": "OStore",
   "site": "www.ostore.com.br",
-  "atualizado": "2026-12-10T12:39:47Z",
+  "atualizado": "2026-12-10T22:18:18Z",
   "produtos": [
     {
       "id": "118",
@@ -4895,8 +4895,8 @@
           "t": "38",
           "p": 799.99,
           "c": 799.99,
-          "x": null,
-          "a": false
+          "x": 799.99,
+          "a": true
         },
         {
           "t": "39",
@@ -5171,8 +5171,8 @@
           "t": "40",
           "p": 599.99,
           "c": 699.99,
-          "x": 599.99,
-          "a": true
+          "x": null,
+          "a": false
         }
       ]
     },
@@ -8406,6 +8406,110 @@
           "p": 249.99,
           "c": 249.99,
           "x": 249.99,
+          "a": true
+        }
+      ]
+    },
+    {
+      "id": "4987",
+      "titulo": "Camiseta adidas Skateboarding Push 'Preto'",
+      "url": "https://www.ostore.com.br/camiseta-adidas-skateboarding-push-preto-0012701022/p",
+      "ref": "0012701022",
+      "tipo": "/Masculino/Camisetas/Manga Curta/ ",
+      "tags": [],
+      "publicado": "2026-12-09T03:00:00Z",
+      "imagens": [
+        "https://ostoresneakers.vteximg.com.br/arquivos/ids/238816/camiseta-adidas-skate-KR2406-0.jpg?v=639325057266700000",
+        "https://ostoresneakers.vteximg.com.br/arquivos/ids/238817/camiseta-adidas-skate-KR2406-1.jpg?v=639325057266830000",
+        "https://ostoresneakers.vteximg.com.br/arquivos/ids/238818/camiseta-adidas-skate-KR2406-2.jpg?v=639325057267000000",
+        "https://ostoresneakers.vteximg.com.br/arquivos/ids/238819/camiseta-adidas-skate-KR2406-3.jpg?v=639325057267000000"
+      ],
+      "variantes": [
+        {
+          "t": "P",
+          "p": 179.99,
+          "c": 179.99,
+          "x": 179.99,
+          "a": true
+        },
+        {
+          "t": "M",
+          "p": 179.99,
+          "c": 179.99,
+          "x": 179.99,
+          "a": true
+        },
+        {
+          "t": "G",
+          "p": 179.99,
+          "c": 179.99,
+          "x": 179.99,
+          "a": true
+        },
+        {
+          "t": "GG",
+          "p": 179.99,
+          "c": 179.99,
+          "x": 179.99,
+          "a": true
+        }
+      ]
+    },
+    {
+      "id": "4988",
+      "titulo": "Tênis adidas Superstar II 'Off White'",
+      "url": "https://www.ostore.com.br/tenis-adidas-superstar-ii-off-white-0012713003/p",
+      "ref": "0012713003",
+      "tipo": "/Sneakers/Masculino/Sneakers/Cano Baixo/ ",
+      "tags": [],
+      "publicado": "2026-12-09T03:00:00Z",
+      "imagens": [
+        "https://ostoresneakers.vteximg.com.br/arquivos/ids/238840/tenis-adidas-superstar-ii-KK3298-0.jpg?v=639325057783800000",
+        "https://ostoresneakers.vteximg.com.br/arquivos/ids/238841/tenis-adidas-superstar-ii-KK3298-1.jpg?v=639325057783970000",
+        "https://ostoresneakers.vteximg.com.br/arquivos/ids/238842/tenis-adidas-superstar-ii-KK3298-2.jpg?v=639325057783970000",
+        "https://ostoresneakers.vteximg.com.br/arquivos/ids/238843/tenis-adidas-superstar-ii-KK3298-7.jpg?v=639325057783970000"
+      ],
+      "variantes": [
+        {
+          "t": "34",
+          "p": 599.99,
+          "c": 599.99,
+          "x": 599.99,
+          "a": true
+        },
+        {
+          "t": "35",
+          "p": 599.99,
+          "c": 599.99,
+          "x": 599.99,
+          "a": true
+        },
+        {
+          "t": "36",
+          "p": 599.99,
+          "c": 599.99,
+          "x": 599.99,
+          "a": true
+        },
+        {
+          "t": "37",
+          "p": 599.99,
+          "c": 599.99,
+          "x": 599.99,
+          "a": true
+        },
+        {
+          "t": "38",
+          "p": 599.99,
+          "c": 599.99,
+          "x": 599.99,
+          "a": true
+        },
+        {
+          "t": "39",
+          "p": 599.99,
+          "c": 599.99,
+          "x": 599.99,
           "a": true
         }
       ]

@@ -2,7 +2,7 @@
   "marca": "Dendezeiro",
   "loja": "Site Dendezeiro",
   "site": "dendezeiro.com.br",
-  "atualizado": "2026-12-09T22:17:32Z",
+  "atualizado": "2026-12-10T22:24:35Z",
   "produtos": [
     {
       "id": "10419993313576",
@@ -173,7 +173,7 @@
           "t": "43",
           "p": 219.00,
           "c": 0,
-          "a": true
+          "a": false
         }
       ]
     },
@@ -1307,60 +1307,6 @@
         {
           "t": "EGG",
           "p": 350.00,
-          "c": 0,
-          "a": true
-        }
-      ]
-    },
-    {
-      "id": "9636489560360",
-      "titulo": "Calça Brasiliana Branca",
-      "url": "https://dendezeiro.com.br/products/calca-brasiliana-branca",
-      "ref": "",
-      "tipo": "Calça",
-      "tags": [
-        "brasiliano",
-        "todos"
-      ],
-      "publicado": "2025-04-25T22:43:07-03:00",
-      "imagens": [
-        "https://cdn.shopify.com/s/files/1/0914/2327/7352/files/photo_2024-12-17_16-11-34.jpg?v=1745631708",
-        "https://cdn.shopify.com/s/files/1/0914/2327/7352/files/photo_2024-12-17_16-11-34_2.jpg?v=1745631708"
-      ],
-      "variantes": [
-        {
-          "t": "PP",
-          "p": 400.00,
-          "c": 0,
-          "a": true
-        },
-        {
-          "t": "P",
-          "p": 400.00,
-          "c": 0,
-          "a": true
-        },
-        {
-          "t": "M",
-          "p": 400.00,
-          "c": 0,
-          "a": false
-        },
-        {
-          "t": "G",
-          "p": 400.00,
-          "c": 0,
-          "a": true
-        },
-        {
-          "t": "GG",
-          "p": 400.00,
-          "c": 0,
-          "a": true
-        },
-        {
-          "t": "EGG",
-          "p": 400.00,
           "c": 0,
           "a": true
         }

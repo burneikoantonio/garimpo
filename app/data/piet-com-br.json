@@ -2,7 +2,7 @@
   "marca": "Piet",
   "loja": "Site Piet",
   "site": "piet.com.br",
-  "atualizado": "2026-12-09T22:15:24Z",
+  "atualizado": "2026-12-10T22:22:44Z",
   "produtos": [
     {
       "id": "9790868979941",
@@ -573,7 +573,7 @@
           "t": "M | M",
           "p": 299.90,
           "c": 299.90,
-          "a": true
+          "a": false
         },
         {
           "t": "G | L",
@@ -1155,7 +1155,7 @@
       "titulo": "Saia Piet Carpenter - Vintage Purple",
       "url": "https://piet.com.br/products/distressed-carpenter-skirt-purple",
       "ref": "",
-      "tipo": "",
+      "tipo": "Saias",
       "tags": [
         "FW26"
       ],
@@ -1240,7 +1240,7 @@
       "titulo": "Boné PIET Cotelê",
       "url": "https://piet.com.br/products/scribbles-corduroy-cap",
       "ref": "",
-      "tipo": "",
+      "tipo": "Bonés",
       "tags": [
         "FW26"
       ],
@@ -1290,7 +1290,7 @@
       "titulo": "Everyday Shorts - Digi Camo",
       "url": "https://piet.com.br/products/everyday-shorts-digi-camo",
       "ref": "",
-      "tipo": "",
+      "tipo": "Shorts e bermudas",
       "tags": [],
       "publicado": "2026-12-04T19:00:04-03:00",
       "imagens": [
@@ -1355,7 +1355,7 @@
       "titulo": "Original Chino - Digi Camo",
       "url": "https://piet.com.br/products/everyday-pants-digi-camo",
       "ref": "",
-      "tipo": "",
+      "tipo": "Calças",
       "tags": [],
       "publicado": "2026-12-04T19:00:03-03:00",
       "imagens": [
@@ -1420,7 +1420,7 @@
       "titulo": "Everyday Side Bag - Digi Camo",
       "url": "https://piet.com.br/products/everyday-bag-digi-camo",
       "ref": "",
-      "tipo": "",
+      "tipo": "Bolsas",
       "tags": [],
       "publicado": "2026-12-04T19:00:03-03:00",
       "imagens": [
@@ -1832,7 +1832,7 @@
           "t": "Default Title",
           "p": 249.90,
           "c": 249.90,
-          "a": true
+          "a": false
         }
       ]
     },
@@ -4337,7 +4337,7 @@
     },
     {
       "id": "15513452740837",
-      "titulo": "Camiseta Piet + A.MAR - Bone White",
+      "titulo": "Camiseta com bolso Piet + A.mar - Bone White",
       "url": "https://piet.com.br/products/camiseta-com-bolso-piet-a-mar-bone-white",
       "ref": "",
       "tipo": "Camisetas",
@@ -4353,6 +4353,12 @@
       ],
       "variantes": [
         {
+          "t": "PP | XS",
+          "p": 279.90,
+          "c": 279.90,
+          "a": false
+        },
+        {
           "t": "P | S",
           "p": 279.90,
           "c": 279.90,
@@ -4362,19 +4368,19 @@
           "t": "M | M",
           "p": 279.90,
           "c": 279.90,
-          "a": true
+          "a": false
         },
         {
           "t": "G | L",
           "p": 279.90,
           "c": 279.90,
-          "a": true
+          "a": false
         },
         {
           "t": "XG | XL",
           "p": 279.90,
           "c": 279.90,
-          "a": true
+          "a": false
         },
         {
           "t": "2XG | 2XL",
@@ -4498,7 +4504,7 @@
           "t": "G | L",
           "p": 299.90,
           "c": 299.90,
-          "a": true
+          "a": false
         },
         {
           "t": "XG | XL",
@@ -6553,7 +6559,7 @@
           "t": "3XG | 3XL",
           "p": 399.90,
           "c": 399.90,
-          "a": true
+          "a": false
         },
         {
           "t": "4XG | 4XL",
@@ -6578,9 +6584,9 @@
       "publicado": "2026-04-15T21:12:05-03:00",
       "imagens": [
         "https://cdn.shopify.com/s/files/1/0628/0999/7541/files/Camiseta-Better-Life-Vintage-Black.webp?v=1793807048",
+        "https://cdn.shopify.com/s/files/1/0628/0999/7541/files/Piet_551.jpg?v=1796902470",
         "https://cdn.shopify.com/s/files/1/0628/0999/7541/files/Camiseta-Better-Life-Vintage-Black-2.webp?v=1793807049",
-        "https://cdn.shopify.com/s/files/1/0628/0999/7541/files/Camiseta-Better-Life-Vintage-Black-5.webp?v=1793807052",
-        "https://cdn.shopify.com/s/files/1/0628/0999/7541/files/Camiseta-Better-Life-Vintage-Black-3.webp?v=1793807050"
+        "https://cdn.shopify.com/s/files/1/0628/0999/7541/files/Piet_544.jpg?v=1796902470"
       ],
       "variantes": [
         {
