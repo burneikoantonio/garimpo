@@ -2,7 +2,7 @@
   "marca": "Handred",
   "loja": "Site Handred",
   "site": "handred.com.br",
-  "atualizado": "2026-12-11T12:34:09Z",
+  "atualizado": "2026-12-11T22:14:33Z",
   "produtos": [
     {
       "id": "10719157649589",
@@ -108,13 +108,13 @@
           "t": "MARROM / P",
           "p": 297.00,
           "c": 0,
-          "a": false
+          "a": true
         },
         {
           "t": "MARROM / M",
           "p": 297.00,
           "c": 0,
-          "a": false
+          "a": true
         },
         {
           "t": "MARROM / GG",
@@ -126,7 +126,7 @@
           "t": "MARROM / G",
           "p": 297.00,
           "c": 0,
-          "a": false
+          "a": true
         }
       ]
     },
@@ -1489,13 +1489,13 @@
           "t": "OFF WHITE / M",
           "p": 987.00,
           "c": 0,
-          "a": true
+          "a": false
         },
         {
           "t": "OFF WHITE / G",
           "p": 987.00,
           "c": 0,
-          "a": true
+          "a": false
         },
         {
           "t": "OFF WHITE / GG",
@@ -3310,7 +3310,7 @@
           "t": "MARROM / M",
           "p": 2067.00,
           "c": 0,
-          "a": true
+          "a": false
         },
         {
           "t": "MARROM / G",
@@ -4950,7 +4950,7 @@
           "t": "MESCLA CINZA / M",
           "p": 823.50,
           "c": 1647.00,
-          "a": true
+          "a": false
         },
         {
           "t": "MESCLA CINZA / G",
@@ -5266,7 +5266,7 @@
           "t": "AZUL / PP",
           "p": 266.10,
           "c": 887.00,
-          "a": true
+          "a": false
         },
         {
           "t": "AZUL / P",
@@ -6071,7 +6071,7 @@
           "t": "ESTAMPADO / PP",
           "p": 950.10,
           "c": 3167.00,
-          "a": true
+          "a": false
         },
         {
           "t": "ESTAMPADO / P",
@@ -6239,7 +6239,7 @@
           "t": "MARROM / P",
           "p": 2697.00,
           "c": 0,
-          "a": true
+          "a": false
         },
         {
           "t": "MARROM / M",
