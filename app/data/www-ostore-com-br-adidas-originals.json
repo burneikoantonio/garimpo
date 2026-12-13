@@ -2,7 +2,7 @@
   "marca": "Adidas Originals",
   "loja": "OStore",
   "site": "www.ostore.com.br",
-  "atualizado": "2026-12-13T12:11:19Z",
+  "atualizado": "2026-12-13T22:04:37Z",
   "produtos": [
     {
       "id": "118",
@@ -3975,8 +3975,8 @@
           "t": "37",
           "p": 399.99,
           "c": 799.99,
-          "x": null,
-          "a": false
+          "x": 399.99,
+          "a": true
         },
         {
           "t": "38",
@@ -6775,8 +6775,8 @@
           "t": "43",
           "p": 799.99,
           "c": 799.99,
-          "x": 799.99,
-          "a": true
+          "x": null,
+          "a": false
         },
         {
           "t": "44",

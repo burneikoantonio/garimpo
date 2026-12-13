@@ -2,7 +2,7 @@
   "marca": "New Balance",
   "loja": "Site New Balance",
   "site": "www.newbalance.com.br",
-  "atualizado": "2026-12-13T12:04:23Z",
+  "atualizado": "2026-12-13T21:57:59Z",
   "produtos": [
     {
       "id": "1100319",
@@ -94,6 +94,51 @@
           "p": 1299.99,
           "c": 1299.99,
           "x": 1299.99,
+          "a": true
+        }
+      ]
+    },
+    {
+      "id": "1107731",
+      "titulo": "Bermuda Essentials Masculina",
+      "url": "https://www.newbalance.com.br/bermuda-essentials-masculina-1107731/p",
+      "ref": "MS31520_BK_1107731",
+      "tipo": "/Confecção/Bermuda/ ",
+      "tags": [],
+      "publicado": "2023-01-01T00:00:00Z",
+      "imagens": [
+        "https://newbrasil.vteximg.com.br/arquivos/ids/183884/MS31520_BK.jpg?v=638851609155400000",
+        "https://newbrasil.vteximg.com.br/arquivos/ids/183885/MS31520_BK.jpg?v=638851609155430000",
+        "https://newbrasil.vteximg.com.br/arquivos/ids/183886/MS31520_BK.jpg?v=638851609155470000",
+        "https://newbrasil.vteximg.com.br/arquivos/ids/183887/MS31520_BK.jpg?v=638851609155500000"
+      ],
+      "variantes": [
+        {
+          "t": "G",
+          "p": 239.99,
+          "c": 349.99,
+          "x": 239.99,
+          "a": true
+        },
+        {
+          "t": "GG",
+          "p": 239.99,
+          "c": 349.99,
+          "x": 239.99,
+          "a": true
+        },
+        {
+          "t": "M",
+          "p": 239.99,
+          "c": 349.99,
+          "x": 239.99,
+          "a": true
+        },
+        {
+          "t": "P",
+          "p": 169.99,
+          "c": 349.99,
+          "x": 169.99,
           "a": true
         }
       ]
@@ -2845,8 +2890,8 @@
           "t": "M",
           "p": 269.99,
           "c": 269.99,
-          "x": null,
-          "a": false
+          "x": 269.99,
+          "a": true
         },
         {
           "t": "P",
@@ -3961,8 +4006,8 @@
           "t": "41",
           "p": 599.99,
           "c": 599.99,
-          "x": 599.99,
-          "a": true
+          "x": null,
+          "a": false
         },
         {
           "t": "42",
@@ -3982,8 +4027,8 @@
           "t": "44",
           "p": 599.99,
           "c": 599.99,
-          "x": 599.99,
-          "a": true
+          "x": null,
+          "a": false
         }
       ]
     },
@@ -6020,8 +6065,8 @@
           "t": "39",
           "p": 999.99,
           "c": 2299.99,
-          "x": 999.99,
-          "a": true
+          "x": null,
+          "a": false
         },
         {
           "t": "40",
@@ -7583,8 +7628,8 @@
           "t": "36",
           "p": 799.99,
           "c": 999.99,
-          "x": 799.99,
-          "a": true
+          "x": null,
+          "a": false
         },
         {
           "t": "37",
@@ -11209,8 +11254,8 @@
           "t": "42",
           "p": 399.99,
           "c": 549.99,
-          "x": 399.99,
-          "a": true
+          "x": null,
+          "a": false
         },
         {
           "t": "43",
@@ -13607,57 +13652,6 @@
       ]
     },
     {
-      "id": "1356113",
-      "titulo": "Shorts Fast Days 7\" Masculino",
-      "url": "https://www.newbalance.com.br/shorts-fast-days-7--masculino-1356113/p",
-      "ref": "MB61I9X6B_GYM_1356113",
-      "tipo": "/Confecção/Shorts/ ",
-      "tags": [],
-      "publicado": "2026-03-01T00:00:00Z",
-      "imagens": [
-        "https://newbrasil.vteximg.com.br/arquivos/ids/220438/MB61I9X6B_GYM.jpg?v=639184202719170000",
-        "https://newbrasil.vteximg.com.br/arquivos/ids/220439/MB61I9X6B_GYM.jpg?v=639184202754730000",
-        "https://newbrasil.vteximg.com.br/arquivos/ids/220440/MB61I9X6B_GYM.jpg?v=639184202797700000"
-      ],
-      "variantes": [
-        {
-          "t": "2GG",
-          "p": 149.99,
-          "c": 249.99,
-          "x": 149.99,
-          "a": true
-        },
-        {
-          "t": "G",
-          "p": 149.99,
-          "c": 249.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "GG",
-          "p": 149.99,
-          "c": 249.99,
-          "x": 149.99,
-          "a": false
-        },
-        {
-          "t": "M",
-          "p": 149.99,
-          "c": 249.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "P",
-          "p": 149.99,
-          "c": 249.99,
-          "x": null,
-          "a": false
-        }
-      ]
-    },
-    {
       "id": "1356119",
       "titulo": "Camiseta Athletics Graphic Masculina",
       "url": "https://www.newbalance.com.br/camiseta-athletics-graphic-masculina-1356119/p",
@@ -15452,8 +15446,8 @@
           "t": "41",
           "p": 799.99,
           "c": 999.99,
-          "x": 799.99,
-          "a": true
+          "x": null,
+          "a": false
         },
         {
           "t": "42",
@@ -15473,8 +15467,8 @@
           "t": "44",
           "p": 799.99,
           "c": 999.99,
-          "x": 799.99,
-          "a": true
+          "x": null,
+          "a": false
         }
       ]
     },
@@ -15824,8 +15818,8 @@
           "t": "3GG",
           "p": 329.99,
           "c": 549.99,
-          "x": 329.99,
-          "a": true
+          "x": null,
+          "a": false
         },
         {
           "t": "G",
@@ -18454,8 +18448,8 @@
           "t": "34",
           "p": 499.99,
           "c": 499.99,
-          "x": 499.99,
-          "a": true
+          "x": null,
+          "a": false
         },
         {
           "t": "35",
@@ -19129,8 +19123,8 @@
           "t": "35",
           "p": 429.99,
           "c": 499.99,
-          "x": 429.99,
-          "a": true
+          "x": null,
+          "a": false
         },
         {
           "t": "36",
@@ -27821,8 +27815,8 @@
           "t": "36",
           "p": 1299.99,
           "c": 1299.99,
-          "x": 1299.99,
-          "a": true
+          "x": null,
+          "a": false
         },
         {
           "t": "37",
@@ -29415,6 +29409,51 @@
           "c": 249.99,
           "x": 249.99,
           "a": true
+        }
+      ]
+    },
+    {
+      "id": "1402822",
+      "titulo": "Regata Sport Masculina",
+      "url": "https://www.newbalance.com.br/regata-sport-masculina-1402822/p",
+      "ref": "MT51800B_BK_1402822",
+      "tipo": "/Confecção/Regata/ ",
+      "tags": [],
+      "publicado": "2026-07-01T00:00:00Z",
+      "imagens": [
+        "https://newbrasil.vteximg.com.br/arquivos/ids/226155/MT51800B_BK.jpg?v=639205350908570000",
+        "https://newbrasil.vteximg.com.br/arquivos/ids/226156/MT51800B_BK.jpg?v=639205350940200000",
+        "https://newbrasil.vteximg.com.br/arquivos/ids/226157/MT51800B_BK.jpg?v=639205350980730000",
+        "https://newbrasil.vteximg.com.br/arquivos/ids/226158/MT51800B_BK.jpg?v=639205351021270000"
+      ],
+      "variantes": [
+        {
+          "t": "2GG",
+          "p": 129.99,
+          "c": 129.99,
+          "x": 129.99,
+          "a": true
+        },
+        {
+          "t": "GG",
+          "p": 129.99,
+          "c": 129.99,
+          "x": 129.99,
+          "a": true
+        },
+        {
+          "t": "M",
+          "p": 129.99,
+          "c": 129.99,
+          "x": 129.99,
+          "a": true
+        },
+        {
+          "t": "P",
+          "p": 129.99,
+          "c": 129.99,
+          "x": null,
+          "a": false
         }
       ]
     },
@@ -31810,8 +31849,8 @@
           "t": "38",
           "p": 749.99,
           "c": 749.99,
-          "x": 749.99,
-          "a": true
+          "x": null,
+          "a": false
         },
         {
           "t": "39",
@@ -31838,8 +31877,8 @@
           "t": "42",
           "p": 749.99,
           "c": 749.99,
-          "x": 749.99,
-          "a": true
+          "x": null,
+          "a": false
         },
         {
           "t": "43",

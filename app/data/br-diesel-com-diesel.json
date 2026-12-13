@@ -2,7 +2,7 @@
   "marca": "Diesel",
   "loja": "Site Diesel",
   "site": "br.diesel.com",
-  "atualizado": "2026-12-13T12:13:51Z",
+  "atualizado": "2026-12-13T22:06:47Z",
   "produtos": [
     {
       "id": "365358",
@@ -664,7 +664,7 @@
           "t": "XXL ITALIA - XXG BRASIL",
           "p": 895.0,
           "c": 895.0,
-          "x": null,
+          "x": 895.0,
           "a": false
         },
         {
@@ -1885,8 +1885,8 @@
         },
         {
           "t": "43 ITALIA - 41 BRASIL",
-          "p": 999.0,
-          "c": 999.0,
+          "p": 1599.0,
+          "c": 1599.0,
           "x": null,
           "a": false
         },
@@ -4103,14 +4103,14 @@
           "t": "38 ITALIA - 36 BRASIL",
           "p": 995.0,
           "c": 995.0,
-          "x": 995.0,
+          "x": null,
           "a": false
         },
         {
           "t": "39 ITALIA - 37 BRASIL",
           "p": 995.0,
           "c": 995.0,
-          "x": 995.0,
+          "x": null,
           "a": false
         },
         {
@@ -7446,37 +7446,6 @@
           "c": 995.0,
           "x": 995.0,
           "a": true
-        }
-      ]
-    },
-    {
-      "id": "368770",
-      "titulo": "Casaco Diesel D-Matthew-S",
-      "url": "https://br.diesel.com/casaco-diesel-d-matthew-s-a20163068uj02/p",
-      "ref": "A20163068UJ02",
-      "tipo": "/Masculino/Roupas Masculinas/Casacos e Jaquetas Masculinas/ ",
-      "tags": [],
-      "publicado": "2026-07-30T20:29:00Z",
-      "imagens": [
-        "https://diesel.vteximg.com.br/arquivos/ids/266711/A20163_068UJ_02-1.jpg?v=639211089689870000",
-        "https://diesel.vteximg.com.br/arquivos/ids/266712/A20163_068UJ_02-2.jpg?v=639211089690200000",
-        "https://diesel.vteximg.com.br/arquivos/ids/266713/A20163_068UJ_02-3.jpg?v=639211089690200000",
-        "https://diesel.vteximg.com.br/arquivos/ids/266714/A20163_068UJ_02-4.jpg?v=639211089690200000"
-      ],
-      "variantes": [
-        {
-          "t": "L ITALIA - G BRASIL",
-          "p": 5995.0,
-          "c": 5995.0,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "S ITALIA - P BRASIL",
-          "p": 5995.0,
-          "c": 5995.0,
-          "x": null,
-          "a": false
         }
       ]
     },
