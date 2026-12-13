@@ -2,7 +2,7 @@
   "marca": "THESAINT",
   "loja": "Site THESAINT",
   "site": "thesaint.com.br",
-  "atualizado": "2026-12-12T22:13:17Z",
+  "atualizado": "2026-12-13T12:16:34Z",
   "produtos": [
     {
       "id": "10183374307619",
@@ -2531,66 +2531,6 @@
       ]
     },
     {
-      "id": "10183350714659",
-      "titulo": "TANK TOP CROSSED KEYS",
-      "url": "https://thesaint.com.br/products/tank-top-crossed-keys-1",
-      "ref": "",
-      "tipo": "REGATA",
-      "tags": [
-        "INVERNO 26",
-        "outlet",
-        "outlet_tshirts_e_regatas",
-        "sale",
-        "tank top",
-        "TECIDO MALHA"
-      ],
-      "publicado": "2026-12-03T10:09:03-03:00",
-      "imagens": [
-        "https://cdn.shopify.com/s/files/1/0959/2016/1059/files/product_image_1_c11e18c4-f047-4ca6-9d0e-9b6710974812.jpg?v=1796734462",
-        "https://cdn.shopify.com/s/files/1/0959/2016/1059/files/product_image_2_8f87370f-9ce5-4384-8535-781a80fa3697.jpg?v=1796734462",
-        "https://cdn.shopify.com/s/files/1/0959/2016/1059/files/product_image_3_c220c43f-61ee-4300-b10e-076fcf32aece.jpg?v=1796734462",
-        "https://cdn.shopify.com/s/files/1/0959/2016/1059/files/product_image_5_2e88eab4-4615-4f11-bbe1-1cee9bfe50b1.jpg?v=1796734462"
-      ],
-      "variantes": [
-        {
-          "t": "PP / PRETO",
-          "p": 118.80,
-          "c": 198.00,
-          "a": false
-        },
-        {
-          "t": "P / PRETO",
-          "p": 118.80,
-          "c": 198.00,
-          "a": false
-        },
-        {
-          "t": "M / PRETO",
-          "p": 118.80,
-          "c": 198.00,
-          "a": false
-        },
-        {
-          "t": "G / PRETO",
-          "p": 118.80,
-          "c": 198.00,
-          "a": false
-        },
-        {
-          "t": "GG / PRETO",
-          "p": 118.80,
-          "c": 198.00,
-          "a": false
-        },
-        {
-          "t": "XGG / PRETO",
-          "p": 118.80,
-          "c": 198.00,
-          "a": false
-        }
-      ]
-    },
-    {
       "id": "10183339442467",
       "titulo": "DENIM PLEATS PANTS",
       "url": "https://thesaint.com.br/products/denim-pleats-pants-1",
@@ -3282,7 +3222,7 @@
           "t": "GRAY / 42",
           "p": 259.90,
           "c": 0,
-          "a": true
+          "a": false
         },
         {
           "t": "GRAY / 43",
@@ -14681,6 +14621,69 @@
           "t": "XGG / LARANJA",
           "p": 119.20,
           "c": 298.00,
+          "a": true
+        }
+      ]
+    },
+    {
+      "id": "10183418380579",
+      "titulo": "T-SHIRT BOXY THESAINT CIRCLE - BLACK",
+      "url": "https://thesaint.com.br/products/t-shirt-boxy-thesaint-circle-black",
+      "ref": "",
+      "tipo": "CAMISETA",
+      "tags": [
+        "Black",
+        "boxy",
+        "Camiseta Oversized",
+        "Moda Autêntica",
+        "outlet",
+        "outlet_tshirts_e_regatas",
+        "Streetwear",
+        "T-Shirt Boxy",
+        "THESAINT"
+      ],
+      "publicado": "2026-10-14T14:18:10-03:00",
+      "imagens": [
+        "https://cdn.shopify.com/s/files/1/0959/2016/1059/files/product_image_1_c12aa319-128e-4b64-bff0-fae7c58b204a.jpg?v=1796733346",
+        "https://cdn.shopify.com/s/files/1/0959/2016/1059/files/product_image_2_494238b7-ad7f-4462-93cd-b0476abe9439.jpg?v=1796733346",
+        "https://cdn.shopify.com/s/files/1/0959/2016/1059/files/product_image_3_0bad0469-aaba-4fdb-9606-e4009fa538fa.jpg?v=1796733345",
+        "https://cdn.shopify.com/s/files/1/0959/2016/1059/files/product_image_4_02ea1791-b865-4857-9ded-96129671e04c.jpg?v=1796733345"
+      ],
+      "variantes": [
+        {
+          "t": "P / BLACK",
+          "p": 114.00,
+          "c": 228.00,
+          "a": false
+        },
+        {
+          "t": "PP / BLACK",
+          "p": 114.00,
+          "c": 228.00,
+          "a": false
+        },
+        {
+          "t": "M / BLACK",
+          "p": 114.00,
+          "c": 228.00,
+          "a": false
+        },
+        {
+          "t": "G / BLACK",
+          "p": 114.00,
+          "c": 228.00,
+          "a": false
+        },
+        {
+          "t": "GG / BLACK",
+          "p": 114.00,
+          "c": 228.00,
+          "a": false
+        },
+        {
+          "t": "XGG / BLACK",
+          "p": 114.00,
+          "c": 228.00,
           "a": true
         }
       ]
