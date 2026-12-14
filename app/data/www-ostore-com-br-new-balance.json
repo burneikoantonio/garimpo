@@ -2,7 +2,7 @@
   "marca": "New Balance",
   "loja": "OStore",
   "site": "www.ostore.com.br",
-  "atualizado": "2026-12-13T22:04:48Z",
+  "atualizado": "2026-12-14T12:42:22Z",
   "produtos": [
     {
       "id": "1873",
@@ -2207,6 +2207,37 @@
           "t": "40",
           "p": 399.99,
           "c": 999.9,
+          "x": null,
+          "a": false
+        }
+      ]
+    },
+    {
+      "id": "3678",
+      "titulo": "Tênis New Balance 574 Warped",
+      "url": "https://www.ostore.com.br/tenis-new-balance-574-warped-0057317044/p",
+      "ref": "0057317044",
+      "tipo": "/Sneakers/Masculino/Sneakers/Cano Baixo/ ",
+      "tags": [],
+      "publicado": "2023-09-06T03:00:00Z",
+      "imagens": [
+        "https://ostoresneakers.vteximg.com.br/arquivos/ids/220202/new-balance-574-warped-laranja-0.jpg?v=638295311524000000",
+        "https://ostoresneakers.vteximg.com.br/arquivos/ids/220203/new-balance-574-warped-laranja-1.jpg?v=638295311665970000",
+        "https://ostoresneakers.vteximg.com.br/arquivos/ids/220204/new-balance-574-warped-laranja-2.jpg?v=638295311802300000",
+        "https://ostoresneakers.vteximg.com.br/arquivos/ids/220205/new-balance-574-warped-laranja-3.jpg?v=638295311925170000"
+      ],
+      "variantes": [
+        {
+          "t": "39",
+          "p": 479.99,
+          "c": 799.9,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "40",
+          "p": 479.99,
+          "c": 799.9,
           "x": null,
           "a": false
         }
@@ -6121,79 +6152,6 @@
       ]
     },
     {
-      "id": "4627",
-      "titulo": "Tênis New Balance 1000 'Szary'",
-      "url": "https://www.ostore.com.br/tenis-new-balance-1000-szary-0057517012/p",
-      "ref": "0057517012",
-      "tipo": "/Sneakers/Masculino/Sneakers/Cano Baixo/ ",
-      "tags": [],
-      "publicado": "2025-05-22T18:00:00Z",
-      "imagens": [
-        "https://ostoresneakers.vteximg.com.br/arquivos/ids/226511/tenis-nb-1000-m1000meg-0.jpg.jpg?v=638834340123100000",
-        "https://ostoresneakers.vteximg.com.br/arquivos/ids/226512/tenis-nb-1000-m1000meg-1.jpg.jpg?v=638834340123100000",
-        "https://ostoresneakers.vteximg.com.br/arquivos/ids/226513/tenis-nb-1000-m1000meg-2.jpg.jpg?v=638834340123230000",
-        "https://ostoresneakers.vteximg.com.br/arquivos/ids/226514/tenis-nb-1000-m1000meg-3.jpg.jpg?v=638834340123230000"
-      ],
-      "variantes": [
-        {
-          "t": "36",
-          "p": 999.99,
-          "c": 999.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "37",
-          "p": 999.99,
-          "c": 999.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "38",
-          "p": 999.99,
-          "c": 999.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "39",
-          "p": 999.99,
-          "c": 999.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "40",
-          "p": 999.99,
-          "c": 999.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "41",
-          "p": 999.99,
-          "c": 999.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "42",
-          "p": 999.99,
-          "c": 999.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "43",
-          "p": 999.99,
-          "c": 999.99,
-          "x": null,
-          "a": false
-        }
-      ]
-    },
-    {
       "id": "4628",
       "titulo": "Tênis New Balance 9060 'Jupiner Green'",
       "url": "https://www.ostore.com.br/tenis-new-balance-9060-jupiner-green-0057517002/p",
@@ -8741,8 +8699,8 @@
           "t": "40",
           "p": 1099.99,
           "c": 1099.99,
-          "x": null,
-          "a": false
+          "x": 1099.99,
+          "a": true
         },
         {
           "t": "41",

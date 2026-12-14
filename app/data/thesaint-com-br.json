@@ -2,7 +2,7 @@
   "marca": "THESAINT",
   "loja": "Site THESAINT",
   "site": "thesaint.com.br",
-  "atualizado": "2026-12-13T22:09:27Z",
+  "atualizado": "2026-12-14T12:47:55Z",
   "produtos": [
     {
       "id": "10183374307619",
@@ -1602,66 +1602,6 @@
       ]
     },
     {
-      "id": "10183398162723",
-      "titulo": "T-SHIRT WIDE SHADOW",
-      "url": "https://thesaint.com.br/products/t-shirt-wide-shadow",
-      "ref": "",
-      "tipo": "CAMISETA",
-      "tags": [
-        "boxy",
-        "INVERNO 26",
-        "outlet",
-        "outlet_tshirts_e_regatas",
-        "sale",
-        "TECIDO MALHA"
-      ],
-      "publicado": "2026-12-07T13:01:22-03:00",
-      "imagens": [
-        "https://cdn.shopify.com/s/files/1/0959/2016/1059/files/14.02.01.654.035-1.jpg?v=1796764142",
-        "https://cdn.shopify.com/s/files/1/0959/2016/1059/files/14.02.01.654.035-2.jpg?v=1796764142",
-        "https://cdn.shopify.com/s/files/1/0959/2016/1059/files/14.02.01.654.035-3.jpg?v=1796764142",
-        "https://cdn.shopify.com/s/files/1/0959/2016/1059/files/14.02.01.654.035-4.jpg?v=1796764142"
-      ],
-      "variantes": [
-        {
-          "t": "PP / OFF WHITE",
-          "p": 148.80,
-          "c": 248.00,
-          "a": false
-        },
-        {
-          "t": "P / OFF WHITE",
-          "p": 148.80,
-          "c": 248.00,
-          "a": false
-        },
-        {
-          "t": "XGG / OFF WHITE",
-          "p": 148.80,
-          "c": 248.00,
-          "a": false
-        },
-        {
-          "t": "M / OFF WHITE",
-          "p": 148.80,
-          "c": 248.00,
-          "a": false
-        },
-        {
-          "t": "G / OFF WHITE",
-          "p": 148.80,
-          "c": 248.00,
-          "a": false
-        },
-        {
-          "t": "GG / OFF WHITE",
-          "p": 148.80,
-          "c": 248.00,
-          "a": false
-        }
-      ]
-    },
-    {
       "id": "10183347175715",
       "titulo": "T-SHIRT OVERSIZED THESAINT PIXEL MESS",
       "url": "https://thesaint.com.br/products/t-shirt-oversized-thesaint-pixel-mess",
@@ -2338,7 +2278,7 @@
           "t": "GG / PRETO",
           "p": 148.80,
           "c": 248.00,
-          "a": true
+          "a": false
         },
         {
           "t": "XGG / PRETO",
@@ -4056,7 +3996,7 @@
           "t": "42 / PRETO",
           "p": 899.00,
           "c": 0,
-          "a": true
+          "a": false
         },
         {
           "t": "43 / PRETO",
@@ -10817,7 +10757,7 @@
           "t": "GG / STONED BLACK",
           "p": 148.00,
           "c": 328.00,
-          "a": true
+          "a": false
         },
         {
           "t": "XGG / STONED BLACK",
@@ -14685,6 +14625,63 @@
           "p": 114.00,
           "c": 228.00,
           "a": true
+        }
+      ]
+    },
+    {
+      "id": "10183370473763",
+      "titulo": "T-SHIRT BOXY THESAINT CENTER",
+      "url": "https://thesaint.com.br/products/t-shirt-boxy-thesaint-center-black",
+      "ref": "",
+      "tipo": "Em processo de integração",
+      "tags": [
+        "Men - Shop All",
+        "Men - T-shirts e Regatas",
+        "shop_all"
+      ],
+      "publicado": "2026-10-14T14:18:07-03:00",
+      "imagens": [
+        "https://cdn.shopify.com/s/files/1/0959/2016/1059/files/product_image_1_14111a61-b6a7-4843-8bd1-f1a25984eb46.jpg?v=1796655712",
+        "https://cdn.shopify.com/s/files/1/0959/2016/1059/files/product_image_2_e22ad3fc-f028-4307-84d8-554867c7a2e6.jpg?v=1796655712",
+        "https://cdn.shopify.com/s/files/1/0959/2016/1059/files/product_image_3_91769bf0-6e0a-488f-a56d-29e7b641cb34.jpg?v=1796655711",
+        "https://cdn.shopify.com/s/files/1/0959/2016/1059/files/product_image_4_c41c7b85-ecf2-41fb-be47-a3ecde9598af.jpg?v=1796655712"
+      ],
+      "variantes": [
+        {
+          "t": "G / BLACK",
+          "p": 198.00,
+          "c": 0,
+          "a": true
+        },
+        {
+          "t": "P / BLACK",
+          "p": 198.00,
+          "c": 0,
+          "a": false
+        },
+        {
+          "t": "M / BLACK",
+          "p": 198.00,
+          "c": 0,
+          "a": false
+        },
+        {
+          "t": "PP / BLACK",
+          "p": 198.00,
+          "c": 0,
+          "a": false
+        },
+        {
+          "t": "GG / BLACK",
+          "p": 198.00,
+          "c": 0,
+          "a": false
+        },
+        {
+          "t": "XGG / BLACK",
+          "p": 198.00,
+          "c": 0,
+          "a": false
         }
       ]
     }
