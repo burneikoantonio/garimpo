@@ -2,7 +2,7 @@
   "marca": "Deus Ex Machina",
   "loja": "Site Deus Ex Machina",
   "site": "deusexmachina.com.br",
-  "atualizado": "2026-12-14T12:47:51Z",
+  "atualizado": "2026-12-14T22:07:08Z",
   "produtos": [
     {
       "id": "7956542521392",
@@ -3732,7 +3732,7 @@
           "t": "G / GLACIER BLUE",
           "p": 389.00,
           "c": 389.00,
-          "a": true
+          "a": false
         },
         {
           "t": "GG / GLACIER BLUE",
@@ -3816,7 +3816,7 @@
           "t": "P / BRANCA",
           "p": 329.00,
           "c": 329.00,
-          "a": true
+          "a": false
         },
         {
           "t": "M / BRANCA",
@@ -9493,7 +9493,7 @@
           "t": "44 / PRETA",
           "p": 269.70,
           "c": 899.00,
-          "a": true
+          "a": false
         },
         {
           "t": "40 / PRETA",
@@ -12302,52 +12302,6 @@
       ]
     },
     {
-      "id": "7817199812656",
-      "titulo": "Regata Regular Fit Phase Muscle - Dirty White",
-      "url": "https://deusexmachina.com.br/products/camiseta-regular-fit-phase-muscle-dirty-white",
-      "ref": "",
-      "tipo": "DEUS NACIONAL",
-      "tags": [
-        "Camisetas Masculinas",
-        "Confecção Masculina",
-        "Masculino",
-        "Sale Masculino"
-      ],
-      "publicado": "2026-08-04T11:14:38-03:00",
-      "imagens": [
-        "https://cdn.shopify.com/s/files/1/0552/1709/4704/files/Regata-Phase-Muscle-Dirty-White_01.01.0344.DRW_01.jpg?v=1765474564",
-        "https://cdn.shopify.com/s/files/1/0552/1709/4704/files/Regata-Phase-Muscle-Dirty-White_01.01.0344.DRW_02.jpg?v=1765474564",
-        "https://cdn.shopify.com/s/files/1/0552/1709/4704/files/Regata-Phase-Muscle-Dirty-White_01.01.0344.DRW_03.jpg?v=1765474564",
-        "https://cdn.shopify.com/s/files/1/0552/1709/4704/files/Regata-Phase-Muscle-Dirty-White_01.01.0344.DRW_04.jpg?v=1765474564"
-      ],
-      "variantes": [
-        {
-          "t": "P / DIRTY WHITE",
-          "p": 209.30,
-          "c": 299.00,
-          "a": false
-        },
-        {
-          "t": "M / DIRTY WHITE",
-          "p": 209.30,
-          "c": 299.00,
-          "a": false
-        },
-        {
-          "t": "G / DIRTY WHITE",
-          "p": 209.30,
-          "c": 299.00,
-          "a": false
-        },
-        {
-          "t": "GG / DIRTY WHITE",
-          "p": 209.30,
-          "c": 299.00,
-          "a": true
-        }
-      ]
-    },
-    {
       "id": "7765914746928",
       "titulo": "Camiseta Non Stop Motion - Off White",
       "url": "https://deusexmachina.com.br/products/camiseta-non-stop-motion-off-white",
@@ -12542,6 +12496,12 @@
       ],
       "variantes": [
         {
+          "t": "PP / BRANCA",
+          "p": 329.00,
+          "c": 329.00,
+          "a": false
+        },
+        {
           "t": "P / BRANCA",
           "p": 230.30,
           "c": 329.00,
@@ -12564,6 +12524,12 @@
           "p": 230.30,
           "c": 329.00,
           "a": true
+        },
+        {
+          "t": "GGG / BRANCA",
+          "p": 329.00,
+          "c": 329.00,
+          "a": false
         }
       ]
     },
