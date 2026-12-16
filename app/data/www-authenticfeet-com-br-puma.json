@@ -2,7 +2,7 @@
   "marca": "Puma",
   "loja": "Authentic Feet",
   "site": "www.authenticfeet.com.br",
-  "atualizado": "2026-12-14T22:02:47Z",
+  "atualizado": "2026-12-16T05:07:14Z",
   "produtos": [
     {
       "id": "28661",
@@ -1462,8 +1462,8 @@
         },
         {
           "t": "G",
-          "p": 150.0,
-          "c": 150.0,
+          "p": 79.99,
+          "c": 149.99,
           "x": null,
           "a": false
         },
@@ -1837,8 +1837,8 @@
         },
         {
           "t": "M",
-          "p": 69.99,
-          "c": 149.99,
+          "p": 150.0,
+          "c": 150.0,
           "x": null,
           "a": false
         },
@@ -3559,15 +3559,15 @@
         },
         {
           "t": "38",
-          "p": 430.0,
-          "c": 430.0,
+          "p": 199.99,
+          "c": 429.99,
           "x": null,
           "a": false
         },
         {
           "t": "39",
-          "p": 199.99,
-          "c": 429.99,
+          "p": 430.0,
+          "c": 430.0,
           "x": null,
           "a": false
         },
@@ -3580,8 +3580,8 @@
         },
         {
           "t": "41",
-          "p": 430.0,
-          "c": 430.0,
+          "p": 199.99,
+          "c": 429.99,
           "x": null,
           "a": false
         },
@@ -3865,8 +3865,8 @@
         },
         {
           "t": "38",
-          "p": 269.99,
-          "c": 549.99,
+          "p": 550.0,
+          "c": 550.0,
           "x": null,
           "a": false
         },
@@ -3879,15 +3879,15 @@
         },
         {
           "t": "40",
-          "p": 269.99,
-          "c": 549.99,
+          "p": 550.0,
+          "c": 550.0,
           "x": null,
           "a": false
         },
         {
           "t": "41",
-          "p": 550.0,
-          "c": 550.0,
+          "p": 269.99,
+          "c": 549.99,
           "x": null,
           "a": false
         },
@@ -3907,8 +3907,8 @@
         },
         {
           "t": "44",
-          "p": 550.0,
-          "c": 550.0,
+          "p": 269.99,
+          "c": 549.99,
           "x": null,
           "a": false
         }
@@ -5202,8 +5202,8 @@
       "variantes": [
         {
           "t": "PP",
-          "p": 170.0,
-          "c": 170.0,
+          "p": 79.99,
+          "c": 169.99,
           "x": null,
           "a": false
         },
@@ -5216,8 +5216,8 @@
         },
         {
           "t": "M",
-          "p": 79.99,
-          "c": 169.99,
+          "p": 170.0,
+          "c": 170.0,
           "x": null,
           "a": false
         },
@@ -12524,8 +12524,8 @@
           "t": "36",
           "p": 419.99,
           "c": 649.99,
-          "x": null,
-          "a": false
+          "x": 419.99,
+          "a": true
         },
         {
           "t": "37",
@@ -12905,7 +12905,7 @@
         },
         {
           "t": "37",
-          "p": 419.99,
+          "p": 499.99,
           "c": 649.99,
           "x": null,
           "a": false
@@ -17401,7 +17401,7 @@
     },
     {
       "id": "61769",
-      "titulo": "Tênis Puma Shuffle Downtown Unissex",
+      "titulo": "Tênis Puma Shuffle Downtown Masculino",
       "url": "https://www.authenticfeet.com.br/tenis-puma-shuffle-downtown-unissex-40259-6-001/p",
       "ref": "40259-6-001",
       "tipo": "/Tênis/Masculino/Puma/ Tênis",
@@ -17439,8 +17439,8 @@
           "t": "36",
           "p": 349.99,
           "c": 349.99,
-          "x": 332.49,
-          "a": true
+          "x": null,
+          "a": false
         },
         {
           "t": "37",
@@ -17511,6 +17511,135 @@
           "c": 349.99,
           "x": 332.49,
           "a": true
+        },
+        {
+          "t": "45",
+          "p": 349.99,
+          "c": 349.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "46",
+          "p": 349.99,
+          "c": 349.99,
+          "x": null,
+          "a": false
+        }
+      ]
+    },
+    {
+      "id": "61770",
+      "titulo": "Tênis Puma Shuffle Downtown Masculino",
+      "url": "https://www.authenticfeet.com.br/tenis-puma-shuffle-downtown-unissex-40259-6-007/p",
+      "ref": "40259-6-007",
+      "tipo": "/Tênis/Masculino/Puma/ Tênis",
+      "tags": [],
+      "publicado": "2025-06-24T00:00:00Z",
+      "imagens": [
+        "https://authenticfeet.vteximg.com.br/arquivos/ids/508314/40259-6-007-1-AF-800x1000.jpg?v=638993532923070000",
+        "https://authenticfeet.vteximg.com.br/arquivos/ids/508315/40259-6-007-2-AF-800x1000.jpg?v=638993533076400000",
+        "https://authenticfeet.vteximg.com.br/arquivos/ids/508316/40259-6-007-3-AF-800x1000.jpg?v=638993533159930000",
+        "https://authenticfeet.vteximg.com.br/arquivos/ids/508317/40259-6-007-4-AF-800x1000.jpg?v=638993533359570000"
+      ],
+      "variantes": [
+        {
+          "t": "33.5",
+          "p": 349.99,
+          "c": 349.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "34",
+          "p": 349.99,
+          "c": 349.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "35",
+          "p": 349.99,
+          "c": 349.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "36",
+          "p": 349.99,
+          "c": 349.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "37",
+          "p": 349.99,
+          "c": 349.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "38",
+          "p": 349.99,
+          "c": 349.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "38.5",
+          "p": 349.99,
+          "c": 349.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "39",
+          "p": 349.99,
+          "c": 349.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "40",
+          "p": 349.99,
+          "c": 349.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "41",
+          "p": 349.99,
+          "c": 349.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "42",
+          "p": 349.99,
+          "c": 349.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "42.5",
+          "p": 349.99,
+          "c": 349.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "43",
+          "p": 349.99,
+          "c": 349.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "44",
+          "p": 349.99,
+          "c": 349.99,
+          "x": null,
+          "a": false
         },
         {
           "t": "45",
@@ -17940,7 +18069,7 @@
       "variantes": [
         {
           "t": "34",
-          "p": 349.99,
+          "p": 449.99,
           "c": 599.99,
           "x": null,
           "a": false
@@ -18003,7 +18132,7 @@
         },
         {
           "t": "43",
-          "p": 349.99,
+          "p": 449.99,
           "c": 599.99,
           "x": null,
           "a": false
@@ -18722,7 +18851,7 @@
         },
         {
           "t": "43",
-          "p": 449.99,
+          "p": 349.99,
           "c": 599.99,
           "x": null,
           "a": false
@@ -19408,114 +19537,6 @@
       ]
     },
     {
-      "id": "64712",
-      "titulo": "Tênis Puma 180 Pro Unissex",
-      "url": "https://www.authenticfeet.com.br/tenis-puma-180-pro-unissex-40447-2-001/p",
-      "ref": "40447-2-001",
-      "tipo": "/Tênis/Masculino/Puma/ Tênis",
-      "tags": [],
-      "publicado": "2025-06-24T00:00:00Z",
-      "imagens": [
-        "https://authenticfeet.vteximg.com.br/arquivos/ids/559262/40447-2-001-1-800x1000.jpg?v=639179099512170000",
-        "https://authenticfeet.vteximg.com.br/arquivos/ids/559340/40447-2-001-1-800x1000.jpg?v=639179914212670000",
-        "https://authenticfeet.vteximg.com.br/arquivos/ids/559341/40447-2-001-2-800x1000.jpg?v=639179914212830000",
-        "https://authenticfeet.vteximg.com.br/arquivos/ids/559263/40447-2-001-2-800x1000.jpg?v=639179914212830000"
-      ],
-      "variantes": [
-        {
-          "t": "34",
-          "p": 499.99,
-          "c": 749.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "35",
-          "p": 369.99,
-          "c": 749.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "36",
-          "p": 499.99,
-          "c": 749.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "37",
-          "p": 499.99,
-          "c": 749.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "38",
-          "p": 499.99,
-          "c": 749.99,
-          "x": 499.99,
-          "a": true
-        },
-        {
-          "t": "39",
-          "p": 499.99,
-          "c": 749.99,
-          "x": 499.99,
-          "a": true
-        },
-        {
-          "t": "40",
-          "p": 499.99,
-          "c": 749.99,
-          "x": 499.99,
-          "a": true
-        },
-        {
-          "t": "41",
-          "p": 499.99,
-          "c": 749.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "42",
-          "p": 499.99,
-          "c": 749.99,
-          "x": 499.99,
-          "a": true
-        },
-        {
-          "t": "43",
-          "p": 499.99,
-          "c": 749.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "44",
-          "p": 499.99,
-          "c": 749.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "45",
-          "p": 499.99,
-          "c": 749.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "46",
-          "p": 369.99,
-          "c": 749.99,
-          "x": null,
-          "a": false
-        }
-      ]
-    },
-    {
       "id": "64718",
       "titulo": "Tênis Puma Speedcat Wine Club Unissex",
       "url": "https://www.authenticfeet.com.br/tenis-puma-speedcat-wine-club-unissex-40256-2-007/p",
@@ -19792,7 +19813,7 @@
     },
     {
       "id": "64911",
-      "titulo": "Tênis Puma Shuffle Downtown Unissex",
+      "titulo": "Tênis Puma Shuffle Downtown Masculino",
       "url": "https://www.authenticfeet.com.br/tenis-puma-shuffle-downtown-unissex-40259-6-012/p",
       "ref": "40259-6-012",
       "tipo": "/Tênis/Masculino/Puma/ Tênis",
@@ -20145,7 +20166,7 @@
       "variantes": [
         {
           "t": "34",
-          "p": 599.99,
+          "p": 399.99,
           "c": 799.99,
           "x": null,
           "a": false
@@ -20236,7 +20257,7 @@
         },
         {
           "t": "47",
-          "p": 599.99,
+          "p": 399.99,
           "c": 799.99,
           "x": null,
           "a": false
@@ -21147,6 +21168,107 @@
           "t": "44",
           "p": 1099.99,
           "c": 1099.99,
+          "x": null,
+          "a": false
+        }
+      ]
+    },
+    {
+      "id": "68368",
+      "titulo": "Tênis Puma Insphere Unissex",
+      "url": "https://www.authenticfeet.com.br/tenis-puma-insphere-unissex-40471-5-007/p",
+      "ref": "40471-5-007",
+      "tipo": "/Tênis/Feminino/Puma/ Tênis",
+      "tags": [],
+      "publicado": "2026-12-15T15:32:00Z",
+      "imagens": [
+        "https://authenticfeet.vteximg.com.br/arquivos/ids/648237/40471-5-007-1-800x1000.jpg?v=639329562863930000",
+        "https://authenticfeet.vteximg.com.br/arquivos/ids/648238/40471-5-007-2-800x1000.jpg?v=639329562864000000",
+        "https://authenticfeet.vteximg.com.br/arquivos/ids/648239/40471-5-007-3-800x1000.jpg?v=639329562864000000",
+        "https://authenticfeet.vteximg.com.br/arquivos/ids/648240/40471-5-007-4-800x1000.jpg?v=639329562864070000"
+      ],
+      "variantes": [
+        {
+          "t": "Tênis Puma Insphere Unissex",
+          "p": 699.99,
+          "c": 699.99,
+          "x": 664.99,
+          "a": true
+        },
+        {
+          "t": "Tênis Puma Insphere Unissex",
+          "p": 699.99,
+          "c": 699.99,
+          "x": 664.99,
+          "a": true
+        },
+        {
+          "t": "Tênis Puma Insphere Unissex",
+          "p": 699.99,
+          "c": 699.99,
+          "x": 664.99,
+          "a": true
+        },
+        {
+          "t": "Tênis Puma Insphere Unissex",
+          "p": 699.99,
+          "c": 699.99,
+          "x": 664.99,
+          "a": true
+        },
+        {
+          "t": "Tênis Puma Insphere Unissex",
+          "p": 699.99,
+          "c": 699.99,
+          "x": 664.99,
+          "a": true
+        },
+        {
+          "t": "Tênis Puma Insphere Unissex",
+          "p": 699.99,
+          "c": 699.99,
+          "x": 664.99,
+          "a": true
+        },
+        {
+          "t": "Tênis Puma Insphere Unissex",
+          "p": 699.99,
+          "c": 699.99,
+          "x": 664.99,
+          "a": true
+        },
+        {
+          "t": "Tênis Puma Insphere Unissex",
+          "p": 699.99,
+          "c": 699.99,
+          "x": 664.99,
+          "a": true
+        },
+        {
+          "t": "Tênis Puma Insphere Unissex",
+          "p": 699.99,
+          "c": 699.99,
+          "x": 664.99,
+          "a": true
+        },
+        {
+          "t": "Tênis Puma Insphere Unissex",
+          "p": 699.99,
+          "c": 699.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "Tênis Puma Insphere Unissex",
+          "p": 699.99,
+          "c": 699.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "Tênis Puma Insphere Unissex",
+          "p": 699.99,
+          "c": 699.99,
           "x": null,
           "a": false
         }

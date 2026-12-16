@@ -2,8 +2,97 @@
   "marca": "Handred",
   "loja": "Site Handred",
   "site": "handred.com.br",
-  "atualizado": "2026-12-14T22:07:26Z",
+  "atualizado": "2026-12-16T05:12:32Z",
   "produtos": [
+    {
+      "id": "10729137275061",
+      "titulo": "Bolsa Hobo Couro",
+      "url": "https://handred.com.br/products/bolsa-hobo-couro",
+      "ref": "",
+      "tipo": "Acessórios",
+      "tags": [
+        "ACESSÓRIOS",
+        "NOVIDADES",
+        "SHOP",
+        "VERAO27",
+        "VERTUDO"
+      ],
+      "publicado": "2026-12-15T16:02:29-03:00",
+      "imagens": [
+        "https://cdn.shopify.com/s/files/1/0593/7115/9733/files/bolsa_1.png?v=1796849423",
+        "https://cdn.shopify.com/s/files/1/0593/7115/9733/files/BOLSAHOBOCOURO_711_1.jpg?v=1796832136",
+        "https://cdn.shopify.com/s/files/1/0593/7115/9733/files/BOLSA-HOBO-COURO_718-_1.webp?v=1796849650",
+        "https://cdn.shopify.com/s/files/1/0593/7115/9733/files/BOLSAHOBOCOURO_712_1.jpg?v=1796832136"
+      ],
+      "variantes": [
+        {
+          "t": "PRETO / U",
+          "p": 2687.00,
+          "c": 0,
+          "a": true
+        }
+      ]
+    },
+    {
+      "id": "10684709011637",
+      "titulo": "Camisa Seda Gola Crochê Azul Chumbo",
+      "url": "https://handred.com.br/products/camisa-seda-gola-croche-azul-chumbo",
+      "ref": "",
+      "tipo": "Camisas",
+      "tags": [
+        "CAMISAS",
+        "NOVIDADES",
+        "ROUPAS",
+        "SHOP",
+        "VERAO27",
+        "VERTUDO"
+      ],
+      "publicado": "2026-12-14T19:22:50-03:00",
+      "imagens": [
+        "https://cdn.shopify.com/s/files/1/0593/7115/9733/files/CAMISASEDAGOLACROCHEAZULCHUMBO_CALCALINHOCINTURAALTATRANSPASSADAOFF_876.webp?v=1795010706",
+        "https://cdn.shopify.com/s/files/1/0593/7115/9733/files/CAMISASEDAGOLACROCHEAZULCHUMBO_CALCALINHOCINTURAALTATRANSPASSADAOFF_880.webp?v=1795010707",
+        "https://cdn.shopify.com/s/files/1/0593/7115/9733/files/CAMISASEDAGOLACROCHEAZULCHUMBO_CALCALINHOCINTURAALTATRANSPASSADAOFF_882.webp?v=1795010707",
+        "https://cdn.shopify.com/s/files/1/0593/7115/9733/files/CAMISASEDAGOLACROCHEAZULCHUMBO_CALCALINHOCINTURAALTATRANSPASSADAOFF_883.webp?v=1795010707"
+      ],
+      "variantes": [
+        {
+          "t": "AZUL CHUMBO / XXP",
+          "p": 2297.00,
+          "c": 0,
+          "a": false
+        },
+        {
+          "t": "AZUL CHUMBO / PP",
+          "p": 2297.00,
+          "c": 0,
+          "a": false
+        },
+        {
+          "t": "AZUL CHUMBO / P",
+          "p": 2297.00,
+          "c": 0,
+          "a": true
+        },
+        {
+          "t": "AZUL CHUMBO / M",
+          "p": 2297.00,
+          "c": 0,
+          "a": true
+        },
+        {
+          "t": "AZUL CHUMBO / G",
+          "p": 2297.00,
+          "c": 0,
+          "a": false
+        },
+        {
+          "t": "AZUL CHUMBO / GG",
+          "p": 2297.00,
+          "c": 0,
+          "a": false
+        }
+      ]
+    },
     {
       "id": "10719157649589",
       "titulo": "Camisa Linho Recorte Tadao",
@@ -120,7 +209,7 @@
           "t": "MARROM / GG",
           "p": 297.00,
           "c": 0,
-          "a": false
+          "a": true
         },
         {
           "t": "MARROM / G",
@@ -1496,7 +1585,7 @@
           "t": "OFF WHITE / G",
           "p": 987.00,
           "c": 0,
-          "a": false
+          "a": true
         },
         {
           "t": "OFF WHITE / GG",
@@ -2239,7 +2328,7 @@
           "t": "OFF WHITE / M",
           "p": 997.00,
           "c": 0,
-          "a": true
+          "a": false
         },
         {
           "t": "OFF WHITE / G",
@@ -2561,7 +2650,7 @@
     },
     {
       "id": "10618270023861",
-      "titulo": "Blazer Transpassado Seda Sentō",
+      "titulo": "Blazer Transpassado Seda Sento",
       "url": "https://handred.com.br/products/blazer-transpassado-seda-sento",
       "ref": "",
       "tipo": "Overtops",
@@ -2939,7 +3028,7 @@
           "t": "OFF WHITE / OV 2",
           "p": 1347.00,
           "c": 0,
-          "a": false
+          "a": true
         }
       ]
     },
@@ -7175,7 +7264,7 @@
           "t": "BRANCO / G",
           "p": 1267.00,
           "c": 0,
-          "a": false
+          "a": true
         },
         {
           "t": "BRANCO / GG",
