@@ -2,7 +2,7 @@
   "marca": "Nike",
   "loja": "Artwalk",
   "site": "www.artwalk.com.br",
-  "atualizado": "2026-12-16T05:03:38Z",
+  "atualizado": "2026-12-16T20:17:15Z",
   "produtos": [
     {
       "id": "2000027",
@@ -293,8 +293,8 @@
         },
         {
           "t": "38",
-          "p": 600.0,
-          "c": 600.0,
+          "p": 179.99,
+          "c": 599.99,
           "x": null,
           "a": false
         },
@@ -328,8 +328,8 @@
         },
         {
           "t": "43",
-          "p": 600.0,
-          "c": 600.0,
+          "p": 179.99,
+          "c": 599.99,
           "x": null,
           "a": false
         },
@@ -1484,8 +1484,8 @@
           "t": "40",
           "p": 649.99,
           "c": 999.99,
-          "x": 649.99,
-          "a": true
+          "x": null,
+          "a": false
         },
         {
           "t": "40.5",
@@ -2814,8 +2814,8 @@
         },
         {
           "t": "37.5",
-          "p": 699.99,
-          "c": 999.99,
+          "p": 1000.0,
+          "c": 1000.0,
           "x": null,
           "a": false
         },
@@ -2842,8 +2842,8 @@
         },
         {
           "t": "40",
-          "p": 699.99,
-          "c": 999.99,
+          "p": 1000.0,
+          "c": 1000.0,
           "x": null,
           "a": false
         },
@@ -2877,8 +2877,8 @@
         },
         {
           "t": "43",
-          "p": 699.99,
-          "c": 999.99,
+          "p": 1000.0,
+          "c": 1000.0,
           "x": null,
           "a": false
         },
@@ -4048,8 +4048,8 @@
         },
         {
           "t": "42",
-          "p": 449.99,
-          "c": 749.99,
+          "p": 750.0,
+          "c": 750.0,
           "x": null,
           "a": false
         },
@@ -4062,8 +4062,8 @@
         },
         {
           "t": "44",
-          "p": 449.99,
-          "c": 749.99,
+          "p": 750.0,
+          "c": 750.0,
           "x": null,
           "a": false
         },
@@ -4434,8 +4434,8 @@
         },
         {
           "t": "41",
-          "p": 479.99,
-          "c": 599.99,
+          "p": 600.0,
+          "c": 600.0,
           "x": null,
           "a": false
         },
@@ -4493,8 +4493,8 @@
         },
         {
           "t": "38",
-          "p": 419.99,
-          "c": 899.99,
+          "p": 900.0,
+          "c": 900.0,
           "x": null,
           "a": false
         },
@@ -4514,15 +4514,15 @@
         },
         {
           "t": "41",
-          "p": 900.0,
-          "c": 900.0,
+          "p": 419.99,
+          "c": 899.99,
           "x": null,
           "a": false
         },
         {
           "t": "42",
-          "p": 900.0,
-          "c": 900.0,
+          "p": 419.99,
+          "c": 899.99,
           "x": null,
           "a": false
         },
@@ -4577,8 +4577,8 @@
         },
         {
           "t": "43.5",
-          "p": 419.99,
-          "c": 899.99,
+          "p": 900.0,
+          "c": 900.0,
           "x": null,
           "a": false
         },
@@ -4728,8 +4728,8 @@
         },
         {
           "t": "GGG",
-          "p": 350.0,
-          "c": 350.0,
+          "p": 79.99,
+          "c": 349.99,
           "x": null,
           "a": false
         }
@@ -4982,8 +4982,8 @@
       "variantes": [
         {
           "t": "37",
-          "p": 419.99,
-          "c": 799.99,
+          "p": 800.0,
+          "c": 800.0,
           "x": null,
           "a": false
         },
@@ -4996,8 +4996,8 @@
         },
         {
           "t": "39",
-          "p": 800.0,
-          "c": 800.0,
+          "p": 419.99,
+          "c": 799.99,
           "x": null,
           "a": false
         },
@@ -5031,8 +5031,8 @@
         },
         {
           "t": "42",
-          "p": 419.99,
-          "c": 799.99,
+          "p": 800.0,
+          "c": 800.0,
           "x": null,
           "a": false
         },
@@ -5052,8 +5052,8 @@
         },
         {
           "t": "43.5",
-          "p": 419.99,
-          "c": 799.99,
+          "p": 800.0,
+          "c": 800.0,
           "x": null,
           "a": false
         },
@@ -5073,8 +5073,8 @@
         },
         {
           "t": "46",
-          "p": 419.99,
-          "c": 799.99,
+          "p": 800.0,
+          "c": 800.0,
           "x": null,
           "a": false
         },
@@ -6345,8 +6345,8 @@
       "variantes": [
         {
           "t": "37",
-          "p": 549.99,
-          "c": 999.99,
+          "p": 1000.0,
+          "c": 1000.0,
           "x": null,
           "a": false
         },
@@ -6408,8 +6408,8 @@
         },
         {
           "t": "46",
-          "p": 549.99,
-          "c": 999.99,
+          "p": 1000.0,
+          "c": 1000.0,
           "x": null,
           "a": false
         },
@@ -6626,6 +6626,142 @@
           "t": "48",
           "p": 1100.0,
           "c": 1100.0,
+          "x": null,
+          "a": false
+        }
+      ]
+    },
+    {
+      "id": "2022568",
+      "titulo": "Tênis Nike Dunk HI EMB Masculino",
+      "url": "https://www.artwalk.com.br/tenis-nike-dunk-hi-emb-masculino-dh064-2-001/p",
+      "ref": "DH064-2-001",
+      "tipo": "/Tênis/Masculino/Nike/ Tênis",
+      "tags": [],
+      "publicado": "2021-04-08T03:00:00Z",
+      "imagens": [
+        "https://artwalk.vteximg.com.br/arquivos/ids/234074/Tenis-Nike-Dunk-Hi-Emb-Masculino-Multicolor.jpg?v=637571108143000000",
+        "https://artwalk.vteximg.com.br/arquivos/ids/234075/Tenis-Nike-Dunk-Hi-Emb-Masculino-Multicolor-2.jpg?v=637571108260570000",
+        "https://artwalk.vteximg.com.br/arquivos/ids/234076/Tenis-Nike-Dunk-Hi-Emb-Masculino-Multicolor-3.jpg?v=637571108427170000",
+        "https://artwalk.vteximg.com.br/arquivos/ids/234077/Tenis-Nike-Dunk-Hi-Emb-Masculino-Multicolor-4.jpg?v=637571108548800000"
+      ],
+      "variantes": [
+        {
+          "t": "37",
+          "p": 499.99,
+          "c": 849.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "37.5",
+          "p": 499.99,
+          "c": 849.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "38",
+          "p": 499.99,
+          "c": 849.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "39",
+          "p": 499.99,
+          "c": 849.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "39.5",
+          "p": 499.99,
+          "c": 849.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "40",
+          "p": 499.99,
+          "c": 849.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "40.5",
+          "p": 499.99,
+          "c": 849.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "41",
+          "p": 499.99,
+          "c": 849.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "42",
+          "p": 499.99,
+          "c": 849.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "42.5",
+          "p": 499.99,
+          "c": 849.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "43",
+          "p": 499.99,
+          "c": 849.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "43.5",
+          "p": 499.99,
+          "c": 849.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "44",
+          "p": 499.99,
+          "c": 849.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "45",
+          "p": 499.99,
+          "c": 849.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "46",
+          "p": 499.99,
+          "c": 849.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "47",
+          "p": 499.99,
+          "c": 849.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "48",
+          "p": 499.99,
+          "c": 849.99,
           "x": null,
           "a": false
         }
@@ -6980,7 +7116,7 @@
         },
         {
           "t": "40",
-          "p": 199.99,
+          "p": 849.99,
           "c": 849.99,
           "x": null,
           "a": false
@@ -7008,7 +7144,7 @@
         },
         {
           "t": "44",
-          "p": 849.99,
+          "p": 199.99,
           "c": 849.99,
           "x": null,
           "a": false
@@ -7029,14 +7165,14 @@
         },
         {
           "t": "47",
-          "p": 849.99,
+          "p": 199.99,
           "c": 849.99,
           "x": null,
           "a": false
         },
         {
           "t": "48",
-          "p": 849.99,
+          "p": 199.99,
           "c": 849.99,
           "x": null,
           "a": false
@@ -7847,15 +7983,15 @@
         },
         {
           "t": "39",
-          "p": 589.99,
-          "c": 1099.99,
+          "p": 1100.0,
+          "c": 1100.0,
           "x": null,
           "a": false
         },
         {
           "t": "38",
-          "p": 1100.0,
-          "c": 1100.0,
+          "p": 589.99,
+          "c": 1099.99,
           "x": null,
           "a": false
         },
@@ -8850,6 +8986,107 @@
       ]
     },
     {
+      "id": "2023739",
+      "titulo": "Tênis Nike Dunk Low Retro Masculino",
+      "url": "https://www.artwalk.com.br/tenis-nike-dunk-low-retro-masculino-dd336-3-002/p",
+      "ref": "DD336-3-002",
+      "tipo": "/Tênis/Masculino/Nike/ Tênis",
+      "tags": [],
+      "publicado": "2024-04-17T00:00:00Z",
+      "imagens": [
+        "https://artwalk.vteximg.com.br/arquivos/ids/320794/DD336-3-002-1.jpg?v=638060290915470000",
+        "https://artwalk.vteximg.com.br/arquivos/ids/323879/DD336-3-002-2.jpg?v=638060302253300000",
+        "https://artwalk.vteximg.com.br/arquivos/ids/330849/DD336-3-002-3.jpg?v=638060323873570000",
+        "https://artwalk.vteximg.com.br/arquivos/ids/333156/DD336-3-002-4.jpg?v=638060332319030000"
+      ],
+      "variantes": [
+        {
+          "t": "37",
+          "p": 499.99,
+          "c": 749.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "38",
+          "p": 499.99,
+          "c": 749.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "39",
+          "p": 499.99,
+          "c": 749.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "40",
+          "p": 499.99,
+          "c": 749.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "41",
+          "p": 499.99,
+          "c": 749.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "42",
+          "p": 499.99,
+          "c": 749.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "43",
+          "p": 499.99,
+          "c": 749.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "44",
+          "p": 499.99,
+          "c": 749.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "45",
+          "p": 499.99,
+          "c": 749.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "46",
+          "p": 499.99,
+          "c": 749.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "47",
+          "p": 499.99,
+          "c": 749.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "48",
+          "p": 499.99,
+          "c": 749.99,
+          "x": null,
+          "a": false
+        }
+      ]
+    },
+    {
       "id": "2023742",
       "titulo": "Tênis Nike Dunk Low Masculino",
       "url": "https://www.artwalk.com.br/tenis-nike-dunk-low-masculino-do216-0-335/p",
@@ -8909,6 +9146,107 @@
       ]
     },
     {
+      "id": "2023746",
+      "titulo": "Tênis Nike Dunk Low Retro Masculino",
+      "url": "https://www.artwalk.com.br/tenis-nike-dunk-low-retro-masculino-dd335-7-100/p",
+      "ref": "DD335-7-100",
+      "tipo": "/Tênis/Masculino/Nike/ Tênis",
+      "tags": [],
+      "publicado": "2024-04-17T00:00:00Z",
+      "imagens": [
+        "https://artwalk.vteximg.com.br/arquivos/ids/252944/DD335-7-100-1.jpg?v=637908297412830000",
+        "https://artwalk.vteximg.com.br/arquivos/ids/253873/DD335-7-100-2.jpg?v=637908299750130000",
+        "https://artwalk.vteximg.com.br/arquivos/ids/256077/DD335-7-100-3.jpg?v=637909017020070000",
+        "https://artwalk.vteximg.com.br/arquivos/ids/256078/DD335-7-100-4.jpg?v=637909017162270000"
+      ],
+      "variantes": [
+        {
+          "t": "37",
+          "p": 799.99,
+          "c": 799.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "38",
+          "p": 799.99,
+          "c": 799.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "39",
+          "p": 799.99,
+          "c": 799.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "40",
+          "p": 799.99,
+          "c": 799.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "41",
+          "p": 799.99,
+          "c": 799.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "42",
+          "p": 799.99,
+          "c": 799.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "43",
+          "p": 799.99,
+          "c": 799.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "44",
+          "p": 799.99,
+          "c": 799.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "45",
+          "p": 799.99,
+          "c": 799.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "46",
+          "p": 799.99,
+          "c": 799.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "47",
+          "p": 799.99,
+          "c": 799.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "48",
+          "p": 799.99,
+          "c": 799.99,
+          "x": null,
+          "a": false
+        }
+      ]
+    },
+    {
       "id": "2023750",
       "titulo": "Tênis Nike Air Max 90 Masculino",
       "url": "https://www.artwalk.com.br/tenis-nike-air-max-90-masculino-dj925-0-001/p",
@@ -8925,8 +9263,8 @@
       "variantes": [
         {
           "t": "37",
-          "p": 730.0,
-          "c": 730.0,
+          "p": 509.99,
+          "c": 729.99,
           "x": null,
           "a": false
         },
@@ -8995,8 +9333,8 @@
         },
         {
           "t": "47",
-          "p": 730.0,
-          "c": 730.0,
+          "p": 509.99,
+          "c": 729.99,
           "x": null,
           "a": false
         },
@@ -9127,7 +9465,7 @@
       "variantes": [
         {
           "t": "37",
-          "p": 999.99,
+          "p": 599.99,
           "c": 999.99,
           "x": null,
           "a": false
@@ -9141,7 +9479,7 @@
         },
         {
           "t": "39",
-          "p": 999.99,
+          "p": 599.99,
           "c": 999.99,
           "x": null,
           "a": false
@@ -11790,7 +12128,7 @@
         },
         {
           "t": "40",
-          "p": 679.99,
+          "p": 899.99,
           "c": 899.99,
           "x": null,
           "a": false
@@ -11910,7 +12248,7 @@
         },
         {
           "t": "GGGG",
-          "p": 59.99,
+          "p": 79.99,
           "c": 129.99,
           "x": null,
           "a": false
@@ -11948,8 +12286,8 @@
         },
         {
           "t": "42",
-          "p": 600.0,
-          "c": 600.0,
+          "p": 449.99,
+          "c": 599.99,
           "x": null,
           "a": false
         },
@@ -11969,8 +12307,8 @@
         },
         {
           "t": "45",
-          "p": 449.99,
-          "c": 599.99,
+          "p": 600.0,
+          "c": 600.0,
           "x": null,
           "a": false
         },
@@ -11992,6 +12330,142 @@
           "t": "48",
           "p": 600.0,
           "c": 600.0,
+          "x": null,
+          "a": false
+        }
+      ]
+    },
+    {
+      "id": "2026950",
+      "titulo": "Tênis Nike Dunk Hi Retro Masculino",
+      "url": "https://www.artwalk.com.br/tenis-nike-dunk-hi-retro-masculino-dj618-9-101/p",
+      "ref": "DJ618-9-101",
+      "tipo": "/Tênis/Masculino/Nike/ Tênis",
+      "tags": [],
+      "publicado": "2022-05-23T00:00:00Z",
+      "imagens": [
+        "https://artwalk.vteximg.com.br/arquivos/ids/323356/DJ618-9-101-1.jpg?v=638060301177800000",
+        "https://artwalk.vteximg.com.br/arquivos/ids/328266/DJ618-9-101-2.jpg?v=638060311931300000",
+        "https://artwalk.vteximg.com.br/arquivos/ids/333693/DJ618-9-101-3.jpg?v=638060333690130000",
+        "https://artwalk.vteximg.com.br/arquivos/ids/337630/DJ618-9-101-4.jpg?v=638060342501900000"
+      ],
+      "variantes": [
+        {
+          "t": "37",
+          "p": 499.99,
+          "c": 999.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "37.5",
+          "p": 499.99,
+          "c": 999.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "38",
+          "p": 499.99,
+          "c": 999.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "39",
+          "p": 499.99,
+          "c": 999.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "39.5",
+          "p": 499.99,
+          "c": 999.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "40",
+          "p": 499.99,
+          "c": 999.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "40.5",
+          "p": 499.99,
+          "c": 999.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "41",
+          "p": 499.99,
+          "c": 999.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "42",
+          "p": 499.99,
+          "c": 999.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "42.5",
+          "p": 499.99,
+          "c": 999.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "43",
+          "p": 499.99,
+          "c": 999.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "43.5",
+          "p": 499.99,
+          "c": 999.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "44",
+          "p": 499.99,
+          "c": 999.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "45",
+          "p": 499.99,
+          "c": 999.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "46",
+          "p": 499.99,
+          "c": 999.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "47",
+          "p": 499.99,
+          "c": 999.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "48",
+          "p": 499.99,
+          "c": 999.99,
           "x": null,
           "a": false
         }
@@ -12042,15 +12516,15 @@
         },
         {
           "t": "39.5",
-          "p": 399.99,
-          "c": 999.99,
+          "p": 1000.0,
+          "c": 1000.0,
           "x": null,
           "a": false
         },
         {
           "t": "40",
-          "p": 1000.0,
-          "c": 1000.0,
+          "p": 399.99,
+          "c": 999.99,
           "x": null,
           "a": false
         },
@@ -12063,8 +12537,8 @@
         },
         {
           "t": "41",
-          "p": 1000.0,
-          "c": 1000.0,
+          "p": 399.99,
+          "c": 999.99,
           "x": null,
           "a": false
         },
@@ -12314,6 +12788,142 @@
           "t": "GGG",
           "p": 179.99,
           "c": 399.99,
+          "x": null,
+          "a": false
+        }
+      ]
+    },
+    {
+      "id": "2026998",
+      "titulo": "Tênis Nike Dunk Low Retro Se Masculino",
+      "url": "https://www.artwalk.com.br/tenis-nike-dunk-low-retro-se-masculino-dr951-1-100/p",
+      "ref": "DR951-1-100",
+      "tipo": "/Tênis/Masculino/Nike/ Tênis",
+      "tags": [],
+      "publicado": "2023-11-15T00:00:00Z",
+      "imagens": [
+        "https://artwalk.vteximg.com.br/arquivos/ids/471724/DR951-1-100-1.jpg?v=638374695819630000",
+        "https://artwalk.vteximg.com.br/arquivos/ids/471725/DR951-1-100-2.jpg?v=638374695899400000",
+        "https://artwalk.vteximg.com.br/arquivos/ids/471726/DR951-1-100-3.jpg?v=638374695994730000",
+        "https://artwalk.vteximg.com.br/arquivos/ids/471727/DR951-1-100-4.jpg?v=638374696065670000"
+      ],
+      "variantes": [
+        {
+          "t": "37",
+          "p": 999.99,
+          "c": 999.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "37.5",
+          "p": 999.99,
+          "c": 999.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "38",
+          "p": 999.99,
+          "c": 999.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "39",
+          "p": 999.99,
+          "c": 999.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "39.5",
+          "p": 999.99,
+          "c": 999.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "40",
+          "p": 999.99,
+          "c": 999.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "40.5",
+          "p": 999.99,
+          "c": 999.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "41",
+          "p": 999.99,
+          "c": 999.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "42",
+          "p": 999.99,
+          "c": 999.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "42.5",
+          "p": 999.99,
+          "c": 999.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "43",
+          "p": 999.99,
+          "c": 999.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "43.5",
+          "p": 999.99,
+          "c": 999.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "44",
+          "p": 999.99,
+          "c": 999.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "45",
+          "p": 999.99,
+          "c": 999.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "46",
+          "p": 999.99,
+          "c": 999.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "47",
+          "p": 999.99,
+          "c": 999.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "48",
+          "p": 999.99,
+          "c": 999.99,
           "x": null,
           "a": false
         }
@@ -12762,6 +13372,142 @@
       ]
     },
     {
+      "id": "2027973",
+      "titulo": "Tênis Nike Dunk Low Retrô Masculino",
+      "url": "https://www.artwalk.com.br/tenis-nike-dunk-low-masculino-dj618-8-200/p",
+      "ref": "DJ618-8-200",
+      "tipo": "/Tênis/Masculino/Nike/ Tênis",
+      "tags": [],
+      "publicado": "2021-12-13T00:00:00Z",
+      "imagens": [
+        "https://artwalk.vteximg.com.br/arquivos/ids/325023/DJ618-8-200-1.jpg?v=638060304634800000",
+        "https://artwalk.vteximg.com.br/arquivos/ids/329105/DJ618-8-200-2.jpg?v=638060315177300000",
+        "https://artwalk.vteximg.com.br/arquivos/ids/335259/DJ618-8-200-3.jpg?v=638060337068230000",
+        "https://artwalk.vteximg.com.br/arquivos/ids/338368/DJ618-8-200-4.jpg?v=638060345852100000"
+      ],
+      "variantes": [
+        {
+          "t": "37",
+          "p": 849.99,
+          "c": 849.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "38",
+          "p": 849.99,
+          "c": 849.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "39",
+          "p": 849.99,
+          "c": 849.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "40",
+          "p": 849.99,
+          "c": 849.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "41",
+          "p": 849.99,
+          "c": 849.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "42",
+          "p": 849.99,
+          "c": 849.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "43",
+          "p": 849.99,
+          "c": 849.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "44",
+          "p": 849.99,
+          "c": 849.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "45",
+          "p": 849.99,
+          "c": 849.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "46",
+          "p": 849.99,
+          "c": 849.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "47",
+          "p": 849.99,
+          "c": 849.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "48",
+          "p": 849.99,
+          "c": 849.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "42.5",
+          "p": 849.99,
+          "c": 849.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "43.5",
+          "p": 849.99,
+          "c": 849.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "37.5",
+          "p": 849.99,
+          "c": 849.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "39.5",
+          "p": 849.99,
+          "c": 849.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "40.5",
+          "p": 849.99,
+          "c": 849.99,
+          "x": null,
+          "a": false
+        }
+      ]
+    },
+    {
       "id": "2028259",
       "titulo": "Tênis Nike Air Max Plus Masculino",
       "url": "https://www.artwalk.com.br/tenis-nike-air-max-plus-masculino-60413-3-050/p",
@@ -13203,8 +13949,8 @@
         },
         {
           "t": "39",
-          "p": 1200.0,
-          "c": 1200.0,
+          "p": 589.99,
+          "c": 1199.99,
           "x": null,
           "a": false
         },
@@ -13217,8 +13963,8 @@
         },
         {
           "t": "41",
-          "p": 589.99,
-          "c": 1199.99,
+          "p": 1200.0,
+          "c": 1200.0,
           "x": null,
           "a": false
         },
@@ -13231,8 +13977,8 @@
         },
         {
           "t": "43",
-          "p": 1200.0,
-          "c": 1200.0,
+          "p": 589.99,
+          "c": 1199.99,
           "x": null,
           "a": false
         },
@@ -13530,8 +14276,8 @@
         },
         {
           "t": "40",
-          "p": 1000.0,
-          "c": 1000.0,
+          "p": 749.99,
+          "c": 999.99,
           "x": null,
           "a": false
         },
@@ -13586,15 +14332,15 @@
         },
         {
           "t": "45",
-          "p": 1000.0,
-          "c": 1000.0,
+          "p": 749.99,
+          "c": 999.99,
           "x": null,
           "a": false
         },
         {
           "t": "46",
-          "p": 1000.0,
-          "c": 1000.0,
+          "p": 749.99,
+          "c": 999.99,
           "x": null,
           "a": false
         },
@@ -14581,6 +15327,278 @@
       ]
     },
     {
+      "id": "2029535",
+      "titulo": "Tênis Nike Dunk Low Retrô Masculino",
+      "url": "https://www.artwalk.com.br/tenis-nike-dunk-low-masculino-dj618-8-003/p",
+      "ref": "DJ618-8-003",
+      "tipo": "/Tênis/Masculino/Nike/ Tênis",
+      "tags": [],
+      "publicado": "2021-12-13T00:00:00Z",
+      "imagens": [
+        "https://artwalk.vteximg.com.br/arquivos/ids/440329/DJ618-8-003-1.jpg?v=638290282394200000",
+        "https://artwalk.vteximg.com.br/arquivos/ids/440330/DJ618-8-003-2.jpg?v=638290282469470000",
+        "https://artwalk.vteximg.com.br/arquivos/ids/440331/DJ618-8-003-3.jpg?v=638290282560730000",
+        "https://artwalk.vteximg.com.br/arquivos/ids/440332/DJ618-8-003-4.jpg?v=638290282632570000"
+      ],
+      "variantes": [
+        {
+          "t": "37",
+          "p": 849.99,
+          "c": 849.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "38",
+          "p": 849.99,
+          "c": 849.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "39",
+          "p": 849.99,
+          "c": 849.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "40",
+          "p": 849.99,
+          "c": 849.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "41",
+          "p": 849.99,
+          "c": 849.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "42",
+          "p": 849.99,
+          "c": 849.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "43",
+          "p": 849.99,
+          "c": 849.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "44",
+          "p": 849.99,
+          "c": 849.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "45",
+          "p": 849.99,
+          "c": 849.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "46",
+          "p": 849.99,
+          "c": 849.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "47",
+          "p": 849.99,
+          "c": 849.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "48",
+          "p": 849.99,
+          "c": 849.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "42.5",
+          "p": 849.99,
+          "c": 849.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "43.5",
+          "p": 849.99,
+          "c": 849.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "37.5",
+          "p": 849.99,
+          "c": 849.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "39.5",
+          "p": 849.99,
+          "c": 849.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "40.5",
+          "p": 849.99,
+          "c": 849.99,
+          "x": null,
+          "a": false
+        }
+      ]
+    },
+    {
+      "id": "2029536",
+      "titulo": "Tênis Nike Dunk Low Retrô Masculino",
+      "url": "https://www.artwalk.com.br/tenis-nike-dunk-low-masculino-dj618-8-600/p",
+      "ref": "DJ618-8-600",
+      "tipo": "/Tênis/Masculino/Nike/ Tênis",
+      "tags": [],
+      "publicado": "2021-12-13T00:00:00Z",
+      "imagens": [
+        "https://artwalk.vteximg.com.br/arquivos/ids/352050/DJ618-8-600-1.jpg?v=638101857964600000",
+        "https://artwalk.vteximg.com.br/arquivos/ids/352051/DJ618-8-600-2.jpg?v=638101858068370000",
+        "https://artwalk.vteximg.com.br/arquivos/ids/352052/DJ618-8-600-3.jpg?v=638101858165700000",
+        "https://artwalk.vteximg.com.br/arquivos/ids/352053/DJ618-8-600-4.jpg?v=638101858307500000"
+      ],
+      "variantes": [
+        {
+          "t": "37",
+          "p": 850.0,
+          "c": 850.0,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "38",
+          "p": 850.0,
+          "c": 850.0,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "39",
+          "p": 850.0,
+          "c": 850.0,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "40",
+          "p": 850.0,
+          "c": 850.0,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "41",
+          "p": 599.99,
+          "c": 849.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "42",
+          "p": 850.0,
+          "c": 850.0,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "43",
+          "p": 850.0,
+          "c": 850.0,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "44",
+          "p": 599.99,
+          "c": 849.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "45",
+          "p": 850.0,
+          "c": 850.0,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "46",
+          "p": 850.0,
+          "c": 850.0,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "47",
+          "p": 850.0,
+          "c": 850.0,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "48",
+          "p": 850.0,
+          "c": 850.0,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "42.5",
+          "p": 850.0,
+          "c": 850.0,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "43.5",
+          "p": 850.0,
+          "c": 850.0,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "37.5",
+          "p": 850.0,
+          "c": 850.0,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "39.5",
+          "p": 850.0,
+          "c": 850.0,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "40.5",
+          "p": 850.0,
+          "c": 850.0,
+          "x": null,
+          "a": false
+        }
+      ]
+    },
+    {
       "id": "2029541",
       "titulo": "Tênis Nike Air Force 1 Lv8 Masculino",
       "url": "https://www.artwalk.com.br/tenis-nike-air-force-1-lv8-masculino-do978-6-100/p",
@@ -14924,6 +15942,501 @@
           "t": "35.5",
           "p": 479.99,
           "c": 1199.99,
+          "x": null,
+          "a": false
+        }
+      ]
+    },
+    {
+      "id": "2030147",
+      "titulo": "Tênis Nike Dunk Low Remastered Masculino",
+      "url": "https://www.artwalk.com.br/tenis-nike-dunk-low-remastered-masculino-dv082-1-100/p",
+      "ref": "DV082-1-100",
+      "tipo": "/Tênis/Masculino/Nike/ Tênis",
+      "tags": [],
+      "publicado": "2022-12-09T00:00:00Z",
+      "imagens": [
+        "https://artwalk.vteximg.com.br/arquivos/ids/422439/DV082-1-100-1.jpg?v=638252185600370000",
+        "https://artwalk.vteximg.com.br/arquivos/ids/422847/DV082-1-100-2.jpg?v=638252187583570000",
+        "https://artwalk.vteximg.com.br/arquivos/ids/423252/DV082-1-100-3.jpg?v=638252190517600000",
+        "https://artwalk.vteximg.com.br/arquivos/ids/423651/DV082-1-100-4.jpg?v=638252192577200000"
+      ],
+      "variantes": [
+        {
+          "t": "42",
+          "p": 399.99,
+          "c": 899.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "38",
+          "p": 399.99,
+          "c": 899.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "43",
+          "p": 399.99,
+          "c": 899.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "44",
+          "p": 399.99,
+          "c": 899.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "40.5",
+          "p": 399.99,
+          "c": 899.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "40",
+          "p": 399.99,
+          "c": 899.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "39",
+          "p": 399.99,
+          "c": 899.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "39.5",
+          "p": 399.99,
+          "c": 899.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "41",
+          "p": 399.99,
+          "c": 899.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "37",
+          "p": 399.99,
+          "c": 899.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "42.5",
+          "p": 399.99,
+          "c": 899.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "43.5",
+          "p": 399.99,
+          "c": 899.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "37.5",
+          "p": 399.99,
+          "c": 899.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "46",
+          "p": 399.99,
+          "c": 899.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "47",
+          "p": 399.99,
+          "c": 899.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "45",
+          "p": 399.99,
+          "c": 899.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "48",
+          "p": 399.99,
+          "c": 899.99,
+          "x": null,
+          "a": false
+        }
+      ]
+    },
+    {
+      "id": "2030149",
+      "titulo": "Tênis Nike Dunk Low Retro Masculino",
+      "url": "https://www.artwalk.com.br/tenis-nike-dunk-low-retro-masculino-dv083-1-002/p",
+      "ref": "DV083-1-002",
+      "tipo": "/Tênis/Masculino/Nike/ Tênis",
+      "tags": [],
+      "publicado": "2022-12-09T00:00:00Z",
+      "imagens": [
+        "https://artwalk.vteximg.com.br/arquivos/ids/403061/DV083-1-002-1.jpg?v=638223465324870000",
+        "https://artwalk.vteximg.com.br/arquivos/ids/403269/DV083-1-002-2.jpg?v=638223467553800000",
+        "https://artwalk.vteximg.com.br/arquivos/ids/403430/DV083-1-002-3.jpg?v=638223468499900000",
+        "https://artwalk.vteximg.com.br/arquivos/ids/403685/DV083-1-002-4.jpg?v=638223469927300000"
+      ],
+      "variantes": [
+        {
+          "t": "42",
+          "p": 489.99,
+          "c": 849.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "38",
+          "p": 489.99,
+          "c": 849.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "43",
+          "p": 489.99,
+          "c": 849.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "44",
+          "p": 489.99,
+          "c": 849.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "40.5",
+          "p": 489.99,
+          "c": 849.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "40",
+          "p": 489.99,
+          "c": 849.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "39",
+          "p": 489.99,
+          "c": 849.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "39.5",
+          "p": 489.99,
+          "c": 849.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "41",
+          "p": 489.99,
+          "c": 849.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "37",
+          "p": 489.99,
+          "c": 849.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "42.5",
+          "p": 489.99,
+          "c": 849.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "43.5",
+          "p": 489.99,
+          "c": 849.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "37.5",
+          "p": 489.99,
+          "c": 849.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "46",
+          "p": 489.99,
+          "c": 849.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "47",
+          "p": 489.99,
+          "c": 849.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "45",
+          "p": 489.99,
+          "c": 849.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "48",
+          "p": 489.99,
+          "c": 849.99,
+          "x": null,
+          "a": false
+        }
+      ]
+    },
+    {
+      "id": "2030150",
+      "titulo": "Tênis Nike Dunk Low Retro Se Masculino",
+      "url": "https://www.artwalk.com.br/tenis-nike-dunk-low-retro-se-masculino-dv083-4-100/p",
+      "ref": "DV083-4-100",
+      "tipo": "/Tênis/Masculino/Nike/ Tênis",
+      "tags": [],
+      "publicado": "2022-12-09T00:00:00Z",
+      "imagens": [
+        "https://artwalk.vteximg.com.br/arquivos/ids/422457/DV083-4-100-1.jpg?v=638252185667200000",
+        "https://artwalk.vteximg.com.br/arquivos/ids/422865/DV083-4-100-2.jpg?v=638252187658200000",
+        "https://artwalk.vteximg.com.br/arquivos/ids/423270/DV083-4-100-3.jpg?v=638252190589770000",
+        "https://artwalk.vteximg.com.br/arquivos/ids/423669/DV083-4-100-4.jpg?v=638252192646570000"
+      ],
+      "variantes": [
+        {
+          "t": "38",
+          "p": 1000.0,
+          "c": 1000.0,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "43",
+          "p": 1000.0,
+          "c": 1000.0,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "44",
+          "p": 1000.0,
+          "c": 1000.0,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "40.5",
+          "p": 1000.0,
+          "c": 1000.0,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "40",
+          "p": 1000.0,
+          "c": 1000.0,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "39",
+          "p": 1000.0,
+          "c": 1000.0,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "39.5",
+          "p": 1000.0,
+          "c": 1000.0,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "41",
+          "p": 1000.0,
+          "c": 1000.0,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "37",
+          "p": 1000.0,
+          "c": 1000.0,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "42.5",
+          "p": 1000.0,
+          "c": 1000.0,
+          "x": null,
+          "a": false
+        }
+      ]
+    },
+    {
+      "id": "2030151",
+      "titulo": "Tênis Nike Dunk Low Retro Se Masculino",
+      "url": "https://www.artwalk.com.br/tenis-nike-dunk-low-retro-se-masculino-dv083-4-101/p",
+      "ref": "DV083-4-101",
+      "tipo": "/Tênis/Masculino/Nike/ Tênis",
+      "tags": [],
+      "publicado": "2022-12-09T00:00:00Z",
+      "imagens": [
+        "https://artwalk.vteximg.com.br/arquivos/ids/422473/DV083-4-101-1.jpg?v=638252185721130000",
+        "https://artwalk.vteximg.com.br/arquivos/ids/422881/DV083-4-101-2.jpg?v=638252187721100000",
+        "https://artwalk.vteximg.com.br/arquivos/ids/423286/DV083-4-101-3.jpg?v=638252190654470000",
+        "https://artwalk.vteximg.com.br/arquivos/ids/423685/DV083-4-101-4.jpg?v=638252192704830000"
+      ],
+      "variantes": [
+        {
+          "t": "42",
+          "p": 479.99,
+          "c": 999.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "38",
+          "p": 479.99,
+          "c": 999.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "43",
+          "p": 479.99,
+          "c": 999.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "44",
+          "p": 479.99,
+          "c": 999.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "40.5",
+          "p": 479.99,
+          "c": 999.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "40",
+          "p": 479.99,
+          "c": 999.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "39",
+          "p": 479.99,
+          "c": 999.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "39.5",
+          "p": 479.99,
+          "c": 999.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "41",
+          "p": 479.99,
+          "c": 999.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "37",
+          "p": 479.99,
+          "c": 999.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "42.5",
+          "p": 479.99,
+          "c": 999.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "43.5",
+          "p": 479.99,
+          "c": 999.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "37.5",
+          "p": 479.99,
+          "c": 999.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "46",
+          "p": 479.99,
+          "c": 999.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "47",
+          "p": 479.99,
+          "c": 999.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "45",
+          "p": 479.99,
+          "c": 999.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "48",
+          "p": 479.99,
+          "c": 999.99,
           "x": null,
           "a": false
         }
@@ -15870,8 +17383,8 @@
         },
         {
           "t": "40.5",
-          "p": 1000.0,
-          "c": 1000.0,
+          "p": 789.99,
+          "c": 999.99,
           "x": null,
           "a": false
         },
@@ -15907,6 +17420,93 @@
           "t": "37",
           "p": 1000.0,
           "c": 1000.0,
+          "x": null,
+          "a": false
+        }
+      ]
+    },
+    {
+      "id": "2030724",
+      "titulo": "Tênis Nike Dunk Hi Retro Se Masculino",
+      "url": "https://www.artwalk.com.br/tenis-nike-dunk-hi-retro-se-masculino-dv082-6-100/p",
+      "ref": "DV082-6-100",
+      "tipo": "/Tênis/Masculino/Nike/ Tênis",
+      "tags": [],
+      "publicado": "2022-12-09T00:00:00Z",
+      "imagens": [
+        "https://artwalk.vteximg.com.br/arquivos/ids/408800/DV082-6-100-1.jpg?v=638234817537800000",
+        "https://artwalk.vteximg.com.br/arquivos/ids/408991/DV082-6-100-2.jpg?v=638234818318470000",
+        "https://artwalk.vteximg.com.br/arquivos/ids/409182/DV082-6-100-3.jpg?v=638234819147730000",
+        "https://artwalk.vteximg.com.br/arquivos/ids/409373/DV082-6-100-4.jpg?v=638234819954030000"
+      ],
+      "variantes": [
+        {
+          "t": "42",
+          "p": 519.99,
+          "c": 519.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "38",
+          "p": 519.99,
+          "c": 519.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "43",
+          "p": 519.99,
+          "c": 519.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "44",
+          "p": 519.99,
+          "c": 519.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "40.5",
+          "p": 519.99,
+          "c": 519.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "40",
+          "p": 519.99,
+          "c": 519.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "39",
+          "p": 519.99,
+          "c": 519.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "41",
+          "p": 519.99,
+          "c": 519.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "37",
+          "p": 519.99,
+          "c": 519.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "42.5",
+          "p": 519.99,
+          "c": 519.99,
           "x": null,
           "a": false
         }
@@ -16457,6 +18057,93 @@
       ]
     },
     {
+      "id": "2031125",
+      "titulo": "Tênis Nike Dunk Low Retro Masculino",
+      "url": "https://www.artwalk.com.br/tenis-nike-dunk-low-retro-masculino-dv083-1-101/p",
+      "ref": "DV083-1-101",
+      "tipo": "/Tênis/Masculino/Nike/ Tênis",
+      "tags": [],
+      "publicado": "2022-12-09T00:00:00Z",
+      "imagens": [
+        "https://artwalk.vteximg.com.br/arquivos/ids/481088/DV083-1-101-1.jpg?v=638452397200700000",
+        "https://artwalk.vteximg.com.br/arquivos/ids/481293/DV083-1-101-2.jpg?v=638452398371400000",
+        "https://artwalk.vteximg.com.br/arquivos/ids/481501/DV083-1-101-3.jpg?v=638452402379230000",
+        "https://artwalk.vteximg.com.br/arquivos/ids/481706/DV083-1-101-4.jpg?v=638452403566800000"
+      ],
+      "variantes": [
+        {
+          "t": "42",
+          "p": 419.99,
+          "c": 849.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "38",
+          "p": 419.99,
+          "c": 849.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "43",
+          "p": 419.99,
+          "c": 849.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "44",
+          "p": 419.99,
+          "c": 849.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "40.5",
+          "p": 419.99,
+          "c": 849.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "40",
+          "p": 419.99,
+          "c": 849.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "39",
+          "p": 419.99,
+          "c": 849.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "39.5",
+          "p": 419.99,
+          "c": 849.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "41",
+          "p": 419.99,
+          "c": 849.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "37",
+          "p": 419.99,
+          "c": 849.99,
+          "x": null,
+          "a": false
+        }
+      ]
+    },
+    {
       "id": "2031142",
       "titulo": "Tênis Nike Dunk Low SE Masculino",
       "url": "https://www.artwalk.com.br/tenis-nike-dunk-low-se-masculino-fj542-9-133/p",
@@ -16799,6 +18486,93 @@
       ]
     },
     {
+      "id": "2031505",
+      "titulo": "Tênis Nike Dunk Low Retrô Masculino",
+      "url": "https://www.artwalk.com.br/tenis-nike-dunk-low-retro-masculino-dv721-1-001/p",
+      "ref": "DV721-1-001",
+      "tipo": "/Tênis/Masculino/Nike/ Tênis",
+      "tags": [],
+      "publicado": "2023-04-28T00:00:00Z",
+      "imagens": [
+        "https://artwalk.vteximg.com.br/arquivos/ids/443133/DV721-1-001-1.jpg?v=638297941648170000",
+        "https://artwalk.vteximg.com.br/arquivos/ids/443617/DV721-1-001-2.jpg?v=638297944053630000",
+        "https://artwalk.vteximg.com.br/arquivos/ids/444101/DV721-1-001-3.jpg?v=638297947154870000",
+        "https://artwalk.vteximg.com.br/arquivos/ids/444494/DV721-1-001-4.jpg?v=638297949803900000"
+      ],
+      "variantes": [
+        {
+          "t": "43",
+          "p": 699.99,
+          "c": 999.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "38",
+          "p": 699.99,
+          "c": 999.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "42",
+          "p": 699.99,
+          "c": 999.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "40.5",
+          "p": 699.99,
+          "c": 999.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "44",
+          "p": 699.99,
+          "c": 999.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "41",
+          "p": 699.99,
+          "c": 999.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "37",
+          "p": 699.99,
+          "c": 999.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "42.5",
+          "p": 699.99,
+          "c": 999.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "40",
+          "p": 699.99,
+          "c": 999.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "43.5",
+          "p": 699.99,
+          "c": 999.99,
+          "x": null,
+          "a": false
+        }
+      ]
+    },
+    {
       "id": "2031507",
       "titulo": "Tênis Nike Dunk Hi Retrô SE Masculino",
       "url": "https://www.artwalk.com.br/tenis-nike-dunk-hi-retro-se-masculino-dv722-3-800/p",
@@ -16864,8 +18638,8 @@
         },
         {
           "t": "37",
-          "p": 1000.0,
-          "c": 1000.0,
+          "p": 669.99,
+          "c": 999.99,
           "x": null,
           "a": false
         },
@@ -17066,8 +18840,8 @@
         },
         {
           "t": "40.5",
-          "p": 1300.0,
-          "c": 1300.0,
+          "p": 649.99,
+          "c": 1299.99,
           "x": null,
           "a": false
         },
@@ -17087,8 +18861,8 @@
         },
         {
           "t": "37",
-          "p": 1300.0,
-          "c": 1300.0,
+          "p": 649.99,
+          "c": 1299.99,
           "x": null,
           "a": false
         },
@@ -17122,8 +18896,8 @@
         },
         {
           "t": "37.5",
-          "p": 1300.0,
-          "c": 1300.0,
+          "p": 649.99,
+          "c": 1299.99,
           "x": null,
           "a": false
         },
@@ -17136,8 +18910,8 @@
         },
         {
           "t": "47",
-          "p": 649.99,
-          "c": 1299.99,
+          "p": 1300.0,
+          "c": 1300.0,
           "x": null,
           "a": false
         },
@@ -17195,22 +18969,22 @@
         },
         {
           "t": "39",
-          "p": 1500.0,
-          "c": 1500.0,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "39.5",
           "p": 749.99,
           "c": 1499.99,
           "x": null,
           "a": false
         },
         {
-          "t": "40",
+          "t": "39.5",
           "p": 1500.0,
           "c": 1500.0,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "40",
+          "p": 749.99,
+          "c": 1499.99,
           "x": null,
           "a": false
         },
@@ -17286,8 +19060,8 @@
         },
         {
           "t": "48",
-          "p": 749.99,
-          "c": 1499.99,
+          "p": 1500.0,
+          "c": 1500.0,
           "x": null,
           "a": false
         }
@@ -17910,8 +19684,8 @@
         },
         {
           "t": "39.5",
-          "p": 649.99,
-          "c": 649.99,
+          "p": 650.0,
+          "c": 650.0,
           "x": null,
           "a": false
         },
@@ -17959,8 +19733,8 @@
         },
         {
           "t": "40",
-          "p": 650.0,
-          "c": 650.0,
+          "p": 649.99,
+          "c": 649.99,
           "x": null,
           "a": false
         },
@@ -17994,15 +19768,15 @@
         },
         {
           "t": "47",
-          "p": 649.99,
-          "c": 649.99,
+          "p": 650.0,
+          "c": 650.0,
           "x": null,
           "a": false
         },
         {
           "t": "45",
-          "p": 650.0,
-          "c": 650.0,
+          "p": 649.99,
+          "c": 649.99,
           "x": null,
           "a": false
         },
@@ -18246,6 +20020,180 @@
       ]
     },
     {
+      "id": "2032037",
+      "titulo": "Tênis Nike Dunk Low Remastered Masculino",
+      "url": "https://www.artwalk.com.br/tenis-nike-dunk-low-remastered-masculino-dv082-1-002/p",
+      "ref": "DV082-1-002",
+      "tipo": "/Tênis/Masculino/Nike/ Tênis",
+      "tags": [],
+      "publicado": "2022-12-09T00:00:00Z",
+      "imagens": [
+        "https://artwalk.vteximg.com.br/arquivos/ids/436673/DV082-1-002-1.jpg?v=638278113352470000",
+        "https://artwalk.vteximg.com.br/arquivos/ids/436674/DV082-1-002-2.jpg?v=638278113450900000",
+        "https://artwalk.vteximg.com.br/arquivos/ids/436675/DV082-1-002-3.jpg?v=638278113536400000",
+        "https://artwalk.vteximg.com.br/arquivos/ids/436676/DV082-1-002-4.jpg?v=638278113617330000"
+      ],
+      "variantes": [
+        {
+          "t": "42",
+          "p": 699.99,
+          "c": 999.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "38",
+          "p": 699.99,
+          "c": 999.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "43",
+          "p": 699.99,
+          "c": 999.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "44",
+          "p": 699.99,
+          "c": 999.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "40.5",
+          "p": 699.99,
+          "c": 999.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "40",
+          "p": 699.99,
+          "c": 999.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "39",
+          "p": 699.99,
+          "c": 999.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "39.5",
+          "p": 699.99,
+          "c": 999.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "41",
+          "p": 699.99,
+          "c": 999.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "37",
+          "p": 699.99,
+          "c": 999.99,
+          "x": null,
+          "a": false
+        }
+      ]
+    },
+    {
+      "id": "2032039",
+      "titulo": "Tênis Nike Dunk Low Retro Masculino",
+      "url": "https://www.artwalk.com.br/tenis-nike-dunk-low-retro-masculino-dv083-3-101/p",
+      "ref": "DV083-3-101",
+      "tipo": "/Tênis/Masculino/Nike/ Tênis",
+      "tags": [],
+      "publicado": "2023-06-29T00:00:00Z",
+      "imagens": [
+        "https://artwalk.vteximg.com.br/arquivos/ids/474432/DV083-3-101-1.jpg?v=638393645944870000",
+        "https://artwalk.vteximg.com.br/arquivos/ids/474433/DV083-3-101-2.jpg?v=638393646032100000",
+        "https://artwalk.vteximg.com.br/arquivos/ids/474434/DV083-3-101-3.jpg?v=638393646113000000",
+        "https://artwalk.vteximg.com.br/arquivos/ids/474435/DV083-3-101-4.jpg?v=638393646182800000"
+      ],
+      "variantes": [
+        {
+          "t": "43",
+          "p": 419.99,
+          "c": 849.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "42",
+          "p": 419.99,
+          "c": 849.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "39.5",
+          "p": 419.99,
+          "c": 849.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "44",
+          "p": 419.99,
+          "c": 849.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "40.5",
+          "p": 419.99,
+          "c": 849.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "38",
+          "p": 419.99,
+          "c": 849.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "42.5",
+          "p": 419.99,
+          "c": 849.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "43.5",
+          "p": 419.99,
+          "c": 849.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "41",
+          "p": 419.99,
+          "c": 849.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "40",
+          "p": 419.99,
+          "c": 849.99,
+          "x": null,
+          "a": false
+        }
+      ]
+    },
+    {
       "id": "2032059",
       "titulo": "Tênis Nike Dunk Low Retrô Masculino",
       "url": "https://www.artwalk.com.br/tenis-nike-dunk-low-retro-masculino-dz253-6-600/p",
@@ -18290,8 +20238,8 @@
         },
         {
           "t": "44",
-          "p": 1000.0,
-          "c": 1000.0,
+          "p": 849.99,
+          "c": 999.99,
           "x": null,
           "a": false
         },
@@ -18686,6 +20634,142 @@
           "t": "48",
           "p": 599.99,
           "c": 1299.99,
+          "x": null,
+          "a": false
+        }
+      ]
+    },
+    {
+      "id": "2032139",
+      "titulo": "Tênis Nike Dunk Hi Retro Masculino",
+      "url": "https://www.artwalk.com.br/tenis-nike-dunk-hi-retro-masculino-fd692-2-100/p",
+      "ref": "FD692-2-100",
+      "tipo": "/Tênis/Masculino/Nike/ Tênis",
+      "tags": [],
+      "publicado": "2023-06-30T00:00:00Z",
+      "imagens": [
+        "https://artwalk.vteximg.com.br/arquivos/ids/447122/FD692-2-100-1.jpg?v=638307543654470000",
+        "https://artwalk.vteximg.com.br/arquivos/ids/447246/FD692-2-100-2.jpg?v=638307544892700000",
+        "https://artwalk.vteximg.com.br/arquivos/ids/447370/FD692-2-100-3.jpg?v=638307547338270000",
+        "https://artwalk.vteximg.com.br/arquivos/ids/447496/FD692-2-100-4.jpg?v=638307548311900000"
+      ],
+      "variantes": [
+        {
+          "t": "42",
+          "p": 629.99,
+          "c": 999.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "42.5",
+          "p": 1000.0,
+          "c": 1000.0,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "43",
+          "p": 1000.0,
+          "c": 1000.0,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "43.5",
+          "p": 1000.0,
+          "c": 1000.0,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "44",
+          "p": 629.99,
+          "c": 999.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "45",
+          "p": 1000.0,
+          "c": 1000.0,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "46",
+          "p": 1000.0,
+          "c": 1000.0,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "47",
+          "p": 1000.0,
+          "c": 1000.0,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "48",
+          "p": 629.99,
+          "c": 999.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "37",
+          "p": 1000.0,
+          "c": 1000.0,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "37.5",
+          "p": 1000.0,
+          "c": 1000.0,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "38",
+          "p": 1000.0,
+          "c": 1000.0,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "39",
+          "p": 629.99,
+          "c": 999.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "39.5",
+          "p": 1000.0,
+          "c": 1000.0,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "40",
+          "p": 629.99,
+          "c": 999.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "40.5",
+          "p": 1000.0,
+          "c": 1000.0,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "41",
+          "p": 629.99,
+          "c": 999.99,
           "x": null,
           "a": false
         }
@@ -19271,6 +21355,79 @@
       ]
     },
     {
+      "id": "2032837",
+      "titulo": "Tênis Nike Dunk Low Retro Masculino",
+      "url": "https://www.artwalk.com.br/tenis-nike-dunk-low-retro-masculino-dv083-1-004/p",
+      "ref": "DV083-1-004",
+      "tipo": "/Tênis/Masculino/Nike/ Tênis",
+      "tags": [],
+      "publicado": "2022-12-09T00:00:00Z",
+      "imagens": [
+        "https://artwalk.vteximg.com.br/arquivos/ids/470245/DV083-1-004-1.jpg?v=638369530667730000",
+        "https://artwalk.vteximg.com.br/arquivos/ids/470301/DV083-1-004-2.jpg?v=638369531099670000",
+        "https://artwalk.vteximg.com.br/arquivos/ids/470357/DV083-1-004-3.jpg?v=638369531560070000",
+        "https://artwalk.vteximg.com.br/arquivos/ids/470413/DV083-1-004-4.jpg?v=638369532192800000"
+      ],
+      "variantes": [
+        {
+          "t": "42",
+          "p": 429.99,
+          "c": 849.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "38",
+          "p": 429.99,
+          "c": 849.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "43",
+          "p": 429.99,
+          "c": 849.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "44",
+          "p": 429.99,
+          "c": 849.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "40",
+          "p": 429.99,
+          "c": 849.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "39",
+          "p": 429.99,
+          "c": 849.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "41",
+          "p": 429.99,
+          "c": 849.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "45",
+          "p": 429.99,
+          "c": 849.99,
+          "x": null,
+          "a": false
+        }
+      ]
+    },
+    {
       "id": "2032852",
       "titulo": "Tênis Nike Dunk Low Retro Masculino",
       "url": "https://www.artwalk.com.br/tenis-nike-dunk-low-retro-masculino-dd139-1-103/p",
@@ -19531,8 +21688,8 @@
         },
         {
           "t": "39",
-          "p": 1400.0,
-          "c": 1400.0,
+          "p": 899.99,
+          "c": 1399.99,
           "x": null,
           "a": false
         },
@@ -20282,79 +22439,6 @@
       ]
     },
     {
-      "id": "2033281",
-      "titulo": "Tênis Nike Dunk Low Masculino",
-      "url": "https://www.artwalk.com.br/tenis-nike-dunk-low-masculino-fn748-8-133/p",
-      "ref": "FN748-8-133",
-      "tipo": "/Tênis/Masculino/Nike/ Tênis",
-      "tags": [],
-      "publicado": "2023-10-17T00:00:00Z",
-      "imagens": [
-        "https://artwalk.vteximg.com.br/arquivos/ids/474093/FN748-8-133-1.jpg?v=638386740288270000",
-        "https://artwalk.vteximg.com.br/arquivos/ids/474094/FN748-8-133-2.jpg?v=638386740389100000",
-        "https://artwalk.vteximg.com.br/arquivos/ids/474095/FN748-8-133-3.jpg?v=638386740468700000",
-        "https://artwalk.vteximg.com.br/arquivos/ids/474096/FN748-8-133-4.jpg?v=638386740575300000"
-      ],
-      "variantes": [
-        {
-          "t": "42",
-          "p": 599.99,
-          "c": 849.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "43",
-          "p": 599.99,
-          "c": 849.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "44",
-          "p": 599.99,
-          "c": 849.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "45",
-          "p": 599.99,
-          "c": 849.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "38",
-          "p": 599.99,
-          "c": 849.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "39",
-          "p": 599.99,
-          "c": 849.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "40",
-          "p": 599.99,
-          "c": 849.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "41",
-          "p": 599.99,
-          "c": 849.99,
-          "x": null,
-          "a": false
-        }
-      ]
-    },
-    {
       "id": "2033284",
       "titulo": "Tênis Nike Air Max 1 Masculino",
       "url": "https://www.artwalk.com.br/tenis-nike-air-max-1-masculino-fq804-8-133/p",
@@ -20458,8 +22542,8 @@
         },
         {
           "t": "44",
-          "p": 539.99,
-          "c": 799.99,
+          "p": 800.0,
+          "c": 800.0,
           "x": null,
           "a": false
         },
@@ -20479,8 +22563,8 @@
         },
         {
           "t": "38",
-          "p": 800.0,
-          "c": 800.0,
+          "p": 539.99,
+          "c": 799.99,
           "x": null,
           "a": false
         },
@@ -20641,6 +22725,79 @@
           "t": "45",
           "p": 399.99,
           "c": 1299.99,
+          "x": null,
+          "a": false
+        }
+      ]
+    },
+    {
+      "id": "2033503",
+      "titulo": "Tênis Nike Dunk Low Retro Masculino",
+      "url": "https://www.artwalk.com.br/tenis-nike-dunk-low-retro-masculino-dv083-1-107/p",
+      "ref": "DV083-1-107",
+      "tipo": "/Tênis/Masculino/Nike/ Tênis",
+      "tags": [],
+      "publicado": "2022-12-09T00:00:00Z",
+      "imagens": [
+        "https://artwalk.vteximg.com.br/arquivos/ids/480754/DV083-1-107-1.jpg?v=638448077646930000",
+        "https://artwalk.vteximg.com.br/arquivos/ids/480755/DV083-1-107-2.jpg?v=638448077939170000",
+        "https://artwalk.vteximg.com.br/arquivos/ids/480756/DV083-1-107-3.jpg?v=638448078109130000",
+        "https://artwalk.vteximg.com.br/arquivos/ids/480757/DV083-1-107-4.jpg?v=638448078199270000"
+      ],
+      "variantes": [
+        {
+          "t": "38",
+          "p": 449.99,
+          "c": 899.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "39",
+          "p": 449.99,
+          "c": 899.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "40",
+          "p": 449.99,
+          "c": 899.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "41",
+          "p": 449.99,
+          "c": 899.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "42",
+          "p": 449.99,
+          "c": 899.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "43",
+          "p": 449.99,
+          "c": 899.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "44",
+          "p": 449.99,
+          "c": 899.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "45",
+          "p": 449.99,
+          "c": 899.99,
           "x": null,
           "a": false
         }
@@ -22167,142 +24324,6 @@
       ]
     },
     {
-      "id": "2034739",
-      "titulo": "Tênis Nike Dunk Low Retro Masculino",
-      "url": "https://www.artwalk.com.br/tenis-nike-dunk-low-retro-masculino-dv083-3-103/p",
-      "ref": "DV083-3-103",
-      "tipo": "/Tênis/Masculino/Nike/ Tênis",
-      "tags": [],
-      "publicado": "2023-06-29T00:00:00Z",
-      "imagens": [
-        "https://artwalk.vteximg.com.br/arquivos/ids/523532/DV083-3-103-1-800x1000.jpg?v=638513780162270000",
-        "https://artwalk.vteximg.com.br/arquivos/ids/523614/DV083-3-103-2-800x1000.jpg?v=638513780669170000",
-        "https://artwalk.vteximg.com.br/arquivos/ids/523696/DV083-3-103-3-800x1000.jpg?v=638513781069770000",
-        "https://artwalk.vteximg.com.br/arquivos/ids/523778/DV083-3-103-4-800x1000.jpg?v=638513781420730000"
-      ],
-      "variantes": [
-        {
-          "t": "37",
-          "p": 599.99,
-          "c": 899.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "37.5",
-          "p": 599.99,
-          "c": 899.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "38",
-          "p": 599.99,
-          "c": 899.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "39",
-          "p": 599.99,
-          "c": 899.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "39.5",
-          "p": 599.99,
-          "c": 899.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "40",
-          "p": 599.99,
-          "c": 899.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "40.5",
-          "p": 599.99,
-          "c": 899.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "41",
-          "p": 599.99,
-          "c": 899.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "42",
-          "p": 599.99,
-          "c": 899.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "42.5",
-          "p": 599.99,
-          "c": 899.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "43",
-          "p": 599.99,
-          "c": 899.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "43.5",
-          "p": 599.99,
-          "c": 899.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "44",
-          "p": 599.99,
-          "c": 899.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "45",
-          "p": 599.99,
-          "c": 899.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "46",
-          "p": 599.99,
-          "c": 899.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "47",
-          "p": 599.99,
-          "c": 899.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "48",
-          "p": 599.99,
-          "c": 899.99,
-          "x": null,
-          "a": false
-        }
-      ]
-    },
-    {
       "id": "2034749",
       "titulo": "Tênis Nike Air Max DN Masculino",
       "url": "https://www.artwalk.com.br/tenis-nike-air-max-masculino-dv333-7-003/p",
@@ -22768,142 +24789,6 @@
           "t": "51",
           "p": 799.99,
           "c": 1199.99,
-          "x": null,
-          "a": false
-        }
-      ]
-    },
-    {
-      "id": "2034768",
-      "titulo": "Tênis Nike Dunk Low Retro Se Masculino",
-      "url": "https://www.artwalk.com.br/tenis-nike-dunk-low-retro-se-masculino-fj418-8-001/p",
-      "ref": "FJ418-8-001",
-      "tipo": "/Tênis/Masculino/Nike/ Tênis",
-      "tags": [],
-      "publicado": "2023-12-06T00:00:00Z",
-      "imagens": [
-        "https://artwalk.vteximg.com.br/arquivos/ids/522008/FJ418-8-001-1-800x1000.jpg?v=638509560175200000",
-        "https://artwalk.vteximg.com.br/arquivos/ids/522113/FJ418-8-001-2-800x1000.jpg?v=638509561398670000",
-        "https://artwalk.vteximg.com.br/arquivos/ids/522218/FJ418-8-001-3-800x1000.jpg?v=638509562179030000",
-        "https://artwalk.vteximg.com.br/arquivos/ids/522323/FJ418-8-001-4-800x1000.jpg?v=638509562744530000"
-      ],
-      "variantes": [
-        {
-          "t": "37",
-          "p": 699.99,
-          "c": 999.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "37.5",
-          "p": 699.99,
-          "c": 999.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "38",
-          "p": 699.99,
-          "c": 999.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "39",
-          "p": 699.99,
-          "c": 999.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "39.5",
-          "p": 699.99,
-          "c": 999.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "40",
-          "p": 699.99,
-          "c": 999.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "40.5",
-          "p": 699.99,
-          "c": 999.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "41",
-          "p": 699.99,
-          "c": 999.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "42",
-          "p": 699.99,
-          "c": 999.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "42.5",
-          "p": 699.99,
-          "c": 999.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "43",
-          "p": 699.99,
-          "c": 999.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "43.5",
-          "p": 699.99,
-          "c": 999.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "44",
-          "p": 699.99,
-          "c": 999.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "45",
-          "p": 699.99,
-          "c": 999.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "46",
-          "p": 699.99,
-          "c": 999.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "47",
-          "p": 699.99,
-          "c": 999.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "48",
-          "p": 699.99,
-          "c": 999.99,
           "x": null,
           "a": false
         }
@@ -23558,313 +25443,6 @@
       ]
     },
     {
-      "id": "2034836",
-      "titulo": "Tênis Nike Dunk Low Retro Se Masculino",
-      "url": "https://www.artwalk.com.br/tenis-nike-dunk-low-retro-se-masculino-fz054-9-600/p",
-      "ref": "FZ054-9-600",
-      "tipo": "/Tênis/Masculino/Nike/ Tênis",
-      "tags": [],
-      "publicado": "2024-03-19T00:00:00Z",
-      "imagens": [
-        "https://artwalk.vteximg.com.br/arquivos/ids/529435/FZ054-9-600-1-800x1000.jpg?v=638537227081030000",
-        "https://artwalk.vteximg.com.br/arquivos/ids/529436/FZ054-9-600-2-800x1000.jpg?v=638537227180330000",
-        "https://artwalk.vteximg.com.br/arquivos/ids/529437/FZ054-9-600-3-800x1000.jpg?v=638537227272170000",
-        "https://artwalk.vteximg.com.br/arquivos/ids/529438/FZ054-9-600-4-800x1000.jpg?v=638537227472170000"
-      ],
-      "variantes": [
-        {
-          "t": "34",
-          "p": 449.99,
-          "c": 899.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "34.5",
-          "p": 449.99,
-          "c": 899.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "35",
-          "p": 449.99,
-          "c": 899.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "35.5",
-          "p": 449.99,
-          "c": 899.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "36",
-          "p": 449.99,
-          "c": 899.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "37",
-          "p": 449.99,
-          "c": 899.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "37.5",
-          "p": 449.99,
-          "c": 899.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "38",
-          "p": 449.99,
-          "c": 899.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "39",
-          "p": 449.99,
-          "c": 899.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "39.5",
-          "p": 449.99,
-          "c": 899.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "40",
-          "p": 449.99,
-          "c": 899.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "40.5",
-          "p": 449.99,
-          "c": 899.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "41",
-          "p": 449.99,
-          "c": 899.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "42",
-          "p": 449.99,
-          "c": 899.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "42.5",
-          "p": 449.99,
-          "c": 899.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "43",
-          "p": 449.99,
-          "c": 899.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "43.5",
-          "p": 449.99,
-          "c": 899.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "44",
-          "p": 449.99,
-          "c": 899.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "45",
-          "p": 449.99,
-          "c": 899.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "46",
-          "p": 449.99,
-          "c": 899.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "47",
-          "p": 449.99,
-          "c": 899.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "48",
-          "p": 449.99,
-          "c": 899.99,
-          "x": null,
-          "a": false
-        }
-      ]
-    },
-    {
-      "id": "2034837",
-      "titulo": "Tênis Nike Dunk Low Retro Se Masculino",
-      "url": "https://www.artwalk.com.br/tenis-nike-dunk-low-retro-se-masculino-hf287-4-001/p",
-      "ref": "HF287-4-001",
-      "tipo": "/Tênis/Masculino/Nike/ Tênis",
-      "tags": [],
-      "publicado": "2024-03-19T00:00:00Z",
-      "imagens": [
-        "https://artwalk.vteximg.com.br/arquivos/ids/529443/HF287-4-001-1-800x1000.jpg?v=638537237213100000",
-        "https://artwalk.vteximg.com.br/arquivos/ids/529444/HF287-4-001-2-800x1000.jpg?v=638537237322770000",
-        "https://artwalk.vteximg.com.br/arquivos/ids/529445/HF287-4-001-3-800x1000.jpg?v=638537237430230000",
-        "https://artwalk.vteximg.com.br/arquivos/ids/529446/HF287-4-001-4-800x1000.jpg?v=638537237607400000"
-      ],
-      "variantes": [
-        {
-          "t": "37",
-          "p": 449.99,
-          "c": 899.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "37.5",
-          "p": 449.99,
-          "c": 899.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "38",
-          "p": 449.99,
-          "c": 899.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "39",
-          "p": 449.99,
-          "c": 899.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "39.5",
-          "p": 449.99,
-          "c": 899.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "40",
-          "p": 449.99,
-          "c": 899.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "40.5",
-          "p": 449.99,
-          "c": 899.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "41",
-          "p": 449.99,
-          "c": 899.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "42",
-          "p": 449.99,
-          "c": 899.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "42.5",
-          "p": 449.99,
-          "c": 899.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "43",
-          "p": 449.99,
-          "c": 899.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "43.5",
-          "p": 449.99,
-          "c": 899.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "44",
-          "p": 449.99,
-          "c": 899.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "45",
-          "p": 449.99,
-          "c": 899.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "46",
-          "p": 449.99,
-          "c": 899.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "47",
-          "p": 449.99,
-          "c": 899.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "48",
-          "p": 449.99,
-          "c": 899.99,
-          "x": null,
-          "a": false
-        }
-      ]
-    },
-    {
       "id": "2034851",
       "titulo": "Tênis Nike Killshot 2 Masculino",
       "url": "https://www.artwalk.com.br/tenis-nike-killshot-2-masculino-hf426-1-299/p",
@@ -24392,6 +25970,142 @@
           "t": "PP",
           "p": 99.99,
           "c": 349.99,
+          "x": null,
+          "a": false
+        }
+      ]
+    },
+    {
+      "id": "2035608",
+      "titulo": "Tênis Nike Dunk Low Retro Masculino",
+      "url": "https://www.artwalk.com.br/tenis-nike-dunk-low-retro-masculino-dv083-3-105/p",
+      "ref": "DV083-3-105",
+      "tipo": "/Tênis/Masculino/Nike/ Tênis",
+      "tags": [],
+      "publicado": "2023-06-29T00:00:00Z",
+      "imagens": [
+        "https://artwalk.vteximg.com.br/arquivos/ids/529581/DV083-3-105-1-800x1000.jpg?v=638539757921870000",
+        "https://artwalk.vteximg.com.br/arquivos/ids/529727/DV083-3-105-2-800x1000.jpg?v=638539758594930000",
+        "https://artwalk.vteximg.com.br/arquivos/ids/529873/DV083-3-105-3-800x1000.jpg?v=638539759792500000",
+        "https://artwalk.vteximg.com.br/arquivos/ids/530012/DV083-3-105-4-800x1000.jpg?v=638539760471900000"
+      ],
+      "variantes": [
+        {
+          "t": "37",
+          "p": 449.99,
+          "c": 899.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "37.5",
+          "p": 449.99,
+          "c": 899.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "38",
+          "p": 449.99,
+          "c": 899.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "39",
+          "p": 449.99,
+          "c": 899.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "39.5",
+          "p": 449.99,
+          "c": 899.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "40",
+          "p": 449.99,
+          "c": 899.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "40.5",
+          "p": 449.99,
+          "c": 899.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "41",
+          "p": 449.99,
+          "c": 899.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "42",
+          "p": 449.99,
+          "c": 899.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "42.5",
+          "p": 449.99,
+          "c": 899.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "43",
+          "p": 449.99,
+          "c": 899.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "43.5",
+          "p": 449.99,
+          "c": 899.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "44",
+          "p": 449.99,
+          "c": 899.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "45",
+          "p": 449.99,
+          "c": 899.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "46",
+          "p": 449.99,
+          "c": 899.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "47",
+          "p": 449.99,
+          "c": 899.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "48",
+          "p": 449.99,
+          "c": 899.99,
           "x": null,
           "a": false
         }
@@ -25483,6 +27197,142 @@
       ]
     },
     {
+      "id": "2036498",
+      "titulo": "Tênis Nike Dunk Low Retro Masculino",
+      "url": "https://www.artwalk.com.br/tenis-nike-dunk-low-retro-masculino-dv083-1-111/p",
+      "ref": "DV083-1-111",
+      "tipo": "/Tênis/Masculino/Nike/ Tênis",
+      "tags": [],
+      "publicado": "2022-12-09T00:00:00Z",
+      "imagens": [
+        "https://artwalk.vteximg.com.br/arquivos/ids/546928/DV083-1-111-1-AW-800x1000.jpg?v=638608928003930000",
+        "https://artwalk.vteximg.com.br/arquivos/ids/547203/DV083-1-111-2-AW-800x1000.jpg?v=638738363446100000",
+        "https://artwalk.vteximg.com.br/arquivos/ids/547478/DV083-1-111-3-AW-800x1000.jpg?v=638738363446100000",
+        "https://artwalk.vteximg.com.br/arquivos/ids/547753/DV083-1-111-4-AW-800x1000.jpg?v=638738363446100000"
+      ],
+      "variantes": [
+        {
+          "t": "37",
+          "p": 899.99,
+          "c": 899.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "37.5",
+          "p": 899.99,
+          "c": 899.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "38",
+          "p": 899.99,
+          "c": 899.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "39",
+          "p": 899.99,
+          "c": 899.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "39.5",
+          "p": 899.99,
+          "c": 899.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "40",
+          "p": 899.99,
+          "c": 899.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "40.5",
+          "p": 899.99,
+          "c": 899.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "41",
+          "p": 899.99,
+          "c": 899.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "42",
+          "p": 899.99,
+          "c": 899.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "42.5",
+          "p": 899.99,
+          "c": 899.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "43",
+          "p": 899.99,
+          "c": 899.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "43.5",
+          "p": 899.99,
+          "c": 899.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "44",
+          "p": 899.99,
+          "c": 899.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "45",
+          "p": 899.99,
+          "c": 899.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "46",
+          "p": 899.99,
+          "c": 899.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "47",
+          "p": 899.99,
+          "c": 899.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "48",
+          "p": 899.99,
+          "c": 899.99,
+          "x": null,
+          "a": false
+        }
+      ]
+    },
+    {
       "id": "2036499",
       "titulo": "Tênis Nike Dunk Low Retro Masculino",
       "url": "https://www.artwalk.com.br/tenis-nike-dunk-low-retro-masculino-dv083-3-106/p",
@@ -25593,6 +27443,142 @@
           "p": 539.99,
           "c": 899.99,
           "x": 539.99,
+          "a": false
+        },
+        {
+          "t": "42.5",
+          "p": 539.99,
+          "c": 899.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "43",
+          "p": 539.99,
+          "c": 899.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "43.5",
+          "p": 539.99,
+          "c": 899.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "44",
+          "p": 539.99,
+          "c": 899.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "45",
+          "p": 539.99,
+          "c": 899.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "46",
+          "p": 539.99,
+          "c": 899.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "47",
+          "p": 539.99,
+          "c": 899.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "48",
+          "p": 539.99,
+          "c": 899.99,
+          "x": null,
+          "a": false
+        }
+      ]
+    },
+    {
+      "id": "2036500",
+      "titulo": "Tênis Nike Dunk Low Retro Masculino",
+      "url": "https://www.artwalk.com.br/tenis-nike-dunk-low-retro-masculino-dv083-3-108/p",
+      "ref": "DV083-3-108",
+      "tipo": "/Tênis/Masculino/Nike/ Tênis",
+      "tags": [],
+      "publicado": "2023-06-29T00:00:00Z",
+      "imagens": [
+        "https://artwalk.vteximg.com.br/arquivos/ids/546945/DV083-3-108-1-AW-800x1000.jpg?v=638608928074730000",
+        "https://artwalk.vteximg.com.br/arquivos/ids/547220/DV083-3-108-2-AW-800x1000.jpg?v=638738362705470000",
+        "https://artwalk.vteximg.com.br/arquivos/ids/547495/DV083-3-108-3-AW-800x1000.jpg?v=638738362705630000",
+        "https://artwalk.vteximg.com.br/arquivos/ids/547770/DV083-3-108-4-AW-800x1000.jpg?v=638738362705630000"
+      ],
+      "variantes": [
+        {
+          "t": "37",
+          "p": 539.99,
+          "c": 899.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "37.5",
+          "p": 539.99,
+          "c": 899.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "38",
+          "p": 539.99,
+          "c": 899.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "39",
+          "p": 539.99,
+          "c": 899.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "39.5",
+          "p": 539.99,
+          "c": 899.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "40",
+          "p": 539.99,
+          "c": 899.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "40.5",
+          "p": 539.99,
+          "c": 899.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "41",
+          "p": 539.99,
+          "c": 899.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "42",
+          "p": 539.99,
+          "c": 899.99,
+          "x": null,
           "a": false
         },
         {
@@ -25783,142 +27769,6 @@
         {
           "t": "48",
           "p": 359.99,
-          "c": 899.99,
-          "x": null,
-          "a": false
-        }
-      ]
-    },
-    {
-      "id": "2036502",
-      "titulo": "Tênis Nike Dunk Low Retro Masculino",
-      "url": "https://www.artwalk.com.br/tenis-nike-dunk-low-retro-masculino-dv083-3-601/p",
-      "ref": "DV083-3-601",
-      "tipo": "/Tênis/Masculino/Nike/ Tênis",
-      "tags": [],
-      "publicado": "2023-06-29T00:00:00Z",
-      "imagens": [
-        "https://artwalk.vteximg.com.br/arquivos/ids/560101/DV083-3-601-1-AW-800x1000.jpg?v=638738362216130000",
-        "https://artwalk.vteximg.com.br/arquivos/ids/560102/DV083-3-601-2-AW-800x1000.jpg?v=638738362216130000",
-        "https://artwalk.vteximg.com.br/arquivos/ids/560103/DV083-3-601-3-AW-800x1000.jpg?v=638738362216300000",
-        "https://artwalk.vteximg.com.br/arquivos/ids/560104/DV083-3-601-4-AW-800x1000.jpg?v=638738362216300000"
-      ],
-      "variantes": [
-        {
-          "t": "37",
-          "p": 449.99,
-          "c": 899.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "37.5",
-          "p": 449.99,
-          "c": 899.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "38",
-          "p": 449.99,
-          "c": 899.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "39",
-          "p": 449.99,
-          "c": 899.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "39.5",
-          "p": 449.99,
-          "c": 899.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "40",
-          "p": 449.99,
-          "c": 899.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "40.5",
-          "p": 449.99,
-          "c": 899.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "41",
-          "p": 449.99,
-          "c": 899.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "42",
-          "p": 449.99,
-          "c": 899.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "42.5",
-          "p": 449.99,
-          "c": 899.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "43",
-          "p": 449.99,
-          "c": 899.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "43.5",
-          "p": 449.99,
-          "c": 899.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "44",
-          "p": 449.99,
-          "c": 899.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "45",
-          "p": 449.99,
-          "c": 899.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "46",
-          "p": 449.99,
-          "c": 899.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "47",
-          "p": 449.99,
-          "c": 899.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "48",
-          "p": 449.99,
           "c": 899.99,
           "x": null,
           "a": false
@@ -28314,142 +30164,6 @@
       ]
     },
     {
-      "id": "2036626",
-      "titulo": "Tênis Nike Dunk Low Se Masculino",
-      "url": "https://www.artwalk.com.br/tenis-nike-dunk-low-se-masculino-hq151-9-031/p",
-      "ref": "HQ151-9-031",
-      "tipo": "/Tênis/Masculino/Nike/ Tênis",
-      "tags": [],
-      "publicado": "2024-07-11T00:00:00Z",
-      "imagens": [
-        "https://artwalk.vteximg.com.br/arquivos/ids/575221/HQ151-9-031-1-AW-800x1000.jpg?v=638782463306270000",
-        "https://artwalk.vteximg.com.br/arquivos/ids/575222/HQ151-9-031-5-AW-800x1000.jpg?v=638782463542100000",
-        "https://artwalk.vteximg.com.br/arquivos/ids/575223/HQ151-9-031-3-AW-800x1000.jpg?v=638782463743970000",
-        "https://artwalk.vteximg.com.br/arquivos/ids/575224/HQ151-9-031-4-AW-800x1000.jpg?v=638782464103500000"
-      ],
-      "variantes": [
-        {
-          "t": "37",
-          "p": 449.99,
-          "c": 999.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "37.5",
-          "p": 449.99,
-          "c": 999.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "38",
-          "p": 449.99,
-          "c": 999.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "39",
-          "p": 449.99,
-          "c": 999.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "39.5",
-          "p": 449.99,
-          "c": 999.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "40",
-          "p": 449.99,
-          "c": 999.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "40.5",
-          "p": 449.99,
-          "c": 999.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "41",
-          "p": 449.99,
-          "c": 999.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "42",
-          "p": 449.99,
-          "c": 999.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "42.5",
-          "p": 449.99,
-          "c": 999.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "43",
-          "p": 449.99,
-          "c": 999.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "43.5",
-          "p": 449.99,
-          "c": 999.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "44",
-          "p": 449.99,
-          "c": 999.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "45",
-          "p": 449.99,
-          "c": 999.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "46",
-          "p": 449.99,
-          "c": 999.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "47",
-          "p": 449.99,
-          "c": 999.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "48",
-          "p": 449.99,
-          "c": 999.99,
-          "x": null,
-          "a": false
-        }
-      ]
-    },
-    {
       "id": "2036646",
       "titulo": "Camiseta Nike Max 90 Masculina",
       "url": "https://www.artwalk.com.br/camiseta-nike-max-90-masculina-fz538-5-503/p",
@@ -29157,8 +30871,8 @@
       "variantes": [
         {
           "t": "37",
-          "p": 800.0,
-          "c": 800.0,
+          "p": 799.99,
+          "c": 799.99,
           "x": null,
           "a": false
         },
@@ -29220,8 +30934,8 @@
         },
         {
           "t": "42.5.",
-          "p": 799.99,
-          "c": 799.99,
+          "p": 800.0,
+          "c": 800.0,
           "x": null,
           "a": false
         },
@@ -29248,8 +30962,8 @@
         },
         {
           "t": "45",
-          "p": 800.0,
-          "c": 800.0,
+          "p": 799.99,
+          "c": 799.99,
           "x": null,
           "a": false
         },
@@ -29871,348 +31585,6 @@
           "t": "48",
           "p": 399.99,
           "c": 649.99,
-          "x": null,
-          "a": false
-        }
-      ]
-    },
-    {
-      "id": "2038257",
-      "titulo": "Tênis Nike Dunk Low Retro Masculino",
-      "url": "https://www.artwalk.com.br/tenis-nike-dunk-low-retro-masculino-dv083-3-113/p",
-      "ref": "DV083-3-113",
-      "tipo": "/Tênis/Masculino/Nike/ Tênis",
-      "tags": [],
-      "publicado": "2023-06-29T00:00:00Z",
-      "imagens": [
-        "https://artwalk.vteximg.com.br/arquivos/ids/570918/DV083-3-113-1-AW-800x1000.jpg?v=638696067474200000",
-        "https://artwalk.vteximg.com.br/arquivos/ids/570919/DV083-3-113-2-AW-800x1000.jpg?v=638696068728500000",
-        "https://artwalk.vteximg.com.br/arquivos/ids/570920/DV083-3-113-3-AW-800x1000.jpg?v=638696068907570000",
-        "https://artwalk.vteximg.com.br/arquivos/ids/570921/DV083-3-113-4-AW-800x1000.jpg?v=638696069410770000"
-      ],
-      "variantes": [
-        {
-          "t": "34",
-          "p": 449.99,
-          "c": 899.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "34.5",
-          "p": 449.99,
-          "c": 899.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "35",
-          "p": 449.99,
-          "c": 899.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "35.5",
-          "p": 449.99,
-          "c": 899.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "36",
-          "p": 449.99,
-          "c": 899.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "37",
-          "p": 449.99,
-          "c": 899.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "37.5",
-          "p": 449.99,
-          "c": 899.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "38",
-          "p": 449.99,
-          "c": 899.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "39",
-          "p": 449.99,
-          "c": 899.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "39.5",
-          "p": 449.99,
-          "c": 899.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "40",
-          "p": 449.99,
-          "c": 899.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "40.5",
-          "p": 449.99,
-          "c": 899.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "41",
-          "p": 449.99,
-          "c": 899.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "42",
-          "p": 449.99,
-          "c": 899.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "42.5",
-          "p": 449.99,
-          "c": 899.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "43",
-          "p": 449.99,
-          "c": 899.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "43.5",
-          "p": 449.99,
-          "c": 899.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "44",
-          "p": 449.99,
-          "c": 899.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "45",
-          "p": 449.99,
-          "c": 899.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "46",
-          "p": 449.99,
-          "c": 899.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "47",
-          "p": 449.99,
-          "c": 899.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "48",
-          "p": 449.99,
-          "c": 899.99,
-          "x": null,
-          "a": false
-        }
-      ]
-    },
-    {
-      "id": "2038258",
-      "titulo": "Tênis Nike Dunk Low Retro Masculino",
-      "url": "https://www.artwalk.com.br/tenis-nike-dunk-low-retro-masculino-dv083-3-112/p",
-      "ref": "DV083-3-112",
-      "tipo": "/Tênis/Masculino/Nike/ Tênis",
-      "tags": [],
-      "publicado": "2023-06-29T00:00:00Z",
-      "imagens": [
-        "https://artwalk.vteximg.com.br/arquivos/ids/570814/DV083-3-112-1-AW-800x1000.jpg?v=638694449147670000",
-        "https://artwalk.vteximg.com.br/arquivos/ids/570815/DV083-3-112-2-AW-800x1000.jpg?v=638694449237070000",
-        "https://artwalk.vteximg.com.br/arquivos/ids/570816/DV083-3-112-3-AW-800x1000.jpg?v=638694449580000000",
-        "https://artwalk.vteximg.com.br/arquivos/ids/570817/DV083-3-112-4-AW-800x1000.jpg?v=638694449695000000"
-      ],
-      "variantes": [
-        {
-          "t": "34",
-          "p": 449.99,
-          "c": 899.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "34.5",
-          "p": 449.99,
-          "c": 899.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "35",
-          "p": 449.99,
-          "c": 899.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "35.5",
-          "p": 449.99,
-          "c": 899.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "36",
-          "p": 449.99,
-          "c": 899.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "37",
-          "p": 449.99,
-          "c": 899.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "37.5",
-          "p": 449.99,
-          "c": 899.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "38",
-          "p": 449.99,
-          "c": 899.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "39",
-          "p": 449.99,
-          "c": 899.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "39.5",
-          "p": 449.99,
-          "c": 899.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "40",
-          "p": 449.99,
-          "c": 899.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "40.5",
-          "p": 449.99,
-          "c": 899.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "41",
-          "p": 449.99,
-          "c": 899.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "42",
-          "p": 449.99,
-          "c": 899.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "42.5",
-          "p": 449.99,
-          "c": 899.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "43",
-          "p": 449.99,
-          "c": 899.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "43.5",
-          "p": 449.99,
-          "c": 899.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "44",
-          "p": 449.99,
-          "c": 899.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "45",
-          "p": 449.99,
-          "c": 899.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "46",
-          "p": 449.99,
-          "c": 899.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "47",
-          "p": 449.99,
-          "c": 899.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "48",
-          "p": 449.99,
-          "c": 899.99,
           "x": null,
           "a": false
         }
@@ -31540,6 +32912,278 @@
       ]
     },
     {
+      "id": "2038310",
+      "titulo": "Tênis Nike Dunk Low Retro Se Masculino",
+      "url": "https://www.artwalk.com.br/tenis-nike-dunk-low-retro-se-masculino-hq193-1-400/p",
+      "ref": "HQ193-1-400",
+      "tipo": "/Tênis/Masculino/Nike/ Tênis",
+      "tags": [],
+      "publicado": "2024-10-03T00:00:00Z",
+      "imagens": [
+        "https://artwalk.vteximg.com.br/arquivos/ids/563364/HQ193-1-400-1-AW-800x1000.jpg?v=638663487875770000",
+        "https://artwalk.vteximg.com.br/arquivos/ids/563572/HQ193-1-400-2-AW-800x1000.jpg?v=638663489194830000",
+        "https://artwalk.vteximg.com.br/arquivos/ids/563780/HQ193-1-400-3-AW-800x1000.jpg?v=638663490253070000",
+        "https://artwalk.vteximg.com.br/arquivos/ids/563988/HQ193-1-400-4-AW-800x1000.jpg?v=638663491214270000"
+      ],
+      "variantes": [
+        {
+          "t": "37",
+          "p": 499.99,
+          "c": 999.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "37.5",
+          "p": 499.99,
+          "c": 999.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "38",
+          "p": 499.99,
+          "c": 999.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "39",
+          "p": 499.99,
+          "c": 999.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "39.5",
+          "p": 499.99,
+          "c": 999.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "40",
+          "p": 499.99,
+          "c": 999.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "40.5",
+          "p": 499.99,
+          "c": 999.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "41",
+          "p": 499.99,
+          "c": 999.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "42",
+          "p": 499.99,
+          "c": 999.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "42.5",
+          "p": 499.99,
+          "c": 999.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "43",
+          "p": 499.99,
+          "c": 999.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "43.5",
+          "p": 499.99,
+          "c": 999.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "44",
+          "p": 499.99,
+          "c": 999.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "45",
+          "p": 499.99,
+          "c": 999.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "46",
+          "p": 499.99,
+          "c": 999.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "47",
+          "p": 499.99,
+          "c": 999.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "48",
+          "p": 499.99,
+          "c": 999.99,
+          "x": null,
+          "a": false
+        }
+      ]
+    },
+    {
+      "id": "2038311",
+      "titulo": "Tênis Nike Dunk Low Retro Se Masculino",
+      "url": "https://www.artwalk.com.br/tenis-nike-dunk-low-retro-se-masculino-hq193-1-300/p",
+      "ref": "HQ193-1-300",
+      "tipo": "/Tênis/Masculino/Nike/ Tênis",
+      "tags": [],
+      "publicado": "2024-10-03T00:00:00Z",
+      "imagens": [
+        "https://artwalk.vteximg.com.br/arquivos/ids/563344/HQ193-1-300-1-AW-800x1000.jpg?v=638663487804170000",
+        "https://artwalk.vteximg.com.br/arquivos/ids/563552/HQ193-1-300-2-AW-800x1000.jpg?v=638663489110670000",
+        "https://artwalk.vteximg.com.br/arquivos/ids/563760/HQ193-1-300-3-AW-800x1000.jpg?v=638663490178300000",
+        "https://artwalk.vteximg.com.br/arquivos/ids/563968/HQ193-1-300-4-AW-800x1000.jpg?v=638663491128470000"
+      ],
+      "variantes": [
+        {
+          "t": "37",
+          "p": 559.99,
+          "c": 999.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "37.5",
+          "p": 559.99,
+          "c": 999.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "38",
+          "p": 559.99,
+          "c": 999.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "39",
+          "p": 559.99,
+          "c": 999.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "39.5",
+          "p": 559.99,
+          "c": 999.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "40",
+          "p": 559.99,
+          "c": 999.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "40.5",
+          "p": 559.99,
+          "c": 999.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "41",
+          "p": 559.99,
+          "c": 999.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "42",
+          "p": 559.99,
+          "c": 999.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "42.5",
+          "p": 559.99,
+          "c": 999.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "43",
+          "p": 559.99,
+          "c": 999.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "43.5",
+          "p": 559.99,
+          "c": 999.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "44",
+          "p": 559.99,
+          "c": 999.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "45",
+          "p": 559.99,
+          "c": 999.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "46",
+          "p": 559.99,
+          "c": 999.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "47",
+          "p": 559.99,
+          "c": 999.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "48",
+          "p": 559.99,
+          "c": 999.99,
+          "x": null,
+          "a": false
+        }
+      ]
+    },
+    {
       "id": "2038314",
       "titulo": "Tênis Nike Dunk Low Masculino",
       "url": "https://www.artwalk.com.br/tenis-nike-dunk-low-masculino-hq348-3-104/p",
@@ -32562,6 +34206,177 @@
       ]
     },
     {
+      "id": "2038376",
+      "titulo": "Tênis Nike Dunk Low Retro Masculino",
+      "url": "https://www.artwalk.com.br/tenis-nike-dunk-low-retro-masculino-dv083-3-114/p",
+      "ref": "DV083-3-114",
+      "tipo": "/Tênis/Masculino/Nike/ Tênis",
+      "tags": [],
+      "publicado": "2023-06-29T00:00:00Z",
+      "imagens": [
+        "https://artwalk.vteximg.com.br/arquivos/ids/580012/DV083-3-114-1-AW-800x1000.jpg?v=638862864415700000",
+        "https://artwalk.vteximg.com.br/arquivos/ids/580013/DV083-3-114-2-AW-800x1000.jpg?v=638862864415700000",
+        "https://artwalk.vteximg.com.br/arquivos/ids/580014/DV083-3-114-3-AW-800x1000.jpg?v=638862864415700000",
+        "https://artwalk.vteximg.com.br/arquivos/ids/580015/DV083-3-114-4-AW-800x1000.jpg?v=638862864415700000"
+      ],
+      "variantes": [
+        {
+          "t": "34",
+          "p": 479.99,
+          "c": 899.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "34.5",
+          "p": 479.99,
+          "c": 899.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "35",
+          "p": 479.99,
+          "c": 899.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "35.5",
+          "p": 479.99,
+          "c": 899.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "36",
+          "p": 479.99,
+          "c": 899.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "37",
+          "p": 479.99,
+          "c": 899.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "37.5",
+          "p": 479.99,
+          "c": 899.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "38",
+          "p": 479.99,
+          "c": 899.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "39",
+          "p": 479.99,
+          "c": 899.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "39.5",
+          "p": 479.99,
+          "c": 899.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "40",
+          "p": 479.99,
+          "c": 899.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "40.5",
+          "p": 479.99,
+          "c": 899.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "41",
+          "p": 479.99,
+          "c": 899.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "42",
+          "p": 479.99,
+          "c": 899.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "42.5",
+          "p": 479.99,
+          "c": 899.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "43",
+          "p": 479.99,
+          "c": 899.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "43.5",
+          "p": 479.99,
+          "c": 899.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "44",
+          "p": 479.99,
+          "c": 899.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "45",
+          "p": 479.99,
+          "c": 899.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "46",
+          "p": 479.99,
+          "c": 899.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "47",
+          "p": 479.99,
+          "c": 899.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "48",
+          "p": 479.99,
+          "c": 899.99,
+          "x": null,
+          "a": false
+        }
+      ]
+    },
+    {
       "id": "2038377",
       "titulo": "Tênis Nike Dunk Low Retro Masculino",
       "url": "https://www.artwalk.com.br/tenis-nike-dunk-low-retro-masculino-dv083-3-111/p",
@@ -33284,6 +35099,142 @@
       ]
     },
     {
+      "id": "2038550",
+      "titulo": "Tênis Nike Dunk Low Retro Se Masculino",
+      "url": "https://www.artwalk.com.br/tenis-nike-dunk-low-retro-se-masculino-fq824-9-102/p",
+      "ref": "FQ824-9-102",
+      "tipo": "/Tênis/Masculino/Nike/ Tênis",
+      "tags": [],
+      "publicado": "2024-07-11T00:00:00Z",
+      "imagens": [
+        "https://artwalk.vteximg.com.br/arquivos/ids/568848/FQ824-9-102-1-AW-800x1000.jpg?v=638681384463400000",
+        "https://artwalk.vteximg.com.br/arquivos/ids/568849/FQ824-9-102-2-AW-800x1000.jpg?v=638681384721470000",
+        "https://artwalk.vteximg.com.br/arquivos/ids/568850/FQ824-9-102-3-AW-800x1000.jpg?v=638681384819670000",
+        "https://artwalk.vteximg.com.br/arquivos/ids/568851/FQ824-9-102-4-AW-800x1000.jpg?v=638681384924130000"
+      ],
+      "variantes": [
+        {
+          "t": "37",
+          "p": 519.99,
+          "c": 899.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "37.5",
+          "p": 519.99,
+          "c": 899.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "38",
+          "p": 519.99,
+          "c": 899.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "39",
+          "p": 519.99,
+          "c": 899.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "39.5",
+          "p": 519.99,
+          "c": 899.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "40",
+          "p": 519.99,
+          "c": 899.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "40.5",
+          "p": 519.99,
+          "c": 899.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "41",
+          "p": 519.99,
+          "c": 899.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "42",
+          "p": 519.99,
+          "c": 899.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "42.5",
+          "p": 519.99,
+          "c": 899.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "43",
+          "p": 519.99,
+          "c": 899.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "43.5",
+          "p": 519.99,
+          "c": 899.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "44",
+          "p": 519.99,
+          "c": 899.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "45",
+          "p": 519.99,
+          "c": 899.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "46",
+          "p": 519.99,
+          "c": 899.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "47",
+          "p": 519.99,
+          "c": 899.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "48",
+          "p": 519.99,
+          "c": 899.99,
+          "x": null,
+          "a": false
+        }
+      ]
+    },
+    {
       "id": "2038551",
       "titulo": "Tênis Nike Air Force 1 07 Masculino",
       "url": "https://www.artwalk.com.br/tenis-nike-air-force-1-07-masculino-fj414-6-001/p",
@@ -33758,142 +35709,6 @@
       ]
     },
     {
-      "id": "2038558",
-      "titulo": "Tênis Nike Dunk Low Retro Se Masculino",
-      "url": "https://www.artwalk.com.br/tenis-nike-dunk-low-retro-se-masculino-hq193-2-001/p",
-      "ref": "HQ193-2-001",
-      "tipo": "/Tênis/Masculino/Nike/ Tênis",
-      "tags": [],
-      "publicado": "2024-10-17T00:00:00Z",
-      "imagens": [
-        "https://artwalk.vteximg.com.br/arquivos/ids/571477/HQ193-2-001-1-AW-800x1000.jpg?v=638703032739630000",
-        "https://artwalk.vteximg.com.br/arquivos/ids/571478/HQ193-2-001-2-AW-800x1000.jpg?v=638703033650100000",
-        "https://artwalk.vteximg.com.br/arquivos/ids/571479/HQ193-2-001-3-AW-800x1000.jpg?v=638703033864900000",
-        "https://artwalk.vteximg.com.br/arquivos/ids/571480/HQ193-2-001-4-AW-800x1000.jpg?v=638703034052270000"
-      ],
-      "variantes": [
-        {
-          "t": "37",
-          "p": 449.99,
-          "c": 899.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "37.5",
-          "p": 449.99,
-          "c": 899.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "38",
-          "p": 449.99,
-          "c": 899.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "39",
-          "p": 449.99,
-          "c": 899.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "39.5",
-          "p": 449.99,
-          "c": 899.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "40",
-          "p": 449.99,
-          "c": 899.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "40.5",
-          "p": 449.99,
-          "c": 899.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "41",
-          "p": 449.99,
-          "c": 899.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "42",
-          "p": 449.99,
-          "c": 899.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "42.5",
-          "p": 449.99,
-          "c": 899.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "43",
-          "p": 449.99,
-          "c": 899.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "43.5",
-          "p": 449.99,
-          "c": 899.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "44",
-          "p": 449.99,
-          "c": 899.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "45",
-          "p": 449.99,
-          "c": 899.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "46",
-          "p": 449.99,
-          "c": 899.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "47",
-          "p": 449.99,
-          "c": 899.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "48",
-          "p": 449.99,
-          "c": 899.99,
-          "x": null,
-          "a": false
-        }
-      ]
-    },
-    {
       "id": "2038559",
       "titulo": "Tênis Nike Dunk Low Retro Se Masculino",
       "url": "https://www.artwalk.com.br/tenis-nike-dunk-low-retro-se-masculino-hq193-2-700/p",
@@ -34022,149 +35837,6 @@
         },
         {
           "t": "48",
-          "p": 449.99,
-          "c": 899.99,
-          "x": null,
-          "a": false
-        }
-      ]
-    },
-    {
-      "id": "2038570",
-      "titulo": "Tênis Nike Dunk Low Retro Masculino",
-      "url": "https://www.artwalk.com.br/tenis-nike-dunk-low-retro-masculino-dv083-3-115/p",
-      "ref": "DV083-3-115",
-      "tipo": "/Tênis/Masculino/Nike/ Tênis",
-      "tags": [],
-      "publicado": "2023-06-29T00:00:00Z",
-      "imagens": [
-        "https://artwalk.vteximg.com.br/arquivos/ids/573169/DV083-3-115-1-AW-800x1000.jpg?v=638748038625570000",
-        "https://artwalk.vteximg.com.br/arquivos/ids/573170/DV083-3-115-2-AW-800x1000.jpg?v=638748039015630000",
-        "https://artwalk.vteximg.com.br/arquivos/ids/573171/DV083-3-115-3-AW-800x1000.jpg?v=638748039239600000",
-        "https://artwalk.vteximg.com.br/arquivos/ids/573172/DV083-3-115-4-AW-800x1000.jpg?v=638748039634570000"
-      ],
-      "variantes": [
-        {
-          "t": "34",
-          "p": 449.99,
-          "c": 899.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "34.5",
-          "p": 449.99,
-          "c": 899.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "35",
-          "p": 449.99,
-          "c": 899.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "35.5",
-          "p": 449.99,
-          "c": 899.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "36",
-          "p": 449.99,
-          "c": 899.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "37",
-          "p": 449.99,
-          "c": 899.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "37.5",
-          "p": 449.99,
-          "c": 899.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "38",
-          "p": 449.99,
-          "c": 899.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "39",
-          "p": 449.99,
-          "c": 899.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "39.5",
-          "p": 449.99,
-          "c": 899.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "40",
-          "p": 449.99,
-          "c": 899.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "40.5",
-          "p": 449.99,
-          "c": 899.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "41",
-          "p": 449.99,
-          "c": 899.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "42",
-          "p": 449.99,
-          "c": 899.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "42.5",
-          "p": 449.99,
-          "c": 899.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "43",
-          "p": 449.99,
-          "c": 899.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "43.5",
-          "p": 449.99,
-          "c": 899.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "44",
           "p": 449.99,
           "c": 899.99,
           "x": null,
@@ -35347,72 +37019,6 @@
       ]
     },
     {
-      "id": "2040324",
-      "titulo": "Tênis Nike Dunk Low Retro Se Masculino",
-      "url": "https://www.artwalk.com.br/tenis-nike-dunk-low-retro-se-masculino-fq824-9-001/p",
-      "ref": "FQ824-9-001",
-      "tipo": "/Tênis/Masculino/Nike/ Tênis",
-      "tags": [],
-      "publicado": "2024-07-11T00:00:00Z",
-      "imagens": [
-        "https://artwalk.vteximg.com.br/arquivos/ids/572633/FQ824-9-001-1-AW-800x1000.jpg?v=638738413727930000",
-        "https://artwalk.vteximg.com.br/arquivos/ids/572634/FQ824-9-001-2-AW-800x1000.jpg?v=638738413825730000",
-        "https://artwalk.vteximg.com.br/arquivos/ids/572635/FQ824-9-001-3-AW-800x1000.jpg?v=638738413930700000",
-        "https://artwalk.vteximg.com.br/arquivos/ids/572636/FQ824-9-001-4-AW-800x1000.jpg?v=638738414078300000"
-      ],
-      "variantes": [
-        {
-          "t": "38",
-          "p": 599.99,
-          "c": 899.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "39",
-          "p": 599.99,
-          "c": 899.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "40",
-          "p": 599.99,
-          "c": 899.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "41",
-          "p": 599.99,
-          "c": 899.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "42",
-          "p": 599.99,
-          "c": 899.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "43",
-          "p": 599.99,
-          "c": 899.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "44",
-          "p": 599.99,
-          "c": 899.99,
-          "x": null,
-          "a": false
-        }
-      ]
-    },
-    {
       "id": "2040325",
       "titulo": "Tênis Nike Dunk Low Retro Se Masculino",
       "url": "https://www.artwalk.com.br/tenis-nike-dunk-low-retro-se-masculino-fq824-9-002/p",
@@ -35751,72 +37357,6 @@
           "t": "43",
           "p": 559.99,
           "c": 799.99,
-          "x": null,
-          "a": false
-        }
-      ]
-    },
-    {
-      "id": "2040345",
-      "titulo": "Tênis Nike Dunk Low Retro Se Masculino",
-      "url": "https://www.artwalk.com.br/tenis-nike-dunk-low-retro-se-masculino-hf314-1-200/p",
-      "ref": "HF314-1-200",
-      "tipo": "/Tênis/Masculino/Nike/ Tênis",
-      "tags": [],
-      "publicado": "2024-12-24T00:00:00Z",
-      "imagens": [
-        "https://artwalk.vteximg.com.br/arquivos/ids/575722/HF314-1-200-1-AW-800x1000.jpg?v=638787793502970000",
-        "https://artwalk.vteximg.com.br/arquivos/ids/575723/HF314-1-200-2-AW-800x1000.jpg?v=638787793601430000",
-        "https://artwalk.vteximg.com.br/arquivos/ids/575724/HF314-1-200-3-AW-800x1000.jpg?v=638787793690000000",
-        "https://artwalk.vteximg.com.br/arquivos/ids/575725/HF314-1-200-4-AW-800x1000.jpg?v=638787793796000000"
-      ],
-      "variantes": [
-        {
-          "t": "38",
-          "p": 449.99,
-          "c": 899.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "39",
-          "p": 449.99,
-          "c": 899.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "40",
-          "p": 449.99,
-          "c": 899.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "41",
-          "p": 449.99,
-          "c": 899.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "42",
-          "p": 449.99,
-          "c": 899.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "43",
-          "p": 449.99,
-          "c": 899.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "44",
-          "p": 449.99,
-          "c": 899.99,
           "x": null,
           "a": false
         }
@@ -36911,7 +38451,7 @@
         },
         {
           "t": "44",
-          "p": 349.99,
+          "p": 399.99,
           "c": 599.99,
           "x": null,
           "a": false
@@ -39951,79 +41491,6 @@
       ]
     },
     {
-      "id": "2042163",
-      "titulo": "Tênis Nike Dunk Low Retro Masculino",
-      "url": "https://www.artwalk.com.br/tenis-nike-dunk-low-retro-masculino-hf544-1-001/p",
-      "ref": "HF544-1-001",
-      "tipo": "/Tênis/Masculino/Nike/ Tênis",
-      "tags": [],
-      "publicado": "2024-12-19T00:00:00Z",
-      "imagens": [
-        "https://artwalk.vteximg.com.br/arquivos/ids/576687/HF544-1-001-1-AW-800x1000.jpg?v=638809290075200000",
-        "https://artwalk.vteximg.com.br/arquivos/ids/576688/HF544-1-001-2-AW-800x1000.jpg?v=638809290216130000",
-        "https://artwalk.vteximg.com.br/arquivos/ids/576690/HF544-1-001-3-AW-800x1000.jpg?v=638809291055470000",
-        "https://artwalk.vteximg.com.br/arquivos/ids/576691/HF544-1-001-4-AW-800x1000.jpg?v=638809291195870000"
-      ],
-      "variantes": [
-        {
-          "t": "38",
-          "p": 629.99,
-          "c": 899.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "39",
-          "p": 629.99,
-          "c": 899.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "40",
-          "p": 629.99,
-          "c": 899.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "41",
-          "p": 629.99,
-          "c": 899.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "42",
-          "p": 629.99,
-          "c": 899.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "43",
-          "p": 629.99,
-          "c": 899.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "44",
-          "p": 629.99,
-          "c": 899.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "45",
-          "p": 629.99,
-          "c": 899.99,
-          "x": null,
-          "a": false
-        }
-      ]
-    },
-    {
       "id": "2042164",
       "titulo": "Tênis Nike Dunk Low Retro Masculino",
       "url": "https://www.artwalk.com.br/tenis-nike-dunk-low-retro-masculino-hf544-1-002/p",
@@ -40164,8 +41631,8 @@
           "t": "45",
           "p": 899.99,
           "c": 899.99,
-          "x": null,
-          "a": false
+          "x": 854.99,
+          "a": true
         },
         {
           "t": "46",
@@ -40257,79 +41724,6 @@
       ]
     },
     {
-      "id": "2042167",
-      "titulo": "Tênis Nike Dunk Low Retro Masculino",
-      "url": "https://www.artwalk.com.br/tenis-nike-dunk-low-retro-masculino-hf544-1-200/p",
-      "ref": "HF544-1-200",
-      "tipo": "/Tênis/Masculino/Nike/ Tênis",
-      "tags": [],
-      "publicado": "2024-12-19T00:00:00Z",
-      "imagens": [
-        "https://artwalk.vteximg.com.br/arquivos/ids/576938/HF544-1-200-1-AW-800x1000.jpg?v=638814457011800000",
-        "https://artwalk.vteximg.com.br/arquivos/ids/576939/HF544-1-200-2-AW-800x1000.jpg?v=638814457095730000",
-        "https://artwalk.vteximg.com.br/arquivos/ids/576940/HF544-1-200-3-AW-800x1000.jpg?v=638814457326030000",
-        "https://artwalk.vteximg.com.br/arquivos/ids/576941/HF544-1-200-4-AW-800x1000.jpg?v=638814457428330000"
-      ],
-      "variantes": [
-        {
-          "t": "38",
-          "p": 399.99,
-          "c": 899.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "39",
-          "p": 399.99,
-          "c": 899.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "40",
-          "p": 399.99,
-          "c": 899.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "41",
-          "p": 399.99,
-          "c": 899.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "42",
-          "p": 399.99,
-          "c": 899.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "43",
-          "p": 399.99,
-          "c": 899.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "44",
-          "p": 399.99,
-          "c": 899.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "45",
-          "p": 399.99,
-          "c": 899.99,
-          "x": null,
-          "a": false
-        }
-      ]
-    },
-    {
       "id": "2042168",
       "titulo": "Tênis Nike Dunk Low Retro Masculino",
       "url": "https://www.artwalk.com.br/tenis-nike-dunk-low-retro-masculino-hf544-1-600/p",
@@ -40396,152 +41790,6 @@
         {
           "t": "45",
           "p": 539.99,
-          "c": 899.99,
-          "x": null,
-          "a": false
-        }
-      ]
-    },
-    {
-      "id": "2042173",
-      "titulo": "Tênis Nike Dunk Low Retro SE Masculino",
-      "url": "https://www.artwalk.com.br/tenis-nike-dunk-low-retro-se-masculino-hj432-9-001/p",
-      "ref": "HJ432-9-001",
-      "tipo": "/Tênis/Masculino/Nike/ Tênis",
-      "tags": [],
-      "publicado": "2026-02-11T00:00:00Z",
-      "imagens": [
-        "https://artwalk.vteximg.com.br/arquivos/ids/576973/HJ432-9-001-1-AW-800x1000.jpg?v=638814576051630000",
-        "https://artwalk.vteximg.com.br/arquivos/ids/576974/HJ432-9-001-2-AW-800x1000.jpg?v=638814576143030000",
-        "https://artwalk.vteximg.com.br/arquivos/ids/576975/HJ432-9-001-3-AW-800x1000.jpg?v=638814576238200000",
-        "https://artwalk.vteximg.com.br/arquivos/ids/576976/HJ432-9-001-4-AW-800x1000.jpg?v=638814576333630000"
-      ],
-      "variantes": [
-        {
-          "t": "38",
-          "p": 499.99,
-          "c": 899.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "39",
-          "p": 499.99,
-          "c": 899.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "40",
-          "p": 499.99,
-          "c": 899.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "41",
-          "p": 499.99,
-          "c": 899.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "42",
-          "p": 499.99,
-          "c": 899.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "43",
-          "p": 499.99,
-          "c": 899.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "44",
-          "p": 499.99,
-          "c": 899.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "45",
-          "p": 499.99,
-          "c": 899.99,
-          "x": null,
-          "a": false
-        }
-      ]
-    },
-    {
-      "id": "2042174",
-      "titulo": "Tênis Nike Dunk Low Retro SE Masculino",
-      "url": "https://www.artwalk.com.br/tenis-nike-dunk-low-retro-se-masculino-hj432-9-002/p",
-      "ref": "HJ432-9-002",
-      "tipo": "/Tênis/Masculino/Nike/ Tênis",
-      "tags": [],
-      "publicado": "2025-03-31T00:00:00Z",
-      "imagens": [
-        "https://artwalk.vteximg.com.br/arquivos/ids/576930/HJ432-9-002-1-AW-800X1000.jpg?v=638814444185500000",
-        "https://artwalk.vteximg.com.br/arquivos/ids/576931/HJ432-9-002-2-AW-800X1000.jpg?v=638814444348870000",
-        "https://artwalk.vteximg.com.br/arquivos/ids/576932/HJ432-9-002-3-AW-800X1000.jpg?v=638814444488030000",
-        "https://artwalk.vteximg.com.br/arquivos/ids/576933/HJ432-9-002-4-AW-800X1000.jpg?v=638814444563870000"
-      ],
-      "variantes": [
-        {
-          "t": "38",
-          "p": 449.99,
-          "c": 899.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "39",
-          "p": 449.99,
-          "c": 899.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "40",
-          "p": 449.99,
-          "c": 899.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "41",
-          "p": 449.99,
-          "c": 899.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "42",
-          "p": 449.99,
-          "c": 899.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "43",
-          "p": 449.99,
-          "c": 899.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "44",
-          "p": 449.99,
-          "c": 899.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "45",
-          "p": 449.99,
           "c": 899.99,
           "x": null,
           "a": false
@@ -42128,142 +43376,6 @@
       ]
     },
     {
-      "id": "2043498",
-      "titulo": "Tênis Nike Dunk Low Retro SE Masculino",
-      "url": "https://www.artwalk.com.br/tenis-nike-dunk-low-retro-se-masculino-ib299-0-100/p",
-      "ref": "IB299-0-100",
-      "tipo": "/Tênis/Masculino/Nike/ Tênis",
-      "tags": [],
-      "publicado": "2025-06-30T00:00:00Z",
-      "imagens": [
-        "https://artwalk.vteximg.com.br/arquivos/ids/582052/IB299-0-100-1-AW-800x1000.jpg?v=638902506683730000",
-        "https://artwalk.vteximg.com.br/arquivos/ids/582053/IB299-0-100-2-AW-800x1000.jpg?v=639226617069470000",
-        "https://artwalk.vteximg.com.br/arquivos/ids/582054/IB299-0-100-3-AW-800x1000.jpg?v=639226617069800000",
-        "https://artwalk.vteximg.com.br/arquivos/ids/582055/IB299-0-100-4-AW-800x1000.jpg?v=639226617069930000"
-      ],
-      "variantes": [
-        {
-          "t": "37",
-          "p": 599.99,
-          "c": 999.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "37.5",
-          "p": 599.99,
-          "c": 999.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "38",
-          "p": 599.99,
-          "c": 999.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "39",
-          "p": 599.99,
-          "c": 999.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "39.5",
-          "p": 599.99,
-          "c": 999.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "40",
-          "p": 599.99,
-          "c": 999.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "40.5",
-          "p": 599.99,
-          "c": 999.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "41",
-          "p": 599.99,
-          "c": 999.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "42",
-          "p": 599.99,
-          "c": 999.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "42.5",
-          "p": 599.99,
-          "c": 999.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "43",
-          "p": 599.99,
-          "c": 999.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "43.5",
-          "p": 599.99,
-          "c": 999.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "44",
-          "p": 599.99,
-          "c": 999.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "45",
-          "p": 599.99,
-          "c": 999.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "46",
-          "p": 599.99,
-          "c": 999.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "47",
-          "p": 599.99,
-          "c": 999.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "48",
-          "p": 599.99,
-          "c": 999.99,
-          "x": null,
-          "a": false
-        }
-      ]
-    },
-    {
       "id": "2043504",
       "titulo": "Tênis Nike Dunk Low Retro SE Masculino",
       "url": "https://www.artwalk.com.br/tenis-nike-dunk-low-retro-se-masculino-ib299-0-500/p",
@@ -43298,8 +44410,8 @@
           "t": "39",
           "p": 599.99,
           "c": 999.99,
-          "x": null,
-          "a": false
+          "x": 599.99,
+          "a": true
         },
         {
           "t": "40",
@@ -43437,8 +44549,8 @@
           "t": "38",
           "p": 1399.99,
           "c": 1399.99,
-          "x": 1329.99,
-          "a": true
+          "x": null,
+          "a": false
         },
         {
           "t": "39",
@@ -44055,7 +45167,7 @@
         },
         {
           "t": "GGGG",
-          "p": 179.99,
+          "p": 149.99,
           "c": 299.99,
           "x": null,
           "a": false
@@ -44358,7 +45470,7 @@
         },
         {
           "t": "40.5",
-          "p": 839.99,
+          "p": 999.99,
           "c": 1299.99,
           "x": null,
           "a": false
@@ -44787,7 +45899,7 @@
         },
         {
           "t": "51",
-          "p": 899.99,
+          "p": 699.99,
           "c": 1399.99,
           "x": null,
           "a": false
@@ -45229,7 +46341,7 @@
         },
         {
           "t": "P",
-          "p": 329.99,
+          "p": 199.99,
           "c": 499.99,
           "x": null,
           "a": false
@@ -45814,72 +46926,6 @@
       ]
     },
     {
-      "id": "2044512",
-      "titulo": "Tênis Nike Dunk Low Retro Se Masculino",
-      "url": "https://www.artwalk.com.br/tenis-nike-dunk-low-retro-se-masculino-ib665-1-002/p",
-      "ref": "IB665-1-002",
-      "tipo": "/Tênis/Masculino/Nike/ Tênis",
-      "tags": [],
-      "publicado": "2025-09-22T00:00:00Z",
-      "imagens": [
-        "https://artwalk.vteximg.com.br/arquivos/ids/588446/IB665-1-002-1-800x1000.jpg?v=639228235813370000",
-        "https://artwalk.vteximg.com.br/arquivos/ids/588447/IB665-1-002-2-800x1000.jpg?v=639228235813370000",
-        "https://artwalk.vteximg.com.br/arquivos/ids/588448/IB665-1-002-3-800x1000.jpg?v=639228235813370000",
-        "https://artwalk.vteximg.com.br/arquivos/ids/588449/IB665-1-002-4-800x1000.jpg?v=639228235813500000"
-      ],
-      "variantes": [
-        {
-          "t": "38",
-          "p": 699.99,
-          "c": 999.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "39",
-          "p": 699.99,
-          "c": 999.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "40",
-          "p": 699.99,
-          "c": 999.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "41",
-          "p": 699.99,
-          "c": 999.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "42",
-          "p": 699.99,
-          "c": 999.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "43",
-          "p": 699.99,
-          "c": 999.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "44",
-          "p": 699.99,
-          "c": 999.99,
-          "x": null,
-          "a": false
-        }
-      ]
-    },
-    {
       "id": "2044513",
       "titulo": "Tênis Nike Dunk Low Retro Se Masculino",
       "url": "https://www.artwalk.com.br/tenis-nike-dunk-low-retro-se-masculino-ib665-1-700/p",
@@ -46367,8 +47413,8 @@
           "t": "38",
           "p": 899.99,
           "c": 1399.99,
-          "x": null,
-          "a": false
+          "x": 899.99,
+          "a": true
         },
         {
           "t": "39",
@@ -46381,8 +47427,8 @@
           "t": "40",
           "p": 899.99,
           "c": 1399.99,
-          "x": null,
-          "a": false
+          "x": 899.99,
+          "a": true
         },
         {
           "t": "41",
@@ -47105,7 +48151,7 @@
         },
         {
           "t": "P",
-          "p": 249.99,
+          "p": 329.99,
           "c": 499.99,
           "x": null,
           "a": false
@@ -47152,6 +48198,50 @@
           "t": "P",
           "p": 239.99,
           "c": 599.99,
+          "x": null,
+          "a": false
+        }
+      ]
+    },
+    {
+      "id": "2044688",
+      "titulo": "Camiseta Nike Sportswear Premium Essentials Masculina",
+      "url": "https://www.artwalk.com.br/camiseta-nike-sportswear-premium-essentials-masculina-hq924-0-133/p",
+      "ref": "HQ924-0-133",
+      "tipo": "/Roupas/Masculino/Camisetas/ Camisetas",
+      "tags": [],
+      "publicado": "2025-09-22T00:00:00Z",
+      "imagens": [
+        "https://artwalk.vteximg.com.br/arquivos/ids/586783/HQ924-0-133-1-800x1000.jpg?v=639002130243100000",
+        "https://artwalk.vteximg.com.br/arquivos/ids/586784/HQ924-0-133-2-800x1000.jpg?v=639002130243270000",
+        "https://artwalk.vteximg.com.br/arquivos/ids/586785/HQ924-0-133-3-800x1000.jpg?v=639002130243270000"
+      ],
+      "variantes": [
+        {
+          "t": "G",
+          "p": 169.99,
+          "c": 349.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "GG",
+          "p": 169.99,
+          "c": 349.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "M",
+          "p": 169.99,
+          "c": 349.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "P",
+          "p": 169.99,
+          "c": 349.99,
           "x": null,
           "a": false
         }
@@ -47945,7 +49035,7 @@
         },
         {
           "t": "45",
-          "p": 599.99,
+          "p": 899.99,
           "c": 1499.99,
           "x": null,
           "a": false
@@ -48584,7 +49674,7 @@
         },
         {
           "t": "GGGG",
-          "p": 449.99,
+          "p": 349.99,
           "c": 699.99,
           "x": null,
           "a": false
@@ -48677,65 +49767,6 @@
         "https://artwalk.vteximg.com.br/arquivos/ids/588525/HQ205-3-001-2-800x1000.jpg?v=639032347192500000",
         "https://artwalk.vteximg.com.br/arquivos/ids/588526/HQ205-3-001-3-800x1000.jpg?v=639032347290070000",
         "https://artwalk.vteximg.com.br/arquivos/ids/588527/HQ205-3-001-4-800x1000.jpg?v=639032347395130000"
-      ],
-      "variantes": [
-        {
-          "t": "39",
-          "p": 1399.99,
-          "c": 1399.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "40",
-          "p": 1399.99,
-          "c": 1399.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "41",
-          "p": 1399.99,
-          "c": 1399.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "42",
-          "p": 1399.99,
-          "c": 1399.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "43",
-          "p": 1399.99,
-          "c": 1399.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "44",
-          "p": 1399.99,
-          "c": 1399.99,
-          "x": null,
-          "a": false
-        }
-      ]
-    },
-    {
-      "id": "2045793",
-      "titulo": "Tênis Nike Dunk Low Masculino",
-      "url": "https://www.artwalk.com.br/tenis-nike-dunk-low-masculino-hq205-3-002/p",
-      "ref": "HQ205-3-002",
-      "tipo": "/Tênis/Masculino/Nike/ Tênis",
-      "tags": [],
-      "publicado": "2025-12-26T00:00:00Z",
-      "imagens": [
-        "https://artwalk.vteximg.com.br/arquivos/ids/588533/HQ205-3-002-1-800x1000.jpg?v=639032351878900000",
-        "https://artwalk.vteximg.com.br/arquivos/ids/588534/HQ205-3-002-2-800x1000.jpg?v=639032352429300000",
-        "https://artwalk.vteximg.com.br/arquivos/ids/588535/HQ205-3-002-3-800x1000.jpg?v=639032352524470000",
-        "https://artwalk.vteximg.com.br/arquivos/ids/588536/HQ205-3-002-4-800x1000.jpg?v=639032352627670000"
       ],
       "variantes": [
         {
@@ -49030,8 +50061,8 @@
           "t": "40",
           "p": 349.99,
           "c": 899.99,
-          "x": 349.99,
-          "a": true
+          "x": null,
+          "a": false
         },
         {
           "t": "41",
@@ -51090,8 +52121,8 @@
           "t": "42",
           "p": 449.99,
           "c": 899.99,
-          "x": 449.99,
-          "a": true
+          "x": null,
+          "a": false
         },
         {
           "t": "43",
@@ -52486,8 +53517,8 @@
           "t": "43",
           "p": 779.99,
           "c": 1199.99,
-          "x": 779.99,
-          "a": true
+          "x": null,
+          "a": false
         },
         {
           "t": "44",
@@ -52993,7 +54024,7 @@
         },
         {
           "t": "39.5",
-          "p": 909.99,
+          "p": 999.99,
           "c": 1399.99,
           "x": null,
           "a": false
@@ -53028,7 +54059,7 @@
         },
         {
           "t": "42.5",
-          "p": 999.99,
+          "p": 909.99,
           "c": 1399.99,
           "x": null,
           "a": false
@@ -53037,8 +54068,8 @@
           "t": "43",
           "p": 999.99,
           "c": 1399.99,
-          "x": null,
-          "a": false
+          "x": 999.99,
+          "a": true
         },
         {
           "t": "43.5",
@@ -53084,7 +54115,7 @@
         },
         {
           "t": "48",
-          "p": 999.99,
+          "p": 909.99,
           "c": 1399.99,
           "x": null,
           "a": false
@@ -53433,7 +54464,7 @@
         },
         {
           "t": "47",
-          "p": 699.99,
+          "p": 999.99,
           "c": 1499.99,
           "x": null,
           "a": false
@@ -54150,8 +55181,8 @@
           "t": "43",
           "p": 799.99,
           "c": 1099.99,
-          "x": 799.99,
-          "a": true
+          "x": null,
+          "a": false
         },
         {
           "t": "43.5",
@@ -54357,7 +55388,7 @@
         },
         {
           "t": "37.5",
-          "p": 999.99,
+          "p": 599.99,
           "c": 1499.99,
           "x": null,
           "a": false
@@ -54608,7 +55639,7 @@
         },
         {
           "t": "37.5",
-          "p": 899.99,
+          "p": 649.99,
           "c": 1299.99,
           "x": null,
           "a": false
@@ -54629,7 +55660,7 @@
         },
         {
           "t": "39.5",
-          "p": 899.99,
+          "p": 649.99,
           "c": 1299.99,
           "x": null,
           "a": false
@@ -55258,142 +56289,6 @@
       ]
     },
     {
-      "id": "2047146",
-      "titulo": "Tênis Nike Dunk Low Retro Se Masculino",
-      "url": "https://www.artwalk.com.br/tenis-nike-dunk-low-retro-se-masculino-ih194-2-002/p",
-      "ref": "IH194-2-002",
-      "tipo": "/Tênis/Masculino/Nike/ Tênis",
-      "tags": [],
-      "publicado": "2026-03-23T00:00:00Z",
-      "imagens": [
-        "https://artwalk.vteximg.com.br/arquivos/ids/622762/IH194-2-002-1-800x1000.jpg?v=639138664909600000",
-        "https://artwalk.vteximg.com.br/arquivos/ids/622763/IH194-2-002-2-800x1000.jpg?v=639138664909970000",
-        "https://artwalk.vteximg.com.br/arquivos/ids/622764/IH194-2-002-3-800x1000.jpg?v=639138664910130000",
-        "https://artwalk.vteximg.com.br/arquivos/ids/622765/IH194-2-002-4-800x1000.jpg?v=639138664910130000"
-      ],
-      "variantes": [
-        {
-          "t": "37",
-          "p": 699.99,
-          "c": 999.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "37.5",
-          "p": 699.99,
-          "c": 999.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "38",
-          "p": 699.99,
-          "c": 999.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "39",
-          "p": 699.99,
-          "c": 999.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "39.5",
-          "p": 699.99,
-          "c": 999.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "40",
-          "p": 699.99,
-          "c": 999.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "40.5",
-          "p": 699.99,
-          "c": 999.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "41",
-          "p": 699.99,
-          "c": 999.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "42",
-          "p": 699.99,
-          "c": 999.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "42.5",
-          "p": 699.99,
-          "c": 999.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "43",
-          "p": 699.99,
-          "c": 999.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "43.5",
-          "p": 699.99,
-          "c": 999.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "44",
-          "p": 699.99,
-          "c": 999.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "45",
-          "p": 699.99,
-          "c": 999.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "46",
-          "p": 699.99,
-          "c": 999.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "47",
-          "p": 699.99,
-          "c": 999.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "48",
-          "p": 699.99,
-          "c": 999.99,
-          "x": null,
-          "a": false
-        }
-      ]
-    },
-    {
       "id": "2047147",
       "titulo": "Tênis Nike Air Max DN8 Masculino",
       "url": "https://www.artwalk.com.br/tenis-nike-air-max-dn8-masculino-ih213-7-001/p",
@@ -55859,6 +56754,191 @@
           "t": "51",
           "p": 1399.99,
           "c": 1399.99,
+          "x": null,
+          "a": false
+        }
+      ]
+    },
+    {
+      "id": "2047153",
+      "titulo": "Tênis Nike Giannis Freak 7 Masculino",
+      "url": "https://www.artwalk.com.br/tenis-nike-giannis-freak-7-masculino-hf345-0-402/p",
+      "ref": "HF345-0-402",
+      "tipo": "/Tênis/Masculino/Nike/ Tênis",
+      "tags": [],
+      "publicado": "2026-05-04T11:58:00Z",
+      "imagens": [
+        "https://artwalk.vteximg.com.br/arquivos/ids/617746/HF345-0-402-1-800x1000.jpg?v=639135034943030000",
+        "https://artwalk.vteximg.com.br/arquivos/ids/617747/HF345-0-402-2-800x1000.jpg?v=639135034943330000",
+        "https://artwalk.vteximg.com.br/arquivos/ids/617748/HF345-0-402-3-800x1000.jpg?v=639135034943500000",
+        "https://artwalk.vteximg.com.br/arquivos/ids/617749/HF345-0-402-4-800x1000.jpg?v=639135034943500000"
+      ],
+      "variantes": [
+        {
+          "t": "34",
+          "p": 649.99,
+          "c": 999.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "35",
+          "p": 649.99,
+          "c": 999.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "35.5",
+          "p": 649.99,
+          "c": 999.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "36",
+          "p": 649.99,
+          "c": 999.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "37",
+          "p": 649.99,
+          "c": 999.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "37.5",
+          "p": 649.99,
+          "c": 999.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "38",
+          "p": 649.99,
+          "c": 999.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "39",
+          "p": 649.99,
+          "c": 999.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "39.5",
+          "p": 649.99,
+          "c": 999.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "40",
+          "p": 649.99,
+          "c": 999.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "40.5",
+          "p": 649.99,
+          "c": 999.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "41",
+          "p": 649.99,
+          "c": 999.99,
+          "x": 649.99,
+          "a": true
+        },
+        {
+          "t": "42",
+          "p": 649.99,
+          "c": 999.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "42.5",
+          "p": 649.99,
+          "c": 999.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "43",
+          "p": 649.99,
+          "c": 999.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "43.5",
+          "p": 649.99,
+          "c": 999.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "44",
+          "p": 649.99,
+          "c": 999.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "45",
+          "p": 649.99,
+          "c": 999.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "46",
+          "p": 649.99,
+          "c": 999.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "47",
+          "p": 649.99,
+          "c": 999.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "48",
+          "p": 649.99,
+          "c": 999.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "49",
+          "p": 649.99,
+          "c": 999.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "50",
+          "p": 649.99,
+          "c": 999.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "51",
+          "p": 649.99,
+          "c": 999.99,
           "x": null,
           "a": false
         }
@@ -56401,8 +57481,8 @@
           "t": "39.5",
           "p": 399.99,
           "c": 499.99,
-          "x": 399.99,
-          "a": true
+          "x": null,
+          "a": false
         },
         {
           "t": "40.5",
@@ -56415,15 +57495,15 @@
           "t": "42",
           "p": 399.99,
           "c": 499.99,
-          "x": null,
-          "a": false
+          "x": 399.99,
+          "a": true
         },
         {
           "t": "43",
           "p": 399.99,
           "c": 499.99,
-          "x": null,
-          "a": false
+          "x": 399.99,
+          "a": true
         },
         {
           "t": "44",
@@ -57531,7 +58611,7 @@
       "variantes": [
         {
           "t": "39",
-          "p": 779.99,
+          "p": 899.99,
           "c": 1199.99,
           "x": null,
           "a": false
@@ -57665,8 +58745,8 @@
           "t": "40",
           "p": 999.99,
           "c": 1299.99,
-          "x": 999.99,
-          "a": true
+          "x": null,
+          "a": false
         },
         {
           "t": "41",
@@ -58880,7 +59960,7 @@
         },
         {
           "t": "GG",
-          "p": 549.99,
+          "p": 599.99,
           "c": 799.99,
           "x": null,
           "a": false
@@ -59713,7 +60793,7 @@
         },
         {
           "t": "47",
-          "p": 699.99,
+          "p": 999.99,
           "c": 1399.99,
           "x": null,
           "a": false
@@ -60126,51 +61206,6 @@
           "t": "PP",
           "p": 149.99,
           "c": 149.99,
-          "x": null,
-          "a": false
-        }
-      ]
-    },
-    {
-      "id": "2049153",
-      "titulo": "Boné Nike Club Premium Masculino",
-      "url": "https://www.artwalk.com.br/bone-nike-club-premium-masculino-ih880-4-010/p",
-      "ref": "IH880-4-010",
-      "tipo": "/Acessórios/Bones e Buckets/Nike/ Bonés",
-      "tags": [],
-      "publicado": "2026-08-25T00:00:00Z",
-      "imagens": [
-        "https://artwalk.vteximg.com.br/arquivos/ids/664594/IH880-4-010-1-800x1000.jpg?v=639235226105330000",
-        "https://artwalk.vteximg.com.br/arquivos/ids/664595/IH880-4-010-2-800x1000.jpg?v=639235226105500000",
-        "https://artwalk.vteximg.com.br/arquivos/ids/664596/IH880-4-010-3-800x1000.jpg?v=639235226105500000",
-        "https://artwalk.vteximg.com.br/arquivos/ids/664597/IH880-4-010-4-800x1000.jpg?v=639235226105630000"
-      ],
-      "variantes": [
-        {
-          "t": "G a GG",
-          "p": 249.99,
-          "c": 249.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "M a G",
-          "p": 249.99,
-          "c": 249.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "P a M",
-          "p": 249.99,
-          "c": 249.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "U",
-          "p": 249.99,
-          "c": 249.99,
           "x": null,
           "a": false
         }
@@ -61122,65 +62157,6 @@
           "c": 1699.99,
           "x": 1614.99,
           "a": true
-        }
-      ]
-    },
-    {
-      "id": "2049391",
-      "titulo": "Tênis Nike Shox NZ Masculino",
-      "url": "https://www.artwalk.com.br/tenis-nike-shox-nz-masculino-iv570-4-901/p",
-      "ref": "IV570-4-901",
-      "tipo": "/Tênis/Masculino/Nike/ Tênis",
-      "tags": [],
-      "publicado": "2026-09-23T00:00:00Z",
-      "imagens": [
-        "https://artwalk.vteximg.com.br/arquivos/ids/684559/IV570-4-901-1-800X1000.jpg?v=639289604027570000",
-        "https://artwalk.vteximg.com.br/arquivos/ids/684560/IV570-4-901-2-800X1000.jpg?v=639289604027870000",
-        "https://artwalk.vteximg.com.br/arquivos/ids/684561/IV570-4-901-3-800X1000.jpg?v=639289604028030000",
-        "https://artwalk.vteximg.com.br/arquivos/ids/684562/IV570-4-901-4-800X1000.jpg?v=639289604028030000"
-      ],
-      "variantes": [
-        {
-          "t": "39",
-          "p": 1199.99,
-          "c": 1199.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "40",
-          "p": 1199.99,
-          "c": 1199.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "41",
-          "p": 1199.99,
-          "c": 1199.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "42",
-          "p": 1199.99,
-          "c": 1199.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "43",
-          "p": 1199.99,
-          "c": 1199.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "44",
-          "p": 1199.99,
-          "c": 1199.99,
-          "x": null,
-          "a": false
         }
       ]
     },

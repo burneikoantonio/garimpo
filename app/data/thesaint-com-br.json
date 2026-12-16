@@ -2,7 +2,7 @@
   "marca": "THESAINT",
   "loja": "Site THESAINT",
   "site": "thesaint.com.br",
-  "atualizado": "2026-12-16T05:12:14Z",
+  "atualizado": "2026-12-16T20:24:28Z",
   "produtos": [
     {
       "id": "10225140498723",
@@ -4304,60 +4304,6 @@
       ]
     },
     {
-      "id": "10183350616355",
-      "titulo": "TANK TOP THESAINT AIRBRUSH",
-      "url": "https://thesaint.com.br/products/tank-top-thesaint-airbrush-1",
-      "ref": "",
-      "tipo": "CAMISETA",
-      "tags": [
-        "Men - Shop All",
-        "Men - T-shirts e Regatas"
-      ],
-      "publicado": "2026-10-14T14:25:37-03:00",
-      "imagens": [
-        "https://cdn.shopify.com/s/files/1/0959/2016/1059/files/product_image_1_9f9a731d-eac4-46d3-a2c1-3c5ea6e669c5.jpg?v=1796733581",
-        "https://cdn.shopify.com/s/files/1/0959/2016/1059/files/product_image_2_4192dc6c-431b-4fa0-bb1b-03c1615aaacd.jpg?v=1796733581"
-      ],
-      "variantes": [
-        {
-          "t": "XGG / BLACK",
-          "p": 198.00,
-          "c": 0,
-          "a": false
-        },
-        {
-          "t": "P / BLACK",
-          "p": 198.00,
-          "c": 0,
-          "a": false
-        },
-        {
-          "t": "PP / BLACK",
-          "p": 198.00,
-          "c": 0,
-          "a": false
-        },
-        {
-          "t": "M / BLACK",
-          "p": 198.00,
-          "c": 0,
-          "a": false
-        },
-        {
-          "t": "G / BLACK",
-          "p": 198.00,
-          "c": 0,
-          "a": false
-        },
-        {
-          "t": "GG / BLACK",
-          "p": 198.00,
-          "c": 0,
-          "a": false
-        }
-      ]
-    },
-    {
       "id": "10183368376611",
       "titulo": "TANK TOP SLIM TSM UPSIDE DOWN - LIGHT GREEN",
       "url": "https://thesaint.com.br/products/tank-top-slim-tsm-upside-down-light-green",
@@ -8129,7 +8075,7 @@
           "t": "XGG / BLACK",
           "p": 164.00,
           "c": 328.00,
-          "a": true
+          "a": false
         }
       ]
     },
@@ -9605,7 +9551,7 @@
           "t": "XGG / OFF WHITE",
           "p": 98.00,
           "c": 198.00,
-          "a": true
+          "a": false
         }
       ]
     },
@@ -11702,7 +11648,7 @@
           "t": "XGG / OFF WHITE",
           "p": 88.00,
           "c": 178.00,
-          "a": false
+          "a": true
         }
       ]
     },
@@ -13378,7 +13324,7 @@
           "t": "P / VERDE ESCURO",
           "p": 88.00,
           "c": 178.00,
-          "a": true
+          "a": false
         },
         {
           "t": "M / VERDE ESCURO",
@@ -14682,6 +14628,70 @@
           "p": 198.00,
           "c": 0,
           "a": false
+        }
+      ]
+    },
+    {
+      "id": "10183405175075",
+      "titulo": "T-SHIRT BOXY STAMP - STONED BLUE",
+      "url": "https://thesaint.com.br/products/t-shirt-boxy-stamp-stoned-blue-1",
+      "ref": "",
+      "tipo": "CAMISETA",
+      "tags": [
+        "boxy",
+        "camiseta masculina",
+        "estilo urbano",
+        "moda autêntica",
+        "outlet",
+        "outlet_tshirts_e_regatas",
+        "Stoned Blue",
+        "streetwear",
+        "T-Shirt Boxy Stamp",
+        "THESAINT"
+      ],
+      "publicado": "2026-10-14T14:18:02-03:00",
+      "imagens": [
+        "https://cdn.shopify.com/s/files/1/0959/2016/1059/files/product_image_1_e2524e66-aee8-4d4b-aee8-90336c12be63.jpg?v=1796733174",
+        "https://cdn.shopify.com/s/files/1/0959/2016/1059/files/product_image_2_d4e35952-a7f6-48a1-a733-ea4122ecdce1.jpg?v=1796733174",
+        "https://cdn.shopify.com/s/files/1/0959/2016/1059/files/product_image_3_5f752e5f-b3b4-4603-ad49-a72c9188cd07.jpg?v=1796733174",
+        "https://cdn.shopify.com/s/files/1/0959/2016/1059/files/product_image_4_16a80810-7e08-4716-afcc-afc33a75097f.jpg?v=1796733174"
+      ],
+      "variantes": [
+        {
+          "t": "PP / AZUL",
+          "p": 124.00,
+          "c": 248.00,
+          "a": false
+        },
+        {
+          "t": "P / AZUL",
+          "p": 124.00,
+          "c": 248.00,
+          "a": false
+        },
+        {
+          "t": "M / AZUL",
+          "p": 124.00,
+          "c": 248.00,
+          "a": false
+        },
+        {
+          "t": "G / AZUL",
+          "p": 124.00,
+          "c": 248.00,
+          "a": false
+        },
+        {
+          "t": "GG / AZUL",
+          "p": 124.00,
+          "c": 248.00,
+          "a": false
+        },
+        {
+          "t": "XGG / AZUL",
+          "p": 124.00,
+          "c": 248.00,
+          "a": true
         }
       ]
     }

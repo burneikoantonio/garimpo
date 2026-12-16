@@ -2,7 +2,7 @@
   "marca": "Diesel",
   "loja": "Site Diesel",
   "site": "br.diesel.com",
-  "atualizado": "2026-12-16T05:08:39Z",
+  "atualizado": "2026-12-16T20:21:46Z",
   "produtos": [
     {
       "id": "365358",
@@ -2873,7 +2873,7 @@
           "t": "XXL ITALIA - XXG BRASIL",
           "p": 999.0,
           "c": 1495.0,
-          "x": 999.0,
+          "x": null,
           "a": true
         }
       ]
@@ -4103,14 +4103,14 @@
           "t": "38 ITALIA - 36 BRASIL",
           "p": 995.0,
           "c": 995.0,
-          "x": null,
+          "x": 995.0,
           "a": false
         },
         {
           "t": "39 ITALIA - 37 BRASIL",
           "p": 995.0,
           "c": 995.0,
-          "x": 995.0,
+          "x": null,
           "a": false
         },
         {
@@ -4429,7 +4429,7 @@
           "t": "42 ITALIA - 40 BRASIL",
           "p": 2295.0,
           "c": 2295.0,
-          "x": 2295.0,
+          "x": null,
           "a": true
         },
         {
@@ -4495,7 +4495,7 @@
           "t": "S ITALIA - P BRASIL",
           "p": 525.0,
           "c": 575.0,
-          "x": 525.0,
+          "x": null,
           "a": true
         },
         {
@@ -7069,8 +7069,8 @@
           "t": "M ITALIA - M BRASIL",
           "p": 895.0,
           "c": 895.0,
-          "x": 895.0,
-          "a": true
+          "x": null,
+          "a": false
         },
         {
           "t": "S ITALIA - P BRASIL",
@@ -7534,8 +7534,8 @@
           "t": "XS ITALIA - PP BRASIL",
           "p": 995.0,
           "c": 995.0,
-          "x": 995.0,
-          "a": true
+          "x": null,
+          "a": false
         },
         {
           "t": "XXL ITALIA - XXG BRASIL",
@@ -8728,8 +8728,8 @@
           "t": "M ITALIA - M BRASIL",
           "p": 695.0,
           "c": 695.0,
-          "x": 695.0,
-          "a": true
+          "x": null,
+          "a": false
         },
         {
           "t": "S ITALIA - P BRASIL",
@@ -10272,29 +10272,29 @@
           "t": "L ITALIA - G BRASIL",
           "p": 695.0,
           "c": 695.0,
-          "x": null,
-          "a": false
+          "x": 695.0,
+          "a": true
         },
         {
           "t": "M ITALIA - M BRASIL",
           "p": 695.0,
           "c": 695.0,
-          "x": null,
-          "a": false
+          "x": 695.0,
+          "a": true
         },
         {
           "t": "S ITALIA - P BRASIL",
           "p": 695.0,
           "c": 695.0,
-          "x": null,
-          "a": false
+          "x": 695.0,
+          "a": true
         },
         {
           "t": "XL ITALIA - GG BRASIL",
           "p": 695.0,
           "c": 695.0,
-          "x": null,
-          "a": false
+          "x": 695.0,
+          "a": true
         },
         {
           "t": "XS ITALIA - PP BRASIL",
