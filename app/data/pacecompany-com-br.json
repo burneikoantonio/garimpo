@@ -2,33 +2,8 @@
   "marca": "PACE",
   "loja": "Site PACE",
   "site": "pacecompany.com.br",
-  "atualizado": "2026-12-16T20:24:03Z",
+  "atualizado": "2026-12-17T02:01:00Z",
   "produtos": [
-    {
-      "id": "15671371399405",
-      "titulo": "AKIRA",
-      "url": "https://pacecompany.com.br/products/oculos-akira-明",
-      "ref": "",
-      "tipo": "Oculos de sol",
-      "tags": [
-        "tag:new"
-      ],
-      "publicado": "2026-12-16T08:35:38-03:00",
-      "imagens": [
-        "https://cdn.shopify.com/s/files/1/0107/6769/5968/files/pace_online_0001_pace-44938.jpg?v=1797353317",
-        "https://cdn.shopify.com/s/files/1/0107/6769/5968/files/pace_online_0003_pace-44952.jpg?v=1797353317",
-        "https://cdn.shopify.com/s/files/1/0107/6769/5968/files/pace_online_0005_pace-44956.jpg?v=1797353317",
-        "https://cdn.shopify.com/s/files/1/0107/6769/5968/files/pace_online_0006_pace-45002.jpg?v=1797353331"
-      ],
-      "variantes": [
-        {
-          "t": "Default Title",
-          "p": 1900.00,
-          "c": 0,
-          "a": false
-        }
-      ]
-    },
     {
       "id": "15671378706669",
       "titulo": "TAKESHI",
@@ -38,19 +13,44 @@
       "tags": [
         "tag:new"
       ],
-      "publicado": "2026-12-16T08:32:10-03:00",
+      "publicado": "2026-12-16T20:00:03-03:00",
       "imagens": [
         "https://cdn.shopify.com/s/files/1/0107/6769/5968/files/pace_online_0000_pace-44943.jpg?v=1797353446",
+        "https://cdn.shopify.com/s/files/1/0107/6769/5968/files/tkfrente.jpg?v=1797459687",
         "https://cdn.shopify.com/s/files/1/0107/6769/5968/files/pace_online_0002_pace-44947.jpg?v=1797353446",
-        "https://cdn.shopify.com/s/files/1/0107/6769/5968/files/pace_online_0004_pace-44963.jpg?v=1797353446",
-        "https://cdn.shopify.com/s/files/1/0107/6769/5968/files/pace_online_0007_pace-45033.jpg?v=1797353446"
+        "https://cdn.shopify.com/s/files/1/0107/6769/5968/files/mf.jpg?v=1797459799"
       ],
       "variantes": [
         {
           "t": "Default Title",
           "p": 1900.00,
           "c": 0,
-          "a": false
+          "a": true
+        }
+      ]
+    },
+    {
+      "id": "15671371399405",
+      "titulo": "AKIRA",
+      "url": "https://pacecompany.com.br/products/oculos-akira-明",
+      "ref": "",
+      "tipo": "Oculos de sol",
+      "tags": [
+        "tag:new"
+      ],
+      "publicado": "2026-12-16T20:00:03-03:00",
+      "imagens": [
+        "https://cdn.shopify.com/s/files/1/0107/6769/5968/files/pace_online_0001_pace-44938.jpg?v=1797353317",
+        "https://cdn.shopify.com/s/files/1/0107/6769/5968/files/hf.jpg?v=1797459933",
+        "https://cdn.shopify.com/s/files/1/0107/6769/5968/files/pace_online_0003_pace-44952.jpg?v=1797353317",
+        "https://cdn.shopify.com/s/files/1/0107/6769/5968/files/flm.jpg?v=1797460024"
+      ],
+      "variantes": [
+        {
+          "t": "Default Title",
+          "p": 1900.00,
+          "c": 0,
+          "a": true
         }
       ]
     },
@@ -4342,7 +4342,7 @@
           "t": "L",
           "p": 360.00,
           "c": 0,
-          "a": true
+          "a": false
         },
         {
           "t": "XL",
@@ -7199,72 +7199,6 @@
       ]
     },
     {
-      "id": "9218146140397",
-      "titulo": "TEE GOYA BOYS - BLACK",
-      "url": "https://pacecompany.com.br/products/tee-goya-boys-stone-washed-black",
-      "ref": "",
-      "tipo": "T-SHIRTS",
-      "tags": [
-        "ALL",
-        "DDCLI26",
-        "grupo:tee-goya",
-        "t-shirt",
-        "vestuário",
-        "YUGEN RUST"
-      ],
-      "publicado": "2026-09-15T11:42:19-03:00",
-      "imagens": [
-        "https://cdn.shopify.com/s/files/1/0107/6769/5968/files/pace_online_0000_pace-245091.jpg?v=1766517630",
-        "https://cdn.shopify.com/s/files/1/0107/6769/5968/files/BS562179.jpg?v=1766517630",
-        "https://cdn.shopify.com/s/files/1/0107/6769/5968/files/BS562181.jpg?v=1766517630",
-        "https://cdn.shopify.com/s/files/1/0107/6769/5968/files/BS562185.jpg?v=1766517630"
-      ],
-      "variantes": [
-        {
-          "t": "XS",
-          "p": 320.00,
-          "c": 0,
-          "a": false
-        },
-        {
-          "t": "S",
-          "p": 320.00,
-          "c": 0,
-          "a": false
-        },
-        {
-          "t": "M",
-          "p": 320.00,
-          "c": 0,
-          "a": false
-        },
-        {
-          "t": "L",
-          "p": 320.00,
-          "c": 0,
-          "a": false
-        },
-        {
-          "t": "XL",
-          "p": 320.00,
-          "c": 0,
-          "a": false
-        },
-        {
-          "t": "XXL",
-          "p": 320.00,
-          "c": 0,
-          "a": false
-        },
-        {
-          "t": "XXXL",
-          "p": 320.00,
-          "c": 0,
-          "a": false
-        }
-      ]
-    },
-    {
       "id": "9218145616109",
       "titulo": "TEE OKINAWA OUTLAW - MUSTARD",
       "url": "https://pacecompany.com.br/products/tee-okinawa-outlaw-mustard",
@@ -7590,140 +7524,6 @@
           "p": 2700.00,
           "c": 0,
           "a": true
-        }
-      ]
-    },
-    {
-      "id": "9549662847213",
-      "titulo": "PACE LYOCELL KIMONO SHIRT - MATTE BLACK",
-      "url": "https://pacecompany.com.br/products/pace-lyocell-kimono-shirt-black",
-      "ref": "",
-      "tipo": "Shirts",
-      "tags": [
-        "ALL",
-        "shirt",
-        "TOPS",
-        "typojig",
-        "vestuário"
-      ],
-      "publicado": "2026-08-30T18:00:02-03:00",
-      "imagens": [
-        "https://cdn.shopify.com/s/files/1/0107/6769/5968/files/KIMONOFRENTE_aed0c63c-866c-4f66-a48a-3e5e8754ef9d.jpg?v=1788182286",
-        "https://cdn.shopify.com/s/files/1/0107/6769/5968/files/Kimono_TYPOJ1G-007b_fe019134-00c6-4a2a-b5f7-811794950230.jpg?v=1787951125",
-        "https://cdn.shopify.com/s/files/1/0107/6769/5968/files/Kimono_TYPOJ1G-018_0763f20c-098c-4eb2-a81a-822255c7efa9b.jpg?v=1787949975",
-        "https://cdn.shopify.com/s/files/1/0107/6769/5968/files/KIMONOCOSTASb.jpg?v=1787950238"
-      ],
-      "variantes": [
-        {
-          "t": "XS",
-          "p": 950.00,
-          "c": 0,
-          "a": false
-        },
-        {
-          "t": "S",
-          "p": 950.00,
-          "c": 0,
-          "a": false
-        },
-        {
-          "t": "M",
-          "p": 950.00,
-          "c": 0,
-          "a": false
-        },
-        {
-          "t": "L",
-          "p": 950.00,
-          "c": 0,
-          "a": false
-        },
-        {
-          "t": "XL",
-          "p": 950.00,
-          "c": 0,
-          "a": false
-        },
-        {
-          "t": "XXL",
-          "p": 950.00,
-          "c": 0,
-          "a": false
-        },
-        {
-          "t": "XXXL",
-          "p": 950.00,
-          "c": 0,
-          "a": false
-        }
-      ]
-    },
-    {
-      "id": "9538053538029",
-      "titulo": "TEXACO BOOTS V2 - DUST BROWN",
-      "url": "https://pacecompany.com.br/products/texaco-boots-v2-dust-brown",
-      "ref": "",
-      "tipo": "Footwear",
-      "tags": [
-        "ALL",
-        "footwear",
-        "grupo:texaco-boots"
-      ],
-      "publicado": "2026-08-23T20:01:53-03:00",
-      "imagens": [
-        "https://cdn.shopify.com/s/files/1/0107/6769/5968/files/PACE_004b.jpg?v=1787525287",
-        "https://cdn.shopify.com/s/files/1/0107/6769/5968/files/PACE_005_9f682afb-b779-4e8a-85fc-4337088146bb.jpg?v=1787414971",
-        "https://cdn.shopify.com/s/files/1/0107/6769/5968/files/PACE_001_eb8c26a6-91e7-401a-8495-99b946ef61e3.jpg?v=1787414953",
-        "https://cdn.shopify.com/s/files/1/0107/6769/5968/files/PACE_002_fb70aeb8-116c-414b-a79f-a7812fb05134.jpg?v=1787414956"
-      ],
-      "variantes": [
-        {
-          "t": "38",
-          "p": 1650.00,
-          "c": 0,
-          "a": false
-        },
-        {
-          "t": "39",
-          "p": 1650.00,
-          "c": 0,
-          "a": false
-        },
-        {
-          "t": "40",
-          "p": 1650.00,
-          "c": 0,
-          "a": false
-        },
-        {
-          "t": "41",
-          "p": 1650.00,
-          "c": 0,
-          "a": false
-        },
-        {
-          "t": "42",
-          "p": 1650.00,
-          "c": 0,
-          "a": false
-        },
-        {
-          "t": "43",
-          "p": 1650.00,
-          "c": 0,
-          "a": false
-        },
-        {
-          "t": "44",
-          "p": 1650.00,
-          "c": 0,
-          "a": false
-        },
-        {
-          "t": "45",
-          "p": 1650.00,
-          "c": 0,
-          "a": false
         }
       ]
     },
@@ -8493,70 +8293,6 @@
       ]
     },
     {
-      "id": "9435757215981",
-      "titulo": "TYP0123 TRUCKER JACKET - DIRTY WHITE",
-      "url": "https://pacecompany.com.br/products/trucker-jacket-dirty-white",
-      "ref": "",
-      "tipo": "JACKETS",
-      "tags": [
-        "ALL",
-        "Jaqueta",
-        "TOPS",
-        "vestuário"
-      ],
-      "publicado": "2026-08-16T20:00:22-03:00",
-      "imagens": [
-        "https://cdn.shopify.com/s/files/1/0107/6769/5968/files/STILL_PACE_13_6fab5e83-8c0c-4daf-a987-8099811215a3b.jpg?v=1786995516",
-        "https://cdn.shopify.com/s/files/1/0107/6769/5968/files/TYPOJIG_ECOMM-232.jpg?v=1786895456",
-        "https://cdn.shopify.com/s/files/1/0107/6769/5968/files/TYPOJIG_ECOMM-236.jpg?v=1786895456",
-        "https://cdn.shopify.com/s/files/1/0107/6769/5968/files/TYPOJIG_ECOMM-237.jpg?v=1786895456"
-      ],
-      "variantes": [
-        {
-          "t": "XS",
-          "p": 1350.00,
-          "c": 0,
-          "a": false
-        },
-        {
-          "t": "S",
-          "p": 1350.00,
-          "c": 0,
-          "a": false
-        },
-        {
-          "t": "M",
-          "p": 1350.00,
-          "c": 0,
-          "a": false
-        },
-        {
-          "t": "L",
-          "p": 1350.00,
-          "c": 0,
-          "a": false
-        },
-        {
-          "t": "XL",
-          "p": 1350.00,
-          "c": 0,
-          "a": false
-        },
-        {
-          "t": "XXL",
-          "p": 1350.00,
-          "c": 0,
-          "a": false
-        },
-        {
-          "t": "XXXL",
-          "p": 1350.00,
-          "c": 0,
-          "a": false
-        }
-      ]
-    },
-    {
       "id": "9435720646893",
       "titulo": "TYP0123 TRUCKER JACKET - DENIM RAW",
       "url": "https://pacecompany.com.br/products/trucker-jacket-raw",
@@ -8616,135 +8352,6 @@
         {
           "t": "XXXL",
           "p": 1350.00,
-          "c": 0,
-          "a": false
-        }
-      ]
-    },
-    {
-      "id": "9435986985197",
-      "titulo": "PACE KIMONO JACKET - WHITE",
-      "url": "https://pacecompany.com.br/products/pace-kimono-jacket-white",
-      "ref": "",
-      "tipo": "Jackets",
-      "tags": [
-        "ALL",
-        "Jaqueta",
-        "TOPS",
-        "typojig",
-        "vestuário"
-      ],
-      "publicado": "2026-08-16T20:00:20-03:00",
-      "imagens": [
-        "https://cdn.shopify.com/s/files/1/0107/6769/5968/files/TYPOJIG_ECOMM-148.jpg?v=1786897865",
-        "https://cdn.shopify.com/s/files/1/0107/6769/5968/files/PACE_015b.jpg?v=1786991382",
-        "https://cdn.shopify.com/s/files/1/0107/6769/5968/files/TYPOJIG_ECOMM-142.jpg?v=1786897865",
-        "https://cdn.shopify.com/s/files/1/0107/6769/5968/files/TYPOJIG_ECOMM-144.jpg?v=1786897865"
-      ],
-      "variantes": [
-        {
-          "t": "XS",
-          "p": 950.00,
-          "c": 0,
-          "a": false
-        },
-        {
-          "t": "S",
-          "p": 950.00,
-          "c": 0,
-          "a": false
-        },
-        {
-          "t": "M",
-          "p": 950.00,
-          "c": 0,
-          "a": false
-        },
-        {
-          "t": "L",
-          "p": 950.00,
-          "c": 0,
-          "a": false
-        },
-        {
-          "t": "XL",
-          "p": 950.00,
-          "c": 0,
-          "a": false
-        },
-        {
-          "t": "XXL",
-          "p": 950.00,
-          "c": 0,
-          "a": false
-        },
-        {
-          "t": "XXXL",
-          "p": 950.00,
-          "c": 0,
-          "a": false
-        }
-      ]
-    },
-    {
-      "id": "9435974893805",
-      "titulo": "BLACK ALBUM CARDIGAN",
-      "url": "https://pacecompany.com.br/products/black-album-cardigan",
-      "ref": "",
-      "tipo": "",
-      "tags": [
-        "ALL",
-        "TOPS",
-        "typojig",
-        "vestuário"
-      ],
-      "publicado": "2026-08-16T20:00:20-03:00",
-      "imagens": [
-        "https://cdn.shopify.com/s/files/1/0107/6769/5968/files/STILL_PACE_17_65c00c7d-6afe-41b6-8d96-eea263b2ca85.jpg?v=1786558854",
-        "https://cdn.shopify.com/s/files/1/0107/6769/5968/files/TYPOJIG_ECOMM-250.jpg?v=1786897508",
-        "https://cdn.shopify.com/s/files/1/0107/6769/5968/files/TYPOJIG_ECOMM-253.jpg?v=1786897508",
-        "https://cdn.shopify.com/s/files/1/0107/6769/5968/files/TYPOJIG_ECOMM-257.jpg?v=1786897508"
-      ],
-      "variantes": [
-        {
-          "t": "XS",
-          "p": 990.00,
-          "c": 0,
-          "a": false
-        },
-        {
-          "t": "S",
-          "p": 990.00,
-          "c": 0,
-          "a": false
-        },
-        {
-          "t": "M",
-          "p": 990.00,
-          "c": 0,
-          "a": false
-        },
-        {
-          "t": "L",
-          "p": 990.00,
-          "c": 0,
-          "a": false
-        },
-        {
-          "t": "XL",
-          "p": 990.00,
-          "c": 0,
-          "a": false
-        },
-        {
-          "t": "XXL",
-          "p": 990.00,
-          "c": 0,
-          "a": false
-        },
-        {
-          "t": "XXXL",
-          "p": 990.00,
           "c": 0,
           "a": false
         }
@@ -9737,32 +9344,6 @@
       ]
     },
     {
-      "id": "9411478126829",
-      "titulo": "IDO STEEL CABLE SCARF",
-      "url": "https://pacecompany.com.br/products/steel-cable-scarf",
-      "ref": "",
-      "tipo": "Acessórios",
-      "tags": [
-        "acess-desfile",
-        "acessórios",
-        "ALL",
-        "typo1",
-        "typojig"
-      ],
-      "publicado": "2026-06-28T20:02:19-03:00",
-      "imagens": [
-        "https://cdn.shopify.com/s/files/1/0107/6769/5968/files/MALHAACOGRAVATA_8a23377c-fc47-46a9-8128-5d2689ba3de8.jpg?v=1782495753"
-      ],
-      "variantes": [
-        {
-          "t": "Default Title",
-          "p": 1200.00,
-          "c": 0,
-          "a": false
-        }
-      ]
-    },
-    {
       "id": "9411474129133",
       "titulo": "IDO STEEL CABLE CLUTCH PHONE CASE",
       "url": "https://pacecompany.com.br/products/steel-cable-mini-phone-bag",
@@ -9811,32 +9392,6 @@
           "p": 1200.00,
           "c": 0,
           "a": true
-        }
-      ]
-    },
-    {
-      "id": "9411463938285",
-      "titulo": "CODE SLIM LEATHER BELT - BLACK",
-      "url": "https://pacecompany.com.br/products/code-slim-leather-belt",
-      "ref": "",
-      "tipo": "Cinto",
-      "tags": [
-        "acess-desfile",
-        "acessórios",
-        "ALL",
-        "typo1",
-        "typojig"
-      ],
-      "publicado": "2026-06-28T20:02:13-03:00",
-      "imagens": [
-        "https://cdn.shopify.com/s/files/1/0107/6769/5968/files/ChatGPTImage30dejun.de2026_10_19_42.png?v=1782825644"
-      ],
-      "variantes": [
-        {
-          "t": "Default Title",
-          "p": 349.00,
-          "c": 0,
-          "a": false
         }
       ]
     },

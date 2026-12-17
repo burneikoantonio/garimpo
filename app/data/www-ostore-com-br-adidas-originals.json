@@ -2,8 +2,36 @@
   "marca": "Adidas Originals",
   "loja": "OStore",
   "site": "www.ostore.com.br",
-  "atualizado": "2026-12-16T20:19:51Z",
+  "atualizado": "2026-12-17T01:55:34Z",
   "produtos": [
+    {
+      "id": "118",
+      "titulo": "Meia Adidas Trefoil Soquete Branca",
+      "url": "https://www.ostore.com.br/meia-adidas-trefoil-soquete-branca-0012031006/p",
+      "ref": "0012031006",
+      "tipo": "/Acessórios/Feminino/Meias/Curta/ ",
+      "tags": [],
+      "publicado": "2020-05-05T06:00:00Z",
+      "imagens": [
+        "https://ostoresneakers.vteximg.com.br/arquivos/ids/184911/001203100602_0.jpg?v=637242992269870000"
+      ],
+      "variantes": [
+        {
+          "t": "34-38",
+          "p": 69.99,
+          "c": 69.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "39-43",
+          "p": 69.99,
+          "c": 69.99,
+          "x": 69.99,
+          "a": true
+        }
+      ]
+    },
     {
       "id": "188",
       "titulo": "Mochila Adidas Aop Preta",
@@ -793,6 +821,58 @@
       ]
     },
     {
+      "id": "3229",
+      "titulo": "Chinelo Adidas Adilette Lite",
+      "url": "https://www.ostore.com.br/chinelo-adidas-adilette-lite-0017117007/p",
+      "ref": "0017117007",
+      "tipo": "/Sneakers/Masculino/Chinelos/ ",
+      "tags": [],
+      "publicado": "2023-03-01T21:00:00Z",
+      "imagens": [
+        "https://ostoresneakers.vteximg.com.br/arquivos/ids/217801/chinelo-adidas-adilette-lite-branco-FU8297-0.jpg?v=638132719476130000",
+        "https://ostoresneakers.vteximg.com.br/arquivos/ids/217802/chinelo-adidas-adilette-lite-branco-FU8297-1.jpg?v=638132719703370000",
+        "https://ostoresneakers.vteximg.com.br/arquivos/ids/217803/chinelo-adidas-adilette-lite-branco-FU8297-2.jpg?v=638132719915200000",
+        "https://ostoresneakers.vteximg.com.br/arquivos/ids/217804/chinelo-adidas-adilette-lite-branco-FU8297-3.jpg?v=638132720132430000"
+      ],
+      "variantes": [
+        {
+          "t": "34/35",
+          "p": 139.99,
+          "c": 199.9,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "36/37",
+          "p": 139.99,
+          "c": 199.9,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "38/39",
+          "p": 139.99,
+          "c": 199.9,
+          "x": 139.99,
+          "a": true
+        },
+        {
+          "t": "40/41",
+          "p": 139.99,
+          "c": 199.9,
+          "x": 139.99,
+          "a": true
+        },
+        {
+          "t": "42/43",
+          "p": 139.99,
+          "c": 199.9,
+          "x": null,
+          "a": false
+        }
+      ]
+    },
+    {
       "id": "3258",
       "titulo": "Chinelo Adidas Adillete Ayoon",
       "url": "https://www.ostore.com.br/chinelo-adidas-adillete-ayoon-0017313002/p",
@@ -1079,6 +1159,51 @@
           "c": 429.99,
           "x": null,
           "a": false
+        }
+      ]
+    },
+    {
+      "id": "3361",
+      "titulo": "Moletom Adidas Adicolor Classics Trefoil",
+      "url": "https://www.ostore.com.br/moletom-adidas-adicolor-classics-trefoil-0017312010/p",
+      "ref": "0017312010",
+      "tipo": "/Feminino/Moletom/Fechado/ ",
+      "tags": [],
+      "publicado": "2023-04-25T03:00:00Z",
+      "imagens": [
+        "https://ostoresneakers.vteximg.com.br/arquivos/ids/218653/moletom-adidas-adicolor-classics-trefoil-ia4883-0.png?v=638179486692770000",
+        "https://ostoresneakers.vteximg.com.br/arquivos/ids/218654/moletom-adidas-adicolor-classics-trefoil-ia4883-1.png?v=638179486902830000",
+        "https://ostoresneakers.vteximg.com.br/arquivos/ids/218655/moletom-adidas-adicolor-classics-trefoil-ia4883-2.png?v=638179487030770000",
+        "https://ostoresneakers.vteximg.com.br/arquivos/ids/218656/moletom-adidas-adicolor-classics-trefoil-ia4883-3.png?v=638179487210170000"
+      ],
+      "variantes": [
+        {
+          "t": "P",
+          "p": 349.9,
+          "c": 449.99,
+          "x": 349.9,
+          "a": true
+        },
+        {
+          "t": "M",
+          "p": 349.9,
+          "c": 449.99,
+          "x": 349.9,
+          "a": true
+        },
+        {
+          "t": "G",
+          "p": 349.9,
+          "c": 449.99,
+          "x": 349.9,
+          "a": true
+        },
+        {
+          "t": "GG",
+          "p": 349.9,
+          "c": 449.99,
+          "x": 349.9,
+          "a": true
         }
       ]
     },
@@ -1820,30 +1945,6 @@
       ]
     },
     {
-      "id": "3602",
-      "titulo": "Mochila Adidas Classic Bagde Of Sport",
-      "url": "https://www.ostore.com.br/mochila-adidas-classic-bagde-of-sport-0012432001/p",
-      "ref": "0012432001",
-      "tipo": "/Acessórios/Masculino/Mochilas/ ",
-      "tags": [],
-      "publicado": "2023-08-02T03:00:00Z",
-      "imagens": [
-        "https://ostoresneakers.vteximg.com.br/arquivos/ids/219809/mochila-adidas-classic-bagde-of-sport-azul-hr9813-0.jpg?v=638265081621370000",
-        "https://ostoresneakers.vteximg.com.br/arquivos/ids/219810/mochila-adidas-classic-bagde-of-sport-azul-hr9813-1.jpg?v=638265081734200000",
-        "https://ostoresneakers.vteximg.com.br/arquivos/ids/219811/mochila-adidas-classic-bagde-of-sport-azul-hr9813-2.jpg?v=638265081857530000",
-        "https://ostoresneakers.vteximg.com.br/arquivos/ids/219813/mochila-adidas-classic-bagde-of-sport-azul-hr9813-3.jpg?v=638265082397770000"
-      ],
-      "variantes": [
-        {
-          "t": "UNICO",
-          "p": 259.9,
-          "c": 259.9,
-          "x": 259.9,
-          "a": true
-        }
-      ]
-    },
-    {
       "id": "3603",
       "titulo": "Mochila Adidas Classic Badge Of Sport",
       "url": "https://www.ostore.com.br/mochila-adidas-classic-badge-of-sport-0012432002/p",
@@ -2048,82 +2149,90 @@
       ]
     },
     {
-      "id": "3669",
-      "titulo": "Camiseta Adidas Adicolor Classics Trefoil",
-      "url": "https://www.ostore.com.br/camiseta-adidas-adicolor-classics-trefoil-0012401017/p",
-      "ref": "0012401017",
+      "id": "3665",
+      "titulo": "Camiseta Adidas Essentials Single Jersey",
+      "url": "https://www.ostore.com.br/camiseta-adidas-essentials-single-jersey-0012401012/p",
+      "ref": "0012401012",
       "tipo": "/Feminino/Blusas/Manga Curta/ ",
       "tags": [],
       "publicado": "2023-08-29T09:00:00Z",
       "imagens": [
-        "https://ostoresneakers.vteximg.com.br/arquivos/ids/220163/camiseta-adidas-adicolor-classics-trefoil-branco-im4494-0.jpg?v=638289077905200000",
-        "https://ostoresneakers.vteximg.com.br/arquivos/ids/220164/camiseta-adidas-adicolor-classics-trefoil-branco-im4494-1.jpg?v=638289078082400000",
-        "https://ostoresneakers.vteximg.com.br/arquivos/ids/220165/camiseta-adidas-adicolor-classics-trefoil-branco-im4494-2.jpg?v=638289078296770000"
+        "https://ostoresneakers.vteximg.com.br/arquivos/ids/220149/camiseta-adidas-essentials-single-jersey-rosa-ij8577-0.jpg?v=638288456327830000",
+        "https://ostoresneakers.vteximg.com.br/arquivos/ids/220150/camiseta-adidas-essentials-single-jersey-rosa-ij8577-1.jpg?v=638288456686800000",
+        "https://ostoresneakers.vteximg.com.br/arquivos/ids/220151/camiseta-adidas-essentials-single-jersey-rosa-ij8577-2.jpg?v=638288456963430000",
+        "https://ostoresneakers.vteximg.com.br/arquivos/ids/220152/camiseta-adidas-essentials-single-jersey-rosa-ij8577-3.jpg?v=638288457157030000"
       ],
       "variantes": [
         {
-          "t": "P",
+          "t": "PP",
           "p": 139.99,
-          "c": 179.9,
+          "c": 169.9,
           "x": null,
           "a": false
         },
         {
+          "t": "P",
+          "p": 139.99,
+          "c": 169.9,
+          "x": 139.99,
+          "a": true
+        },
+        {
           "t": "M",
           "p": 139.99,
-          "c": 179.9,
+          "c": 169.9,
           "x": 139.99,
           "a": true
         },
         {
           "t": "G",
           "p": 139.99,
-          "c": 179.9,
-          "x": null,
-          "a": false
+          "c": 169.9,
+          "x": 139.99,
+          "a": true
         }
       ]
     },
     {
-      "id": "3674",
+      "id": "3673",
       "titulo": "Camiseta Adidas Badge Of Sport",
-      "url": "https://www.ostore.com.br/camiseta-adidas-badge-of-sport-0012401014/p",
-      "ref": "0012401014",
+      "url": "https://www.ostore.com.br/camiseta-adidas-badge-of-sport-0012401013/p",
+      "ref": "0012401013",
       "tipo": "/Feminino/Blusas/Manga Curta/ ",
       "tags": [],
-      "publicado": "2023-09-01T03:00:00Z",
+      "publicado": "2023-09-01T06:00:00Z",
       "imagens": [
-        "https://ostoresneakers.vteximg.com.br/arquivos/ids/220171/camiseta-adidas-badge-of-sport-branco-in7976-0.jpg?v=638290833075700000",
-        "https://ostoresneakers.vteximg.com.br/arquivos/ids/220172/camiseta-adidas-badge-of-sport-branco-in7976-1.jpg?v=638290833538330000",
-        "https://ostoresneakers.vteximg.com.br/arquivos/ids/220173/camiseta-adidas-badge-of-sport-branco-in7976-2.jpg?v=638290833854700000"
+        "https://ostoresneakers.vteximg.com.br/arquivos/ids/220168/camiseta-adidas-bagde-of-sport-preto-in7940-0.jpg?v=638290830644400000",
+        "https://ostoresneakers.vteximg.com.br/arquivos/ids/220169/camiseta-adidas-bagde-of-sport-preto-in7940-1.jpg?v=638290830881870000",
+        "https://ostoresneakers.vteximg.com.br/arquivos/ids/220170/camiseta-adidas-bagde-of-sport-preto-in7940-2.jpg?v=638290831233000000"
       ],
       "variantes": [
         {
           "t": "P",
-          "p": 179.99,
-          "c": 229.9,
-          "x": 179.99,
+          "p": 159.99,
+          "c": 199.9,
+          "x": 159.99,
           "a": true
         },
         {
           "t": "M",
-          "p": 179.99,
-          "c": 229.9,
-          "x": 179.99,
+          "p": 159.99,
+          "c": 199.9,
+          "x": 159.99,
           "a": true
         },
         {
           "t": "G",
-          "p": 179.99,
-          "c": 229.9,
-          "x": 179.99,
+          "p": 159.99,
+          "c": 199.9,
+          "x": 159.99,
           "a": true
         },
         {
           "t": "GG",
-          "p": 179.99,
-          "c": 229.9,
-          "x": 179.99,
+          "p": 159.99,
+          "c": 199.9,
+          "x": 159.99,
           "a": true
         }
       ]
@@ -2575,51 +2684,6 @@
           "c": 419.9,
           "x": null,
           "a": false
-        }
-      ]
-    },
-    {
-      "id": "3959",
-      "titulo": "Calça Adidas Três Listras Adicolor",
-      "url": "https://www.ostore.com.br/calca-adidas-tres-listras-adicolor-0017408000/p",
-      "ref": "0017408000",
-      "tipo": "/Feminino/Calças/Passeio (casual)/ ",
-      "tags": [],
-      "publicado": "2024-02-23T03:00:00Z",
-      "imagens": [
-        "https://ostoresneakers.vteximg.com.br/arquivos/ids/221490/calca-adidas-3-stripes-preta-IU2353-0.jpg?v=638442272250800000",
-        "https://ostoresneakers.vteximg.com.br/arquivos/ids/221491/calca-adidas-3-stripes-preta-IU2353-1.jpg?v=638442272355370000",
-        "https://ostoresneakers.vteximg.com.br/arquivos/ids/221492/calca-adidas-3-stripes-preta-IU2353-2.jpg?v=638442272479600000",
-        "https://ostoresneakers.vteximg.com.br/arquivos/ids/221493/calca-adidas-3-stripes-preta-IU2353-3.jpg?v=638442272589130000"
-      ],
-      "variantes": [
-        {
-          "t": "P",
-          "p": 429.9,
-          "c": 429.9,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "M",
-          "p": 429.9,
-          "c": 429.9,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "G",
-          "p": 429.9,
-          "c": 429.9,
-          "x": 429.9,
-          "a": true
-        },
-        {
-          "t": "GG",
-          "p": 429.9,
-          "c": 429.9,
-          "x": 429.9,
-          "a": true
         }
       ]
     },
@@ -3111,49 +3175,6 @@
       ]
     },
     {
-      "id": "4130",
-      "titulo": "Camiseta Adidas Adicolor Trefoil",
-      "url": "https://www.ostore.com.br/camiseta-adidas-adicolor-trefoil-0017401004/p",
-      "ref": "0017401004",
-      "tipo": "/Feminino/Blusas/Manga Curta/ ",
-      "tags": [],
-      "publicado": "2024-04-13T06:00:00Z",
-      "imagens": [
-        "https://ostoresneakers.vteximg.com.br/arquivos/ids/221866/camiseta-adidas-trefoil-classics-azul-IR7980-0.jpg?v=638485329071300000",
-        "https://ostoresneakers.vteximg.com.br/arquivos/ids/221867/camiseta-adidas-trefoil-classics-azul-IR7980-1.jpg?v=638485330005700000"
-      ],
-      "variantes": [
-        {
-          "t": "P",
-          "p": 119.99,
-          "c": 169.99,
-          "x": 119.99,
-          "a": true
-        },
-        {
-          "t": "M",
-          "p": 119.99,
-          "c": 169.99,
-          "x": 119.99,
-          "a": true
-        },
-        {
-          "t": "G",
-          "p": 119.99,
-          "c": 169.99,
-          "x": 119.99,
-          "a": true
-        },
-        {
-          "t": "GG",
-          "p": 119.99,
-          "c": 169.99,
-          "x": null,
-          "a": false
-        }
-      ]
-    },
-    {
       "id": "4151",
       "titulo": "Tênis Adidas Samba 'Silver Dawn'",
       "url": "https://www.ostore.com.br/tenis-adidas-samba-silver-dawn-0017413006/p",
@@ -3438,6 +3459,49 @@
           "t": "GG",
           "p": 139.99,
           "c": 179.9,
+          "x": null,
+          "a": false
+        }
+      ]
+    },
+    {
+      "id": "4177",
+      "titulo": "Camiseta Adidas Supply Street 2",
+      "url": "https://www.ostore.com.br/camiseta-adidas-supply-street-2-0017401012/p",
+      "ref": "0017401012",
+      "tipo": "/Feminino/Blusas/Manga Curta/ ",
+      "tags": [],
+      "publicado": "2024-06-18T21:00:00Z",
+      "imagens": [
+        "https://ostoresneakers.vteximg.com.br/arquivos/ids/222302/camiseta-adidas-amarela-street-supply-ix6749-0.jpg?v=638543211689930000",
+        "https://ostoresneakers.vteximg.com.br/arquivos/ids/222303/camiseta-adidas-amarela-street-supply-ix6749-1.jpg?v=638543211825970000"
+      ],
+      "variantes": [
+        {
+          "t": "P",
+          "p": 129.99,
+          "c": 189.9,
+          "x": 129.99,
+          "a": true
+        },
+        {
+          "t": "M",
+          "p": 129.99,
+          "c": 189.9,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "G",
+          "p": 129.99,
+          "c": 189.9,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "GG",
+          "p": 129.99,
+          "c": 189.9,
           "x": null,
           "a": false
         }
@@ -4119,6 +4183,49 @@
       ]
     },
     {
+      "id": "4368",
+      "titulo": "Moletom Adidas Adicolor Classics Trefoil",
+      "url": "https://www.ostore.com.br/moletom-adidas-adicolor-classics-trefoil-0012512001/p",
+      "ref": "0012512001",
+      "tipo": "/Feminino/Moletom/Fechado/ ",
+      "tags": [],
+      "publicado": "2024-10-11T21:00:00Z",
+      "imagens": [
+        "https://ostoresneakers.vteximg.com.br/arquivos/ids/223194/moletom-adidas-classic-trefoil-salmao-rosa-claro-iz2359-0.jpg?v=638640787258230000",
+        "https://ostoresneakers.vteximg.com.br/arquivos/ids/223195/moletom-adidas-classic-trefoil-salmao-rosa-claro-iz2359-1.jpg?v=638640788264730000"
+      ],
+      "variantes": [
+        {
+          "t": "P",
+          "p": 299.99,
+          "c": 449.99,
+          "x": 299.99,
+          "a": true
+        },
+        {
+          "t": "M",
+          "p": 299.99,
+          "c": 449.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "G",
+          "p": 299.99,
+          "c": 449.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "GG",
+          "p": 299.99,
+          "c": 449.99,
+          "x": 299.99,
+          "a": true
+        }
+      ]
+    },
+    {
       "id": "4371",
       "titulo": "Tênis Adidas Superstar XLG 'Cloud White'",
       "url": "https://www.ostore.com.br/tenis-adidas-superstar-xlg-cloud-white-0012513017/p",
@@ -4304,50 +4411,6 @@
           "t": "43",
           "p": 599.99,
           "c": 799.99,
-          "x": null,
-          "a": false
-        }
-      ]
-    },
-    {
-      "id": "4380",
-      "titulo": "Camiseta Adidas Supply Fashion 3",
-      "url": "https://www.ostore.com.br/camiseta-adidas-supply-fashion-3-0012501016/p",
-      "ref": "0012501016",
-      "tipo": "/Feminino/Blusas/Manga Curta/ ",
-      "tags": [],
-      "publicado": "2024-10-21T21:00:00Z",
-      "imagens": [
-        "https://ostoresneakers.vteximg.com.br/arquivos/ids/223253/camiseta-adidas-fashion-supply-branco-off-white-iz2590-0.jpg?v=638651153231970000",
-        "https://ostoresneakers.vteximg.com.br/arquivos/ids/223254/camiseta-adidas-fashion-supply-branco-off-white-iz2590-1.jpg?v=638651153345630000",
-        "https://ostoresneakers.vteximg.com.br/arquivos/ids/223255/camiseta-adidas-fashion-supply-branco-off-white-iz2590-2.jpg?v=638651153445070000"
-      ],
-      "variantes": [
-        {
-          "t": "P",
-          "p": 159.99,
-          "c": 229.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "M",
-          "p": 159.99,
-          "c": 229.99,
-          "x": 159.99,
-          "a": true
-        },
-        {
-          "t": "G",
-          "p": 159.99,
-          "c": 229.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "GG",
-          "p": 159.99,
-          "c": 229.99,
           "x": null,
           "a": false
         }
@@ -4602,50 +4665,6 @@
           "t": "42",
           "p": 449.99,
           "c": 699.99,
-          "x": null,
-          "a": false
-        }
-      ]
-    },
-    {
-      "id": "4468",
-      "titulo": "Shorts Adidas Originals Adicolor 3-Stripes",
-      "url": "https://www.ostore.com.br/shorts-adidas-originals-adicolor-3stripes-0012536000/p",
-      "ref": "0012536000",
-      "tipo": "/Masculino/Bermudas/Passeio (casual)/ ",
-      "tags": [],
-      "publicado": "2024-12-03T00:00:00Z",
-      "imagens": [
-        "https://ostoresneakers.vteximg.com.br/arquivos/ids/223564/shorts-adidas-swin-adicolor-3-stripes-preto-HT4406-0.jpg?v=638687438798230000",
-        "https://ostoresneakers.vteximg.com.br/arquivos/ids/223565/shorts-adidas-swin-adicolor-3-stripes-preto-HT4406-1.jpg?v=638687439090730000",
-        "https://ostoresneakers.vteximg.com.br/arquivos/ids/223566/shorts-adidas-swin-adicolor-3-stripes-preto-HT4406-2.jpg?v=638687439216030000"
-      ],
-      "variantes": [
-        {
-          "t": "P",
-          "p": 199.99,
-          "c": 259.99,
-          "x": 199.99,
-          "a": true
-        },
-        {
-          "t": "M",
-          "p": 199.99,
-          "c": 259.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "G",
-          "p": 199.99,
-          "c": 259.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "GG",
-          "p": 199.99,
-          "c": 259.99,
           "x": null,
           "a": false
         }
@@ -5609,51 +5628,6 @@
       ]
     },
     {
-      "id": "4615",
-      "titulo": "Camiseta Adidas Get Buckets 'White'",
-      "url": "https://www.ostore.com.br/camiseta-adidas-get-buckets-white-0017501005/p",
-      "ref": "0017501005",
-      "tipo": "/Masculino/Camisetas/Manga Curta/ ",
-      "tags": [],
-      "publicado": "2025-05-07T06:00:00Z",
-      "imagens": [
-        "https://ostoresneakers.vteximg.com.br/arquivos/ids/226195/camiseta-sellect-adidas-ji7116-0.jpg.jpg?v=638821555984600000",
-        "https://ostoresneakers.vteximg.com.br/arquivos/ids/226196/camiseta-sellect-adidas-ji7116-1.jpg.jpg?v=638821555984770000",
-        "https://ostoresneakers.vteximg.com.br/arquivos/ids/226197/camiseta-sellect-adidas-ji7116-2.jpg.jpg?v=638821555984770000",
-        "https://ostoresneakers.vteximg.com.br/arquivos/ids/226198/camiseta-sellect-adidas-ji7116-3.jpg.jpg?v=638821555984770000"
-      ],
-      "variantes": [
-        {
-          "t": "P",
-          "p": 159.99,
-          "c": 225.99,
-          "x": 159.99,
-          "a": true
-        },
-        {
-          "t": "M",
-          "p": 159.99,
-          "c": 225.99,
-          "x": 159.99,
-          "a": true
-        },
-        {
-          "t": "G",
-          "p": 159.99,
-          "c": 225.99,
-          "x": 159.99,
-          "a": true
-        },
-        {
-          "t": "GG",
-          "p": 159.99,
-          "c": 225.99,
-          "x": null,
-          "a": false
-        }
-      ]
-    },
-    {
       "id": "4618",
       "titulo": "Camiseta adidas Adi Color Tee 'Off White'",
       "url": "https://www.ostore.com.br/camiseta-adidas-adi-color-tee-off-white-0017501008/p",
@@ -5732,51 +5706,6 @@
           "p": 449.99,
           "c": 449.99,
           "x": 449.99,
-          "a": true
-        }
-      ]
-    },
-    {
-      "id": "4621",
-      "titulo": "Camiseta Adidas Originals Tee 'Green'",
-      "url": "https://www.ostore.com.br/camiseta-adidas-originals-tee-green-0017501002/p",
-      "ref": "0017501002",
-      "tipo": "/Masculino/Camisetas/Manga Curta/ ",
-      "tags": [],
-      "publicado": "2025-05-07T06:00:00Z",
-      "imagens": [
-        "https://ostoresneakers.vteximg.com.br/arquivos/ids/226329/camiseta-adidas-jp4493-0.jpg.jpg?v=638821562169830000",
-        "https://ostoresneakers.vteximg.com.br/arquivos/ids/226330/camiseta-adidas-jp4493-2.jpg.jpg?v=638821562169830000",
-        "https://ostoresneakers.vteximg.com.br/arquivos/ids/226331/camiseta-adidas-jp4493-3.jpg.jpg?v=638821562169830000",
-        "https://ostoresneakers.vteximg.com.br/arquivos/ids/226332/camiseta-adidas-jp4493-4.jpg.jpg?v=638821562170000000"
-      ],
-      "variantes": [
-        {
-          "t": "P",
-          "p": 159.99,
-          "c": 199.99,
-          "x": 159.99,
-          "a": true
-        },
-        {
-          "t": "M",
-          "p": 159.99,
-          "c": 199.99,
-          "x": 159.99,
-          "a": true
-        },
-        {
-          "t": "G",
-          "p": 159.99,
-          "c": 199.99,
-          "x": 159.99,
-          "a": true
-        },
-        {
-          "t": "GG",
-          "p": 159.99,
-          "c": 199.99,
-          "x": 159.99,
           "a": true
         }
       ]
@@ -6205,51 +6134,6 @@
         "https://ostoresneakers.vteximg.com.br/arquivos/ids/229259/camiseta-adidas-trefoil-series-jw2966-1.jpg?v=638908846063070000",
         "https://ostoresneakers.vteximg.com.br/arquivos/ids/229260/camiseta-adidas-trefoil-series-jw2966-2.jpg?v=638908846063070000",
         "https://ostoresneakers.vteximg.com.br/arquivos/ids/229261/camiseta-adidas-trefoil-series-jw2966-3.jpg?v=638908846063070000"
-      ],
-      "variantes": [
-        {
-          "t": "P",
-          "p": 229.99,
-          "c": 259.99,
-          "x": 229.99,
-          "a": true
-        },
-        {
-          "t": "M",
-          "p": 229.99,
-          "c": 259.99,
-          "x": 229.99,
-          "a": true
-        },
-        {
-          "t": "G",
-          "p": 229.99,
-          "c": 259.99,
-          "x": 229.99,
-          "a": true
-        },
-        {
-          "t": "GG",
-          "p": 229.99,
-          "c": 259.99,
-          "x": 229.99,
-          "a": true
-        }
-      ]
-    },
-    {
-      "id": "4717",
-      "titulo": "Camiseta Adidas Folgada Trefoil Series",
-      "url": "https://www.ostore.com.br/camiseta-adidas-folgada-trefoil-series-0012601016/p",
-      "ref": "0012601016",
-      "tipo": "/Masculino/Camisetas/Manga Curta/ ",
-      "tags": [],
-      "publicado": "2025-08-16T00:00:00Z",
-      "imagens": [
-        "https://ostoresneakers.vteximg.com.br/arquivos/ids/229218/camiseta-adidas-trefoil-series-loose-tee-jw3015-0.jpg?v=638908845146500000",
-        "https://ostoresneakers.vteximg.com.br/arquivos/ids/229219/camiseta-adidas-trefoil-series-loose-tee-jw3015-1.jpg?v=638908845146500000",
-        "https://ostoresneakers.vteximg.com.br/arquivos/ids/229220/camiseta-adidas-trefoil-series-loose-tee-jw3015-2.jpg?v=638908845146500000",
-        "https://ostoresneakers.vteximg.com.br/arquivos/ids/229221/camiseta-adidas-trefoil-series-loose-tee-jw3015-3.jpg?v=638908845146630000"
       ],
       "variantes": [
         {
@@ -7488,8 +7372,8 @@
           "t": "P",
           "p": 299.99,
           "c": 329.99,
-          "x": 299.99,
-          "a": true
+          "x": null,
+          "a": false
         },
         {
           "t": "M",
@@ -7691,6 +7575,51 @@
           "c": 429.99,
           "x": null,
           "a": false
+        }
+      ]
+    },
+    {
+      "id": "4950",
+      "titulo": "Camiseta Adidas LIL SPIRIT 'Heathered'",
+      "url": "https://www.ostore.com.br/camiseta-adidas-lil-spirit-heathered-0012701002/p",
+      "ref": "0012701002",
+      "tipo": "/Masculino/Camisetas/Manga Curta/ ",
+      "tags": [],
+      "publicado": "2026-09-04T03:00:00Z",
+      "imagens": [
+        "https://ostoresneakers.vteximg.com.br/arquivos/ids/237640/camiseta-adidas-lil-spirit-IA5990-0.jpg?v=639244671918630000",
+        "https://ostoresneakers.vteximg.com.br/arquivos/ids/237641/camiseta-adidas-lil-spirit-IA5990-1.jpg?v=639244671918970000",
+        "https://ostoresneakers.vteximg.com.br/arquivos/ids/237642/camiseta-adidas-lil-spirit-IA5990-4.jpg?v=639244671918970000",
+        "https://ostoresneakers.vteximg.com.br/arquivos/ids/237643/camiseta-adidas-lil-spirit-IA5990-3.jpg?v=639244671919100000"
+      ],
+      "variantes": [
+        {
+          "t": "P",
+          "p": 149.99,
+          "c": 149.99,
+          "x": 149.99,
+          "a": true
+        },
+        {
+          "t": "M",
+          "p": 149.99,
+          "c": 149.99,
+          "x": 149.99,
+          "a": true
+        },
+        {
+          "t": "G",
+          "p": 149.99,
+          "c": 149.99,
+          "x": 149.99,
+          "a": true
+        },
+        {
+          "t": "GG",
+          "p": 149.99,
+          "c": 149.99,
+          "x": 149.99,
+          "a": true
         }
       ]
     },

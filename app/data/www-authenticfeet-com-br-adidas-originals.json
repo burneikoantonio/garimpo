@@ -2,7 +2,7 @@
   "marca": "Adidas Originals",
   "loja": "Authentic Feet",
   "site": "www.authenticfeet.com.br",
-  "atualizado": "2026-12-16T20:10:14Z",
+  "atualizado": "2026-12-17T01:44:56Z",
   "produtos": [
     {
       "id": "28560",
@@ -594,8 +594,8 @@
         },
         {
           "t": "40",
-          "p": 309.99,
-          "c": 899.99,
+          "p": 900.0,
+          "c": 900.0,
           "x": null,
           "a": false
         },
@@ -761,8 +761,8 @@
         },
         {
           "t": "41",
-          "p": 280.0,
-          "c": 280.0,
+          "p": 109.99,
+          "c": 279.99,
           "x": null,
           "a": false
         },
@@ -775,8 +775,8 @@
         },
         {
           "t": "43",
-          "p": 109.99,
-          "c": 279.99,
+          "p": 280.0,
+          "c": 280.0,
           "x": null,
           "a": false
         },
@@ -1208,6 +1208,71 @@
           "t": "48",
           "p": 459.99,
           "c": 799.99,
+          "x": null,
+          "a": false
+        }
+      ]
+    },
+    {
+      "id": "37693",
+      "titulo": "Camiseta adidas Trefoil Masculina",
+      "url": "https://www.authenticfeet.com.br/camiseta-adidas-trefoil-masculina-h0664-3-001/p",
+      "ref": "H0664-3-001",
+      "tipo": "/Roupas/Masculino/Camisetas/ Camisetas",
+      "tags": [],
+      "publicado": "2021-07-20T00:00:00Z",
+      "imagens": [
+        "https://authenticfeet.vteximg.com.br/arquivos/ids/243584/Camiseta-adidas-Adicolor-Classics-Trefoil-Masculina-Cinza.jpg?v=637607505890000000",
+        "https://authenticfeet.vteximg.com.br/arquivos/ids/243585/Camiseta-adidas-Adicolor-Classics-Trefoil-Masculina-Cinza-2.jpg?v=637607505988700000",
+        "https://authenticfeet.vteximg.com.br/arquivos/ids/243586/Camiseta-adidas-Adicolor-Classics-Trefoil-Masculina-Cinza-3.jpg?v=637607506084130000"
+      ],
+      "variantes": [
+        {
+          "t": "PP",
+          "p": 39.99,
+          "c": 149.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "P",
+          "p": 39.99,
+          "c": 149.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "M",
+          "p": 39.99,
+          "c": 149.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "G",
+          "p": 39.99,
+          "c": 149.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "GG",
+          "p": 39.99,
+          "c": 149.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "GGG",
+          "p": 39.99,
+          "c": 149.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "GGGG",
+          "p": 39.99,
+          "c": 149.99,
           "x": null,
           "a": false
         }
@@ -2409,6 +2474,64 @@
       ]
     },
     {
+      "id": "38805",
+      "titulo": "Camiseta adidas Long Sleev Masculina",
+      "url": "https://www.authenticfeet.com.br/camiseta-adidas-long-sleev-masculina-h5859-0-001/p",
+      "ref": "H5859-0-001",
+      "tipo": "/Roupas/Masculino/Camisetas/ Camisetas",
+      "tags": [],
+      "publicado": "2021-12-13T00:00:00Z",
+      "imagens": [
+        "https://authenticfeet.vteximg.com.br/arquivos/ids/249426/Camiseta-adidas-Long-Sleev-Masculina-Preta.jpg?v=637805296697230000",
+        "https://authenticfeet.vteximg.com.br/arquivos/ids/249427/Camiseta-adidas-Long-Sleev-Masculina-Preta-2.jpg?v=637805296827400000",
+        "https://authenticfeet.vteximg.com.br/arquivos/ids/249428/Camiseta-adidas-Long-Sleev-Masculina-Preta-3.jpg?v=637805296963800000"
+      ],
+      "variantes": [
+        {
+          "t": "PP",
+          "p": 89.99,
+          "c": 249.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "P",
+          "p": 89.99,
+          "c": 249.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "M",
+          "p": 89.99,
+          "c": 249.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "G",
+          "p": 89.99,
+          "c": 249.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "GG",
+          "p": 89.99,
+          "c": 249.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "GGG",
+          "p": 89.99,
+          "c": 249.99,
+          "x": null,
+          "a": false
+        }
+      ]
+    },
+    {
       "id": "38825",
       "titulo": "Meia adidas Trefoil Liner",
       "url": "https://www.authenticfeet.com.br/meia-adidas-trefoil-liner-ex353-2-100/p",
@@ -2625,65 +2748,6 @@
           "t": "GGG",
           "p": 69.99,
           "c": 279.99,
-          "x": null,
-          "a": false
-        }
-      ]
-    },
-    {
-      "id": "38886",
-      "titulo": "Calça adidas Camo Masculina",
-      "url": "https://www.authenticfeet.com.br/calca-adidas-camo-masculina-hf488-0-300/p",
-      "ref": "HF488-0-300",
-      "tipo": "/Roupas/Masculino/Calças/ Calças",
-      "tags": [],
-      "publicado": "2023-08-15T00:00:00Z",
-      "imagens": [
-        "https://authenticfeet.vteximg.com.br/arquivos/ids/249552/Calca-adidas-Camo-Masculina-Verde.jpg?v=637805645826530000",
-        "https://authenticfeet.vteximg.com.br/arquivos/ids/249553/Calca-adidas-Camo-Masculina-Verde-2.jpg?v=637805645916430000",
-        "https://authenticfeet.vteximg.com.br/arquivos/ids/249554/Calca-adidas-Camo-Masculina-Verde-3.jpg?v=637805646035030000",
-        "https://authenticfeet.vteximg.com.br/arquivos/ids/334482/HF488-0-300-1.jpg?v=638210572603500000"
-      ],
-      "variantes": [
-        {
-          "t": "PP",
-          "p": 179.99,
-          "c": 349.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "P",
-          "p": 179.99,
-          "c": 349.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "M",
-          "p": 179.99,
-          "c": 349.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "G",
-          "p": 179.99,
-          "c": 349.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "GG",
-          "p": 179.99,
-          "c": 349.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "GGG",
-          "p": 179.99,
-          "c": 349.99,
           "x": null,
           "a": false
         }
@@ -3085,177 +3149,6 @@
       ]
     },
     {
-      "id": "41255",
-      "titulo": "Tênis adidas NMD_R1 Masculino",
-      "url": "https://www.authenticfeet.com.br/tenis-adidas-nmd-r1-masculino-gw162-0-001/p",
-      "ref": "GW162-0-001",
-      "tipo": "/Tênis/Masculino/adidas/ Tênis",
-      "tags": [],
-      "publicado": "2022-03-22T00:00:00Z",
-      "imagens": [
-        "https://authenticfeet.vteximg.com.br/arquivos/ids/255527/Tenis-adidas-NMD_R1-Masculino-Preto-1.jpg?v=637853836972900000",
-        "https://authenticfeet.vteximg.com.br/arquivos/ids/255528/Tenis-adidas-NMD_R1-Masculino-Preto-2.jpg?v=637853837071400000",
-        "https://authenticfeet.vteximg.com.br/arquivos/ids/255529/Tenis-adidas-NMD_R1-Masculino-Preto-3.jpg?v=637853837197000000",
-        "https://authenticfeet.vteximg.com.br/arquivos/ids/255530/Tenis-adidas-NMD_R1-Masculino-Preto-4.jpg?v=637853837307870000"
-      ],
-      "variantes": [
-        {
-          "t": "33",
-          "p": 259.99,
-          "c": 899.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "33.5",
-          "p": 259.99,
-          "c": 899.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "34",
-          "p": 259.99,
-          "c": 899.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "35",
-          "p": 259.99,
-          "c": 899.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "35.5",
-          "p": 259.99,
-          "c": 899.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "36",
-          "p": 259.99,
-          "c": 899.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "37",
-          "p": 259.99,
-          "c": 899.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "38",
-          "p": 259.99,
-          "c": 899.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "39",
-          "p": 259.99,
-          "c": 899.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "39.5",
-          "p": 259.99,
-          "c": 899.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "40",
-          "p": 259.99,
-          "c": 899.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "40.5",
-          "p": 259.99,
-          "c": 899.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "41",
-          "p": 259.99,
-          "c": 899.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "42",
-          "p": 259.99,
-          "c": 899.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "42.5",
-          "p": 259.99,
-          "c": 899.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "43",
-          "p": 259.99,
-          "c": 899.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "43.5",
-          "p": 259.99,
-          "c": 899.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "44",
-          "p": 259.99,
-          "c": 899.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "45",
-          "p": 259.99,
-          "c": 899.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "45.5",
-          "p": 259.99,
-          "c": 899.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "46",
-          "p": 259.99,
-          "c": 899.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "46.5",
-          "p": 259.99,
-          "c": 899.99,
-          "x": null,
-          "a": false
-        }
-      ]
-    },
-    {
       "id": "41271",
       "titulo": "Tênis adidas Forum Low Masculino",
       "url": "https://www.authenticfeet.com.br/tenis-adidas-forum-low-masculino-gy583-3-100/p",
@@ -3435,64 +3328,6 @@
           "t": "48",
           "p": 299.99,
           "c": 599.99,
-          "x": null,
-          "a": false
-        }
-      ]
-    },
-    {
-      "id": "41289",
-      "titulo": "Camiseta adidas Bball Surreal Masculina",
-      "url": "https://www.authenticfeet.com.br/camiseta-adidas-bball-surreal-masculina-hc212-6-100/p",
-      "ref": "HC212-6-100",
-      "tipo": "/Roupas/Masculino/Camisetas/ Camisetas",
-      "tags": [],
-      "publicado": "2022-03-22T03:00:00Z",
-      "imagens": [
-        "https://authenticfeet.vteximg.com.br/arquivos/ids/255236/Camiseta-adidas-Bball-Surreal-Masculina-Branca.jpg?v=637848971240500000",
-        "https://authenticfeet.vteximg.com.br/arquivos/ids/255237/Camiseta-adidas-Bball-Surreal-Masculina-Branca-2.jpg?v=637848971335030000",
-        "https://authenticfeet.vteximg.com.br/arquivos/ids/255238/Camiseta-adidas-Bball-Surreal-Masculina-Branca-3.jpg?v=637848971431800000"
-      ],
-      "variantes": [
-        {
-          "t": "PP",
-          "p": 49.99,
-          "c": 229.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "P",
-          "p": 49.99,
-          "c": 229.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "M",
-          "p": 49.99,
-          "c": 229.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "G",
-          "p": 49.99,
-          "c": 229.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "GG",
-          "p": 49.99,
-          "c": 229.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "GGG",
-          "p": 49.99,
-          "c": 229.99,
           "x": null,
           "a": false
         }
@@ -4315,6 +4150,78 @@
         {
           "t": "GGG",
           "p": 129.99,
+          "c": 249.99,
+          "x": null,
+          "a": false
+        }
+      ]
+    },
+    {
+      "id": "41666",
+      "titulo": "Camiseta adidas Dame 8 Masculina",
+      "url": "https://www.authenticfeet.com.br/camiseta-adidas-dame-8-masculina-hf952-2-001/p",
+      "ref": "HF952-2-001",
+      "tipo": "/Roupas/Masculino/Camisetas/ Camisetas",
+      "tags": [],
+      "publicado": "2022-04-20T00:00:00Z",
+      "imagens": [
+        "https://authenticfeet.vteximg.com.br/arquivos/ids/335329/HF952-2-001-1.jpg?v=638210576744730000",
+        "https://authenticfeet.vteximg.com.br/arquivos/ids/339135/HF952-2-001-2.jpg?v=638210632227600000",
+        "https://authenticfeet.vteximg.com.br/arquivos/ids/342652/HF952-2-001-3.jpg?v=638210647953100000"
+      ],
+      "variantes": [
+        {
+          "t": "PP",
+          "p": 69.99,
+          "c": 249.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "P",
+          "p": 69.99,
+          "c": 249.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "M",
+          "p": 69.99,
+          "c": 249.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "G",
+          "p": 69.99,
+          "c": 249.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "GG",
+          "p": 69.99,
+          "c": 249.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "GGG",
+          "p": 69.99,
+          "c": 249.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "GGGG",
+          "p": 69.99,
+          "c": 249.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "GGGGG",
+          "p": 69.99,
           "c": 249.99,
           "x": null,
           "a": false
@@ -6062,65 +5969,6 @@
           "t": "Camiseta adidas Essential Masculina",
           "p": 49.99,
           "c": 49.99,
-          "x": null,
-          "a": false
-        }
-      ]
-    },
-    {
-      "id": "46563",
-      "titulo": "Camiseta adidas AllOver Masculina",
-      "url": "https://www.authenticfeet.com.br/camiseta-adidas-stripes-masculina-hk274-4-001/p",
-      "ref": "HK274-4-001",
-      "tipo": "/Roupas/Masculino/Camisetas/ Camisetas",
-      "tags": [],
-      "publicado": "2022-08-22T00:00:00Z",
-      "imagens": [
-        "https://authenticfeet.vteximg.com.br/arquivos/ids/287954/HK274-4-001-1.jpg?v=638066332619130000",
-        "https://authenticfeet.vteximg.com.br/arquivos/ids/288166/HK274-4-001-2.jpg?v=638066333254270000",
-        "https://authenticfeet.vteximg.com.br/arquivos/ids/288472/HK274-4-001-3.jpg?v=638066333816170000",
-        "https://authenticfeet.vteximg.com.br/arquivos/ids/288888/HK274-4-001-4.jpg?v=638066334469870000"
-      ],
-      "variantes": [
-        {
-          "t": "PP",
-          "p": 69.99,
-          "c": 279.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "P",
-          "p": 69.99,
-          "c": 279.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "M",
-          "p": 69.99,
-          "c": 279.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "G",
-          "p": 69.99,
-          "c": 279.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "GG",
-          "p": 69.99,
-          "c": 279.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "GGG",
-          "p": 69.99,
-          "c": 279.99,
           "x": null,
           "a": false
         }
@@ -8579,58 +8427,66 @@
       ]
     },
     {
-      "id": "47788",
-      "titulo": "Camiseta adidas Rekive Graphic Masculina",
-      "url": "https://www.authenticfeet.com.br/camiseta-adidas-rekive-graphic-masculina-hr859-1-100/p",
-      "ref": "HR859-1-100",
+      "id": "47806",
+      "titulo": "Camiseta adidas 3 stripes Masculina",
+      "url": "https://www.authenticfeet.com.br/camiseta-adidas-3-stripes-masculina-ia485-2-600/p",
+      "ref": "IA485-2-600",
       "tipo": "/Roupas/Masculino/Camisetas/ Camisetas",
       "tags": [],
       "publicado": "2022-11-30T00:00:00Z",
       "imagens": [
-        "https://authenticfeet.vteximg.com.br/arquivos/ids/457535/HR859-1-100-1-AF-800x1000.jpg?v=638587224144130000",
-        "https://authenticfeet.vteximg.com.br/arquivos/ids/459133/HR859-1-100-2-AF-800x1000.jpg?v=638587249164270000",
-        "https://authenticfeet.vteximg.com.br/arquivos/ids/460690/HR859-1-100-3-AF-800x1000.jpg?v=638587256389970000"
+        "https://authenticfeet.vteximg.com.br/arquivos/ids/324806/IA485-2-600-1.jpg?v=638169300364100000",
+        "https://authenticfeet.vteximg.com.br/arquivos/ids/324876/IA485-2-600-2.jpg?v=638169300719570000",
+        "https://authenticfeet.vteximg.com.br/arquivos/ids/324946/IA485-2-600-3.jpg?v=638169301034630000",
+        "https://authenticfeet.vteximg.com.br/arquivos/ids/325016/IA485-2-600-4.jpg?v=638169301437900000"
       ],
       "variantes": [
         {
           "t": "PP",
-          "p": 69.99,
-          "c": 179.99,
+          "p": 109.99,
+          "c": 149.99,
           "x": null,
           "a": false
         },
         {
           "t": "P",
-          "p": 69.99,
-          "c": 179.99,
+          "p": 109.99,
+          "c": 149.99,
           "x": null,
           "a": false
         },
         {
           "t": "M",
-          "p": 69.99,
-          "c": 179.99,
+          "p": 109.99,
+          "c": 149.99,
           "x": null,
           "a": false
         },
         {
           "t": "G",
-          "p": 69.99,
-          "c": 179.99,
+          "p": 109.99,
+          "c": 149.99,
           "x": null,
           "a": false
         },
         {
           "t": "GG",
-          "p": 69.99,
-          "c": 179.99,
+          "p": 109.99,
+          "c": 149.99,
           "x": null,
           "a": false
         },
         {
           "t": "GGG",
-          "p": 69.99,
-          "c": 179.99,
+          "p": 109.99,
+          "c": 149.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "GGGG",
+          "p": 109.99,
+          "c": 149.99,
           "x": null,
           "a": false
         }
@@ -8697,6 +8553,65 @@
           "t": "GGGG",
           "p": 39.99,
           "c": 129.99,
+          "x": null,
+          "a": false
+        }
+      ]
+    },
+    {
+      "id": "47815",
+      "titulo": "Camiseta adidas Graphic Planet Masculina",
+      "url": "https://www.authenticfeet.com.br/camiseta-adidas-graphic-planet-masculina-ib140-2-100/p",
+      "ref": "IB140-2-100",
+      "tipo": "/Roupas/Masculino/Camisetas/ Camisetas",
+      "tags": [],
+      "publicado": "2023-05-15T00:00:00Z",
+      "imagens": [
+        "https://authenticfeet.vteximg.com.br/arquivos/ids/329130/IB140-2-100-1.jpg?v=638197825868600000",
+        "https://authenticfeet.vteximg.com.br/arquivos/ids/329253/IB140-2-100-2.jpg?v=638197826373470000",
+        "https://authenticfeet.vteximg.com.br/arquivos/ids/329376/IB140-2-100-3.jpg?v=638197826959030000",
+        "https://authenticfeet.vteximg.com.br/arquivos/ids/329493/IB140-2-100-4.jpg?v=638197827473070000"
+      ],
+      "variantes": [
+        {
+          "t": "PP",
+          "p": 179.99,
+          "c": 249.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "P",
+          "p": 179.99,
+          "c": 249.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "M",
+          "p": 179.99,
+          "c": 249.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "G",
+          "p": 179.99,
+          "c": 249.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "GG",
+          "p": 179.99,
+          "c": 249.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "GGG",
+          "p": 179.99,
+          "c": 249.99,
           "x": null,
           "a": false
         }
@@ -8799,15 +8714,15 @@
         },
         {
           "t": "M",
-          "p": 500.0,
-          "c": 500.0,
+          "p": 249.99,
+          "c": 499.99,
           "x": null,
           "a": false
         },
         {
           "t": "G",
-          "p": 500.0,
-          "c": 500.0,
+          "p": 249.99,
+          "c": 499.99,
           "x": null,
           "a": false
         },
@@ -9390,8 +9305,8 @@
         },
         {
           "t": "42",
-          "p": 699.99,
-          "c": 1199.99,
+          "p": 1200.0,
+          "c": 1200.0,
           "x": null,
           "a": false
         },
@@ -9470,8 +9385,8 @@
         },
         {
           "t": "37",
-          "p": 1200.0,
-          "c": 1200.0,
+          "p": 569.99,
+          "c": 1199.99,
           "x": null,
           "a": false
         },
@@ -10094,8 +10009,8 @@
         },
         {
           "t": "38",
-          "p": 299.99,
-          "c": 499.99,
+          "p": 500.0,
+          "c": 500.0,
           "x": null,
           "a": false
         },
@@ -10151,115 +10066,115 @@
       ]
     },
     {
-      "id": "49330",
-      "titulo": "Tênis adidas Samba OG Unissex",
-      "url": "https://www.authenticfeet.com.br/tenis-adidas-samba-og-unissex-b7580-6-100/p",
-      "ref": "B7580-6-100",
+      "id": "49152",
+      "titulo": "Tênis adidas Campus 80s Cheshire Masculino",
+      "url": "https://www.authenticfeet.com.br/tenis-adidas-campus-80s-cheshire-masculino-gx202-6-600/p",
+      "ref": "GX202-6-600",
       "tipo": "/Tênis/Masculino/adidas/ Tênis",
       "tags": [],
-      "publicado": "2023-04-06T00:00:00Z",
+      "publicado": "2023-03-30T00:00:00Z",
       "imagens": [
-        "https://authenticfeet.vteximg.com.br/arquivos/ids/515105/B7580-6-100-1-AW-800x1000.jpg?v=639048030158030000",
-        "https://authenticfeet.vteximg.com.br/arquivos/ids/515106/B7580-6-100-7.jpg?v=639048030158170000",
-        "https://authenticfeet.vteximg.com.br/arquivos/ids/515107/B7580-6-100-2-AW-800x1000.jpg?v=639048030158330000",
-        "https://authenticfeet.vteximg.com.br/arquivos/ids/515108/B7580-6-100-3-AW-800x1000.jpg?v=639048030158330000"
+        "https://authenticfeet.vteximg.com.br/arquivos/ids/400179/GX202-6-600-1.jpg?v=638417035486470000",
+        "https://authenticfeet.vteximg.com.br/arquivos/ids/401127/GX202-6-600-2.jpg?v=638417043289430000",
+        "https://authenticfeet.vteximg.com.br/arquivos/ids/402329/GX202-6-600-3.jpg?v=638417048457600000",
+        "https://authenticfeet.vteximg.com.br/arquivos/ids/403373/GX202-6-600-4.jpg?v=638417052858830000"
       ],
       "variantes": [
         {
           "t": "33",
-          "p": 799.99,
-          "c": 799.99,
+          "p": 259.99,
+          "c": 699.99,
           "x": null,
           "a": false
         },
         {
           "t": "34",
-          "p": 799.99,
-          "c": 799.99,
-          "x": 759.99,
-          "a": true
+          "p": 259.99,
+          "c": 699.99,
+          "x": null,
+          "a": false
         },
         {
           "t": "35",
-          "p": 799.99,
-          "c": 799.99,
+          "p": 259.99,
+          "c": 699.99,
           "x": null,
           "a": false
         },
         {
           "t": "36",
-          "p": 799.99,
-          "c": 799.99,
-          "x": 759.99,
-          "a": true
+          "p": 259.99,
+          "c": 699.99,
+          "x": null,
+          "a": false
         },
         {
           "t": "37",
-          "p": 799.99,
-          "c": 799.99,
-          "x": 759.99,
-          "a": true
+          "p": 259.99,
+          "c": 699.99,
+          "x": null,
+          "a": false
         },
         {
           "t": "38",
-          "p": 799.99,
-          "c": 799.99,
-          "x": 759.99,
-          "a": true
+          "p": 259.99,
+          "c": 699.99,
+          "x": null,
+          "a": false
         },
         {
           "t": "39",
-          "p": 799.99,
-          "c": 799.99,
-          "x": 759.99,
-          "a": true
+          "p": 259.99,
+          "c": 699.99,
+          "x": null,
+          "a": false
         },
         {
           "t": "40",
-          "p": 799.99,
-          "c": 799.99,
+          "p": 259.99,
+          "c": 699.99,
           "x": null,
           "a": false
         },
         {
           "t": "41",
-          "p": 799.99,
-          "c": 799.99,
-          "x": 759.99,
-          "a": true
+          "p": 259.99,
+          "c": 699.99,
+          "x": null,
+          "a": false
         },
         {
           "t": "42",
-          "p": 799.99,
-          "c": 799.99,
-          "x": 759.99,
-          "a": true
+          "p": 259.99,
+          "c": 699.99,
+          "x": null,
+          "a": false
         },
         {
           "t": "43",
-          "p": 799.99,
-          "c": 799.99,
-          "x": 759.99,
-          "a": true
+          "p": 259.99,
+          "c": 699.99,
+          "x": null,
+          "a": false
         },
         {
           "t": "44",
-          "p": 799.99,
-          "c": 799.99,
+          "p": 259.99,
+          "c": 699.99,
           "x": null,
           "a": false
         },
         {
           "t": "45",
-          "p": 799.99,
-          "c": 799.99,
+          "p": 259.99,
+          "c": 699.99,
           "x": null,
           "a": false
         },
         {
           "t": "46",
-          "p": 799.99,
-          "c": 799.99,
+          "p": 259.99,
+          "c": 699.99,
           "x": null,
           "a": false
         }
@@ -11765,6 +11680,64 @@
         {
           "t": "GGG",
           "p": 69.99,
+          "c": 149.99,
+          "x": null,
+          "a": false
+        }
+      ]
+    },
+    {
+      "id": "49427",
+      "titulo": "Camiseta adidas 3 Stripes Masculina",
+      "url": "https://www.authenticfeet.com.br/camiseta-adidas-3-stripes-masculina-ir264-0-100/p",
+      "ref": "IR264-0-100",
+      "tipo": "/Roupas/Masculino/Camisetas/ Camisetas",
+      "tags": [],
+      "publicado": "2023-04-06T00:00:00Z",
+      "imagens": [
+        "https://authenticfeet.vteximg.com.br/arquivos/ids/400293/IR264-0-100-1.jpg?v=638417037684300000",
+        "https://authenticfeet.vteximg.com.br/arquivos/ids/401263/IR264-0-100-2.jpg?v=638417043718970000",
+        "https://authenticfeet.vteximg.com.br/arquivos/ids/402443/IR264-0-100-3.jpg?v=638417048888300000"
+      ],
+      "variantes": [
+        {
+          "t": "PP",
+          "p": 109.99,
+          "c": 149.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "P",
+          "p": 109.99,
+          "c": 149.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "M",
+          "p": 109.99,
+          "c": 149.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "G",
+          "p": 109.99,
+          "c": 149.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "GG",
+          "p": 109.99,
+          "c": 149.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "GGG",
+          "p": 109.99,
           "c": 149.99,
           "x": null,
           "a": false
@@ -13651,8 +13624,8 @@
         },
         {
           "t": "GGG",
-          "p": 350.0,
-          "c": 350.0,
+          "p": 239.99,
+          "c": 349.99,
           "x": null,
           "a": false
         }
@@ -13806,64 +13779,6 @@
           "t": "GGGGG",
           "p": 169.99,
           "c": 279.99,
-          "x": null,
-          "a": false
-        }
-      ]
-    },
-    {
-      "id": "49511",
-      "titulo": "Camiseta adidas Camo Tongue Masculina",
-      "url": "https://www.authenticfeet.com.br/camiseta-adidas-camo-tongue-masculina-il511-9-100/p",
-      "ref": "IL511-9-100",
-      "tipo": "/Roupas/Masculino/Camisetas/ Camisetas",
-      "tags": [],
-      "publicado": "2023-04-10T00:00:00Z",
-      "imagens": [
-        "https://authenticfeet.vteximg.com.br/arquivos/ids/457952/IL511-9-100-1-AF-800x1000.jpg?v=638587225615500000",
-        "https://authenticfeet.vteximg.com.br/arquivos/ids/459559/IL511-9-100-2-AF-800x1000.jpg?v=638587250651570000",
-        "https://authenticfeet.vteximg.com.br/arquivos/ids/461078/IL511-9-100-3-AF-800x1000.jpg?v=638587257981300000"
-      ],
-      "variantes": [
-        {
-          "t": "PP",
-          "p": 89.99,
-          "c": 179.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "P",
-          "p": 89.99,
-          "c": 179.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "M",
-          "p": 89.99,
-          "c": 179.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "G",
-          "p": 89.99,
-          "c": 179.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "GG",
-          "p": 89.99,
-          "c": 179.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "GGG",
-          "p": 89.99,
-          "c": 179.99,
           "x": null,
           "a": false
         }
@@ -14089,6 +14004,78 @@
       ]
     },
     {
+      "id": "49519",
+      "titulo": "Camiseta adidas 3 Stripes Masculina",
+      "url": "https://www.authenticfeet.com.br/camiseta-adidas-3-stripes-masculina-im207-9-400/p",
+      "ref": "IM207-9-400",
+      "tipo": "/Roupas/Masculino/Camisetas/ Camisetas",
+      "tags": [],
+      "publicado": "2023-04-10T00:00:00Z",
+      "imagens": [
+        "https://authenticfeet.vteximg.com.br/arquivos/ids/457975/IM207-9-400-1-AF-800x1000.jpg?v=638587225697830000",
+        "https://authenticfeet.vteximg.com.br/arquivos/ids/459582/IM207-9-400-2-AF-800x1000.jpg?v=638587250726230000",
+        "https://authenticfeet.vteximg.com.br/arquivos/ids/461101/IM207-9-400-3-AF-800x1000.jpg?v=638587258059770000"
+      ],
+      "variantes": [
+        {
+          "t": "PP",
+          "p": 160.0,
+          "c": 160.0,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "P",
+          "p": 160.0,
+          "c": 160.0,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "M",
+          "p": 160.0,
+          "c": 160.0,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "G",
+          "p": 160.0,
+          "c": 160.0,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "GG",
+          "p": 160.0,
+          "c": 160.0,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "GGG",
+          "p": 160.0,
+          "c": 160.0,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "GGGG",
+          "p": 160.0,
+          "c": 160.0,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "GGGGG",
+          "p": 160.0,
+          "c": 160.0,
+          "x": null,
+          "a": false
+        }
+      ]
+    },
+    {
       "id": "49524",
       "titulo": "Camiseta adidas Trefoil Masculina",
       "url": "https://www.authenticfeet.com.br/camiseta-adidas-trefoil-masculina-im451-3-100/p",
@@ -14194,8 +14181,8 @@
           "t": "P",
           "p": 109.99,
           "c": 299.99,
-          "x": 109.99,
-          "a": true
+          "x": null,
+          "a": false
         },
         {
           "t": "M",
@@ -14429,8 +14416,8 @@
         },
         {
           "t": "40",
-          "p": 579.99,
-          "c": 999.99,
+          "p": 1000.0,
+          "c": 1000.0,
           "x": null,
           "a": false
         },
@@ -14443,8 +14430,8 @@
         },
         {
           "t": "42",
-          "p": 579.99,
-          "c": 999.99,
+          "p": 1000.0,
+          "c": 1000.0,
           "x": null,
           "a": false
         },
@@ -14471,8 +14458,8 @@
         },
         {
           "t": "46",
-          "p": 579.99,
-          "c": 999.99,
+          "p": 1000.0,
+          "c": 1000.0,
           "x": null,
           "a": false
         }
@@ -16677,79 +16664,6 @@
       ]
     },
     {
-      "id": "51127",
-      "titulo": "Shorts adidas Essential Masculino",
-      "url": "https://www.authenticfeet.com.br/shorts-adidas-essential-masculino-ir782-0-200/p",
-      "ref": "IR782-0-200",
-      "tipo": "/Roupas/Masculino/Shorts e Bermudas/ Shorts",
-      "tags": [],
-      "publicado": "2023-08-18T00:00:00Z",
-      "imagens": [
-        "https://authenticfeet.vteximg.com.br/arquivos/ids/464689/IR782-0-200-1-AF-800x1000.jpg?v=638587404554600000",
-        "https://authenticfeet.vteximg.com.br/arquivos/ids/466929/IR782-0-200-2-AF-800x1000.jpg?v=638587424961870000",
-        "https://authenticfeet.vteximg.com.br/arquivos/ids/469023/IR782-0-200-3-AF-800x1000.jpg?v=638587436567370000",
-        "https://authenticfeet.vteximg.com.br/arquivos/ids/470686/IR782-0-200-4-AF-800x1000.jpg?v=638587446937500000"
-      ],
-      "variantes": [
-        {
-          "t": "G",
-          "p": 119.99,
-          "c": 249.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "GG",
-          "p": 119.99,
-          "c": 249.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "GGG",
-          "p": 119.99,
-          "c": 249.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "GGGG",
-          "p": 119.99,
-          "c": 249.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "GGGGG",
-          "p": 119.99,
-          "c": 249.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "M",
-          "p": 119.99,
-          "c": 249.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "P",
-          "p": 119.99,
-          "c": 249.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "PP",
-          "p": 119.99,
-          "c": 249.99,
-          "x": null,
-          "a": false
-        }
-      ]
-    },
-    {
       "id": "51128",
       "titulo": "Camiseta adidas Trefoil Masculina",
       "url": "https://www.authenticfeet.com.br/camiseta-adidas-trefoil-masculina-ir798-2-600/p",
@@ -17234,131 +17148,6 @@
       ]
     },
     {
-      "id": "51341",
-      "titulo": "Camiseta adidas Mono Aop Masculina",
-      "url": "https://www.authenticfeet.com.br/camiseta-adidas-mono-aop-masculina-ii816-7-001/p",
-      "ref": "II816-7-001",
-      "tipo": "/Roupas/Masculino/Camisetas/ Camisetas",
-      "tags": [],
-      "publicado": "2023-08-29T00:00:00Z",
-      "imagens": [
-        "https://authenticfeet.vteximg.com.br/arquivos/ids/458217/II816-7-001-1-AF-800x1000.jpg?v=638587226534630000",
-        "https://authenticfeet.vteximg.com.br/arquivos/ids/459830/II816-7-001-2-AF-800x1000.jpg?v=638587251578330000",
-        "https://authenticfeet.vteximg.com.br/arquivos/ids/461343/II816-7-001-3-AF-800x1000.jpg?v=638587258966100000",
-        "https://authenticfeet.vteximg.com.br/arquivos/ids/462435/II816-7-001-4-AF-800x1000.jpg?v=638587266572170000"
-      ],
-      "variantes": [
-        {
-          "t": "PP",
-          "p": 279.99,
-          "c": 599.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "P",
-          "p": 279.99,
-          "c": 599.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "M",
-          "p": 279.99,
-          "c": 599.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "G",
-          "p": 279.99,
-          "c": 599.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "GG",
-          "p": 279.99,
-          "c": 599.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "GGG",
-          "p": 279.99,
-          "c": 599.99,
-          "x": null,
-          "a": false
-        }
-      ]
-    },
-    {
-      "id": "51353",
-      "titulo": "Camiseta adidas 3-Stripe Polo Masculina",
-      "url": "https://www.authenticfeet.com.br/camiseta-adidas-3-stripe-polo-masculina-il250-2-001/p",
-      "ref": "IL250-2-001",
-      "tipo": "/Roupas/Masculino/Camisetas/ Camisetas",
-      "tags": [],
-      "publicado": "2023-08-29T00:00:00Z",
-      "imagens": [
-        "https://authenticfeet.vteximg.com.br/arquivos/ids/458223/IL250-2-001-1-AF-800x1000.jpg?v=638587226553100000",
-        "https://authenticfeet.vteximg.com.br/arquivos/ids/459836/IL250-2-001-2-AF-800x1000.jpg?v=638894171023130000",
-        "https://authenticfeet.vteximg.com.br/arquivos/ids/461349/IL250-2-001-3-AF-800x1000.jpg?v=638894171023130000",
-        "https://authenticfeet.vteximg.com.br/arquivos/ids/462441/IL250-2-001-4-AF-800x1000.jpg?v=638894171023130000"
-      ],
-      "variantes": [
-        {
-          "t": "PPP",
-          "p": 230.0,
-          "c": 230.0,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "PP",
-          "p": 230.0,
-          "c": 230.0,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "P",
-          "p": 230.0,
-          "c": 230.0,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "M",
-          "p": 230.0,
-          "c": 230.0,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "G",
-          "p": 230.0,
-          "c": 230.0,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "GG",
-          "p": 230.0,
-          "c": 230.0,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "GGG",
-          "p": 230.0,
-          "c": 230.0,
-          "x": null,
-          "a": false
-        }
-      ]
-    },
-    {
       "id": "51355",
       "titulo": "Camiseta adidas Mono Masculina",
       "url": "https://www.authenticfeet.com.br/camiseta-adidas-mono-masculina-il513-9-600/p",
@@ -17698,65 +17487,6 @@
         },
         {
           "t": "PPP",
-          "p": 89.99,
-          "c": 179.99,
-          "x": null,
-          "a": false
-        }
-      ]
-    },
-    {
-      "id": "52438",
-      "titulo": "Camiseta adidas Training Supply Masculina",
-      "url": "https://www.authenticfeet.com.br/camiseta-adidas-training-supply-masculina-is291-1-100/p",
-      "ref": "IS291-1-100",
-      "tipo": "/Roupas/Masculino/Camisetas/ Camisetas",
-      "tags": [],
-      "publicado": "2023-12-20T00:00:00Z",
-      "imagens": [
-        "https://authenticfeet.vteximg.com.br/arquivos/ids/458408/IS291-1-100-1-AF-800x1000.jpg?v=638587227212800000",
-        "https://authenticfeet.vteximg.com.br/arquivos/ids/460021/IS291-1-100-2-AF-800x1000.jpg?v=638587252220430000",
-        "https://authenticfeet.vteximg.com.br/arquivos/ids/461520/IS291-1-100-3-AF-800x1000.jpg?v=638587259647000000",
-        "https://authenticfeet.vteximg.com.br/arquivos/ids/462543/IS291-1-100-4-AF-800x1000.jpg?v=638587267127200000"
-      ],
-      "variantes": [
-        {
-          "t": "G",
-          "p": 89.99,
-          "c": 179.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "GG",
-          "p": 89.99,
-          "c": 179.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "GGG",
-          "p": 89.99,
-          "c": 179.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "M",
-          "p": 89.99,
-          "c": 179.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "P",
-          "p": 89.99,
-          "c": 179.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "PP",
           "p": 89.99,
           "c": 179.99,
           "x": null,
@@ -18410,121 +18140,6 @@
           "t": "46",
           "p": 359.99,
           "c": 599.99,
-          "x": null,
-          "a": false
-        }
-      ]
-    },
-    {
-      "id": "52920",
-      "titulo": "Tênis adidas ADI2000 Masculino",
-      "url": "https://www.authenticfeet.com.br/tenis-adidas-adi2000-masculino-gy208-1-100/p",
-      "ref": "GY208-1-100",
-      "tipo": "/Tênis/Masculino/adidas/ Tênis",
-      "tags": [],
-      "publicado": "2024-02-02T00:00:00Z",
-      "imagens": [
-        "https://authenticfeet.vteximg.com.br/arquivos/ids/483127/GY208-1-100-1-AF-800x1000.jpg?v=638630632390230000",
-        "https://authenticfeet.vteximg.com.br/arquivos/ids/483128/GY208-1-100-2-AF-800x1000.jpg?v=638630632468800000",
-        "https://authenticfeet.vteximg.com.br/arquivos/ids/483129/GY208-1-100-3-AF-800x1000.jpg?v=638630632542470000",
-        "https://authenticfeet.vteximg.com.br/arquivos/ids/483130/GY208-1-100-4-AF-800x1000.jpg?v=638630632624270000"
-      ],
-      "variantes": [
-        {
-          "t": "38",
-          "p": 559.99,
-          "c": 799.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "39",
-          "p": 559.99,
-          "c": 799.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "40",
-          "p": 559.99,
-          "c": 799.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "41",
-          "p": 559.99,
-          "c": 799.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "42",
-          "p": 559.99,
-          "c": 799.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "43",
-          "p": 559.99,
-          "c": 799.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "33",
-          "p": 559.99,
-          "c": 799.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "34",
-          "p": 559.99,
-          "c": 799.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "35",
-          "p": 559.99,
-          "c": 799.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "36",
-          "p": 559.99,
-          "c": 799.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "37",
-          "p": 559.99,
-          "c": 799.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "44",
-          "p": 559.99,
-          "c": 799.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "45",
-          "p": 559.99,
-          "c": 799.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "46",
-          "p": 559.99,
-          "c": 799.99,
           "x": null,
           "a": false
         }
@@ -19270,8 +18885,8 @@
           "t": "40",
           "p": 599.99,
           "c": 799.99,
-          "x": null,
-          "a": false
+          "x": 599.99,
+          "a": true
         },
         {
           "t": "42",
@@ -21073,65 +20688,6 @@
       ]
     },
     {
-      "id": "53031",
-      "titulo": "Tênis adidas Bali Masculino",
-      "url": "https://www.authenticfeet.com.br/tenis-adidas-bali-masculino-ig619-5-400/p",
-      "ref": "IG619-5-400",
-      "tipo": "/Tênis/Masculino/adidas/ Tênis",
-      "tags": [],
-      "publicado": "2024-02-02T00:00:00Z",
-      "imagens": [
-        "https://authenticfeet.vteximg.com.br/arquivos/ids/426721/IG619-5-400-1.jpg?v=638531858682630000",
-        "https://authenticfeet.vteximg.com.br/arquivos/ids/426818/IG619-5-400-2.jpg?v=638942499554800000",
-        "https://authenticfeet.vteximg.com.br/arquivos/ids/426915/IG619-5-400-3.jpg?v=638942499554800000",
-        "https://authenticfeet.vteximg.com.br/arquivos/ids/427012/IG619-5-400-4.jpg?v=638942499554930000"
-      ],
-      "variantes": [
-        {
-          "t": "39",
-          "p": 279.99,
-          "c": 699.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "40",
-          "p": 279.99,
-          "c": 699.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "41",
-          "p": 279.99,
-          "c": 699.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "42",
-          "p": 279.99,
-          "c": 699.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "43",
-          "p": 279.99,
-          "c": 699.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "44",
-          "p": 279.99,
-          "c": 699.99,
-          "x": null,
-          "a": false
-        }
-      ]
-    },
-    {
       "id": "53032",
       "titulo": "Tênis adidas Gazelle Unissex",
       "url": "https://www.authenticfeet.com.br/tenis-adidas-gazelle-masculino-ig621-2-400/p",
@@ -21786,6 +21342,51 @@
       ]
     },
     {
+      "id": "53078",
+      "titulo": "Camiseta adidas Stripe Jersey Masculina",
+      "url": "https://www.authenticfeet.com.br/camiseta-adidas-stripe-jersey-masculina-iu019-9-400/p",
+      "ref": "IU019-9-400",
+      "tipo": "/Roupas/Masculino/Camisetas/ Camisetas",
+      "tags": [],
+      "publicado": "2024-02-02T00:00:00Z",
+      "imagens": [
+        "https://authenticfeet.vteximg.com.br/arquivos/ids/458485/IU019-9-400-1-AF-800x1000.jpg?v=638587227480870000",
+        "https://authenticfeet.vteximg.com.br/arquivos/ids/460098/IU019-9-400-2-AF-800x1000.jpg?v=638587252486070000",
+        "https://authenticfeet.vteximg.com.br/arquivos/ids/461581/IU019-9-400-3-AF-800x1000.jpg?v=638587259911270000",
+        "https://authenticfeet.vteximg.com.br/arquivos/ids/462593/IU019-9-400-4-AF-800x1000.jpg?v=638587267364730000"
+      ],
+      "variantes": [
+        {
+          "t": "P",
+          "p": 269.99,
+          "c": 399.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "M",
+          "p": 269.99,
+          "c": 399.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "G",
+          "p": 269.99,
+          "c": 399.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "GG",
+          "p": 269.99,
+          "c": 399.99,
+          "x": null,
+          "a": false
+        }
+      ]
+    },
+    {
       "id": "53084",
       "titulo": "Shorts adidas Adibreak Masculino",
       "url": "https://www.authenticfeet.com.br/shorts-adidas-adibreak-masculino-iu237-2-400/p",
@@ -21849,8 +21450,8 @@
           "t": "P",
           "p": 149.99,
           "c": 199.99,
-          "x": 149.99,
-          "a": true
+          "x": null,
+          "a": false
         },
         {
           "t": "M",
@@ -21884,6 +21485,86 @@
           "t": "PP",
           "p": 149.99,
           "c": 199.99,
+          "x": null,
+          "a": false
+        }
+      ]
+    },
+    {
+      "id": "53092",
+      "titulo": "Camiseta adidas 3-Stripe Polo Masculina",
+      "url": "https://www.authenticfeet.com.br/camiseta-adidas-3-stripe-polo-masculina-iz307-0-100/p",
+      "ref": "IZ307-0-100",
+      "tipo": "/Roupas/Masculino/Camisetas/ Camisetas",
+      "tags": [],
+      "publicado": "2024-02-02T00:00:00Z",
+      "imagens": [
+        "https://authenticfeet.vteximg.com.br/arquivos/ids/475891/IZ307-0-100-1-AF-800X1000.jpg?v=638593195124930000",
+        "https://authenticfeet.vteximg.com.br/arquivos/ids/476016/IZ307-0-100-2-AF-800X1000.jpg?v=638593195709830000",
+        "https://authenticfeet.vteximg.com.br/arquivos/ids/476133/IZ307-0-100-3-AF-800X1000.jpg?v=638593196312530000",
+        "https://authenticfeet.vteximg.com.br/arquivos/ids/476243/IZ307-0-100-4-AF-800X1000.jpg?v=638593197239500000"
+      ],
+      "variantes": [
+        {
+          "t": "P",
+          "p": 160.99,
+          "c": 229.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "M",
+          "p": 160.99,
+          "c": 229.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "G",
+          "p": 160.99,
+          "c": 229.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "GG",
+          "p": 160.99,
+          "c": 229.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "GGG",
+          "p": 160.99,
+          "c": 229.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "GGGG",
+          "p": 160.99,
+          "c": 229.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "GGGGG",
+          "p": 160.99,
+          "c": 229.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "PP",
+          "p": 160.99,
+          "c": 229.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "PPP",
+          "p": 160.99,
+          "c": 229.99,
           "x": null,
           "a": false
         }
@@ -24336,6 +24017,65 @@
       ]
     },
     {
+      "id": "53380",
+      "titulo": "Camiseta adidas Trefoil Essentials Masculina",
+      "url": "https://www.authenticfeet.com.br/camiseta-adidas-trefoil-essentials-masculina-iy547-7-600/p",
+      "ref": "IY547-7-600",
+      "tipo": "/Roupas/Masculino/Camisetas/ Camisetas",
+      "tags": [],
+      "publicado": "2024-02-07T00:00:00Z",
+      "imagens": [
+        "https://authenticfeet.vteximg.com.br/arquivos/ids/475798/IY547-7-600-1-AF-800X1000.jpg?v=638593194823770000",
+        "https://authenticfeet.vteximg.com.br/arquivos/ids/475923/IY547-7-600-2-AF-800X1000.jpg?v=638593195414500000",
+        "https://authenticfeet.vteximg.com.br/arquivos/ids/476048/IY547-7-600-3-AF-800X1000.jpg?v=638593196032800000",
+        "https://authenticfeet.vteximg.com.br/arquivos/ids/476160/IY547-7-600-4-AF-800X1000.jpg?v=638593196962000000"
+      ],
+      "variantes": [
+        {
+          "t": "M",
+          "p": 79.99,
+          "c": 119.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "P",
+          "p": 79.99,
+          "c": 119.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "G",
+          "p": 79.99,
+          "c": 119.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "GG",
+          "p": 79.99,
+          "c": 119.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "GGG",
+          "p": 79.99,
+          "c": 119.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "PP",
+          "p": 79.99,
+          "c": 119.99,
+          "x": null,
+          "a": false
+        }
+      ]
+    },
+    {
       "id": "53408",
       "titulo": "Camiseta adidas 80s 3S Masculina",
       "url": "https://www.authenticfeet.com.br/camiseta-adidas-80s-3s-masculina-jc651-1-100/p",
@@ -24792,6 +24532,65 @@
       ]
     },
     {
+      "id": "53431",
+      "titulo": "Camiseta adidas Trefoil Essentials Masculina",
+      "url": "https://www.authenticfeet.com.br/camiseta-adidas-ess-masculina-jh123-3-600/p",
+      "ref": "JH123-3-600",
+      "tipo": "/Roupas/Masculino/Camisetas/ Camisetas",
+      "tags": [],
+      "publicado": "2024-02-07T00:00:00Z",
+      "imagens": [
+        "https://authenticfeet.vteximg.com.br/arquivos/ids/475144/JH123-3-600-1-AF-800X1000.jpg?v=638592686590400000",
+        "https://authenticfeet.vteximg.com.br/arquivos/ids/475287/JH123-3-600-2-AF-800X1000.jpg?v=638592687348330000",
+        "https://authenticfeet.vteximg.com.br/arquivos/ids/475421/JH123-3-600-3-AF-800X1000.jpg?v=638592688309330000",
+        "https://authenticfeet.vteximg.com.br/arquivos/ids/475555/JH123-3-600-4-AF-800X1000.jpg?v=638592689489230000"
+      ],
+      "variantes": [
+        {
+          "t": "P",
+          "p": 83.99,
+          "c": 119.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "M",
+          "p": 83.99,
+          "c": 119.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "G",
+          "p": 83.99,
+          "c": 119.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "GG",
+          "p": 83.99,
+          "c": 119.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "GGG",
+          "p": 83.99,
+          "c": 119.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "PP",
+          "p": 83.99,
+          "c": 119.99,
+          "x": null,
+          "a": false
+        }
+      ]
+    },
+    {
       "id": "53436",
       "titulo": "Blusão adidas 3-Stripes Crew Masculino",
       "url": "https://www.authenticfeet.com.br/blusao-adidas-3-stripes-crew-masculino-im208-7-001/p",
@@ -25200,79 +24999,6 @@
           "t": "45",
           "p": 679.99,
           "c": 999.99,
-          "x": null,
-          "a": false
-        }
-      ]
-    },
-    {
-      "id": "53599",
-      "titulo": "Camiseta Adidas Sst Tee Masculina",
-      "url": "https://www.authenticfeet.com.br/camiseta-adidas-sst-tee-masculina-ir944-9-600/p",
-      "ref": "IR944-9-600",
-      "tipo": "/Roupas/Masculino/Camisetas/ Camisetas",
-      "tags": [],
-      "publicado": "2023-12-20T00:00:00Z",
-      "imagens": [
-        "https://authenticfeet.vteximg.com.br/arquivos/ids/458684/IR944-9-600-1-AF-800x1000.jpg?v=638587228181430000",
-        "https://authenticfeet.vteximg.com.br/arquivos/ids/460297/IR944-9-600-2-AF-800x1000.jpg?v=638587253161100000",
-        "https://authenticfeet.vteximg.com.br/arquivos/ids/461754/IR944-9-600-3-AF-800x1000.jpg?v=638587260690070000",
-        "https://authenticfeet.vteximg.com.br/arquivos/ids/462731/IR944-9-600-4-AF-800x1000.jpg?v=638587267977230000"
-      ],
-      "variantes": [
-        {
-          "t": "PP",
-          "p": 59.99,
-          "c": 149.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "M",
-          "p": 59.99,
-          "c": 149.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "P",
-          "p": 59.99,
-          "c": 149.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "G",
-          "p": 59.99,
-          "c": 149.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "GG",
-          "p": 59.99,
-          "c": 149.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "GGG",
-          "p": 59.99,
-          "c": 149.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "GGGGG",
-          "p": 59.99,
-          "c": 149.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "GGGG",
-          "p": 59.99,
-          "c": 149.99,
           "x": null,
           "a": false
         }
@@ -25806,121 +25532,6 @@
           "t": "46",
           "p": 349.99,
           "c": 699.99,
-          "x": null,
-          "a": false
-        }
-      ]
-    },
-    {
-      "id": "54031",
-      "titulo": "Tênis Adidas Adi2000 Masculino",
-      "url": "https://www.authenticfeet.com.br/tenis-adidas-adi2000-masculino-if882-3-001/p",
-      "ref": "IF882-3-001",
-      "tipo": "/Tênis/Masculino/adidas/ Tênis",
-      "tags": [],
-      "publicado": "2023-12-20T00:00:00Z",
-      "imagens": [
-        "https://authenticfeet.vteximg.com.br/arquivos/ids/497048/IF882-3-001-1-AF-800x1000.jpg?v=638784440260130000",
-        "https://authenticfeet.vteximg.com.br/arquivos/ids/497049/IF882-3-001-2-AF-800x1000.jpg?v=638784440371600000",
-        "https://authenticfeet.vteximg.com.br/arquivos/ids/497050/IF882-3-001-3-AF-800x1000.jpg?v=638784440505700000",
-        "https://authenticfeet.vteximg.com.br/arquivos/ids/497051/IF882-3-001-4-AF-800x1000.jpg?v=638784440653800000"
-      ],
-      "variantes": [
-        {
-          "t": "33",
-          "p": 399.99,
-          "c": 799.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "34",
-          "p": 399.99,
-          "c": 799.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "35",
-          "p": 399.99,
-          "c": 799.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "36",
-          "p": 399.99,
-          "c": 799.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "37",
-          "p": 399.99,
-          "c": 799.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "38",
-          "p": 399.99,
-          "c": 799.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "39",
-          "p": 399.99,
-          "c": 799.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "40",
-          "p": 399.99,
-          "c": 799.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "41",
-          "p": 399.99,
-          "c": 799.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "42",
-          "p": 399.99,
-          "c": 799.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "43",
-          "p": 399.99,
-          "c": 799.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "44",
-          "p": 399.99,
-          "c": 799.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "45",
-          "p": 399.99,
-          "c": 799.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "46",
-          "p": 399.99,
-          "c": 799.99,
           "x": null,
           "a": false
         }
@@ -30447,65 +30058,6 @@
       ]
     },
     {
-      "id": "55488",
-      "titulo": "Camiseta adidas 3-Stripes Masculino",
-      "url": "https://www.authenticfeet.com.br/shorts-adidas-3-stripes-masculino-iz258-0-001/p",
-      "ref": "IZ258-0-001",
-      "tipo": "/Roupas/Masculino/Camisetas/ Camisetas",
-      "tags": [],
-      "publicado": "2024-07-17T00:00:00Z",
-      "imagens": [
-        "https://authenticfeet.vteximg.com.br/arquivos/ids/476946/IZ258-0-001-1-AF-800X1000.jpg?v=638594066658500000",
-        "https://authenticfeet.vteximg.com.br/arquivos/ids/477036/IZ258-0-001-2-AF-800X1000.jpg?v=638594067471330000",
-        "https://authenticfeet.vteximg.com.br/arquivos/ids/477119/IZ258-0-001-3-AF-800X1000.jpg?v=638594068218930000",
-        "https://authenticfeet.vteximg.com.br/arquivos/ids/477201/IZ258-0-001-4-AF-800X1000.jpg?v=638594068728230000"
-      ],
-      "variantes": [
-        {
-          "t": "G",
-          "p": 89.99,
-          "c": 179.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "GG",
-          "p": 89.99,
-          "c": 179.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "GGG",
-          "p": 89.99,
-          "c": 179.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "M",
-          "p": 89.99,
-          "c": 179.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "P",
-          "p": 89.99,
-          "c": 179.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "PP",
-          "p": 89.99,
-          "c": 179.99,
-          "x": null,
-          "a": false
-        }
-      ]
-    },
-    {
       "id": "55499",
       "titulo": "Camiseta adidas Graphic Masculina",
       "url": "https://www.authenticfeet.com.br/camiseta-adidas-graphic-masculina-iy207-7-500/p",
@@ -30693,65 +30245,6 @@
           "c": 179.99,
           "x": 69.99,
           "a": true
-        },
-        {
-          "t": "PP",
-          "p": 69.99,
-          "c": 179.99,
-          "x": null,
-          "a": false
-        }
-      ]
-    },
-    {
-      "id": "55510",
-      "titulo": "Camiseta adidas Graphic Masculino",
-      "url": "https://www.authenticfeet.com.br/camiseta-adidas-graphic-masculino-iz483-9-100/p",
-      "ref": "IZ483-9-100",
-      "tipo": "/Roupas/Masculino/Camisetas/ Camisetas",
-      "tags": [],
-      "publicado": "2024-07-17T00:00:00Z",
-      "imagens": [
-        "https://authenticfeet.vteximg.com.br/arquivos/ids/498207/IZ483-9-100-1-AF-800X1000.jpg?v=638814732831100000",
-        "https://authenticfeet.vteximg.com.br/arquivos/ids/498208/IZ483-9-100-2-AF-800X1000.jpg?v=638814732909530000",
-        "https://authenticfeet.vteximg.com.br/arquivos/ids/498209/IZ483-9-100-3-AF-800X1000.jpg?v=638814733014500000",
-        "https://authenticfeet.vteximg.com.br/arquivos/ids/498210/IZ483-9-100-4-AF-800X1000.jpg?v=638814733104670000"
-      ],
-      "variantes": [
-        {
-          "t": "G",
-          "p": 69.99,
-          "c": 179.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "GG",
-          "p": 69.99,
-          "c": 179.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "GGG",
-          "p": 69.99,
-          "c": 179.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "M",
-          "p": 69.99,
-          "c": 179.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "P",
-          "p": 69.99,
-          "c": 179.99,
-          "x": null,
-          "a": false
         },
         {
           "t": "PP",
@@ -32024,107 +31517,6 @@
       ]
     },
     {
-      "id": "57783",
-      "titulo": "Tênis adidas Samba Og Unissex",
-      "url": "https://www.authenticfeet.com.br/tenis-adidas-samba-og-unissex-jk336-7-100/p",
-      "ref": "JK336-7-100",
-      "tipo": "/Tênis/Masculino/adidas/ Tênis",
-      "tags": [],
-      "publicado": "2024-11-28T00:00:00Z",
-      "imagens": [
-        "https://authenticfeet.vteximg.com.br/arquivos/ids/514117/JK336-7-100-1-AF-800X1000.jpg?v=639048015801970000",
-        "https://authenticfeet.vteximg.com.br/arquivos/ids/514118/JK336-7-100-7.jpg?v=639048015801970000",
-        "https://authenticfeet.vteximg.com.br/arquivos/ids/514119/JK336-7-100-2-AF-800X1000.jpg?v=639048015802130000",
-        "https://authenticfeet.vteximg.com.br/arquivos/ids/514120/JK336-7-100-3-AF-800X1000.jpg?v=639048015802130000"
-      ],
-      "variantes": [
-        {
-          "t": "Tênis adidas Samba Og Unissex",
-          "p": 799.99,
-          "c": 799.99,
-          "x": 759.99,
-          "a": true
-        },
-        {
-          "t": "Tênis adidas Samba Og Unissex",
-          "p": 799.99,
-          "c": 799.99,
-          "x": 759.99,
-          "a": true
-        },
-        {
-          "t": "Tênis adidas Samba Og Unissex",
-          "p": 799.99,
-          "c": 799.99,
-          "x": 759.99,
-          "a": true
-        },
-        {
-          "t": "Tênis adidas Samba Og Unissex",
-          "p": 799.99,
-          "c": 799.99,
-          "x": 759.99,
-          "a": true
-        },
-        {
-          "t": "Tênis adidas Samba Og Unissex",
-          "p": 799.99,
-          "c": 799.99,
-          "x": 759.99,
-          "a": true
-        },
-        {
-          "t": "Tênis adidas Samba Og Unissex",
-          "p": 799.99,
-          "c": 799.99,
-          "x": 759.99,
-          "a": true
-        },
-        {
-          "t": "Tênis adidas Samba Og Unissex",
-          "p": 799.99,
-          "c": 799.99,
-          "x": 759.99,
-          "a": true
-        },
-        {
-          "t": "Tênis adidas Samba Og Unissex",
-          "p": 799.99,
-          "c": 799.99,
-          "x": 759.99,
-          "a": true
-        },
-        {
-          "t": "Tênis adidas Samba Og Unissex",
-          "p": 799.99,
-          "c": 799.99,
-          "x": 759.99,
-          "a": true
-        },
-        {
-          "t": "Tênis adidas Samba Og Unissex",
-          "p": 799.99,
-          "c": 799.99,
-          "x": 759.99,
-          "a": true
-        },
-        {
-          "t": "Tênis adidas Samba Og Unissex",
-          "p": 799.99,
-          "c": 799.99,
-          "x": 759.99,
-          "a": true
-        },
-        {
-          "t": "Tênis adidas Samba Og Unissex",
-          "p": 799.99,
-          "c": 799.99,
-          "x": null,
-          "a": false
-        }
-      ]
-    },
-    {
       "id": "57784",
       "titulo": "Tênis adidas Samba Og Unissex",
       "url": "https://www.authenticfeet.com.br/tenis-adidas-samba-og-unissex-jk336-8-001/p",
@@ -32473,86 +31865,6 @@
       ]
     },
     {
-      "id": "57938",
-      "titulo": "Camiseta adidas Trefoil Series Masculina",
-      "url": "https://www.authenticfeet.com.br/camiseta-adidas-masculina-jd068-0-300/p",
-      "ref": "JD068-0-300",
-      "tipo": "/Roupas/Masculino/Camisetas/ Camisetas",
-      "tags": [],
-      "publicado": "2024-12-11T00:00:00Z",
-      "imagens": [
-        "https://authenticfeet.vteximg.com.br/arquivos/ids/505954/JD068-0-300-1-AF-800X1000.jpg?v=638987433183730000",
-        "https://authenticfeet.vteximg.com.br/arquivos/ids/505955/JD068-0-300-2-AF-800X1000.jpg?v=638987433183730000",
-        "https://authenticfeet.vteximg.com.br/arquivos/ids/505956/JD068-0-300-3-AF-800X1000.jpg?v=638987433183900000",
-        "https://authenticfeet.vteximg.com.br/arquivos/ids/505957/JD068-0-300-4-AF-800X1000.jpg?v=638987433183900000"
-      ],
-      "variantes": [
-        {
-          "t": "G",
-          "p": 89.99,
-          "c": 179.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "GG",
-          "p": 89.99,
-          "c": 179.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "GGG",
-          "p": 89.99,
-          "c": 179.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "GGGG",
-          "p": 89.99,
-          "c": 179.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "GGGGG",
-          "p": 89.99,
-          "c": 179.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "M",
-          "p": 89.99,
-          "c": 179.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "P",
-          "p": 89.99,
-          "c": 179.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "PP",
-          "p": 89.99,
-          "c": 179.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "PPP",
-          "p": 89.99,
-          "c": 179.99,
-          "x": null,
-          "a": false
-        }
-      ]
-    },
-    {
       "id": "57939",
       "titulo": "Camiseta adidas Originals Masculina",
       "url": "https://www.authenticfeet.com.br/camiseta-adidas-masculina-jd070-6-100/p",
@@ -32571,8 +31883,8 @@
           "t": "G",
           "p": 69.99,
           "c": 179.99,
-          "x": 69.99,
-          "a": true
+          "x": null,
+          "a": false
         },
         {
           "t": "GG",
@@ -33997,7 +33309,7 @@
         },
         {
           "t": "36",
-          "p": 449.99,
+          "p": 499.99,
           "c": 699.99,
           "x": null,
           "a": false
@@ -34062,309 +33374,6 @@
           "t": "45",
           "p": 499.99,
           "c": 699.99,
-          "x": null,
-          "a": false
-        }
-      ]
-    },
-    {
-      "id": "58013",
-      "titulo": "Tênis adidas Campus 00s Unissex",
-      "url": "https://www.authenticfeet.com.br/tenis-adidas-campus-00s-unissex-jk337-0-001/p",
-      "ref": "JK337-0-001",
-      "tipo": "/Tênis/Masculino/adidas/ Tênis",
-      "tags": [],
-      "publicado": "2024-12-11T00:00:00Z",
-      "imagens": [
-        "https://authenticfeet.vteximg.com.br/arquivos/ids/519106/JK337-0-001-1-AF-800X1000.jpg?v=639053064924930000",
-        "https://authenticfeet.vteximg.com.br/arquivos/ids/519107/adidas-campus-00s-preto-01.jpg?v=639053064925300000",
-        "https://authenticfeet.vteximg.com.br/arquivos/ids/519108/JK337-0-001-2-AF-800X1000.jpg?v=639053064925430000",
-        "https://authenticfeet.vteximg.com.br/arquivos/ids/519109/JK337-0-001-3-AF-800X1000.jpg?v=639053064925470000"
-      ],
-      "variantes": [
-        {
-          "t": "34",
-          "p": 499.99,
-          "c": 699.99,
-          "x": 499.99,
-          "a": true
-        },
-        {
-          "t": "35",
-          "p": 499.99,
-          "c": 699.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "36",
-          "p": 499.99,
-          "c": 699.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "37",
-          "p": 499.99,
-          "c": 699.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "38",
-          "p": 499.99,
-          "c": 699.99,
-          "x": 499.99,
-          "a": true
-        },
-        {
-          "t": "39",
-          "p": 499.99,
-          "c": 699.99,
-          "x": 499.99,
-          "a": true
-        },
-        {
-          "t": "40",
-          "p": 499.99,
-          "c": 699.99,
-          "x": 499.99,
-          "a": true
-        },
-        {
-          "t": "41",
-          "p": 499.99,
-          "c": 699.99,
-          "x": 499.99,
-          "a": true
-        },
-        {
-          "t": "42",
-          "p": 499.99,
-          "c": 699.99,
-          "x": 499.99,
-          "a": true
-        },
-        {
-          "t": "43",
-          "p": 499.99,
-          "c": 699.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "44",
-          "p": 499.99,
-          "c": 699.99,
-          "x": 499.99,
-          "a": true
-        },
-        {
-          "t": "45",
-          "p": 499.99,
-          "c": 699.99,
-          "x": null,
-          "a": false
-        }
-      ]
-    },
-    {
-      "id": "58014",
-      "titulo": "Tênis adidas Superstar II Unissex",
-      "url": "https://www.authenticfeet.com.br/tenis-adidas-superstar-ii-unissex-jk496-8-100/p",
-      "ref": "JK496-8-100",
-      "tipo": "/Tênis/Masculino/adidas/ Tênis",
-      "tags": [],
-      "publicado": "2024-12-11T00:00:00Z",
-      "imagens": [
-        "https://authenticfeet.vteximg.com.br/arquivos/ids/500706/JK496-8-100-1-AW-800x1000.jpg?v=639047794635800000",
-        "https://authenticfeet.vteximg.com.br/arquivos/ids/500707/JK496-8-100-2-AW-800x1000.jpg?v=639047794635800000",
-        "https://authenticfeet.vteximg.com.br/arquivos/ids/500708/JK496-8-100-3-AW-800x1000.jpg?v=639047794635970000",
-        "https://authenticfeet.vteximg.com.br/arquivos/ids/500709/JK496-8-100-4-AW-800x1000.jpg?v=639047794635970000"
-      ],
-      "variantes": [
-        {
-          "t": "34",
-          "p": 599.99,
-          "c": 599.99,
-          "x": 569.99,
-          "a": true
-        },
-        {
-          "t": "35",
-          "p": 599.99,
-          "c": 599.99,
-          "x": 569.99,
-          "a": true
-        },
-        {
-          "t": "36",
-          "p": 599.99,
-          "c": 599.99,
-          "x": 569.99,
-          "a": true
-        },
-        {
-          "t": "37",
-          "p": 599.99,
-          "c": 599.99,
-          "x": 569.99,
-          "a": true
-        },
-        {
-          "t": "38",
-          "p": 599.99,
-          "c": 599.99,
-          "x": 569.99,
-          "a": true
-        },
-        {
-          "t": "39",
-          "p": 599.99,
-          "c": 599.99,
-          "x": 569.99,
-          "a": true
-        },
-        {
-          "t": "40",
-          "p": 599.99,
-          "c": 599.99,
-          "x": 569.99,
-          "a": true
-        },
-        {
-          "t": "41",
-          "p": 599.99,
-          "c": 599.99,
-          "x": 569.99,
-          "a": true
-        },
-        {
-          "t": "42",
-          "p": 599.99,
-          "c": 599.99,
-          "x": 569.99,
-          "a": true
-        },
-        {
-          "t": "43",
-          "p": 599.99,
-          "c": 599.99,
-          "x": 569.99,
-          "a": true
-        },
-        {
-          "t": "44",
-          "p": 599.99,
-          "c": 599.99,
-          "x": 569.99,
-          "a": true
-        },
-        {
-          "t": "45",
-          "p": 599.99,
-          "c": 599.99,
-          "x": null,
-          "a": false
-        }
-      ]
-    },
-    {
-      "id": "58015",
-      "titulo": "Tênis adidas Samba Og Unissex",
-      "url": "https://www.authenticfeet.com.br/tenis-adidas-samba-og-unissex-jk497-7-001/p",
-      "ref": "JK497-7-001",
-      "tipo": "/Tênis/Masculino/adidas/ Tênis",
-      "tags": [],
-      "publicado": "2024-12-11T00:00:00Z",
-      "imagens": [
-        "https://authenticfeet.vteximg.com.br/arquivos/ids/519637/JK497-7-001-1-AF-800x1000.jpg?v=639053105991530000",
-        "https://authenticfeet.vteximg.com.br/arquivos/ids/519638/adidas-samba-og-preto-01.jpg?v=639053105991700000",
-        "https://authenticfeet.vteximg.com.br/arquivos/ids/519639/JK497-7-001-2-AF-800x1000.jpg?v=639053105991830000",
-        "https://authenticfeet.vteximg.com.br/arquivos/ids/519640/JK497-7-001-3-AF-800x100.jpg?v=639053105992000000"
-      ],
-      "variantes": [
-        {
-          "t": "34",
-          "p": 799.99,
-          "c": 799.99,
-          "x": 759.99,
-          "a": true
-        },
-        {
-          "t": "35",
-          "p": 799.99,
-          "c": 799.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "36",
-          "p": 799.99,
-          "c": 799.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "37",
-          "p": 799.99,
-          "c": 799.99,
-          "x": 759.99,
-          "a": true
-        },
-        {
-          "t": "38",
-          "p": 799.99,
-          "c": 799.99,
-          "x": 759.99,
-          "a": true
-        },
-        {
-          "t": "39",
-          "p": 799.99,
-          "c": 799.99,
-          "x": 759.99,
-          "a": true
-        },
-        {
-          "t": "40",
-          "p": 799.99,
-          "c": 799.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "41",
-          "p": 799.99,
-          "c": 799.99,
-          "x": 759.99,
-          "a": true
-        },
-        {
-          "t": "42",
-          "p": 799.99,
-          "c": 799.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "43",
-          "p": 799.99,
-          "c": 799.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "44",
-          "p": 799.99,
-          "c": 799.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "45",
-          "p": 799.99,
-          "c": 799.99,
           "x": null,
           "a": false
         }
@@ -34567,107 +33576,6 @@
           "t": "45",
           "p": 349.99,
           "c": 599.99,
-          "x": null,
-          "a": false
-        }
-      ]
-    },
-    {
-      "id": "58019",
-      "titulo": "Tênis adidas Samba OG Unissex",
-      "url": "https://www.authenticfeet.com.br/tenis-adidas-samba-og-unissex-jk497-6-200/p",
-      "ref": "JK497-6-200",
-      "tipo": "/Tênis/Masculino/adidas/ Tênis",
-      "tags": [],
-      "publicado": "2024-12-11T00:00:00Z",
-      "imagens": [
-        "https://authenticfeet.vteximg.com.br/arquivos/ids/514237/JK497-6-200-1-AW-800x1000.jpg?v=639048016245830000",
-        "https://authenticfeet.vteximg.com.br/arquivos/ids/514238/JK497-6-200-7.jpg?v=639048016245830000",
-        "https://authenticfeet.vteximg.com.br/arquivos/ids/514239/JK497-6-200-2-AW-800x1000.jpg?v=639048016245970000",
-        "https://authenticfeet.vteximg.com.br/arquivos/ids/514240/JK497-6-200-8.jpg?v=639048016245970000"
-      ],
-      "variantes": [
-        {
-          "t": "34",
-          "p": 599.99,
-          "c": 799.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "35",
-          "p": 599.99,
-          "c": 799.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "36",
-          "p": 599.99,
-          "c": 799.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "37",
-          "p": 599.99,
-          "c": 799.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "38",
-          "p": 599.99,
-          "c": 799.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "39",
-          "p": 599.99,
-          "c": 799.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "40",
-          "p": 599.99,
-          "c": 799.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "41",
-          "p": 599.99,
-          "c": 799.99,
-          "x": 599.99,
-          "a": true
-        },
-        {
-          "t": "42",
-          "p": 599.99,
-          "c": 799.99,
-          "x": 599.99,
-          "a": true
-        },
-        {
-          "t": "43",
-          "p": 599.99,
-          "c": 799.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "44",
-          "p": 599.99,
-          "c": 799.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "45",
-          "p": 599.99,
-          "c": 799.99,
           "x": null,
           "a": false
         }
@@ -35461,8 +34369,8 @@
           "t": "43",
           "p": 1099.99,
           "c": 1099.99,
-          "x": 1044.99,
-          "a": true
+          "x": null,
+          "a": false
         },
         {
           "t": "44",
@@ -37651,8 +36559,8 @@
           "t": "33",
           "p": 499.99,
           "c": 799.99,
-          "x": 499.99,
-          "a": true
+          "x": null,
+          "a": false
         },
         {
           "t": "34",
@@ -37733,7 +36641,7 @@
         },
         {
           "t": "45",
-          "p": 399.99,
+          "p": 499.99,
           "c": 799.99,
           "x": null,
           "a": false
@@ -37949,7 +36857,7 @@
         },
         {
           "t": "45",
-          "p": 419.99,
+          "p": 499.99,
           "c": 699.99,
           "x": null,
           "a": false
@@ -37973,7 +36881,7 @@
       "variantes": [
         {
           "t": "33",
-          "p": 499.99,
+          "p": 419.99,
           "c": 699.99,
           "x": null,
           "a": false
@@ -38158,7 +37066,7 @@
         },
         {
           "t": "44",
-          "p": 499.99,
+          "p": 379.99,
           "c": 699.99,
           "x": null,
           "a": false
@@ -40764,7 +39672,7 @@
           "t": "40",
           "p": 1099.99,
           "c": 1099.99,
-          "x": null,
+          "x": 1044.99,
           "a": false
         },
         {
@@ -41825,7 +40733,7 @@
         },
         {
           "t": "GGG",
-          "p": 199.99,
+          "p": 179.99,
           "c": 299.99,
           "x": null,
           "a": false
@@ -41846,7 +40754,7 @@
         },
         {
           "t": "PP",
-          "p": 199.99,
+          "p": 179.99,
           "c": 299.99,
           "x": null,
           "a": false
@@ -42077,44 +40985,6 @@
           "t": "P",
           "p": 149.99,
           "c": 149.99,
-          "x": null,
-          "a": false
-        }
-      ]
-    },
-    {
-      "id": "63584",
-      "titulo": "Camiseta adidas Trefoil Series Masculina",
-      "url": "https://www.authenticfeet.com.br/camiseta-adidas-trefoil-series-masculina-jw295-4-001/p",
-      "ref": "JW295-4-001",
-      "tipo": "/Roupas/Masculino/Camisetas/ Camisetas",
-      "tags": [],
-      "publicado": "2025-12-09T00:00:00Z",
-      "imagens": [
-        "https://authenticfeet.vteximg.com.br/arquivos/ids/509352/JW295-4-001-1-800x1000.jpg?v=639023695536570000",
-        "https://authenticfeet.vteximg.com.br/arquivos/ids/509353/JW295-4-001-2-800x1000.jpg?v=639023695536570000",
-        "https://authenticfeet.vteximg.com.br/arquivos/ids/509354/JW295-4-001-3-800x1000.jpg?v=639023695536570000",
-        "https://authenticfeet.vteximg.com.br/arquivos/ids/509355/JW295-4-001-4-800x1000.jpg?v=639023695536570000"
-      ],
-      "variantes": [
-        {
-          "t": "G",
-          "p": 149.99,
-          "c": 199.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "M",
-          "p": 149.99,
-          "c": 199.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "P",
-          "p": 149.99,
-          "c": 199.99,
           "x": null,
           "a": false
         }
@@ -43099,8 +41969,8 @@
           "t": "42",
           "p": 499.99,
           "c": 699.99,
-          "x": 499.99,
-          "a": true
+          "x": null,
+          "a": false
         },
         {
           "t": "43",
@@ -43562,58 +42432,6 @@
       ]
     },
     {
-      "id": "64068",
-      "titulo": "Jaqueta adidas ZNE Masculina",
-      "url": "https://www.authenticfeet.com.br/jaqueta-adidas-zne-masculina-ke468-0-200/p",
-      "ref": "KE468-0-200",
-      "tipo": "/Roupas/Masculino/Jaquetas/ Jaquetas",
-      "tags": [],
-      "publicado": "2025-12-13T00:00:00Z",
-      "imagens": [
-        "https://authenticfeet.vteximg.com.br/arquivos/ids/533260/KE468-0-200-1-AF-800x1000.jpg?v=639099726940600000",
-        "https://authenticfeet.vteximg.com.br/arquivos/ids/533261/KE468-0-200-2-AF-800x1000.jpg?v=639099726940900000",
-        "https://authenticfeet.vteximg.com.br/arquivos/ids/533262/KE468-0-200-3-AF-800x1000.jpg?v=639099726941070000",
-        "https://authenticfeet.vteximg.com.br/arquivos/ids/533263/KE468-0-200-4-AF-800x1000.jpg?v=639099726941070000"
-      ],
-      "variantes": [
-        {
-          "t": "G",
-          "p": 419.99,
-          "c": 649.99,
-          "x": 419.99,
-          "a": true
-        },
-        {
-          "t": "GG",
-          "p": 419.99,
-          "c": 649.99,
-          "x": 419.99,
-          "a": true
-        },
-        {
-          "t": "GGG",
-          "p": 419.99,
-          "c": 649.99,
-          "x": 419.99,
-          "a": true
-        },
-        {
-          "t": "M",
-          "p": 419.99,
-          "c": 649.99,
-          "x": 419.99,
-          "a": true
-        },
-        {
-          "t": "P",
-          "p": 419.99,
-          "c": 649.99,
-          "x": 419.99,
-          "a": true
-        }
-      ]
-    },
-    {
       "id": "64075",
       "titulo": "Camisa adidas Polo Slim Masculina",
       "url": "https://www.authenticfeet.com.br/camisa-adidas-polo-slim-masculina-ke214-1-001/p",
@@ -43630,7 +42448,7 @@
       "variantes": [
         {
           "t": "G",
-          "p": 199.99,
+          "p": 179.99,
           "c": 299.99,
           "x": null,
           "a": false
@@ -44429,51 +43247,6 @@
       ]
     },
     {
-      "id": "64205",
-      "titulo": "Blusão adidas Premium Essentials Retro Wash Crew Masculino",
-      "url": "https://www.authenticfeet.com.br/blusao-adidas-premium-essentials-retro-wash-crew-masculino-kd285-6-200/p",
-      "ref": "KD285-6-200",
-      "tipo": "/Roupas/Masculino/Blusões/ Blusões",
-      "tags": [],
-      "publicado": "2025-12-15T00:00:00Z",
-      "imagens": [
-        "https://authenticfeet.vteximg.com.br/arquivos/ids/534599/KD285-6-200-1-800x1000.jpg?v=639105898484200000",
-        "https://authenticfeet.vteximg.com.br/arquivos/ids/534600/KD285-6-200-2-800x1000.jpg?v=639105898484500000",
-        "https://authenticfeet.vteximg.com.br/arquivos/ids/534601/KD285-6-200-3-800x1000.jpg?v=639105898484500000",
-        "https://authenticfeet.vteximg.com.br/arquivos/ids/534602/KD285-6-200-4-800x1000.jpg?v=639105898484670000"
-      ],
-      "variantes": [
-        {
-          "t": "G",
-          "p": 499.99,
-          "c": 699.99,
-          "x": 499.99,
-          "a": true
-        },
-        {
-          "t": "GG",
-          "p": 399.99,
-          "c": 699.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "M",
-          "p": 499.99,
-          "c": 699.99,
-          "x": 499.99,
-          "a": true
-        },
-        {
-          "t": "P",
-          "p": 499.99,
-          "c": 699.99,
-          "x": 499.99,
-          "a": true
-        }
-      ]
-    },
-    {
       "id": "64214",
       "titulo": "Camiseta adidas Collar Engineered Masculina",
       "url": "https://www.authenticfeet.com.br/camiseta-adidas-collar-engineered-masculina-ke358-0-600/p",
@@ -45190,8 +43963,8 @@
           "t": "35",
           "p": 899.99,
           "c": 899.99,
-          "x": 854.99,
-          "a": true
+          "x": null,
+          "a": false
         },
         {
           "t": "36",
@@ -45308,8 +44081,8 @@
           "t": "38",
           "p": 899.99,
           "c": 899.99,
-          "x": 854.99,
-          "a": true
+          "x": null,
+          "a": false
         },
         {
           "t": "39",
@@ -47554,6 +46327,86 @@
           "c": 1199.99,
           "x": 1139.99,
           "a": true
+        }
+      ]
+    },
+    {
+      "id": "65841",
+      "titulo": "Tênis adidas Adistar Control 5 Unissex",
+      "url": "https://www.authenticfeet.com.br/tenis-adidas-adistar-control-5-unissex-la619-0-100/p",
+      "ref": "LA619-0-100",
+      "tipo": "/Tênis/Masculino/adidas/ Tênis",
+      "tags": [],
+      "publicado": "2026-10-16T15:50:00Z",
+      "imagens": [
+        "https://authenticfeet.vteximg.com.br/arquivos/ids/602467/LA619-0-100-1-800x1000.jpg?v=639277733869600000",
+        "https://authenticfeet.vteximg.com.br/arquivos/ids/602468/LA619-0-100-2-800x1000.jpg?v=639277733869830000",
+        "https://authenticfeet.vteximg.com.br/arquivos/ids/602469/LA619-0-100-3-800x1000.jpg?v=639277733869900000",
+        "https://authenticfeet.vteximg.com.br/arquivos/ids/602470/LA619-0-100-4-800x1000.jpg?v=639277733869970000"
+      ],
+      "variantes": [
+        {
+          "t": "34",
+          "p": 1099.99,
+          "c": 1099.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "35",
+          "p": 1099.99,
+          "c": 1099.99,
+          "x": 1044.99,
+          "a": true
+        },
+        {
+          "t": "36",
+          "p": 1099.99,
+          "c": 1099.99,
+          "x": 1044.99,
+          "a": true
+        },
+        {
+          "t": "37",
+          "p": 1099.99,
+          "c": 1099.99,
+          "x": 1044.99,
+          "a": true
+        },
+        {
+          "t": "38",
+          "p": 1099.99,
+          "c": 1099.99,
+          "x": 1044.99,
+          "a": true
+        },
+        {
+          "t": "39",
+          "p": 1099.99,
+          "c": 1099.99,
+          "x": 1044.99,
+          "a": true
+        },
+        {
+          "t": "40",
+          "p": 1099.99,
+          "c": 1099.99,
+          "x": 1044.99,
+          "a": true
+        },
+        {
+          "t": "41",
+          "p": 1099.99,
+          "c": 1099.99,
+          "x": 1044.99,
+          "a": true
+        },
+        {
+          "t": "42",
+          "p": 1099.99,
+          "c": 1099.99,
+          "x": null,
+          "a": false
         }
       ]
     },
