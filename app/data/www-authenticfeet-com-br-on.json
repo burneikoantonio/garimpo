@@ -2,7 +2,7 @@
   "marca": "On",
   "loja": "Authentic Feet",
   "site": "www.authenticfeet.com.br",
-  "atualizado": "2026-12-18T00:23:45Z",
+  "atualizado": "2026-12-18T16:48:32Z",
   "produtos": [
     {
       "id": "52077",
@@ -898,6 +898,72 @@
       ]
     },
     {
+      "id": "58105",
+      "titulo": "Tênis On Cloudvista 2 Masculino",
+      "url": "https://www.authenticfeet.com.br/tenis-on-cloudvista-2-masculino-3me30-1-200/p",
+      "ref": "3ME30-1-200",
+      "tipo": "/Tênis/Masculino/On/ Tênis",
+      "tags": [],
+      "publicado": "2024-12-15T00:00:00Z",
+      "imagens": [
+        "https://authenticfeet.vteximg.com.br/arquivos/ids/497890/3ME30-1-200-1.jpg?v=638984912057270000",
+        "https://authenticfeet.vteximg.com.br/arquivos/ids/497891/3ME30-1-200-2-AF-800x1000.jpg?v=638984912057430000",
+        "https://authenticfeet.vteximg.com.br/arquivos/ids/497892/3ME30-1-200-3-AF-800x1000.jpg?v=638984912057600000",
+        "https://authenticfeet.vteximg.com.br/arquivos/ids/497893/3ME30-1-200-4-AF-800x1000.jpg?v=638984912057600000"
+      ],
+      "variantes": [
+        {
+          "t": "38",
+          "p": 819.99,
+          "c": 1099.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "39",
+          "p": 819.99,
+          "c": 1099.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "40",
+          "p": 819.99,
+          "c": 1099.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "41",
+          "p": 819.99,
+          "c": 1099.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "42",
+          "p": 819.99,
+          "c": 1099.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "43",
+          "p": 819.99,
+          "c": 1099.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "44",
+          "p": 819.99,
+          "c": 1099.99,
+          "x": 819.99,
+          "a": true
+        }
+      ]
+    },
+    {
       "id": "58110",
       "titulo": "Tênis On Cloudsurfer 2 Masculino",
       "url": "https://www.authenticfeet.com.br/tenis-on-cloudsurfer-2-masculino-3mf10-1-100/p",
@@ -1163,8 +1229,8 @@
           "t": "43",
           "p": 779.99,
           "c": 1299.99,
-          "x": null,
-          "a": false
+          "x": 779.99,
+          "a": true
         },
         {
           "t": "44",
@@ -2731,8 +2797,8 @@
           "t": "41",
           "p": 1199.99,
           "c": 1199.99,
-          "x": null,
-          "a": false
+          "x": 1199.99,
+          "a": true
         },
         {
           "t": "42",
@@ -2819,6 +2885,79 @@
           "p": 999.99,
           "c": 999.99,
           "x": 999.99,
+          "a": true
+        }
+      ]
+    },
+    {
+      "id": "63642",
+      "titulo": "Tênis On Cloudrunner 3 Masculino",
+      "url": "https://www.authenticfeet.com.br/tenis-on-cloudrunner-3-masculino-07442-2-900/p",
+      "ref": "07442-2-900",
+      "tipo": "/Tênis/Masculino/On/ Tênis",
+      "tags": [],
+      "publicado": "2025-12-10T00:00:00Z",
+      "imagens": [
+        "https://authenticfeet.vteximg.com.br/arquivos/ids/523640/07442-2-900-1-AF-800x1000.jpg?v=639058944990830000",
+        "https://authenticfeet.vteximg.com.br/arquivos/ids/523641/07442-2-900-2-AF-800x1000.jpg?v=639058944991130000",
+        "https://authenticfeet.vteximg.com.br/arquivos/ids/523642/07442-2-900-3-AF-800x1000.jpg?v=639058944991130000",
+        "https://authenticfeet.vteximg.com.br/arquivos/ids/523643/07442-2-900-4-AF-800x1000.jpg?v=639058944991130000"
+      ],
+      "variantes": [
+        {
+          "t": "39",
+          "p": 799.99,
+          "c": 999.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "40",
+          "p": 799.99,
+          "c": 999.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "41",
+          "p": 799.99,
+          "c": 999.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "42",
+          "p": 799.99,
+          "c": 999.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "43",
+          "p": 799.99,
+          "c": 999.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "44",
+          "p": 799.99,
+          "c": 999.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "45",
+          "p": 799.99,
+          "c": 999.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "46",
+          "p": 799.99,
+          "c": 999.99,
+          "x": 799.99,
           "a": true
         }
       ]
