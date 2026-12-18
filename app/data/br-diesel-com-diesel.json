@@ -2,7 +2,7 @@
   "marca": "Diesel",
   "loja": "Site Diesel",
   "site": "br.diesel.com",
-  "atualizado": "2026-12-17T17:15:22Z",
+  "atualizado": "2026-12-18T00:24:04Z",
   "produtos": [
     {
       "id": "365358",
@@ -2043,7 +2043,7 @@
           "t": "29 ITALIA - 39 BRASIL",
           "p": 1495.0,
           "c": 1495.0,
-          "x": 1495.0,
+          "x": null,
           "a": false
         },
         {
@@ -3649,7 +3649,7 @@
           "t": "S ITALIA - P BRASIL",
           "p": 1295.0,
           "c": 1295.0,
-          "x": null,
+          "x": 1295.0,
           "a": true
         },
         {
@@ -8160,6 +8160,44 @@
           "t": "XL ITALIA - GG BRASIL",
           "p": 1795.0,
           "c": 1795.0,
+          "x": null,
+          "a": false
+        }
+      ]
+    },
+    {
+      "id": "368902",
+      "titulo": "Cinto Diesel B-D Line 30",
+      "url": "https://br.diesel.com/cinto-diesel-b-d-line-30-x10868pr488h0738/p",
+      "ref": "X10868PR488H0738",
+      "tipo": "/Masculino/Acessórios Masculinos/Cintos Masculinos/ ",
+      "tags": [],
+      "publicado": "2026-09-02T20:46:00Z",
+      "imagens": [
+        "https://diesel.vteximg.com.br/arquivos/ids/269321/X10868_PR488_H0738-1.jpg?v=639245231944970000",
+        "https://diesel.vteximg.com.br/arquivos/ids/269322/X10868_PR488_H0738-2.jpg?v=639245231944970000",
+        "https://diesel.vteximg.com.br/arquivos/ids/269323/X10868_PR488_H0738-3.jpg?v=639245231944970000",
+        "https://diesel.vteximg.com.br/arquivos/ids/269324/X10868_PR488_H0738-4.jpg?v=639245231944970000"
+      ],
+      "variantes": [
+        {
+          "t": "100 (ITÁLIA) / 100 (BRASIL)",
+          "p": 995.0,
+          "c": 995.0,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "90 (ITÁLIA) / 90 (BRASIL)",
+          "p": 995.0,
+          "c": 995.0,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "95 (ITÁLIA) / 95 (BRASIL)",
+          "p": 995.0,
+          "c": 995.0,
           "x": null,
           "a": false
         }
