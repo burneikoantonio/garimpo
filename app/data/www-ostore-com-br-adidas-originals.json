@@ -2,7 +2,7 @@
   "marca": "Adidas Originals",
   "loja": "OStore",
   "site": "www.ostore.com.br",
-  "atualizado": "2026-12-19T15:51:55Z",
+  "atualizado": "2026-12-19T23:51:42Z",
   "produtos": [
     {
       "id": "118",
@@ -27,8 +27,8 @@
           "t": "39-43",
           "p": 69.99,
           "c": 69.99,
-          "x": 69.99,
-          "a": true
+          "x": null,
+          "a": false
         }
       ]
     },
@@ -50,6 +50,49 @@
           "t": "CAMUFLADO",
           "p": 229.99,
           "c": 229.99,
+          "x": null,
+          "a": false
+        }
+      ]
+    },
+    {
+      "id": "1917",
+      "titulo": "Camiseta Adidas Estampada Adicolor",
+      "url": "https://www.ostore.com.br/camiseta-adidas-estampada-adicolor-0017101009/p",
+      "ref": "0017101009",
+      "tipo": "/Infantil/Camiseta/ ",
+      "tags": [],
+      "publicado": "2021-06-16T12:00:00Z",
+      "imagens": [
+        "https://ostoresneakers.vteximg.com.br/arquivos/ids/212876/0017101009-0-.jpg?v=637699047694670000",
+        "https://ostoresneakers.vteximg.com.br/arquivos/ids/212877/0017101009-1-.jpg?v=637699047941730000"
+      ],
+      "variantes": [
+        {
+          "t": "P",
+          "p": 69.9,
+          "c": 99.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "M",
+          "p": 69.9,
+          "c": 99.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "G",
+          "p": 69.9,
+          "c": 99.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "GG",
+          "p": 69.9,
+          "c": 99.99,
           "x": null,
           "a": false
         }
@@ -192,6 +235,96 @@
       ]
     },
     {
+      "id": "2294",
+      "titulo": "Camiseta Adidas Estampada Camo",
+      "url": "https://www.ostore.com.br/camiseta-adidas-estampada-camo-0012227000/p",
+      "ref": "0012227000",
+      "tipo": "/Infantil/Camiseta/ ",
+      "tags": [],
+      "publicado": "2021-10-26T12:00:00Z",
+      "imagens": [
+        "https://ostoresneakers.vteximg.com.br/arquivos/ids/213431/0012227000-0-.jpg?v=637708606882400000"
+      ],
+      "variantes": [
+        {
+          "t": "P",
+          "p": 49.99,
+          "c": 119.9,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "M",
+          "p": 49.99,
+          "c": 119.9,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "G",
+          "p": 49.99,
+          "c": 119.9,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "GG",
+          "p": 49.99,
+          "c": 119.9,
+          "x": null,
+          "a": false
+        }
+      ]
+    },
+    {
+      "id": "2421",
+      "titulo": "Bucket Adidas Trefoil Blue",
+      "url": "https://www.ostore.com.br/bucket-adidas-trefoil-blue-0012220006/p",
+      "ref": "0012220006",
+      "tipo": "/Acessórios/Masculino/Chapéus/ ",
+      "tags": [],
+      "publicado": "2023-03-29T21:00:00Z",
+      "imagens": [
+        "https://ostoresneakers.vteximg.com.br/arquivos/ids/218229/bucket-adidas-trefoil-blue-azul-hd9710-0.jpg?v=638157028230570000",
+        "https://ostoresneakers.vteximg.com.br/arquivos/ids/218230/bucket-adidas-trefoil-blue-azul-hd9710-1.jpg?v=638157028329900000",
+        "https://ostoresneakers.vteximg.com.br/arquivos/ids/218231/bucket-adidas-trefoil-blue-azul-hd9710-2.jpg?v=638157028521330000",
+        "https://ostoresneakers.vteximg.com.br/arquivos/ids/218232/bucket-adidas-trefoil-blue-azul-hd9710-3.jpg?v=638157028597170000"
+      ],
+      "variantes": [
+        {
+          "t": "UNICO",
+          "p": 129.99,
+          "c": 199.99,
+          "x": null,
+          "a": false
+        }
+      ]
+    },
+    {
+      "id": "250",
+      "titulo": "Mochila Adidas Towning Preta",
+      "url": "https://www.ostore.com.br/mochila-adidas-towning-preta-0016932003/p",
+      "ref": "0016932003",
+      "tipo": "/Acessórios/Masculino/Mochilas/ ",
+      "tags": [],
+      "publicado": "2020-05-05T03:00:00Z",
+      "imagens": [
+        "https://ostoresneakers.vteximg.com.br/arquivos/ids/205323/0016932003-0-.jpg?v=637275645496970000",
+        "https://ostoresneakers.vteximg.com.br/arquivos/ids/205324/0016932003-1-.jpg?v=637275645740400000",
+        "https://ostoresneakers.vteximg.com.br/arquivos/ids/205325/0016932003-2-.jpg?v=637275646025400000",
+        "https://ostoresneakers.vteximg.com.br/arquivos/ids/205326/0016932003-3-.jpg?v=637275646254400000"
+      ],
+      "variantes": [
+        {
+          "t": "PRETO",
+          "p": 269.99,
+          "c": 269.99,
+          "x": 269.99,
+          "a": true
+        }
+      ]
+    },
+    {
       "id": "252",
       "titulo": "Mochila Adidas Classic Casual",
       "url": "https://www.ostore.com.br/mochila-adidas-classic-casual-0016932007/p",
@@ -254,8 +387,8 @@
           "t": "G",
           "p": 99.99,
           "c": 149.99,
-          "x": 99.99,
-          "a": true
+          "x": null,
+          "a": false
         }
       ]
     },
@@ -278,8 +411,8 @@
           "t": "34/35",
           "p": 159.99,
           "c": 229.99,
-          "x": 159.99,
-          "a": true
+          "x": null,
+          "a": false
         },
         {
           "t": "36/37",
@@ -292,8 +425,8 @@
           "t": "38/39",
           "p": 159.99,
           "c": 229.99,
-          "x": 159.99,
-          "a": true
+          "x": null,
+          "a": false
         },
         {
           "t": "40/41",
@@ -430,8 +563,8 @@
           "t": "GG",
           "p": 279.99,
           "c": 399.99,
-          "x": 279.99,
-          "a": true
+          "x": null,
+          "a": false
         }
       ]
     },
@@ -522,8 +655,32 @@
           "t": "PRETO",
           "p": 269.99,
           "c": 269.99,
-          "x": 269.99,
-          "a": true
+          "x": null,
+          "a": false
+        }
+      ]
+    },
+    {
+      "id": "2805",
+      "titulo": "Mochila Adidas Adicolor Classic",
+      "url": "https://www.ostore.com.br/mochila-adidas-adicolor-classic-0012232001/p",
+      "ref": "0012232001",
+      "tipo": "/Acessórios/Feminino/Mochilas/ ",
+      "tags": [],
+      "publicado": "2022-08-02T15:00:00Z",
+      "imagens": [
+        "https://ostoresneakers.vteximg.com.br/arquivos/ids/216006/mochila-adidas-adicolor-classic-H37065-1.jpg?v=637950607505600000",
+        "https://ostoresneakers.vteximg.com.br/arquivos/ids/216005/mochila-adidas-adicolor-classic-H37065-0.jpg?v=637950606549430000",
+        "https://ostoresneakers.vteximg.com.br/arquivos/ids/216007/mochila-adidas-adicolor-classic-H37065-2.jpg?v=637950607673130000",
+        "https://ostoresneakers.vteximg.com.br/arquivos/ids/216008/mochila-adidas-adicolor-classic-H37065-3.jpg?v=637950607797670000"
+      ],
+      "variantes": [
+        {
+          "t": "PRETO",
+          "p": 219.99,
+          "c": 219.99,
+          "x": null,
+          "a": false
         }
       ]
     },
@@ -762,15 +919,15 @@
           "t": "38/39",
           "p": 139.99,
           "c": 199.9,
-          "x": 139.99,
-          "a": true
+          "x": null,
+          "a": false
         },
         {
           "t": "40/41",
           "p": 139.99,
           "c": 199.9,
-          "x": 139.99,
-          "a": true
+          "x": null,
+          "a": false
         },
         {
           "t": "42/43",
@@ -807,22 +964,22 @@
           "t": "36/37",
           "p": 199.99,
           "c": 299.99,
-          "x": 199.99,
-          "a": true
+          "x": null,
+          "a": false
         },
         {
           "t": "38/39",
           "p": 199.99,
           "c": 299.99,
-          "x": 199.99,
-          "a": true
+          "x": null,
+          "a": false
         },
         {
           "t": "40/41",
           "p": 199.99,
           "c": 299.99,
-          "x": 199.99,
-          "a": true
+          "x": null,
+          "a": false
         },
         {
           "t": "42/43",
@@ -917,8 +1074,8 @@
           "t": "M",
           "p": 139.99,
           "c": 199.99,
-          "x": 139.99,
-          "a": true
+          "x": null,
+          "a": false
         },
         {
           "t": "G",
@@ -955,8 +1112,8 @@
           "t": "P",
           "p": 299.99,
           "c": 449.99,
-          "x": 299.99,
-          "a": true
+          "x": null,
+          "a": false
         },
         {
           "t": "M",
@@ -969,8 +1126,8 @@
           "t": "G",
           "p": 299.99,
           "c": 449.99,
-          "x": 299.99,
-          "a": true
+          "x": null,
+          "a": false
         },
         {
           "t": "GG",
@@ -1000,29 +1157,29 @@
           "t": "P",
           "p": 299.99,
           "c": 499.99,
-          "x": 299.99,
-          "a": true
+          "x": null,
+          "a": false
         },
         {
           "t": "M",
           "p": 299.99,
           "c": 499.99,
-          "x": 299.99,
-          "a": true
+          "x": null,
+          "a": false
         },
         {
           "t": "G",
           "p": 299.99,
           "c": 499.99,
-          "x": 299.99,
-          "a": true
+          "x": null,
+          "a": false
         },
         {
           "t": "GG",
           "p": 299.99,
           "c": 499.99,
-          "x": 299.99,
-          "a": true
+          "x": null,
+          "a": false
         }
       ]
     },
@@ -1045,29 +1202,29 @@
           "t": "P",
           "p": 349.9,
           "c": 449.99,
-          "x": 349.9,
-          "a": true
+          "x": null,
+          "a": false
         },
         {
           "t": "M",
           "p": 349.9,
           "c": 449.99,
-          "x": 349.9,
-          "a": true
+          "x": null,
+          "a": false
         },
         {
           "t": "G",
           "p": 349.9,
           "c": 449.99,
-          "x": 349.9,
-          "a": true
+          "x": null,
+          "a": false
         },
         {
           "t": "GG",
           "p": 349.9,
           "c": 449.99,
-          "x": 349.9,
-          "a": true
+          "x": null,
+          "a": false
         }
       ]
     },
@@ -1112,15 +1269,15 @@
           "t": "P",
           "p": 149.99,
           "c": 199.9,
-          "x": 149.99,
-          "a": true
+          "x": null,
+          "a": false
         },
         {
           "t": "M",
           "p": 149.99,
           "c": 199.9,
-          "x": 149.99,
-          "a": true
+          "x": null,
+          "a": false
         },
         {
           "t": "G",
@@ -1155,8 +1312,8 @@
           "t": "P",
           "p": 149.99,
           "c": 199.9,
-          "x": 149.99,
-          "a": true
+          "x": null,
+          "a": false
         },
         {
           "t": "M",
@@ -1169,8 +1326,8 @@
           "t": "G",
           "p": 149.99,
           "c": 199.9,
-          "x": 149.99,
-          "a": true
+          "x": null,
+          "a": false
         },
         {
           "t": "GG",
@@ -1198,15 +1355,15 @@
           "t": "P",
           "p": 149.99,
           "c": 199.9,
-          "x": 149.99,
-          "a": true
+          "x": null,
+          "a": false
         },
         {
           "t": "M",
           "p": 149.99,
           "c": 199.9,
-          "x": 149.99,
-          "a": true
+          "x": null,
+          "a": false
         },
         {
           "t": "G",
@@ -1219,8 +1376,8 @@
           "t": "GG",
           "p": 149.99,
           "c": 199.9,
-          "x": 149.99,
-          "a": true
+          "x": null,
+          "a": false
         }
       ]
     },
@@ -1241,51 +1398,27 @@
           "t": "P",
           "p": 149.99,
           "c": 199.9,
-          "x": 149.99,
-          "a": true
+          "x": null,
+          "a": false
         },
         {
           "t": "M",
           "p": 149.99,
           "c": 199.9,
-          "x": 149.99,
-          "a": true
+          "x": null,
+          "a": false
         },
         {
           "t": "G",
           "p": 149.99,
           "c": 199.9,
-          "x": 149.99,
-          "a": true
+          "x": null,
+          "a": false
         },
         {
           "t": "GG",
           "p": 149.99,
           "c": 199.9,
-          "x": 149.99,
-          "a": true
-        }
-      ]
-    },
-    {
-      "id": "3502",
-      "titulo": "Mochila Adidas Linear Graphic",
-      "url": "https://www.ostore.com.br/mochila-adidas-linear-graphic-0017332006/p",
-      "ref": "0017332006",
-      "tipo": "/Acessórios/Masculino/Mochilas/ ",
-      "tags": [],
-      "publicado": "2023-06-15T03:00:00Z",
-      "imagens": [
-        "https://ostoresneakers.vteximg.com.br/arquivos/ids/219255/mochila-adidas-linear-graphic-bege-verde-caqui-ij5641-0.png?v=638223518379470000",
-        "https://ostoresneakers.vteximg.com.br/arquivos/ids/219257/mochila-adidas-linear-graphic-bege-verde-caqui-ij5641-1.png?v=638223518493970000",
-        "https://ostoresneakers.vteximg.com.br/arquivos/ids/219258/mochila-adidas-linear-graphic-bege-verde-caqui-ij5641-2.png?v=638223518630200000",
-        "https://ostoresneakers.vteximg.com.br/arquivos/ids/219259/mochila-adidas-linear-graphic-bege-verde-caqui-ij5641-3.png?v=638223518728200000"
-      ],
-      "variantes": [
-        {
-          "t": "UNICO",
-          "p": 259.9,
-          "c": 259.9,
           "x": null,
           "a": false
         }
@@ -1355,15 +1488,15 @@
           "t": "40",
           "p": 799.99,
           "c": 799.99,
-          "x": 799.99,
-          "a": true
+          "x": null,
+          "a": false
         },
         {
           "t": "41",
           "p": 799.99,
           "c": 799.99,
-          "x": 799.99,
-          "a": true
+          "x": null,
+          "a": false
         },
         {
           "t": "42",
@@ -1501,15 +1634,15 @@
           "t": "36/37",
           "p": 249.99,
           "c": 399.99,
-          "x": 249.99,
-          "a": true
+          "x": null,
+          "a": false
         },
         {
           "t": "38/39",
           "p": 249.99,
           "c": 399.99,
-          "x": 249.99,
-          "a": true
+          "x": null,
+          "a": false
         },
         {
           "t": "40/41",
@@ -1668,8 +1801,8 @@
           "t": "GG",
           "p": 229.99,
           "c": 319.9,
-          "x": 229.99,
-          "a": true
+          "x": null,
+          "a": false
         }
       ]
     },
@@ -1699,22 +1832,22 @@
           "t": "M",
           "p": 179.99,
           "c": 229.9,
-          "x": 179.99,
-          "a": true
+          "x": null,
+          "a": false
         },
         {
           "t": "G",
           "p": 179.99,
           "c": 229.9,
-          "x": 179.99,
-          "a": true
+          "x": null,
+          "a": false
         },
         {
           "t": "GG",
           "p": 179.99,
           "c": 229.9,
-          "x": 179.99,
-          "a": true
+          "x": null,
+          "a": false
         }
       ]
     },
@@ -1737,29 +1870,29 @@
           "t": "P",
           "p": 179.99,
           "c": 229.9,
-          "x": 179.99,
-          "a": true
+          "x": null,
+          "a": false
         },
         {
           "t": "M",
           "p": 179.99,
           "c": 229.9,
-          "x": 179.99,
-          "a": true
+          "x": null,
+          "a": false
         },
         {
           "t": "G",
           "p": 179.99,
           "c": 229.9,
-          "x": 179.99,
-          "a": true
+          "x": null,
+          "a": false
         },
         {
           "t": "GG",
           "p": 179.99,
           "c": 229.9,
-          "x": 179.99,
-          "a": true
+          "x": null,
+          "a": false
         }
       ]
     },
@@ -1782,22 +1915,22 @@
           "t": "P",
           "p": 179.99,
           "c": 259.9,
-          "x": 179.99,
-          "a": true
+          "x": null,
+          "a": false
         },
         {
           "t": "M",
           "p": 179.99,
           "c": 259.9,
-          "x": 179.99,
-          "a": true
+          "x": null,
+          "a": false
         },
         {
           "t": "G",
           "p": 179.99,
           "c": 259.9,
-          "x": 179.99,
-          "a": true
+          "x": null,
+          "a": false
         },
         {
           "t": "GG",
@@ -1875,8 +2008,8 @@
           "t": "UNICO",
           "p": 559.9,
           "c": 559.9,
-          "x": 559.9,
-          "a": true
+          "x": null,
+          "a": false
         }
       ]
     },
@@ -1899,22 +2032,22 @@
           "t": "P",
           "p": 149.99,
           "c": 199.9,
-          "x": 149.99,
-          "a": true
+          "x": null,
+          "a": false
         },
         {
           "t": "M",
           "p": 149.99,
           "c": 199.9,
-          "x": 149.99,
-          "a": true
+          "x": null,
+          "a": false
         },
         {
           "t": "G",
           "p": 149.99,
           "c": 199.9,
-          "x": 149.99,
-          "a": true
+          "x": null,
+          "a": false
         },
         {
           "t": "GG",
@@ -1922,117 +2055,6 @@
           "c": 199.9,
           "x": null,
           "a": false
-        }
-      ]
-    },
-    {
-      "id": "3608",
-      "titulo": "Camiseta Adidas Essentials Single Jersey",
-      "url": "https://www.ostore.com.br/camiseta-adidas-essentials-single-jersey-0012401000/p",
-      "ref": "0012401000",
-      "tipo": "/Feminino/Blusas/Manga Curta/ ",
-      "tags": [],
-      "publicado": "2023-08-02T06:00:00Z",
-      "imagens": [
-        "https://ostoresneakers.vteximg.com.br/arquivos/ids/219838/camiseta-adidas-essentials-single-jersey-cinza-ij8578-0.jpg?v=638265149060900000",
-        "https://ostoresneakers.vteximg.com.br/arquivos/ids/219839/camiseta-adidas-essentials-single-jersey-cinza-ij8578-1.jpg?v=638265149287230000",
-        "https://ostoresneakers.vteximg.com.br/arquivos/ids/219840/camiseta-adidas-essentials-single-jersey-cinza-ij8578-2.jpg?v=638265149482970000",
-        "https://ostoresneakers.vteximg.com.br/arquivos/ids/219841/camiseta-adidas-essentials-single-jersey-cinza-ij8578-3.jpg?v=638265149773770000"
-      ],
-      "variantes": [
-        {
-          "t": "P",
-          "p": 119.99,
-          "c": 169.9,
-          "x": 119.99,
-          "a": true
-        },
-        {
-          "t": "M",
-          "p": 119.99,
-          "c": 169.9,
-          "x": 119.99,
-          "a": true
-        },
-        {
-          "t": "G",
-          "p": 119.99,
-          "c": 169.9,
-          "x": 119.99,
-          "a": true
-        },
-        {
-          "t": "GG",
-          "p": 119.99,
-          "c": 169.9,
-          "x": null,
-          "a": false
-        }
-      ]
-    },
-    {
-      "id": "3624",
-      "titulo": "Meia Adidas Sportwear Low-Cut",
-      "url": "https://www.ostore.com.br/meia-adidas-sportwear-lowcut-0012431000/p",
-      "ref": "0012431000",
-      "tipo": "/Acessórios/Masculino/Meias/Curta/ ",
-      "tags": [],
-      "publicado": "2023-08-07T15:00:00Z",
-      "imagens": [
-        "https://ostoresneakers.vteximg.com.br/arquivos/ids/219946/meia-adidas-sportwear-low-cut-colorido-IC1339-0.jpg?v=638270298040730000"
-      ],
-      "variantes": [
-        {
-          "t": "UNICO",
-          "p": 79.9,
-          "c": 79.9,
-          "x": 79.9,
-          "a": true
-        }
-      ]
-    },
-    {
-      "id": "3664",
-      "titulo": "Camiseta Adidas Essentials Single Jersey",
-      "url": "https://www.ostore.com.br/camiseta-adidas-essentials-single-jersey-0012401011/p",
-      "ref": "0012401011",
-      "tipo": "/Feminino/Blusas/Manga Curta/ ",
-      "tags": [],
-      "publicado": "2023-08-29T09:00:00Z",
-      "imagens": [
-        "https://ostoresneakers.vteximg.com.br/arquivos/ids/220140/camiseta-adidas-single-jersey-azul-ij8576-0.jpg?v=638288451787100000",
-        "https://ostoresneakers.vteximg.com.br/arquivos/ids/220141/camiseta-adidas-single-jersey-azul-ij8576-1.jpg?v=638288452012500000",
-        "https://ostoresneakers.vteximg.com.br/arquivos/ids/220142/camiseta-adidas-single-jersey-azul-ij8576-2.jpg?v=638288452244900000",
-        "https://ostoresneakers.vteximg.com.br/arquivos/ids/220143/camiseta-adidas-single-jersey-azul-ij8576-2.jpg?v=638288452256600000"
-      ],
-      "variantes": [
-        {
-          "t": "P",
-          "p": 129.99,
-          "c": 169.9,
-          "x": 129.99,
-          "a": true
-        },
-        {
-          "t": "M",
-          "p": 129.99,
-          "c": 169.9,
-          "x": 129.99,
-          "a": true
-        },
-        {
-          "t": "G",
-          "p": 129.99,
-          "c": 169.9,
-          "x": 129.99,
-          "a": true
-        },
-        {
-          "t": "GG",
-          "p": 129.99,
-          "c": 169.9,
-          "x": 129.99,
-          "a": true
         }
       ]
     },
@@ -2062,57 +2084,20 @@
           "t": "P",
           "p": 139.99,
           "c": 169.9,
-          "x": 139.99,
-          "a": true
-        },
-        {
-          "t": "M",
-          "p": 139.99,
-          "c": 169.9,
-          "x": 139.99,
-          "a": true
-        },
-        {
-          "t": "G",
-          "p": 139.99,
-          "c": 169.9,
-          "x": 139.99,
-          "a": true
-        }
-      ]
-    },
-    {
-      "id": "3669",
-      "titulo": "Camiseta Adidas Adicolor Classics Trefoil",
-      "url": "https://www.ostore.com.br/camiseta-adidas-adicolor-classics-trefoil-0012401017/p",
-      "ref": "0012401017",
-      "tipo": "/Feminino/Blusas/Manga Curta/ ",
-      "tags": [],
-      "publicado": "2023-08-29T09:00:00Z",
-      "imagens": [
-        "https://ostoresneakers.vteximg.com.br/arquivos/ids/220163/camiseta-adidas-adicolor-classics-trefoil-branco-im4494-0.jpg?v=638289077905200000",
-        "https://ostoresneakers.vteximg.com.br/arquivos/ids/220164/camiseta-adidas-adicolor-classics-trefoil-branco-im4494-1.jpg?v=638289078082400000",
-        "https://ostoresneakers.vteximg.com.br/arquivos/ids/220165/camiseta-adidas-adicolor-classics-trefoil-branco-im4494-2.jpg?v=638289078296770000"
-      ],
-      "variantes": [
-        {
-          "t": "P",
-          "p": 139.99,
-          "c": 179.9,
           "x": null,
           "a": false
         },
         {
           "t": "M",
           "p": 139.99,
-          "c": 179.9,
-          "x": 139.99,
-          "a": true
+          "c": 169.9,
+          "x": null,
+          "a": false
         },
         {
           "t": "G",
           "p": 139.99,
-          "c": 179.9,
+          "c": 169.9,
           "x": null,
           "a": false
         }
@@ -2136,73 +2121,29 @@
           "t": "P",
           "p": 159.99,
           "c": 199.9,
-          "x": 159.99,
-          "a": true
+          "x": null,
+          "a": false
         },
         {
           "t": "M",
           "p": 159.99,
           "c": 199.9,
-          "x": 159.99,
-          "a": true
+          "x": null,
+          "a": false
         },
         {
           "t": "G",
           "p": 159.99,
           "c": 199.9,
-          "x": 159.99,
-          "a": true
+          "x": null,
+          "a": false
         },
         {
           "t": "GG",
           "p": 159.99,
           "c": 199.9,
-          "x": 159.99,
-          "a": true
-        }
-      ]
-    },
-    {
-      "id": "3674",
-      "titulo": "Camiseta Adidas Badge Of Sport",
-      "url": "https://www.ostore.com.br/camiseta-adidas-badge-of-sport-0012401014/p",
-      "ref": "0012401014",
-      "tipo": "/Feminino/Blusas/Manga Curta/ ",
-      "tags": [],
-      "publicado": "2023-09-01T03:00:00Z",
-      "imagens": [
-        "https://ostoresneakers.vteximg.com.br/arquivos/ids/220171/camiseta-adidas-badge-of-sport-branco-in7976-0.jpg?v=638290833075700000",
-        "https://ostoresneakers.vteximg.com.br/arquivos/ids/220172/camiseta-adidas-badge-of-sport-branco-in7976-1.jpg?v=638290833538330000",
-        "https://ostoresneakers.vteximg.com.br/arquivos/ids/220173/camiseta-adidas-badge-of-sport-branco-in7976-2.jpg?v=638290833854700000"
-      ],
-      "variantes": [
-        {
-          "t": "P",
-          "p": 179.99,
-          "c": 229.9,
-          "x": 179.99,
-          "a": true
-        },
-        {
-          "t": "M",
-          "p": 179.99,
-          "c": 229.9,
-          "x": 179.99,
-          "a": true
-        },
-        {
-          "t": "G",
-          "p": 179.99,
-          "c": 229.9,
-          "x": 179.99,
-          "a": true
-        },
-        {
-          "t": "GG",
-          "p": 179.99,
-          "c": 229.9,
-          "x": 179.99,
-          "a": true
+          "x": null,
+          "a": false
         }
       ]
     },
@@ -2473,8 +2414,8 @@
           "t": "UNICO",
           "p": 249.9,
           "c": 249.9,
-          "x": 249.9,
-          "a": true
+          "x": null,
+          "a": false
         }
       ]
     },
@@ -2502,15 +2443,15 @@
           "t": "M",
           "p": 139.99,
           "c": 179.9,
-          "x": 139.99,
-          "a": true
+          "x": null,
+          "a": false
         },
         {
           "t": "G",
           "p": 139.99,
           "c": 179.9,
-          "x": 139.99,
-          "a": true
+          "x": null,
+          "a": false
         },
         {
           "t": "GG",
@@ -2588,30 +2529,6 @@
       ]
     },
     {
-      "id": "3956",
-      "titulo": "Mochila Adidas Classic Mini",
-      "url": "https://www.ostore.com.br/mochila-adidas-classic-mini-0012432012/p",
-      "ref": "0012432012",
-      "tipo": "/Feminino/Moletom/Fechado/ ",
-      "tags": [],
-      "publicado": "2024-02-23T03:00:00Z",
-      "imagens": [
-        "https://ostoresneakers.vteximg.com.br/arquivos/ids/221473/mochila-adidas-classic-trefoil-mini-preto-ij0762-0.jpg?v=638442262198270000",
-        "https://ostoresneakers.vteximg.com.br/arquivos/ids/221474/mochila-adidas-classic-trefoil-mini-preto-ij0762-1.jpg?v=638442262370970000",
-        "https://ostoresneakers.vteximg.com.br/arquivos/ids/221475/mochila-adidas-classic-trefoil-mini-preto-ij0762-2.jpg?v=638442262514730000",
-        "https://ostoresneakers.vteximg.com.br/arquivos/ids/221476/mochila-adidas-classic-trefoil-mini-preto-ij0762-3.jpg?v=638442262699030000"
-      ],
-      "variantes": [
-        {
-          "t": "UNICO",
-          "p": 249.9,
-          "c": 249.9,
-          "x": null,
-          "a": false
-        }
-      ]
-    },
-    {
       "id": "3958",
       "titulo": "Moletom Adidas Adicolor Classics Trefoil",
       "url": "https://www.ostore.com.br/moletom-adidas-adicolor-classics-trefoil-0017412000/p",
@@ -2630,8 +2547,8 @@
           "t": "P",
           "p": 359.9,
           "c": 419.9,
-          "x": 359.9,
-          "a": true
+          "x": null,
+          "a": false
         },
         {
           "t": "M",
@@ -2644,8 +2561,8 @@
           "t": "G",
           "p": 359.9,
           "c": 419.9,
-          "x": 359.9,
-          "a": true
+          "x": null,
+          "a": false
         },
         {
           "t": "GG",
@@ -2689,8 +2606,8 @@
           "t": "G",
           "p": 429.9,
           "c": 429.9,
-          "x": 429.9,
-          "a": true
+          "x": null,
+          "a": false
         },
         {
           "t": "GG",
@@ -2719,29 +2636,29 @@
           "t": "P",
           "p": 139.99,
           "c": 179.9,
-          "x": 139.99,
-          "a": true
+          "x": null,
+          "a": false
         },
         {
           "t": "M",
           "p": 139.99,
           "c": 179.9,
-          "x": 139.99,
-          "a": true
+          "x": null,
+          "a": false
         },
         {
           "t": "G",
           "p": 139.99,
           "c": 179.9,
-          "x": 139.99,
-          "a": true
+          "x": null,
+          "a": false
         },
         {
           "t": "GG",
           "p": 139.99,
           "c": 179.9,
-          "x": 139.99,
-          "a": true
+          "x": null,
+          "a": false
         }
       ]
     },
@@ -2965,6 +2882,55 @@
       ]
     },
     {
+      "id": "41",
+      "titulo": "Camiseta Adidas Mono Preta",
+      "url": "https://www.ostore.com.br/camiseta-adidas-mono-preta-0012009019/p",
+      "ref": "0012009019",
+      "tipo": "/Masculino/Camisetas/Manga Curta/ ",
+      "tags": [],
+      "publicado": "2020-05-04T03:00:00Z",
+      "imagens": [
+        "https://ostoresneakers.vteximg.com.br/arquivos/ids/198383/imagem-indisponivel.jpg?v=637244004730600000"
+      ],
+      "variantes": [
+        {
+          "t": "PP",
+          "p": 89.99,
+          "c": 129.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "P",
+          "p": 89.99,
+          "c": 129.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "M",
+          "p": 89.99,
+          "c": 129.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "G",
+          "p": 89.99,
+          "c": 129.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "GG",
+          "p": 89.99,
+          "c": 129.99,
+          "x": null,
+          "a": false
+        }
+      ]
+    },
+    {
       "id": "4107",
       "titulo": "Tênis Adidas Campus 80's",
       "url": "https://www.ostore.com.br/tenis-adidas-campus-80s-0017417028/p",
@@ -3031,49 +2997,6 @@
       ]
     },
     {
-      "id": "4113",
-      "titulo": "Moletom Adidas Adicolor Classics 3-Stripes",
-      "url": "https://www.ostore.com.br/moletom-adidas-adicolor-classics-3stripes-0012412004/p",
-      "ref": "0012412004",
-      "tipo": "/Feminino/Moletom/Fechado/ ",
-      "tags": [],
-      "publicado": "2024-04-09T18:00:00Z",
-      "imagens": [
-        "https://ostoresneakers.vteximg.com.br/arquivos/ids/221817/moletom-adidas-adicolor-classsics-3-stripes-preto-im2087-0.jpg?v=638482725884570000",
-        "https://ostoresneakers.vteximg.com.br/arquivos/ids/221818/moletom-adidas-adicolor-classsics-3-stripes-preto-im2087-1.jpg?v=638482725994670000"
-      ],
-      "variantes": [
-        {
-          "t": "P",
-          "p": 299.99,
-          "c": 399.9,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "M",
-          "p": 299.99,
-          "c": 399.9,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "G",
-          "p": 299.99,
-          "c": 399.9,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "GG",
-          "p": 299.99,
-          "c": 399.9,
-          "x": null,
-          "a": false
-        }
-      ]
-    },
-    {
       "id": "4116",
       "titulo": "Mochila Adidas Adicolor",
       "url": "https://www.ostore.com.br/mochila-adidas-adicolor-0017432001/p",
@@ -3112,22 +3035,22 @@
           "t": "P",
           "p": 119.99,
           "c": 169.99,
-          "x": 119.99,
-          "a": true
+          "x": null,
+          "a": false
         },
         {
           "t": "M",
           "p": 119.99,
           "c": 169.99,
-          "x": 119.99,
-          "a": true
+          "x": null,
+          "a": false
         },
         {
           "t": "G",
           "p": 119.99,
           "c": 169.99,
-          "x": 119.99,
-          "a": true
+          "x": null,
+          "a": false
         },
         {
           "t": "GG",
@@ -3199,8 +3122,8 @@
           "t": "39",
           "p": 449.99,
           "c": 799.99,
-          "x": 449.99,
-          "a": true
+          "x": null,
+          "a": false
         },
         {
           "t": "40",
@@ -3208,49 +3131,6 @@
           "c": 799.99,
           "x": null,
           "a": false
-        }
-      ]
-    },
-    {
-      "id": "4165",
-      "titulo": "Jaqueta Adidas Adicolor Firebird",
-      "url": "https://www.ostore.com.br/jaqueta-adidas-adicolor-firebird-0017414004/p",
-      "ref": "0017414004",
-      "tipo": "/Feminino/Jaqueta/Básica/ ",
-      "tags": [],
-      "publicado": "2024-06-06T15:00:00Z",
-      "imagens": [
-        "https://ostoresneakers.vteximg.com.br/arquivos/ids/222261/jaqueta-adidas-firebird-preto-branco-ij7058-0.jpg?v=638531214484200000",
-        "https://ostoresneakers.vteximg.com.br/arquivos/ids/222262/jaqueta-adidas-firebird-preto-branco-ij7058-1.jpg?v=638531214612200000"
-      ],
-      "variantes": [
-        {
-          "t": "P",
-          "p": 399.99,
-          "c": 539.9,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "M",
-          "p": 399.99,
-          "c": 539.9,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "G",
-          "p": 399.99,
-          "c": 539.9,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "GG",
-          "p": 399.99,
-          "c": 539.9,
-          "x": 399.99,
-          "a": true
         }
       ]
     },
@@ -3402,8 +3282,8 @@
           "t": "P",
           "p": 139.99,
           "c": 179.9,
-          "x": 139.99,
-          "a": true
+          "x": null,
+          "a": false
         },
         {
           "t": "M",
@@ -3416,8 +3296,8 @@
           "t": "G",
           "p": 139.99,
           "c": 179.9,
-          "x": 139.99,
-          "a": true
+          "x": null,
+          "a": false
         },
         {
           "t": "GG",
@@ -3445,8 +3325,8 @@
           "t": "P",
           "p": 129.99,
           "c": 189.9,
-          "x": 129.99,
-          "a": true
+          "x": null,
+          "a": false
         },
         {
           "t": "M",
@@ -3556,22 +3436,22 @@
           "t": "P",
           "p": 129.99,
           "c": 159.9,
-          "x": 129.99,
-          "a": true
+          "x": null,
+          "a": false
         },
         {
           "t": "M",
           "p": 129.99,
           "c": 159.9,
-          "x": 129.99,
-          "a": true
+          "x": null,
+          "a": false
         },
         {
           "t": "G",
           "p": 129.99,
           "c": 159.9,
-          "x": 129.99,
-          "a": true
+          "x": null,
+          "a": false
         },
         {
           "t": "GG",
@@ -3614,15 +3494,15 @@
           "t": "41",
           "p": 799.99,
           "c": 799.99,
-          "x": 799.99,
-          "a": true
+          "x": null,
+          "a": false
         },
         {
           "t": "42",
           "p": 799.99,
           "c": 799.99,
-          "x": 799.99,
-          "a": true
+          "x": null,
+          "a": false
         },
         {
           "t": "43",
@@ -3673,8 +3553,8 @@
           "t": "36",
           "p": 399.99,
           "c": 799.99,
-          "x": 399.99,
-          "a": true
+          "x": null,
+          "a": false
         },
         {
           "t": "37",
@@ -3687,15 +3567,15 @@
           "t": "38",
           "p": 399.99,
           "c": 799.99,
-          "x": 399.99,
-          "a": true
+          "x": null,
+          "a": false
         },
         {
           "t": "39",
           "p": 399.99,
           "c": 799.99,
-          "x": 399.99,
-          "a": true
+          "x": null,
+          "a": false
         },
         {
           "t": "40",
@@ -3804,95 +3684,6 @@
       ]
     },
     {
-      "id": "4257",
-      "titulo": "Camiseta Adidas Trefoil Adicolor",
-      "url": "https://www.ostore.com.br/camiseta-adidas-trefoil-adicolor-0017401020/p",
-      "ref": "0017401020",
-      "tipo": "/Masculino/Camisetas/Manga Curta/ ",
-      "tags": [],
-      "publicado": "2024-08-13T06:00:00Z",
-      "imagens": [
-        "https://ostoresneakers.vteximg.com.br/arquivos/ids/222594/Camiseta-Adidas-Trefoil-Adicolor-JJ7862-0.jpg?v=638590889679500000",
-        "https://ostoresneakers.vteximg.com.br/arquivos/ids/222595/Camiseta-Adidas-Trefoil-Adicolor-JJ7862-1.jpg?v=638590889888400000",
-        "https://ostoresneakers.vteximg.com.br/arquivos/ids/222596/Camiseta-Adidas-Trefoil-Adicolor-JJ7862-2.jpg?v=638590889979700000",
-        "https://ostoresneakers.vteximg.com.br/arquivos/ids/222597/Camiseta-Adidas-Trefoil-Adicolor-JJ7862-3.jpg?v=638590890072830000"
-      ],
-      "variantes": [
-        {
-          "t": "P",
-          "p": 119.99,
-          "c": 149.9,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "M",
-          "p": 119.99,
-          "c": 149.9,
-          "x": 119.99,
-          "a": true
-        },
-        {
-          "t": "G",
-          "p": 119.99,
-          "c": 149.9,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "GG",
-          "p": 119.99,
-          "c": 149.9,
-          "x": null,
-          "a": false
-        }
-      ]
-    },
-    {
-      "id": "4275",
-      "titulo": "Shorts Adidas Adicolor Firebird",
-      "url": "https://www.ostore.com.br/shorts-adidas-adicolor-firebird-0012536002/p",
-      "ref": "0012536002",
-      "tipo": "/Masculino/Bermudas/Passeio (casual)/ ",
-      "tags": [],
-      "publicado": "2024-08-16T12:00:00Z",
-      "imagens": [
-        "https://ostoresneakers.vteximg.com.br/arquivos/ids/222663/Adicolor-Firebird-Shorts-IU2368-0.jpg?v=638593471535230000",
-        "https://ostoresneakers.vteximg.com.br/arquivos/ids/222664/Adicolor-Firebird-Shorts-IU2368-1.jpg?v=638593471626030000",
-        "https://ostoresneakers.vteximg.com.br/arquivos/ids/222665/Adicolor-Firebird-Shorts-IU2368-2.jpg?v=638593471722400000"
-      ],
-      "variantes": [
-        {
-          "t": "P",
-          "p": 189.99,
-          "c": 225.99,
-          "x": 189.99,
-          "a": true
-        },
-        {
-          "t": "M",
-          "p": 189.99,
-          "c": 225.99,
-          "x": 189.99,
-          "a": true
-        },
-        {
-          "t": "G",
-          "p": 189.99,
-          "c": 225.99,
-          "x": 189.99,
-          "a": true
-        },
-        {
-          "t": "GG",
-          "p": 189.99,
-          "c": 225.99,
-          "x": 189.99,
-          "a": true
-        }
-      ]
-    },
-    {
       "id": "4277",
       "titulo": "Tênis Adidas Campus 00S",
       "url": "https://www.ostore.com.br/tenis-adidas-campus-00s-0012517018/p",
@@ -3911,36 +3702,36 @@
           "t": "34",
           "p": 449.99,
           "c": 699.99,
-          "x": 449.99,
-          "a": true
+          "x": null,
+          "a": false
         },
         {
           "t": "35",
           "p": 449.99,
           "c": 699.99,
-          "x": 449.99,
-          "a": true
+          "x": null,
+          "a": false
         },
         {
           "t": "36",
           "p": 449.99,
           "c": 699.99,
-          "x": 449.99,
-          "a": true
+          "x": null,
+          "a": false
         },
         {
           "t": "37",
           "p": 449.99,
           "c": 699.99,
-          "x": 449.99,
-          "a": true
+          "x": null,
+          "a": false
         },
         {
           "t": "38",
           "p": 449.99,
           "c": 699.99,
-          "x": 449.99,
-          "a": true
+          "x": null,
+          "a": false
         },
         {
           "t": "39",
@@ -3953,8 +3744,8 @@
           "t": "40",
           "p": 449.99,
           "c": 699.99,
-          "x": 449.99,
-          "a": true
+          "x": null,
+          "a": false
         },
         {
           "t": "41",
@@ -3998,36 +3789,36 @@
           "t": "35",
           "p": 799.99,
           "c": 799.99,
-          "x": 799.99,
-          "a": true
+          "x": null,
+          "a": false
         },
         {
           "t": "36",
           "p": 799.99,
           "c": 799.99,
-          "x": 799.99,
-          "a": true
+          "x": null,
+          "a": false
         },
         {
           "t": "37",
           "p": 799.99,
           "c": 799.99,
-          "x": 799.99,
-          "a": true
+          "x": null,
+          "a": false
         },
         {
           "t": "38",
           "p": 799.99,
           "c": 799.99,
-          "x": 799.99,
-          "a": true
+          "x": null,
+          "a": false
         },
         {
           "t": "39",
           "p": 799.99,
           "c": 799.99,
-          "x": 799.99,
-          "a": true
+          "x": null,
+          "a": false
         },
         {
           "t": "40",
@@ -4163,8 +3954,8 @@
           "t": "P",
           "p": 299.99,
           "c": 449.99,
-          "x": 299.99,
-          "a": true
+          "x": null,
+          "a": false
         },
         {
           "t": "M",
@@ -4184,8 +3975,8 @@
           "t": "GG",
           "p": 299.99,
           "c": 449.99,
-          "x": 299.99,
-          "a": true
+          "x": null,
+          "a": false
         }
       ]
     },
@@ -4267,8 +4058,8 @@
           "t": "34",
           "p": 399.99,
           "c": 599.99,
-          "x": 399.99,
-          "a": true
+          "x": null,
+          "a": false
         },
         {
           "t": "35",
@@ -4288,8 +4079,8 @@
           "t": "37",
           "p": 399.99,
           "c": 599.99,
-          "x": 399.99,
-          "a": true
+          "x": null,
+          "a": false
         }
       ]
     },
@@ -4381,50 +4172,6 @@
       ]
     },
     {
-      "id": "4380",
-      "titulo": "Camiseta Adidas Supply Fashion 3",
-      "url": "https://www.ostore.com.br/camiseta-adidas-supply-fashion-3-0012501016/p",
-      "ref": "0012501016",
-      "tipo": "/Feminino/Blusas/Manga Curta/ ",
-      "tags": [],
-      "publicado": "2024-10-21T21:00:00Z",
-      "imagens": [
-        "https://ostoresneakers.vteximg.com.br/arquivos/ids/223253/camiseta-adidas-fashion-supply-branco-off-white-iz2590-0.jpg?v=638651153231970000",
-        "https://ostoresneakers.vteximg.com.br/arquivos/ids/223254/camiseta-adidas-fashion-supply-branco-off-white-iz2590-1.jpg?v=638651153345630000",
-        "https://ostoresneakers.vteximg.com.br/arquivos/ids/223255/camiseta-adidas-fashion-supply-branco-off-white-iz2590-2.jpg?v=638651153445070000"
-      ],
-      "variantes": [
-        {
-          "t": "P",
-          "p": 159.99,
-          "c": 229.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "M",
-          "p": 159.99,
-          "c": 229.99,
-          "x": 159.99,
-          "a": true
-        },
-        {
-          "t": "G",
-          "p": 159.99,
-          "c": 229.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "GG",
-          "p": 159.99,
-          "c": 229.99,
-          "x": null,
-          "a": false
-        }
-      ]
-    },
-    {
       "id": "4433",
       "titulo": "Camiseta Adidas Training Supply Fashion Bunny",
       "url": "https://www.ostore.com.br/camiseta-adidas-training-supply-fashion-bunny-0012501015/p",
@@ -4505,8 +4252,8 @@
           "t": "GG",
           "p": 139.99,
           "c": 199.99,
-          "x": 139.99,
-          "a": true
+          "x": null,
+          "a": false
         }
       ]
     },
@@ -4541,15 +4288,15 @@
           "t": "G",
           "p": 299.99,
           "c": 299.99,
-          "x": 299.99,
-          "a": true
+          "x": null,
+          "a": false
         },
         {
           "t": "GG",
           "p": 299.99,
           "c": 299.99,
-          "x": 299.99,
-          "a": true
+          "x": null,
+          "a": false
         }
       ]
     },
@@ -4579,8 +4326,8 @@
           "t": "35",
           "p": 799.99,
           "c": 799.99,
-          "x": 799.99,
-          "a": true
+          "x": null,
+          "a": false
         },
         {
           "t": "36",
@@ -4600,15 +4347,15 @@
           "t": "38",
           "p": 799.99,
           "c": 799.99,
-          "x": 799.99,
-          "a": true
+          "x": null,
+          "a": false
         },
         {
           "t": "39",
           "p": 799.99,
           "c": 799.99,
-          "x": 799.99,
-          "a": true
+          "x": null,
+          "a": false
         },
         {
           "t": "40",
@@ -4659,8 +4406,8 @@
           "t": "40",
           "p": 449.99,
           "c": 699.99,
-          "x": 449.99,
-          "a": true
+          "x": null,
+          "a": false
         },
         {
           "t": "41",
@@ -4747,8 +4494,8 @@
           "t": "35",
           "p": 799.99,
           "c": 799.99,
-          "x": 799.99,
-          "a": true
+          "x": null,
+          "a": false
         },
         {
           "t": "36",
@@ -4782,8 +4529,8 @@
           "t": "40",
           "p": 799.99,
           "c": 799.99,
-          "x": 799.99,
-          "a": true
+          "x": null,
+          "a": false
         },
         {
           "t": "41",
@@ -4834,29 +4581,29 @@
           "t": "34",
           "p": 599.99,
           "c": 699.99,
-          "x": 599.99,
-          "a": true
+          "x": null,
+          "a": false
         },
         {
           "t": "35",
           "p": 599.99,
           "c": 699.99,
-          "x": 599.99,
-          "a": true
+          "x": null,
+          "a": false
         },
         {
           "t": "36",
           "p": 599.99,
           "c": 699.99,
-          "x": 599.99,
-          "a": true
+          "x": null,
+          "a": false
         },
         {
           "t": "37",
           "p": 599.99,
           "c": 699.99,
-          "x": 599.99,
-          "a": true
+          "x": null,
+          "a": false
         },
         {
           "t": "38",
@@ -4869,8 +4616,8 @@
           "t": "39",
           "p": 599.99,
           "c": 699.99,
-          "x": 599.99,
-          "a": true
+          "x": null,
+          "a": false
         },
         {
           "t": "40",
@@ -4914,8 +4661,8 @@
           "t": "36",
           "p": 699.99,
           "c": 699.99,
-          "x": 699.99,
-          "a": true
+          "x": null,
+          "a": false
         },
         {
           "t": "37",
@@ -4928,8 +4675,8 @@
           "t": "38",
           "p": 699.99,
           "c": 699.99,
-          "x": 699.99,
-          "a": true
+          "x": null,
+          "a": false
         }
       ]
     },
@@ -5217,8 +4964,8 @@
           "t": "43",
           "p": 799.99,
           "c": 799.99,
-          "x": 799.99,
-          "a": true
+          "x": null,
+          "a": false
         },
         {
           "t": "44",
@@ -5275,8 +5022,8 @@
           "t": "39",
           "p": 499.99,
           "c": 799.99,
-          "x": 499.99,
-          "a": true
+          "x": null,
+          "a": false
         },
         {
           "t": "40",
@@ -5386,8 +5133,8 @@
           "t": "34",
           "p": 799.99,
           "c": 799.99,
-          "x": 799.99,
-          "a": true
+          "x": null,
+          "a": false
         },
         {
           "t": "35",
@@ -5487,8 +5234,8 @@
           "t": "M",
           "p": 199.99,
           "c": 279.99,
-          "x": 199.99,
-          "a": true
+          "x": null,
+          "a": false
         },
         {
           "t": "G",
@@ -5660,22 +5407,22 @@
           "t": "M",
           "p": 139.99,
           "c": 199.99,
-          "x": 139.99,
-          "a": true
+          "x": null,
+          "a": false
         },
         {
           "t": "G",
           "p": 139.99,
           "c": 199.99,
-          "x": 139.99,
-          "a": true
+          "x": null,
+          "a": false
         },
         {
           "t": "GG",
           "p": 139.99,
           "c": 199.99,
-          "x": 139.99,
-          "a": true
+          "x": null,
+          "a": false
         }
       ]
     },
@@ -5705,8 +5452,8 @@
           "t": "M",
           "p": 159.99,
           "c": 225.99,
-          "x": 159.99,
-          "a": true
+          "x": null,
+          "a": false
         },
         {
           "t": "G",
@@ -5795,15 +5542,15 @@
           "t": "G",
           "p": 449.99,
           "c": 449.99,
-          "x": 449.99,
-          "a": true
+          "x": null,
+          "a": false
         },
         {
           "t": "GG",
           "p": 449.99,
           "c": 449.99,
-          "x": 449.99,
-          "a": true
+          "x": null,
+          "a": false
         }
       ]
     },
@@ -5826,15 +5573,15 @@
           "t": "P",
           "p": 159.99,
           "c": 199.99,
-          "x": 159.99,
-          "a": true
+          "x": null,
+          "a": false
         },
         {
           "t": "M",
           "p": 159.99,
           "c": 199.99,
-          "x": 159.99,
-          "a": true
+          "x": null,
+          "a": false
         },
         {
           "t": "G",
@@ -5847,8 +5594,8 @@
           "t": "GG",
           "p": 159.99,
           "c": 199.99,
-          "x": 159.99,
-          "a": true
+          "x": null,
+          "a": false
         }
       ]
     },
@@ -5878,8 +5625,8 @@
           "t": "M",
           "p": 159.99,
           "c": 199.99,
-          "x": 159.99,
-          "a": true
+          "x": null,
+          "a": false
         },
         {
           "t": "G",
@@ -5968,8 +5715,8 @@
           "t": "34",
           "p": 699.99,
           "c": 699.99,
-          "x": 699.99,
-          "a": true
+          "x": null,
+          "a": false
         },
         {
           "t": "35",
@@ -6192,29 +5939,29 @@
           "t": "P",
           "p": 199.99,
           "c": 229.99,
-          "x": 199.99,
-          "a": true
+          "x": null,
+          "a": false
         },
         {
           "t": "M",
           "p": 199.99,
           "c": 229.99,
-          "x": 199.99,
-          "a": true
+          "x": null,
+          "a": false
         },
         {
           "t": "G",
           "p": 199.99,
           "c": 229.99,
-          "x": 199.99,
-          "a": true
+          "x": null,
+          "a": false
         },
         {
           "t": "GG",
           "p": 199.99,
           "c": 229.99,
-          "x": 199.99,
-          "a": true
+          "x": null,
+          "a": false
         }
       ]
     },
@@ -6237,22 +5984,22 @@
           "t": "P",
           "p": 199.99,
           "c": 229.99,
-          "x": 199.99,
-          "a": true
+          "x": null,
+          "a": false
         },
         {
           "t": "M",
           "p": 199.99,
           "c": 229.99,
-          "x": 199.99,
-          "a": true
+          "x": null,
+          "a": false
         },
         {
           "t": "G",
           "p": 199.99,
           "c": 229.99,
-          "x": 199.99,
-          "a": true
+          "x": null,
+          "a": false
         },
         {
           "t": "GG",
@@ -6282,29 +6029,29 @@
           "t": "P",
           "p": 229.99,
           "c": 259.99,
-          "x": 229.99,
-          "a": true
+          "x": null,
+          "a": false
         },
         {
           "t": "M",
           "p": 229.99,
           "c": 259.99,
-          "x": 229.99,
-          "a": true
+          "x": null,
+          "a": false
         },
         {
           "t": "G",
           "p": 229.99,
           "c": 259.99,
-          "x": 229.99,
-          "a": true
+          "x": null,
+          "a": false
         },
         {
           "t": "GG",
           "p": 229.99,
           "c": 259.99,
-          "x": 229.99,
-          "a": true
+          "x": null,
+          "a": false
         }
       ]
     },
@@ -6372,22 +6119,22 @@
           "t": "P",
           "p": 229.99,
           "c": 259.99,
-          "x": 229.99,
-          "a": true
+          "x": null,
+          "a": false
         },
         {
           "t": "M",
           "p": 229.99,
           "c": 259.99,
-          "x": 229.99,
-          "a": true
+          "x": null,
+          "a": false
         },
         {
           "t": "G",
           "p": 229.99,
           "c": 259.99,
-          "x": 229.99,
-          "a": true
+          "x": null,
+          "a": false
         },
         {
           "t": "GG",
@@ -6417,15 +6164,15 @@
           "t": "34",
           "p": 799.99,
           "c": 799.99,
-          "x": 799.99,
-          "a": true
+          "x": null,
+          "a": false
         },
         {
           "t": "35",
           "p": 799.99,
           "c": 799.99,
-          "x": 799.99,
-          "a": true
+          "x": null,
+          "a": false
         },
         {
           "t": "36",
@@ -6619,8 +6366,8 @@
           "t": "41",
           "p": 599.99,
           "c": 599.99,
-          "x": 599.99,
-          "a": true
+          "x": null,
+          "a": false
         },
         {
           "t": "42",
@@ -6677,8 +6424,8 @@
           "t": "39",
           "p": 499.99,
           "c": 899.99,
-          "x": 499.99,
-          "a": true
+          "x": null,
+          "a": false
         },
         {
           "t": "40",
@@ -6691,8 +6438,8 @@
           "t": "41",
           "p": 499.99,
           "c": 899.99,
-          "x": 499.99,
-          "a": true
+          "x": null,
+          "a": false
         },
         {
           "t": "42",
@@ -6757,8 +6504,8 @@
           "t": "39",
           "p": 599.99,
           "c": 599.99,
-          "x": 599.99,
-          "a": true
+          "x": null,
+          "a": false
         },
         {
           "t": "40",
@@ -6771,8 +6518,8 @@
           "t": "41",
           "p": 599.99,
           "c": 599.99,
-          "x": 599.99,
-          "a": true
+          "x": null,
+          "a": false
         },
         {
           "t": "42",
@@ -6816,22 +6563,22 @@
           "t": "37",
           "p": 449.99,
           "c": 899.99,
-          "x": 449.99,
-          "a": true
+          "x": null,
+          "a": false
         },
         {
           "t": "38",
           "p": 449.99,
           "c": 899.99,
-          "x": 449.99,
-          "a": true
+          "x": null,
+          "a": false
         },
         {
           "t": "39",
           "p": 449.99,
           "c": 899.99,
-          "x": 449.99,
-          "a": true
+          "x": null,
+          "a": false
         },
         {
           "t": "40",
@@ -6851,15 +6598,15 @@
           "t": "42",
           "p": 449.99,
           "c": 899.99,
-          "x": 449.99,
-          "a": true
+          "x": null,
+          "a": false
         },
         {
           "t": "43",
           "p": 449.99,
           "c": 899.99,
-          "x": 449.99,
-          "a": true
+          "x": null,
+          "a": false
         },
         {
           "t": "44",
@@ -6900,8 +6647,8 @@
           "t": "36",
           "p": 399.99,
           "c": 699.99,
-          "x": 399.99,
-          "a": true
+          "x": null,
+          "a": false
         },
         {
           "t": "37",
@@ -6914,22 +6661,22 @@
           "t": "38",
           "p": 399.99,
           "c": 699.99,
-          "x": 399.99,
-          "a": true
+          "x": null,
+          "a": false
         },
         {
           "t": "39",
           "p": 399.99,
           "c": 699.99,
-          "x": 399.99,
-          "a": true
+          "x": null,
+          "a": false
         },
         {
           "t": "40",
           "p": 399.99,
           "c": 699.99,
-          "x": 399.99,
-          "a": true
+          "x": null,
+          "a": false
         },
         {
           "t": "41",
@@ -7024,8 +6771,8 @@
           "t": "P",
           "p": 229.99,
           "c": 259.99,
-          "x": 229.99,
-          "a": true
+          "x": null,
+          "a": false
         },
         {
           "t": "M",
@@ -7047,131 +6794,6 @@
           "c": 259.99,
           "x": 229.99,
           "a": true
-        }
-      ]
-    },
-    {
-      "id": "4797",
-      "titulo": "Camiseta Adidas Trefoil Essentials Bege",
-      "url": "https://www.ostore.com.br/camiseta-adidas-trefoil-essentials-bege-0012601018/p",
-      "ref": "0012601018",
-      "tipo": "/Masculino/Camisetas/Manga Curta/ ",
-      "tags": [],
-      "publicado": "2025-10-31T00:00:00Z",
-      "imagens": [
-        "https://ostoresneakers.vteximg.com.br/arquivos/ids/231473/camiseta-adidas-JX2824-0.jpg?v=638974486324200000",
-        "https://ostoresneakers.vteximg.com.br/arquivos/ids/231474/camiseta-adidas-JX2824-1.jpg?v=638974486324330000",
-        "https://ostoresneakers.vteximg.com.br/arquivos/ids/231475/camiseta-adidas-JX2824-2.jpg?v=638974486324330000",
-        "https://ostoresneakers.vteximg.com.br/arquivos/ids/231476/camiseta-adidas-JX2824-3.jpg?v=638974486324330000"
-      ],
-      "variantes": [
-        {
-          "t": "P",
-          "p": 129.99,
-          "c": 129.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "M",
-          "p": 129.99,
-          "c": 129.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "G",
-          "p": 129.99,
-          "c": 129.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "GG",
-          "p": 129.99,
-          "c": 129.99,
-          "x": null,
-          "a": false
-        }
-      ]
-    },
-    {
-      "id": "4808",
-      "titulo": "Tênis Adidas Adizero Aruku 'Carbon'",
-      "url": "https://www.ostore.com.br/tenis-adidas-adizero-aruku-carbon-0012613011/p",
-      "ref": "0012613011",
-      "tipo": "/Sneakers/Masculino/Sneakers/Cano Baixo/ ",
-      "tags": [],
-      "publicado": "2025-12-15T15:00:00Z",
-      "imagens": [
-        "https://ostoresneakers.vteximg.com.br/arquivos/ids/232898/tenis-adidas-aruku-JR5702-0.jpg?v=639014069684300000",
-        "https://ostoresneakers.vteximg.com.br/arquivos/ids/232899/tenis-adidas-aruku-JR5702-1.jpg?v=639014069684470000",
-        "https://ostoresneakers.vteximg.com.br/arquivos/ids/232900/tenis-adidas-aruku-JR5702-3.jpg?v=639014069684470000",
-        "https://ostoresneakers.vteximg.com.br/arquivos/ids/232901/tenis-adidas-aruku-JR5702-2.jpg?v=639014069684630000"
-      ],
-      "variantes": [
-        {
-          "t": "34",
-          "p": 499.99,
-          "c": 899.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "35",
-          "p": 499.99,
-          "c": 899.99,
-          "x": 499.99,
-          "a": true
-        },
-        {
-          "t": "36",
-          "p": 499.99,
-          "c": 899.99,
-          "x": 499.99,
-          "a": true
-        },
-        {
-          "t": "37",
-          "p": 499.99,
-          "c": 899.99,
-          "x": 499.99,
-          "a": true
-        },
-        {
-          "t": "38",
-          "p": 499.99,
-          "c": 899.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "39",
-          "p": 499.99,
-          "c": 899.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "40",
-          "p": 499.99,
-          "c": 899.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "41",
-          "p": 499.99,
-          "c": 899.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "42",
-          "p": 499.99,
-          "c": 899.99,
-          "x": null,
-          "a": false
         }
       ]
     },
@@ -7218,29 +6840,29 @@
           "t": "P",
           "p": 229.99,
           "c": 259.99,
-          "x": 229.99,
-          "a": true
+          "x": null,
+          "a": false
         },
         {
           "t": "M",
           "p": 229.99,
           "c": 259.99,
-          "x": 229.99,
-          "a": true
+          "x": null,
+          "a": false
         },
         {
           "t": "G",
           "p": 229.99,
           "c": 259.99,
-          "x": 229.99,
-          "a": true
+          "x": null,
+          "a": false
         },
         {
           "t": "GG",
           "p": 229.99,
           "c": 259.99,
-          "x": 229.99,
-          "a": true
+          "x": null,
+          "a": false
         }
       ]
     },
@@ -7298,8 +6920,8 @@
           "t": "38",
           "p": 699.99,
           "c": 699.99,
-          "x": 699.99,
-          "a": true
+          "x": null,
+          "a": false
         },
         {
           "t": "39",
@@ -7441,8 +7063,8 @@
           "t": "M",
           "p": 112.99,
           "c": 112.99,
-          "x": 112.99,
-          "a": true
+          "x": null,
+          "a": false
         },
         {
           "t": "35/37",
@@ -7490,8 +7112,8 @@
           "t": "M",
           "p": 112.99,
           "c": 112.99,
-          "x": 112.99,
-          "a": true
+          "x": null,
+          "a": false
         },
         {
           "t": "35/37",
@@ -7611,22 +7233,22 @@
           "t": "M",
           "p": 429.99,
           "c": 429.99,
-          "x": 429.99,
-          "a": true
+          "x": null,
+          "a": false
         },
         {
           "t": "G",
           "p": 429.99,
           "c": 429.99,
-          "x": 429.99,
-          "a": true
+          "x": null,
+          "a": false
         },
         {
           "t": "GG",
           "p": 429.99,
           "c": 429.99,
-          "x": 429.99,
-          "a": true
+          "x": null,
+          "a": false
         }
       ]
     },
@@ -7649,29 +7271,29 @@
           "t": "P",
           "p": 299.99,
           "c": 329.99,
-          "x": 299.99,
-          "a": true
+          "x": null,
+          "a": false
         },
         {
           "t": "M",
           "p": 299.99,
           "c": 329.99,
-          "x": 299.99,
-          "a": true
+          "x": null,
+          "a": false
         },
         {
           "t": "G",
           "p": 299.99,
           "c": 329.99,
-          "x": 299.99,
-          "a": true
+          "x": null,
+          "a": false
         },
         {
           "t": "GG",
           "p": 299.99,
           "c": 329.99,
-          "x": 299.99,
-          "a": true
+          "x": null,
+          "a": false
         }
       ]
     },
@@ -7694,29 +7316,29 @@
           "t": "P",
           "p": 179.99,
           "c": 199.99,
-          "x": 179.99,
-          "a": true
+          "x": null,
+          "a": false
         },
         {
           "t": "M",
           "p": 179.99,
           "c": 199.99,
-          "x": 179.99,
-          "a": true
+          "x": null,
+          "a": false
         },
         {
           "t": "G",
           "p": 179.99,
           "c": 199.99,
-          "x": 179.99,
-          "a": true
+          "x": null,
+          "a": false
         },
         {
           "t": "GG",
           "p": 179.99,
           "c": 199.99,
-          "x": 179.99,
-          "a": true
+          "x": null,
+          "a": false
         }
       ]
     },
@@ -7784,29 +7406,29 @@
           "t": "P",
           "p": 149.99,
           "c": 149.99,
-          "x": 149.99,
-          "a": true
+          "x": null,
+          "a": false
         },
         {
           "t": "M",
           "p": 149.99,
           "c": 149.99,
-          "x": 149.99,
-          "a": true
+          "x": null,
+          "a": false
         },
         {
           "t": "G",
           "p": 149.99,
           "c": 149.99,
-          "x": 149.99,
-          "a": true
+          "x": null,
+          "a": false
         },
         {
           "t": "GG",
           "p": 149.99,
           "c": 149.99,
-          "x": 149.99,
-          "a": true
+          "x": null,
+          "a": false
         }
       ]
     },
@@ -7836,8 +7458,8 @@
           "t": "M",
           "p": 199.99,
           "c": 199.99,
-          "x": 199.99,
-          "a": true
+          "x": null,
+          "a": false
         },
         {
           "t": "G",
@@ -7874,43 +7496,43 @@
           "t": "37",
           "p": 799.99,
           "c": 799.99,
-          "x": 799.99,
-          "a": true
+          "x": null,
+          "a": false
         },
         {
           "t": "38",
           "p": 799.99,
           "c": 799.99,
-          "x": 799.99,
-          "a": true
+          "x": null,
+          "a": false
         },
         {
           "t": "39",
           "p": 799.99,
           "c": 799.99,
-          "x": 799.99,
-          "a": true
+          "x": null,
+          "a": false
         },
         {
           "t": "40",
           "p": 799.99,
           "c": 799.99,
-          "x": 799.99,
-          "a": true
+          "x": null,
+          "a": false
         },
         {
           "t": "41",
           "p": 799.99,
           "c": 799.99,
-          "x": 799.99,
-          "a": true
+          "x": null,
+          "a": false
         },
         {
           "t": "42",
           "p": 799.99,
           "c": 799.99,
-          "x": 799.99,
-          "a": true
+          "x": null,
+          "a": false
         },
         {
           "t": "43",
@@ -7978,8 +7600,8 @@
           "t": "37",
           "p": 699.99,
           "c": 699.99,
-          "x": 699.99,
-          "a": true
+          "x": null,
+          "a": false
         },
         {
           "t": "38",
@@ -8051,8 +7673,8 @@
           "t": "M",
           "p": 349.99,
           "c": 349.99,
-          "x": 349.99,
-          "a": true
+          "x": null,
+          "a": false
         },
         {
           "t": "G",
@@ -8096,8 +7718,8 @@
           "t": "M",
           "p": 249.99,
           "c": 249.99,
-          "x": 249.99,
-          "a": true
+          "x": null,
+          "a": false
         },
         {
           "t": "G",
@@ -8134,29 +7756,29 @@
           "t": "P",
           "p": 179.99,
           "c": 179.99,
-          "x": 179.99,
-          "a": true
+          "x": null,
+          "a": false
         },
         {
           "t": "M",
           "p": 179.99,
           "c": 179.99,
-          "x": 179.99,
-          "a": true
+          "x": null,
+          "a": false
         },
         {
           "t": "G",
           "p": 179.99,
           "c": 179.99,
-          "x": 179.99,
-          "a": true
+          "x": null,
+          "a": false
         },
         {
           "t": "GG",
           "p": 179.99,
           "c": 179.99,
-          "x": 179.99,
-          "a": true
+          "x": null,
+          "a": false
         }
       ]
     },
