@@ -2,8 +2,106 @@
   "marca": "Handred",
   "loja": "Site Handred",
   "site": "handred.com.br",
-  "atualizado": "2026-12-18T16:51:44Z",
+  "atualizado": "2026-12-19T00:22:08Z",
   "produtos": [
+    {
+      "id": "10756785307829",
+      "titulo": "Camisa Linho Bordado Listra Yanagi",
+      "url": "https://handred.com.br/products/camisa-linho-bordado-listra-yanagi",
+      "ref": "",
+      "tipo": "VERÃO 26/27",
+      "tags": [
+        "NOVIDADES",
+        "OUTROS",
+        "VERAO27",
+        "VERÃO 26/27"
+      ],
+      "publicado": "2026-12-18T15:39:54-03:00",
+      "imagens": [
+        "https://cdn.shopify.com/s/files/1/0593/7115/9733/files/CAMISA_LINHO_BORDADO_LISTRA_YANAGI_CALCA_JEANS_AMPLA_CLARA_852.webp?v=1797619073",
+        "https://cdn.shopify.com/s/files/1/0593/7115/9733/files/CAMISA_LINHO_BORDADO_LISTRA_YANAGI_CALCA_JEANS_AMPLA_CLARA_858.webp?v=1797619089",
+        "https://cdn.shopify.com/s/files/1/0593/7115/9733/files/CAMISA_LINHO_BORDADO_LISTRA_YANAGI_CALCA_JEANS_AMPLA_CLARA_855.webp?v=1797619071",
+        "https://cdn.shopify.com/s/files/1/0593/7115/9733/files/CAMISA_LINHO_BORDADO_LISTRA_YANAGI_CALCA_JEANS_AMPLA_CLARA_854.webp?v=1797619075"
+      ],
+      "variantes": [
+        {
+          "t": "OFF WHITE / XXP",
+          "p": 1527.00,
+          "c": 0,
+          "a": false
+        },
+        {
+          "t": "OFF WHITE / PP",
+          "p": 1527.00,
+          "c": 0,
+          "a": true
+        },
+        {
+          "t": "OFF WHITE / M",
+          "p": 1527.00,
+          "c": 0,
+          "a": true
+        },
+        {
+          "t": "OFF WHITE / P",
+          "p": 1527.00,
+          "c": 0,
+          "a": true
+        },
+        {
+          "t": "OFF WHITE / GG",
+          "p": 1527.00,
+          "c": 0,
+          "a": false
+        },
+        {
+          "t": "OFF WHITE / G",
+          "p": 1527.00,
+          "c": 0,
+          "a": true
+        }
+      ]
+    },
+    {
+      "id": "10756785373365",
+      "titulo": "Camisa Ramie Tatame",
+      "url": "https://handred.com.br/products/camisa-ramie-tatame",
+      "ref": "",
+      "tipo": "VERÃO 26/27",
+      "tags": [
+        "NOVIDADES",
+        "OUTROS",
+        "VERAO27",
+        "VERÃO 26/27"
+      ],
+      "publicado": "2026-12-18T15:22:59-03:00",
+      "imagens": [
+        "https://cdn.shopify.com/s/files/1/0593/7115/9733/files/CAMISA_RAMIE_TATAME_BRANCO_BERMUDA_ALGODAO_AMPLA_OFF_1083.webp?v=1797617957",
+        "https://cdn.shopify.com/s/files/1/0593/7115/9733/files/CAMISA_RAMIE_TATAME_BRANCO_BERMUDA_ALGODAO_AMPLA_OFF_1087.webp?v=1797617959",
+        "https://cdn.shopify.com/s/files/1/0593/7115/9733/files/CAMISA_RAMIE_TATAME_BRANCO_BERMUDA_ALGODAO_AMPLA_OFF_1090.webp?v=1797617957",
+        "https://cdn.shopify.com/s/files/1/0593/7115/9733/files/CAMISA_RAMIE_TATAME_BRANCO_BERMUDA_ALGODAO_AMPLA_OFF_1084.webp?v=1797617957"
+      ],
+      "variantes": [
+        {
+          "t": "BRANCO / OV 2",
+          "p": 1457.00,
+          "c": 0,
+          "a": true
+        },
+        {
+          "t": "BRANCO / OV 1",
+          "p": 1457.00,
+          "c": 0,
+          "a": true
+        },
+        {
+          "t": "BRANCO / OV 0",
+          "p": 1457.00,
+          "c": 0,
+          "a": false
+        }
+      ]
+    },
     {
       "id": "10729137275061",
       "titulo": "Bolsa Hobo Couro",
@@ -1016,13 +1114,13 @@
           "t": "OFF WHITE / P",
           "p": 1857.00,
           "c": 0,
-          "a": false
+          "a": true
         },
         {
           "t": "OFF WHITE / M",
           "p": 1857.00,
           "c": 0,
-          "a": false
+          "a": true
         },
         {
           "t": "OFF WHITE / G",
@@ -2638,7 +2736,7 @@
           "t": "AZUL / G",
           "p": 1137.00,
           "c": 0,
-          "a": false
+          "a": true
         },
         {
           "t": "AZUL / GG",
