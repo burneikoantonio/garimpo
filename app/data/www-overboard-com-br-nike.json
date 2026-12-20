@@ -2,7 +2,7 @@
   "marca": "Nike",
   "loja": "Overboard",
   "site": "www.overboard.com.br",
-  "atualizado": "2026-12-19T23:50:56Z",
+  "atualizado": "2026-12-20T16:06:23Z",
   "produtos": [
     {
       "id": "10020",
@@ -2115,8 +2115,8 @@
           "t": "G",
           "p": 179.99,
           "c": 179.99,
-          "x": 179.99,
-          "a": true
+          "x": null,
+          "a": false
         },
         {
           "t": "GG",
@@ -7095,8 +7095,8 @@
           "t": "44",
           "p": 599.9,
           "c": 599.9,
-          "x": 599.9,
-          "a": true
+          "x": null,
+          "a": false
         }
       ]
     },
