@@ -2,7 +2,7 @@
   "marca": "Carnan",
   "loja": "Site Carnan",
   "site": "carnan.com.br",
-  "atualizado": "2026-12-22T02:47:28Z",
+  "atualizado": "2026-12-22T18:04:43Z",
   "produtos": [
     {
       "id": "10102476636456",
@@ -1548,7 +1548,7 @@
           "t": "3G/XXL",
           "p": 299.00,
           "c": 299.00,
-          "a": true
+          "a": false
         },
         {
           "t": "4G/XXXL",
@@ -2241,7 +2241,7 @@
           "t": "3G/XXL",
           "p": 299.00,
           "c": 299.00,
-          "a": true
+          "a": false
         },
         {
           "t": "4G/XXXL",
@@ -4432,7 +4432,7 @@
           "t": "G/L",
           "p": 293.40,
           "c": 489.00,
-          "a": false
+          "a": true
         },
         {
           "t": "GG/XL",
@@ -4629,7 +4629,7 @@
           "t": "P/S",
           "p": 659.40,
           "c": 1099.00,
-          "a": true
+          "a": false
         },
         {
           "t": "M/M",
@@ -4798,32 +4798,6 @@
           "p": 779.40,
           "c": 1299.00,
           "a": false
-        }
-      ]
-    },
-    {
-      "id": "10437026545960",
-      "titulo": "Apoteose Bag - Red",
-      "url": "https://carnan.com.br/products/apoteose-bag-red",
-      "ref": "",
-      "tipo": "bag/bolsa",
-      "tags": [
-        "bag/bolsa",
-        "GERAL"
-      ],
-      "publicado": "2026-11-24T11:19:07-03:00",
-      "imagens": [
-        "https://cdn.shopify.com/s/files/1/0686/0675/5112/files/IMG_8333_JPG.jpg?v=1789155779",
-        "https://cdn.shopify.com/s/files/1/0686/0675/5112/files/IMG_8332_JPG.jpg?v=1789155779",
-        "https://cdn.shopify.com/s/files/1/0686/0675/5112/files/IMG_8335_JPG.jpg?v=1789155779",
-        "https://cdn.shopify.com/s/files/1/0686/0675/5112/files/IMG_8334_JPG.jpg?v=1789155779"
-      ],
-      "variantes": [
-        {
-          "t": "Default Title",
-          "p": 3099.00,
-          "c": 3099.00,
-          "a": true
         }
       ]
     },

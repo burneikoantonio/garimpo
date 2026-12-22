@@ -2,8 +2,72 @@
   "marca": "Piet",
   "loja": "Site Piet",
   "site": "piet.com.br",
-  "atualizado": "2026-12-22T02:47:28Z",
+  "atualizado": "2026-12-22T18:04:43Z",
   "produtos": [
+    {
+      "id": "15491722248421",
+      "titulo": "Black Denim Capri Trousers - Black Denim",
+      "url": "https://piet.com.br/products/black-denim-capri-trousers-black-denim-1",
+      "ref": "",
+      "tipo": "Calças",
+      "tags": [
+        "FW25"
+      ],
+      "publicado": "2026-12-22T10:21:46-03:00",
+      "imagens": [
+        "https://cdn.shopify.com/s/files/1/0628/0999/7541/files/bfb376ef0ffad9ef2dce7117c60ef0f9.jpg?v=1794226192"
+      ],
+      "variantes": [
+        {
+          "t": "38BR | 28US",
+          "p": 799.90,
+          "c": 799.90,
+          "a": false
+        },
+        {
+          "t": "40BR | 30US",
+          "p": 799.90,
+          "c": 799.90,
+          "a": false
+        },
+        {
+          "t": "42BR | 32US",
+          "p": 799.90,
+          "c": 799.90,
+          "a": false
+        },
+        {
+          "t": "44BR | 34US",
+          "p": 799.90,
+          "c": 799.90,
+          "a": false
+        },
+        {
+          "t": "46BR | 36US",
+          "p": 799.90,
+          "c": 799.90,
+          "a": true
+        },
+        {
+          "t": "48BR | 38US",
+          "p": 799.90,
+          "c": 799.90,
+          "a": false
+        },
+        {
+          "t": "50BR | 40US",
+          "p": 799.90,
+          "c": 799.90,
+          "a": false
+        },
+        {
+          "t": "52BR | 42US",
+          "p": 799.90,
+          "c": 799.90,
+          "a": false
+        }
+      ]
+    },
     {
       "id": "9789254074597",
       "titulo": "Camisa PIET Star Patchwork",
@@ -50,7 +114,7 @@
           "t": "XG | XL",
           "p": 699.90,
           "c": 699.90,
-          "a": true
+          "a": false
         },
         {
           "t": "2XG | 2XL",
@@ -592,81 +656,6 @@
           "t": "4XG | 4XL",
           "p": 549.90,
           "c": 549.90,
-          "a": false
-        }
-      ]
-    },
-    {
-      "id": "9270945087717",
-      "titulo": "Calça Capri Black Denim",
-      "url": "https://piet.com.br/products/black-denim-capri-trousers-black-denim",
-      "ref": "",
-      "tipo": "Calças",
-      "tags": [
-        "FLII",
-        "FW25",
-        "new sizes"
-      ],
-      "publicado": "2026-12-17T14:05:13-03:00",
-      "imagens": [
-        "https://cdn.shopify.com/s/files/1/0628/0999/7541/files/Calca-Capri-Black-Denim.webp?v=1793806777",
-        "https://cdn.shopify.com/s/files/1/0628/0999/7541/files/Calca-Capri-Black-Denim-2.webp?v=1793806778",
-        "https://cdn.shopify.com/s/files/1/0628/0999/7541/files/Calca-Capri-Black-Denim-3.webp?v=1793806779",
-        "https://cdn.shopify.com/s/files/1/0628/0999/7541/files/Calca-Capri-Black-Denim-4.webp?v=1793806780"
-      ],
-      "variantes": [
-        {
-          "t": "38BR | 28US",
-          "p": 799.90,
-          "c": 799.90,
-          "a": false
-        },
-        {
-          "t": "40BR | 30US",
-          "p": 799.90,
-          "c": 799.90,
-          "a": true
-        },
-        {
-          "t": "42BR | 32US",
-          "p": 799.90,
-          "c": 799.90,
-          "a": false
-        },
-        {
-          "t": "44BR | 34US",
-          "p": 799.90,
-          "c": 799.90,
-          "a": false
-        },
-        {
-          "t": "46BR | 36US",
-          "p": 799.90,
-          "c": 799.90,
-          "a": false
-        },
-        {
-          "t": "48BR | 38US",
-          "p": 799.90,
-          "c": 799.90,
-          "a": false
-        },
-        {
-          "t": "50BR | 40US",
-          "p": 799.90,
-          "c": 799.90,
-          "a": false
-        },
-        {
-          "t": "52BR | 42US",
-          "p": 799.90,
-          "c": 799.90,
-          "a": false
-        },
-        {
-          "t": "36BR | 26US",
-          "p": 799.90,
-          "c": 799.90,
           "a": false
         }
       ]
@@ -1685,7 +1674,7 @@
           "t": "PP | XS",
           "p": 349.90,
           "c": 349.90,
-          "a": true
+          "a": false
         },
         {
           "t": "P | S",
@@ -1703,7 +1692,7 @@
           "t": "G | L",
           "p": 349.90,
           "c": 349.90,
-          "a": true
+          "a": false
         },
         {
           "t": "XG | XL",
@@ -5651,7 +5640,7 @@
           "t": "XG | XL",
           "p": 399.90,
           "c": 399.90,
-          "a": true
+          "a": false
         },
         {
           "t": "2XG | 2XL",
