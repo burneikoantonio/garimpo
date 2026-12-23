@@ -2,7 +2,7 @@
   "marca": "New Balance",
   "loja": "Authentic Feet",
   "site": "www.authenticfeet.com.br",
-  "atualizado": "2026-12-22T17:56:08Z",
+  "atualizado": "2026-12-23T01:04:27Z",
   "produtos": [
     {
       "id": "48380",
@@ -5761,7 +5761,7 @@
         },
         {
           "t": "38",
-          "p": 599.99,
+          "p": 499.99,
           "c": 999.99,
           "x": null,
           "a": false
@@ -7056,7 +7056,7 @@
         },
         {
           "t": "44",
-          "p": 599.99,
+          "p": 499.99,
           "c": 999.99,
           "x": null,
           "a": false
@@ -9832,8 +9832,8 @@
           "t": "38",
           "p": 699.99,
           "c": 1099.99,
-          "x": null,
-          "a": false
+          "x": 699.99,
+          "a": true
         },
         {
           "t": "39",
@@ -9846,8 +9846,8 @@
           "t": "40",
           "p": 699.99,
           "c": 1099.99,
-          "x": 699.99,
-          "a": true
+          "x": null,
+          "a": false
         },
         {
           "t": "41",
@@ -12192,8 +12192,8 @@
           "t": "36",
           "p": 1299.99,
           "c": 1299.99,
-          "x": 1234.99,
-          "a": true
+          "x": null,
+          "a": false
         },
         {
           "t": "37",
@@ -14590,8 +14590,8 @@
           "t": "Camiseta New Balance Trackside Masculina",
           "p": 179.99,
           "c": 179.99,
-          "x": 170.99,
-          "a": true
+          "x": null,
+          "a": false
         },
         {
           "t": "Camiseta New Balance Trackside Masculina",

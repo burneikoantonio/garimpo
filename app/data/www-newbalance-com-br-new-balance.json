@@ -2,7 +2,7 @@
   "marca": "New Balance",
   "loja": "Site New Balance",
   "site": "www.newbalance.com.br",
-  "atualizado": "2026-12-22T17:54:04Z",
+  "atualizado": "2026-12-23T01:02:18Z",
   "produtos": [
     {
       "id": "1100319",
@@ -44,15 +44,15 @@
           "t": "37",
           "p": 1299.99,
           "c": 1299.99,
-          "x": 1299.99,
-          "a": true
+          "x": null,
+          "a": false
         },
         {
           "t": "38",
           "p": 1299.99,
           "c": 1299.99,
-          "x": 1299.99,
-          "a": true
+          "x": null,
+          "a": false
         },
         {
           "t": "39",
@@ -197,8 +197,8 @@
           "t": "43",
           "p": 599.99,
           "c": 599.99,
-          "x": 599.99,
-          "a": true
+          "x": null,
+          "a": false
         },
         {
           "t": "44",
@@ -828,6 +828,58 @@
       ]
     },
     {
+      "id": "1177512",
+      "titulo": "Camiseta Essentials Masculina",
+      "url": "https://www.newbalance.com.br/camiseta-essentials-masculina-1177512/p",
+      "ref": "MT41502B_WT_1177512",
+      "tipo": "/Confecção/Camiseta/ ",
+      "tags": [],
+      "publicado": "2024-01-01T00:00:00Z",
+      "imagens": [
+        "https://newbrasil.vteximg.com.br/arquivos/ids/225700/MT41502B_WT.jpg?v=639204142825070000",
+        "https://newbrasil.vteximg.com.br/arquivos/ids/225701/MT41502B_WT.jpg?v=639204142864700000",
+        "https://newbrasil.vteximg.com.br/arquivos/ids/225702/MT41502B_WT.jpg?v=639204142895230000",
+        "https://newbrasil.vteximg.com.br/arquivos/ids/225703/MT41502B_WT.jpg?v=639204142925500000"
+      ],
+      "variantes": [
+        {
+          "t": "2GG",
+          "p": 129.99,
+          "c": 129.99,
+          "x": 129.99,
+          "a": true
+        },
+        {
+          "t": "G",
+          "p": 129.99,
+          "c": 129.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "GG",
+          "p": 129.99,
+          "c": 129.99,
+          "x": 129.99,
+          "a": true
+        },
+        {
+          "t": "M",
+          "p": 129.99,
+          "c": 129.99,
+          "x": 129.99,
+          "a": false
+        },
+        {
+          "t": "P",
+          "p": 129.99,
+          "c": 129.99,
+          "x": 129.99,
+          "a": true
+        }
+      ]
+    },
+    {
       "id": "1177520",
       "titulo": "Bermuda Essentials Masculina",
       "url": "https://www.newbalance.com.br/bermuda-essentials-masculina-1177520/p",
@@ -1201,8 +1253,8 @@
           "t": "M",
           "p": 169.9,
           "c": 199.99,
-          "x": null,
-          "a": false
+          "x": 169.9,
+          "a": true
         },
         {
           "t": "P",
@@ -1503,7 +1555,7 @@
           "t": "48",
           "p": 699.99,
           "c": 1199.99,
-          "x": 699.99,
+          "x": null,
           "a": false
         }
       ]
@@ -2719,58 +2771,6 @@
       ]
     },
     {
-      "id": "1282456",
-      "titulo": "Shorts Athletics Small Logo 5\" Masculino",
-      "url": "https://www.newbalance.com.br/shorts-athletics-small-logo-5--masculino-1282456/p",
-      "ref": "MS41511B_AHH_1282456",
-      "tipo": "/Confecção/Shorts/ ",
-      "tags": [],
-      "publicado": "2025-02-01T00:00:00Z",
-      "imagens": [
-        "https://newbrasil.vteximg.com.br/arquivos/ids/182380/MS41511B_AHH.jpg?v=638857676727200000",
-        "https://newbrasil.vteximg.com.br/arquivos/ids/182381/MS41511B_AHH.jpg?v=638857676727200000",
-        "https://newbrasil.vteximg.com.br/arquivos/ids/182382/MS41511B_AHH.jpg?v=638857676727200000",
-        "https://newbrasil.vteximg.com.br/arquivos/ids/182383/MS41511B_AHH.jpg?v=638857676727200000"
-      ],
-      "variantes": [
-        {
-          "t": "2GG",
-          "p": 269.99,
-          "c": 269.99,
-          "x": 269.99,
-          "a": true
-        },
-        {
-          "t": "G",
-          "p": 269.99,
-          "c": 269.99,
-          "x": 269.99,
-          "a": true
-        },
-        {
-          "t": "GG",
-          "p": 269.99,
-          "c": 269.99,
-          "x": 269.99,
-          "a": true
-        },
-        {
-          "t": "M",
-          "p": 269.99,
-          "c": 269.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "P",
-          "p": 269.99,
-          "c": 269.99,
-          "x": 269.99,
-          "a": true
-        }
-      ]
-    },
-    {
       "id": "1282457",
       "titulo": "Shorts Athletics Small Logo 5\" Masculino",
       "url": "https://www.newbalance.com.br/shorts-athletics-small-logo-5--masculino-1282457/p",
@@ -2797,7 +2797,7 @@
           "p": 269.99,
           "c": 269.99,
           "x": 269.99,
-          "a": true
+          "a": false
         },
         {
           "t": "GG",
@@ -2974,6 +2974,58 @@
           "p": 129.99,
           "c": 129.99,
           "x": 129.99,
+          "a": true
+        }
+      ]
+    },
+    {
+      "id": "1283208",
+      "titulo": "Camiseta Athletics Logo Masculina",
+      "url": "https://www.newbalance.com.br/camiseta-athletics-logo-masculina-1283208/p",
+      "ref": "MT51500B_BK_1283208",
+      "tipo": "/Confecção/Camiseta/ ",
+      "tags": [],
+      "publicado": "2025-01-01T00:00:00Z",
+      "imagens": [
+        "https://newbrasil.vteximg.com.br/arquivos/ids/193399/MT51500B_BK.jpg?v=638967356050370000",
+        "https://newbrasil.vteximg.com.br/arquivos/ids/193400/MT51500B_BK.jpg?v=638967356050370000",
+        "https://newbrasil.vteximg.com.br/arquivos/ids/193401/MT51500B_BK.jpg?v=638967356050370000",
+        "https://newbrasil.vteximg.com.br/arquivos/ids/193402/MT51500B_BK.jpg?v=638967356050530000"
+      ],
+      "variantes": [
+        {
+          "t": "2GG",
+          "p": 139.99,
+          "c": 169.99,
+          "x": 139.99,
+          "a": true
+        },
+        {
+          "t": "G",
+          "p": 139.99,
+          "c": 169.99,
+          "x": 139.99,
+          "a": true
+        },
+        {
+          "t": "GG",
+          "p": 139.99,
+          "c": 169.99,
+          "x": 139.99,
+          "a": true
+        },
+        {
+          "t": "M",
+          "p": 139.99,
+          "c": 169.99,
+          "x": 139.99,
+          "a": true
+        },
+        {
+          "t": "P",
+          "p": 139.99,
+          "c": 169.99,
+          "x": 139.99,
           "a": true
         }
       ]
@@ -4267,7 +4319,7 @@
           "t": "40",
           "p": 399.99,
           "c": 499.99,
-          "x": 399.99,
+          "x": null,
           "a": false
         },
         {
@@ -4875,7 +4927,7 @@
           "t": "38",
           "p": 1299.99,
           "c": 1299.99,
-          "x": null,
+          "x": 1299.99,
           "a": false
         },
         {
@@ -5311,7 +5363,7 @@
           "p": 799.99,
           "c": 999.99,
           "x": 799.99,
-          "a": false
+          "a": true
         },
         {
           "t": "41",
@@ -5446,7 +5498,7 @@
           "t": "46",
           "p": 799.99,
           "c": 999.99,
-          "x": null,
+          "x": 799.99,
           "a": false
         },
         {
@@ -5729,7 +5781,7 @@
           "p": 799.99,
           "c": 999.99,
           "x": 799.99,
-          "a": true
+          "a": false
         },
         {
           "t": "47",
@@ -6459,8 +6511,8 @@
           "t": "41",
           "p": 749.99,
           "c": 749.99,
-          "x": 749.99,
-          "a": true
+          "x": null,
+          "a": false
         },
         {
           "t": "42",
@@ -7726,8 +7778,8 @@
           "t": "42",
           "p": 799.99,
           "c": 999.99,
-          "x": 799.99,
-          "a": true
+          "x": null,
+          "a": false
         },
         {
           "t": "43",
@@ -11119,8 +11171,8 @@
           "t": "43",
           "p": 599.99,
           "c": 599.99,
-          "x": 599.99,
-          "a": true
+          "x": null,
+          "a": false
         },
         {
           "t": "44",
@@ -11683,8 +11735,8 @@
           "t": "43",
           "p": 399.99,
           "c": 549.99,
-          "x": 399.99,
-          "a": true
+          "x": null,
+          "a": false
         },
         {
           "t": "44",
@@ -13690,58 +13742,6 @@
       ]
     },
     {
-      "id": "1355715",
-      "titulo": "Casaco Essentials (Sem Felpa) Masculino",
-      "url": "https://www.newbalance.com.br/casaco-essentials--sem-felpa--masculino-1355715/p",
-      "ref": "MT41510B_AAV_1355715",
-      "tipo": "/Confecção/Casaco/ ",
-      "tags": [],
-      "publicado": "2026-03-01T00:00:00Z",
-      "imagens": [
-        "https://newbrasil.vteximg.com.br/arquivos/ids/215609/MT41510B_AAV.jpg?v=639148159009800000",
-        "https://newbrasil.vteximg.com.br/arquivos/ids/215610/MT41510B_AAV.jpg?v=639148159051000000",
-        "https://newbrasil.vteximg.com.br/arquivos/ids/215611/MT41510B_AAV.jpg?v=639148159090500000",
-        "https://newbrasil.vteximg.com.br/arquivos/ids/215612/MT41510B_AAV.jpg?v=639148159132600000"
-      ],
-      "variantes": [
-        {
-          "t": "2GG",
-          "p": 199.99,
-          "c": 329.99,
-          "x": 199.99,
-          "a": true
-        },
-        {
-          "t": "G",
-          "p": 199.99,
-          "c": 329.99,
-          "x": 199.99,
-          "a": true
-        },
-        {
-          "t": "GG",
-          "p": 199.99,
-          "c": 329.99,
-          "x": 199.99,
-          "a": true
-        },
-        {
-          "t": "M",
-          "p": 199.99,
-          "c": 329.99,
-          "x": 199.99,
-          "a": true
-        },
-        {
-          "t": "P",
-          "p": 199.99,
-          "c": 329.99,
-          "x": 199.99,
-          "a": true
-        }
-      ]
-    },
-    {
       "id": "1355736",
       "titulo": "Casaco Com Capuz Athletics Small Logo Masculino",
       "url": "https://www.newbalance.com.br/casaco-com-capuz-athletics-small-logo-masculino-1355736/p",
@@ -14513,58 +14513,6 @@
           "p": 99.99,
           "c": 129.99,
           "x": 99.99,
-          "a": true
-        }
-      ]
-    },
-    {
-      "id": "1356251",
-      "titulo": "Camiseta Athletics Logo Masculina",
-      "url": "https://www.newbalance.com.br/camiseta-athletics-logo-masculina-1356251/p",
-      "ref": "MT51500_BK_1356251",
-      "tipo": "/Confecção/Camiseta/ ",
-      "tags": [],
-      "publicado": "2026-01-01T00:00:00Z",
-      "imagens": [
-        "https://newbrasil.vteximg.com.br/arquivos/ids/226114/MT51500_BK.jpg?v=639205122245100000",
-        "https://newbrasil.vteximg.com.br/arquivos/ids/226115/MT51500_BK.jpg?v=639205122286770000",
-        "https://newbrasil.vteximg.com.br/arquivos/ids/226116/MT51500_BK.jpg?v=639205122317470000",
-        "https://newbrasil.vteximg.com.br/arquivos/ids/226117/MT51500_BK.jpg?v=639205122405930000"
-      ],
-      "variantes": [
-        {
-          "t": "2GG",
-          "p": 189.99,
-          "c": 189.99,
-          "x": 189.99,
-          "a": true
-        },
-        {
-          "t": "G",
-          "p": 189.99,
-          "c": 189.99,
-          "x": 189.99,
-          "a": true
-        },
-        {
-          "t": "GG",
-          "p": 189.99,
-          "c": 189.99,
-          "x": 189.99,
-          "a": true
-        },
-        {
-          "t": "M",
-          "p": 189.99,
-          "c": 189.99,
-          "x": 189.99,
-          "a": true
-        },
-        {
-          "t": "P",
-          "p": 189.99,
-          "c": 189.99,
-          "x": 189.99,
           "a": true
         }
       ]
@@ -16368,32 +16316,32 @@
       ]
     },
     {
-      "id": "1362050",
+      "id": "1362048",
       "titulo": "Casaco Viagem Spfc 2026 Masculino",
-      "url": "https://www.newbalance.com.br/casaco-viagem-spfc-2026-masculino-1362050/p",
-      "ref": "MT831846_OFF_1362050",
+      "url": "https://www.newbalance.com.br/casaco-viagem-spfc-2026-masculino-1362048/p",
+      "ref": "MT831846_BK_1362048",
       "tipo": "/Confecção/Casaco/ ",
       "tags": [],
       "publicado": "2026-01-01T00:00:00Z",
       "imagens": [
-        "https://newbrasil.vteximg.com.br/arquivos/ids/219011/MT831846_OFF.jpg?v=639166947698800000",
-        "https://newbrasil.vteximg.com.br/arquivos/ids/219012/MT831846_OFF.jpg?v=639166947729530000",
-        "https://newbrasil.vteximg.com.br/arquivos/ids/219013/MT831846_OFF.jpg?v=639166947771870000"
+        "https://newbrasil.vteximg.com.br/arquivos/ids/219008/MT831846_BK.jpg?v=639166946658900000",
+        "https://newbrasil.vteximg.com.br/arquivos/ids/219009/MT831846_BK.jpg?v=639166946700530000",
+        "https://newbrasil.vteximg.com.br/arquivos/ids/219010/MT831846_BK.jpg?v=639166946743200000"
       ],
       "variantes": [
         {
           "t": "2GG",
           "p": 189.99,
           "c": 399.99,
-          "x": 189.99,
-          "a": true
+          "x": null,
+          "a": false
         },
         {
           "t": "3GG",
           "p": 189.99,
           "c": 399.99,
-          "x": null,
-          "a": false
+          "x": 189.99,
+          "a": true
         },
         {
           "t": "G",
@@ -16429,64 +16377,6 @@
           "c": 399.99,
           "x": null,
           "a": false
-        }
-      ]
-    },
-    {
-      "id": "1363744",
-      "titulo": "Calção Treino Spfc 2026 Masculino",
-      "url": "https://www.newbalance.com.br/calcao-treino-spfc-2026-masculino-1363744/p",
-      "ref": "MS831814_BKG_1363744",
-      "tipo": "/Confecção/Calção/ ",
-      "tags": [],
-      "publicado": "2026-01-01T00:00:00Z",
-      "imagens": [
-        "https://newbrasil.vteximg.com.br/arquivos/ids/219429/MS831814_BKG.jpg?v=639173261793670000",
-        "https://newbrasil.vteximg.com.br/arquivos/ids/219430/MS831814_BKG.jpg?v=639173261834970000",
-        "https://newbrasil.vteximg.com.br/arquivos/ids/219431/MS831814_BKG.jpg?v=639173261874570000"
-      ],
-      "variantes": [
-        {
-          "t": "2GG",
-          "p": 119.99,
-          "c": 199.99,
-          "x": 119.99,
-          "a": true
-        },
-        {
-          "t": "3GG",
-          "p": 119.99,
-          "c": 199.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "G",
-          "p": 119.99,
-          "c": 199.99,
-          "x": 119.99,
-          "a": true
-        },
-        {
-          "t": "GG",
-          "p": 119.99,
-          "c": 199.99,
-          "x": 119.99,
-          "a": true
-        },
-        {
-          "t": "M",
-          "p": 119.99,
-          "c": 199.99,
-          "x": 119.99,
-          "a": true
-        },
-        {
-          "t": "P",
-          "p": 119.99,
-          "c": 199.99,
-          "x": 119.99,
-          "a": true
         }
       ]
     },
@@ -19094,8 +18984,8 @@
           "t": "36",
           "p": 499.99,
           "c": 499.99,
-          "x": 499.99,
-          "a": true
+          "x": null,
+          "a": false
         },
         {
           "t": "37",
@@ -24239,8 +24129,8 @@
           "t": "44",
           "p": 1199.99,
           "c": 1199.99,
-          "x": 1199.99,
-          "a": true
+          "x": null,
+          "a": false
         },
         {
           "t": "45",
@@ -26839,6 +26729,98 @@
       ]
     },
     {
+      "id": "1396086",
+      "titulo": "Tênis New Balance 204l Unissex",
+      "url": "https://www.newbalance.com.br/tenis-new-balance-204l-unissex-1396086/p",
+      "ref": "U204L_U204L1MR_1396086",
+      "tipo": "/Calçado/Tênis/ ",
+      "tags": [],
+      "publicado": "2026-10-01T00:00:00Z",
+      "imagens": [
+        "https://newbrasil.vteximg.com.br/arquivos/ids/240729/U204L_U204L1MR.jpg?v=639307133815130000",
+        "https://newbrasil.vteximg.com.br/arquivos/ids/240730/U204L_U204L1MR.jpg?v=639307133842330000"
+      ],
+      "variantes": [
+        {
+          "t": "34",
+          "p": 799.99,
+          "c": 799.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "35",
+          "p": 799.99,
+          "c": 799.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "36",
+          "p": 799.99,
+          "c": 799.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "37",
+          "p": 799.99,
+          "c": 799.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "38",
+          "p": 799.99,
+          "c": 799.99,
+          "x": 799.99,
+          "a": true
+        },
+        {
+          "t": "39",
+          "p": 799.99,
+          "c": 799.99,
+          "x": 799.99,
+          "a": true
+        },
+        {
+          "t": "40",
+          "p": 799.99,
+          "c": 799.99,
+          "x": 799.99,
+          "a": true
+        },
+        {
+          "t": "41",
+          "p": 799.99,
+          "c": 799.99,
+          "x": 799.99,
+          "a": true
+        },
+        {
+          "t": "42",
+          "p": 799.99,
+          "c": 799.99,
+          "x": 799.99,
+          "a": true
+        },
+        {
+          "t": "43",
+          "p": 799.99,
+          "c": 799.99,
+          "x": 799.99,
+          "a": true
+        },
+        {
+          "t": "44",
+          "p": 799.99,
+          "c": 799.99,
+          "x": 799.99,
+          "a": true
+        }
+      ]
+    },
+    {
       "id": "1396088",
       "titulo": "Tênis New Balance 204l Unissex",
       "url": "https://www.newbalance.com.br/tenis-new-balance-204l-unissex-1396088/p",
@@ -27240,8 +27222,8 @@
           "t": "38",
           "p": 849.99,
           "c": 849.99,
-          "x": 849.99,
-          "a": true
+          "x": null,
+          "a": false
         },
         {
           "t": "39",
@@ -28516,15 +28498,15 @@
           "t": "36",
           "p": 749.99,
           "c": 749.99,
-          "x": 749.99,
-          "a": true
+          "x": null,
+          "a": false
         },
         {
           "t": "37",
           "p": 749.99,
           "c": 749.99,
-          "x": 749.99,
-          "a": true
+          "x": null,
+          "a": false
         },
         {
           "t": "38",
@@ -30526,58 +30508,6 @@
       ]
     },
     {
-      "id": "1400311",
-      "titulo": "Shorts Sport Legacy 5\" Masculino",
-      "url": "https://www.newbalance.com.br/shorts-sport-legacy-5--masculino-1400311/p",
-      "ref": "MB6176MR_AA9_1400311",
-      "tipo": "/Confecção/Shorts/ ",
-      "tags": [],
-      "publicado": "2026-07-01T00:00:00Z",
-      "imagens": [
-        "https://newbrasil.vteximg.com.br/arquivos/ids/240625/MB6176MR_AA9.jpg?v=639306300288730000",
-        "https://newbrasil.vteximg.com.br/arquivos/ids/240626/MB6176MR_AA9.jpg?v=639306300316700000",
-        "https://newbrasil.vteximg.com.br/arquivos/ids/240627/MB6176MR_AA9.jpg?v=639306300358230000",
-        "https://newbrasil.vteximg.com.br/arquivos/ids/240628/MB6176MR_AA9.jpg?v=639306300386570000"
-      ],
-      "variantes": [
-        {
-          "t": "2GG",
-          "p": 449.99,
-          "c": 449.99,
-          "x": 449.99,
-          "a": true
-        },
-        {
-          "t": "G",
-          "p": 449.99,
-          "c": 449.99,
-          "x": 449.99,
-          "a": true
-        },
-        {
-          "t": "GG",
-          "p": 449.99,
-          "c": 449.99,
-          "x": 449.99,
-          "a": true
-        },
-        {
-          "t": "M",
-          "p": 449.99,
-          "c": 449.99,
-          "x": 449.99,
-          "a": true
-        },
-        {
-          "t": "P",
-          "p": 449.99,
-          "c": 449.99,
-          "x": 449.99,
-          "a": true
-        }
-      ]
-    },
-    {
       "id": "1400357",
       "titulo": "Shorts Trackside Woven 7\" Masculino",
       "url": "https://www.newbalance.com.br/shorts-trackside-woven-7--masculino-1400357/p",
@@ -30677,6 +30607,58 @@
           "p": 849.99,
           "c": 849.99,
           "x": 849.99,
+          "a": true
+        }
+      ]
+    },
+    {
+      "id": "1401025",
+      "titulo": "Shorts Rc Essential 5\" Masculino",
+      "url": "https://www.newbalance.com.br/shorts-rc-essential-5--masculino-1401025/p",
+      "ref": "MB6180TA_STS_1401025",
+      "tipo": "/Confecção/Shorts/ ",
+      "tags": [],
+      "publicado": "2026-07-01T00:00:00Z",
+      "imagens": [
+        "https://newbrasil.vteximg.com.br/arquivos/ids/221634/MB6180TA_STS.jpg?v=639187276924200000",
+        "https://newbrasil.vteximg.com.br/arquivos/ids/221635/MB6180TA_STS.jpg?v=639187276974200000",
+        "https://newbrasil.vteximg.com.br/arquivos/ids/221636/MB6180TA_STS.jpg?v=639187277030130000",
+        "https://newbrasil.vteximg.com.br/arquivos/ids/221637/MB6180TA_STS.jpg?v=639187277061000000"
+      ],
+      "variantes": [
+        {
+          "t": "2GG",
+          "p": 379.99,
+          "c": 379.99,
+          "x": 379.99,
+          "a": true
+        },
+        {
+          "t": "G",
+          "p": 379.99,
+          "c": 379.99,
+          "x": 379.99,
+          "a": true
+        },
+        {
+          "t": "GG",
+          "p": 379.99,
+          "c": 379.99,
+          "x": 379.99,
+          "a": true
+        },
+        {
+          "t": "M",
+          "p": 379.99,
+          "c": 379.99,
+          "x": 379.99,
+          "a": true
+        },
+        {
+          "t": "P",
+          "p": 379.99,
+          "c": 379.99,
+          "x": 379.99,
           "a": true
         }
       ]
@@ -30830,6 +30812,55 @@
           "p": 399.99,
           "c": 399.99,
           "x": 399.99,
+          "a": true
+        }
+      ]
+    },
+    {
+      "id": "1402796",
+      "titulo": "Shorts Fast Days 7\" Masculino",
+      "url": "https://www.newbalance.com.br/shorts-fast-days-7--masculino-1402796/p",
+      "ref": "MB61I9X6B_BK_1402796",
+      "tipo": "/Confecção/Shorts/ ",
+      "tags": [],
+      "publicado": "2026-07-01T00:00:00Z",
+      "imagens": [
+        "https://newbrasil.vteximg.com.br/arquivos/ids/224062/MB61I9X6B_BK.jpg?v=639193039553730000"
+      ],
+      "variantes": [
+        {
+          "t": "2GG",
+          "p": 249.99,
+          "c": 249.99,
+          "x": 249.99,
+          "a": false
+        },
+        {
+          "t": "G",
+          "p": 249.99,
+          "c": 249.99,
+          "x": 249.99,
+          "a": false
+        },
+        {
+          "t": "GG",
+          "p": 249.99,
+          "c": 249.99,
+          "x": 249.99,
+          "a": true
+        },
+        {
+          "t": "M",
+          "p": 249.99,
+          "c": 249.99,
+          "x": 249.99,
+          "a": true
+        },
+        {
+          "t": "P",
+          "p": 249.99,
+          "c": 249.99,
+          "x": 249.99,
           "a": true
         }
       ]
@@ -31120,6 +31151,58 @@
       ]
     },
     {
+      "id": "1403382",
+      "titulo": "Shorts Fast Days 7\" Masculino",
+      "url": "https://www.newbalance.com.br/shorts-fast-days-7--masculino-1403382/p",
+      "ref": "MB61I9X6B_OFG_1403382",
+      "tipo": "/Confecção/Shorts/ ",
+      "tags": [],
+      "publicado": "2026-07-01T00:00:00Z",
+      "imagens": [
+        "https://newbrasil.vteximg.com.br/arquivos/ids/241072/MB61I9X6B_OFG.jpg?v=639310594825600000",
+        "https://newbrasil.vteximg.com.br/arquivos/ids/241073/MB61I9X6B_OFG.jpg?v=639310594865370000",
+        "https://newbrasil.vteximg.com.br/arquivos/ids/241074/MB61I9X6B_OFG.jpg?v=639310594907630000",
+        "https://newbrasil.vteximg.com.br/arquivos/ids/241075/MB61I9X6B_OFG.jpg?v=639310594936330000"
+      ],
+      "variantes": [
+        {
+          "t": "2GG",
+          "p": 249.99,
+          "c": 249.99,
+          "x": 249.99,
+          "a": true
+        },
+        {
+          "t": "G",
+          "p": 249.99,
+          "c": 249.99,
+          "x": 249.99,
+          "a": true
+        },
+        {
+          "t": "GG",
+          "p": 249.99,
+          "c": 249.99,
+          "x": 249.99,
+          "a": true
+        },
+        {
+          "t": "M",
+          "p": 249.99,
+          "c": 249.99,
+          "x": 249.99,
+          "a": true
+        },
+        {
+          "t": "P",
+          "p": 249.99,
+          "c": 249.99,
+          "x": 249.99,
+          "a": true
+        }
+      ]
+    },
+    {
       "id": "1403384",
       "titulo": "Casaco Com Capuz Essentials Masculino",
       "url": "https://www.newbalance.com.br/casaco-com-capuz-essentials-masculino-1403384/p",
@@ -31375,43 +31458,6 @@
           "p": 389.99,
           "c": 389.99,
           "x": 389.99,
-          "a": true
-        }
-      ]
-    },
-    {
-      "id": "1403481",
-      "titulo": "Camiseta Trackside Masculina",
-      "url": "https://www.newbalance.com.br/camiseta-trackside-masculina-1403481/p",
-      "ref": "MT6279IZB_WT_1403481",
-      "tipo": "/Confecção/Camiseta/ ",
-      "tags": [],
-      "publicado": "2026-07-01T00:00:00Z",
-      "imagens": [
-        "https://newbrasil.vteximg.com.br/arquivos/ids/237193/MT6279IZB_WT.jpg?v=639280082898600000",
-        "https://newbrasil.vteximg.com.br/arquivos/ids/237194/MT6279IZB_WT.jpg?v=639280082958270000",
-        "https://newbrasil.vteximg.com.br/arquivos/ids/237195/MT6279IZB_WT.jpg?v=639280083010270000"
-      ],
-      "variantes": [
-        {
-          "t": "2GG",
-          "p": 179.99,
-          "c": 179.99,
-          "x": 179.99,
-          "a": true
-        },
-        {
-          "t": "GG",
-          "p": 179.99,
-          "c": 179.99,
-          "x": 179.99,
-          "a": true
-        },
-        {
-          "t": "M",
-          "p": 179.99,
-          "c": 179.99,
-          "x": 179.99,
           "a": true
         }
       ]
@@ -31689,58 +31735,6 @@
         "https://newbrasil.vteximg.com.br/arquivos/ids/236189/MS41511B_NOG.jpg?v=639275120048930000",
         "https://newbrasil.vteximg.com.br/arquivos/ids/236190/MS41511B_NOG.jpg?v=639275120089200000",
         "https://newbrasil.vteximg.com.br/arquivos/ids/236191/MS41511B_NOG.jpg?v=639275120121930000"
-      ],
-      "variantes": [
-        {
-          "t": "2GG",
-          "p": 279.99,
-          "c": 279.99,
-          "x": 279.99,
-          "a": true
-        },
-        {
-          "t": "G",
-          "p": 279.99,
-          "c": 279.99,
-          "x": 279.99,
-          "a": true
-        },
-        {
-          "t": "GG",
-          "p": 279.99,
-          "c": 279.99,
-          "x": 279.99,
-          "a": true
-        },
-        {
-          "t": "M",
-          "p": 279.99,
-          "c": 279.99,
-          "x": 279.99,
-          "a": true
-        },
-        {
-          "t": "P",
-          "p": 279.99,
-          "c": 279.99,
-          "x": 279.99,
-          "a": true
-        }
-      ]
-    },
-    {
-      "id": "1403728",
-      "titulo": "Shorts Athletics Small Logo 5\" Masculino",
-      "url": "https://www.newbalance.com.br/shorts-athletics-small-logo-5--masculino-1403728/p",
-      "ref": "MS41511B_AGA_1403728",
-      "tipo": "/Confecção/Shorts/ ",
-      "tags": [],
-      "publicado": "2026-09-01T00:00:00Z",
-      "imagens": [
-        "https://newbrasil.vteximg.com.br/arquivos/ids/236350/MS41511B_AGA.jpg?v=639275945679970000",
-        "https://newbrasil.vteximg.com.br/arquivos/ids/236351/MS41511B_AGA.jpg?v=639275945707800000",
-        "https://newbrasil.vteximg.com.br/arquivos/ids/236352/MS41511B_AGA.jpg?v=639275945755230000",
-        "https://newbrasil.vteximg.com.br/arquivos/ids/236353/MS41511B_AGA.jpg?v=639275945796200000"
       ],
       "variantes": [
         {
@@ -32175,58 +32169,6 @@
           "p": 179.99,
           "c": 179.99,
           "x": 179.99,
-          "a": true
-        }
-      ]
-    },
-    {
-      "id": "1404525",
-      "titulo": "Shorts Sport Essentials 7\" Masculino",
-      "url": "https://www.newbalance.com.br/shorts-sport-essentials-7--masculino-1404525/p",
-      "ref": "MS41232BR_BK_1404525",
-      "tipo": "/Confecção/Shorts/ ",
-      "tags": [],
-      "publicado": "2026-07-01T00:00:00Z",
-      "imagens": [
-        "https://newbrasil.vteximg.com.br/arquivos/ids/233675/MS41232BR_BK.jpg?v=639246956647800000",
-        "https://newbrasil.vteximg.com.br/arquivos/ids/233676/MS41232BR_BK.jpg?v=639246956680630000",
-        "https://newbrasil.vteximg.com.br/arquivos/ids/233677/MS41232BR_BK.jpg?v=639246956712230000",
-        "https://newbrasil.vteximg.com.br/arquivos/ids/233678/MS41232BR_BK.jpg?v=639246956755100000"
-      ],
-      "variantes": [
-        {
-          "t": "2GG",
-          "p": 119.99,
-          "c": 189.99,
-          "x": 119.99,
-          "a": true
-        },
-        {
-          "t": "G",
-          "p": 119.99,
-          "c": 189.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "GG",
-          "p": 119.99,
-          "c": 189.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "M",
-          "p": 119.99,
-          "c": 189.99,
-          "x": 119.99,
-          "a": true
-        },
-        {
-          "t": "P",
-          "p": 119.99,
-          "c": 189.99,
-          "x": 119.99,
           "a": true
         }
       ]
@@ -32955,6 +32897,86 @@
           "c": 2099.99,
           "x": 2099.99,
           "a": true
+        }
+      ]
+    },
+    {
+      "id": "1405476",
+      "titulo": "Tênis New Balance 993 Unissex",
+      "url": "https://www.newbalance.com.br/tenis-new-balance-993-unissex-1405476/p",
+      "ref": "U993_U993MO_1405476",
+      "tipo": "/Calçado/Tênis/ ",
+      "tags": [],
+      "publicado": "2026-07-27T00:00:00Z",
+      "imagens": [
+        "https://newbrasil.vteximg.com.br/arquivos/ids/237209/U993_U993MO.jpg?v=639281860743530000",
+        "https://newbrasil.vteximg.com.br/arquivos/ids/237210/U993_U993MO.jpg?v=639281860743700000",
+        "https://newbrasil.vteximg.com.br/arquivos/ids/237211/U993_U993MO.jpg?v=639281860743700000",
+        "https://newbrasil.vteximg.com.br/arquivos/ids/237212/U993_U993MO.jpg?v=639281860743700000"
+      ],
+      "variantes": [
+        {
+          "t": "38",
+          "p": 1899.99,
+          "c": 1899.99,
+          "x": 1899.99,
+          "a": true
+        },
+        {
+          "t": "39",
+          "p": 1899.99,
+          "c": 1899.99,
+          "x": 1899.99,
+          "a": true
+        },
+        {
+          "t": "40",
+          "p": 1899.99,
+          "c": 1899.99,
+          "x": 1899.99,
+          "a": true
+        },
+        {
+          "t": "41",
+          "p": 1899.99,
+          "c": 1899.99,
+          "x": 1899.99,
+          "a": true
+        },
+        {
+          "t": "42",
+          "p": 1899.99,
+          "c": 1899.99,
+          "x": 1899.99,
+          "a": true
+        },
+        {
+          "t": "43",
+          "p": 1899.99,
+          "c": 1899.99,
+          "x": 1899.99,
+          "a": true
+        },
+        {
+          "t": "44",
+          "p": 1899.99,
+          "c": 1899.99,
+          "x": 1899.99,
+          "a": true
+        },
+        {
+          "t": "36",
+          "p": 1899.99,
+          "c": 1899.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "37",
+          "p": 1899.99,
+          "c": 1899.99,
+          "x": null,
+          "a": false
         }
       ]
     },
@@ -33985,6 +34007,72 @@
       ]
     },
     {
+      "id": "1418171",
+      "titulo": "Tênis New Balance 990v4 Unissex",
+      "url": "https://www.newbalance.com.br/tenis-new-balance-990v4-unissex-1418171/p",
+      "ref": "U990V4_U990GE4_1418171",
+      "tipo": "/Calçado/Tênis/ ",
+      "tags": [],
+      "publicado": "2026-07-01T00:00:00Z",
+      "imagens": [
+        "https://newbrasil.vteximg.com.br/arquivos/ids/240221/U990V4_U990GE4.jpg?v=639288794441430000",
+        "https://newbrasil.vteximg.com.br/arquivos/ids/240222/U990V4_U990GE4.jpg?v=639288794441600000",
+        "https://newbrasil.vteximg.com.br/arquivos/ids/240223/U990V4_U990GE4.jpg?v=639288794441600000",
+        "https://newbrasil.vteximg.com.br/arquivos/ids/240224/U990V4_U990GE4.jpg?v=639288794441770000"
+      ],
+      "variantes": [
+        {
+          "t": "38",
+          "p": 1899.99,
+          "c": 1899.99,
+          "x": 1899.99,
+          "a": true
+        },
+        {
+          "t": "39",
+          "p": 1899.99,
+          "c": 1899.99,
+          "x": 1899.99,
+          "a": true
+        },
+        {
+          "t": "40",
+          "p": 1899.99,
+          "c": 1899.99,
+          "x": 1899.99,
+          "a": true
+        },
+        {
+          "t": "41",
+          "p": 1899.99,
+          "c": 1899.99,
+          "x": 1899.99,
+          "a": true
+        },
+        {
+          "t": "42",
+          "p": 1899.99,
+          "c": 1899.99,
+          "x": 1899.99,
+          "a": true
+        },
+        {
+          "t": "43",
+          "p": 1899.99,
+          "c": 1899.99,
+          "x": 1899.99,
+          "a": true
+        },
+        {
+          "t": "44",
+          "p": 1899.99,
+          "c": 1899.99,
+          "x": 1899.99,
+          "a": true
+        }
+      ]
+    },
+    {
       "id": "1418220",
       "titulo": "Tênis New Balance 992 Unissex",
       "url": "https://www.newbalance.com.br/tenis-new-balance-992-unissex-1418220/p",
@@ -34046,6 +34134,72 @@
           "p": 1899.99,
           "c": 1899.99,
           "x": 1899.99,
+          "a": true
+        }
+      ]
+    },
+    {
+      "id": "1420758",
+      "titulo": "Tênis New Balance 991v2 Unissex",
+      "url": "https://www.newbalance.com.br/tenis-new-balance-991v2-unissex-1420758/p",
+      "ref": "U991V2_U991RS2_1420758",
+      "tipo": "/Calçado/Tênis/ ",
+      "tags": [],
+      "publicado": "2026-07-01T00:00:00Z",
+      "imagens": [
+        "https://newbrasil.vteximg.com.br/arquivos/ids/236467/U991V2_U991RS2.jpg?v=639276695018270000",
+        "https://newbrasil.vteximg.com.br/arquivos/ids/236468/U991V2_U991RS2.jpg?v=639276695018430000",
+        "https://newbrasil.vteximg.com.br/arquivos/ids/236469/U991V2_U991RS2.jpg?v=639276695018430000",
+        "https://newbrasil.vteximg.com.br/arquivos/ids/236470/U991V2_U991RS2.jpg?v=639276695018430000"
+      ],
+      "variantes": [
+        {
+          "t": "38",
+          "p": 2099.99,
+          "c": 2099.99,
+          "x": 2099.99,
+          "a": true
+        },
+        {
+          "t": "39",
+          "p": 2099.99,
+          "c": 2099.99,
+          "x": 2099.99,
+          "a": true
+        },
+        {
+          "t": "40",
+          "p": 2099.99,
+          "c": 2099.99,
+          "x": 2099.99,
+          "a": true
+        },
+        {
+          "t": "41",
+          "p": 2099.99,
+          "c": 2099.99,
+          "x": 2099.99,
+          "a": true
+        },
+        {
+          "t": "42",
+          "p": 2099.99,
+          "c": 2099.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "43",
+          "p": 2099.99,
+          "c": 2099.99,
+          "x": 2099.99,
+          "a": true
+        },
+        {
+          "t": "44",
+          "p": 2099.99,
+          "c": 2099.99,
+          "x": 2099.99,
           "a": true
         }
       ]
