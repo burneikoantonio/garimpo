@@ -2,8 +2,59 @@
   "marca": "Carnan",
   "loja": "Site Carnan",
   "site": "carnan.com.br",
-  "atualizado": "2026-12-22T18:04:43Z",
+  "atualizado": "2026-12-23T17:59:32Z",
   "produtos": [
+    {
+      "id": "15580047016232",
+      "titulo": "Standard Boxer - Red",
+      "url": "https://carnan.com.br/products/standard-boxer-red",
+      "ref": "",
+      "tipo": "",
+      "tags": [
+        "bottoms/parte de baixo",
+        "boxer",
+        "GERAL",
+        "standard"
+      ],
+      "publicado": "2026-12-22T15:25:55-03:00",
+      "imagens": [
+        "https://cdn.shopify.com/s/files/1/0686/0675/5112/files/carnan-online_0001_Standard_Line-45100.jpg?v=1797963727",
+        "https://cdn.shopify.com/s/files/1/0686/0675/5112/files/carnan-online_0002_Standard_Line-45102.jpg?v=1797963727",
+        "https://cdn.shopify.com/s/files/1/0686/0675/5112/files/carnan-online_0000_Standard_Line-45104.jpg?v=1797963727"
+      ],
+      "variantes": [
+        {
+          "t": "PP/XS",
+          "p": 149.00,
+          "c": 149.00,
+          "a": true
+        },
+        {
+          "t": "P/S",
+          "p": 149.00,
+          "c": 149.00,
+          "a": true
+        },
+        {
+          "t": "M/M",
+          "p": 149.00,
+          "c": 149.00,
+          "a": true
+        },
+        {
+          "t": "G/L",
+          "p": 149.00,
+          "c": 149.00,
+          "a": true
+        },
+        {
+          "t": "GG/XL",
+          "p": 149.00,
+          "c": 149.00,
+          "a": true
+        }
+      ]
+    },
     {
       "id": "10102476636456",
       "titulo": "Braided Belt - Brown",
@@ -29,7 +80,7 @@
           "t": "M/M",
           "p": 389.00,
           "c": 389.00,
-          "a": true
+          "a": false
         },
         {
           "t": "G/L",
@@ -1257,7 +1308,7 @@
           "t": "44/34",
           "p": 729.00,
           "c": 729.00,
-          "a": true
+          "a": false
         },
         {
           "t": "46/36",
@@ -1410,7 +1461,7 @@
           "t": "M/M",
           "p": 1099.00,
           "c": 1099.00,
-          "a": true
+          "a": false
         },
         {
           "t": "G/L",
@@ -1674,7 +1725,7 @@
           "t": "3G/XXL",
           "p": 349.00,
           "c": 349.00,
-          "a": true
+          "a": false
         },
         {
           "t": "4G/XXXL",
@@ -1914,7 +1965,7 @@
           "t": "G/L",
           "p": 319.00,
           "c": 319.00,
-          "a": false
+          "a": true
         },
         {
           "t": "GG/XL",
@@ -2185,69 +2236,6 @@
           "p": 299.00,
           "c": 299.00,
           "a": true
-        }
-      ]
-    },
-    {
-      "id": "15449897074984",
-      "titulo": "Face T-Shirt - Burgundy",
-      "url": "https://carnan.com.br/products/face-t-shirt-burgundy",
-      "ref": "",
-      "tipo": "t-shirt/camiseta",
-      "tags": [
-        "GERAL",
-        "t-shirt/camiseta",
-        "tops/parte de cima"
-      ],
-      "publicado": "2026-12-02T10:24:40-03:00",
-      "imagens": [
-        "https://cdn.shopify.com/s/files/1/0686/0675/5112/files/carnan-online_0008_Standard_Line-43060.jpg?v=1796068306",
-        "https://cdn.shopify.com/s/files/1/0686/0675/5112/files/carnan-online_0009_Standard_Line-43062.jpg?v=1796068306",
-        "https://cdn.shopify.com/s/files/1/0686/0675/5112/files/REDIMENSAO-SITE-VERAO-27_0001s_0003_Copia-de-CARNAN---LOOKBOOK---VERAO27-by-FM3480-copiar.png?v=1796068296",
-        "https://cdn.shopify.com/s/files/1/0686/0675/5112/files/REDIMENSAO-SITE-VERAO-27_0001s_0001_Copia-de-CARNAN---LOOKBOOK---VERAO27-by-FM3780-copiar.png?v=1796068296"
-      ],
-      "variantes": [
-        {
-          "t": "PP/XS",
-          "p": 299.00,
-          "c": 299.00,
-          "a": false
-        },
-        {
-          "t": "P/S",
-          "p": 299.00,
-          "c": 299.00,
-          "a": false
-        },
-        {
-          "t": "M/M",
-          "p": 299.00,
-          "c": 299.00,
-          "a": false
-        },
-        {
-          "t": "G/L",
-          "p": 299.00,
-          "c": 299.00,
-          "a": false
-        },
-        {
-          "t": "GG/XL",
-          "p": 299.00,
-          "c": 299.00,
-          "a": false
-        },
-        {
-          "t": "3G/XXL",
-          "p": 299.00,
-          "c": 299.00,
-          "a": false
-        },
-        {
-          "t": "4G/XXXL",
-          "p": 299.00,
-          "c": 299.00,
-          "a": false
         }
       ]
     },
@@ -4602,56 +4590,6 @@
       ]
     },
     {
-      "id": "10424936661288",
-      "titulo": "Sketches Slip Dress",
-      "url": "https://carnan.com.br/products/sketches-dress",
-      "ref": "",
-      "tipo": "dress/vestido",
-      "tags": [
-        "dress",
-        "GERAL"
-      ],
-      "publicado": "2026-11-25T18:00:20-03:00",
-      "imagens": [
-        "https://cdn.shopify.com/s/files/1/0686/0675/5112/files/carnan-online_0003_Standard_Line-38345.jpg?v=1789180862",
-        "https://cdn.shopify.com/s/files/1/0686/0675/5112/files/lookbook-redimensao-niemeyer_0001s_0001_CARNAN-x-NIEMEYER---LOOKBOOK-by-FM276-copiar-2.png?v=1789144220",
-        "https://cdn.shopify.com/s/files/1/0686/0675/5112/files/carnan-online_0002_Standard_Line-38347.jpg?v=1789180862",
-        "https://cdn.shopify.com/s/files/1/0686/0675/5112/files/lookbook-redimensao-niemeyer_0001s_0000_CARNAN-x-NIEMEYER---LOOKBOOK-by-FM278-copiar-2.png?v=1789144220"
-      ],
-      "variantes": [
-        {
-          "t": "PP/XS",
-          "p": 659.40,
-          "c": 1099.00,
-          "a": false
-        },
-        {
-          "t": "P/S",
-          "p": 659.40,
-          "c": 1099.00,
-          "a": false
-        },
-        {
-          "t": "M/M",
-          "p": 659.40,
-          "c": 1099.00,
-          "a": false
-        },
-        {
-          "t": "G/L",
-          "p": 659.40,
-          "c": 1099.00,
-          "a": false
-        },
-        {
-          "t": "GG/XL",
-          "p": 659.40,
-          "c": 1099.00,
-          "a": false
-        }
-      ]
-    },
-    {
       "id": "10424936628520",
       "titulo": "Memorial Dress",
       "url": "https://carnan.com.br/products/memorial-dress",
@@ -5487,7 +5425,7 @@
           "t": "Default Title",
           "p": 349.00,
           "c": 349.00,
-          "a": true
+          "a": false
         }
       ]
     },
@@ -6151,7 +6089,7 @@
           "t": "P/S",
           "p": 239.00,
           "c": 239.00,
-          "a": true
+          "a": false
         },
         {
           "t": "M/M",
@@ -6175,7 +6113,7 @@
           "t": "3G/XXL",
           "p": 239.00,
           "c": 239.00,
-          "a": true
+          "a": false
         },
         {
           "t": "4G/XXXL",

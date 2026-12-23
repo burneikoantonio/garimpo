@@ -2,7 +2,7 @@
   "marca": "New Balance",
   "loja": "Site New Balance",
   "site": "www.newbalance.com.br",
-  "atualizado": "2026-12-23T01:02:18Z",
+  "atualizado": "2026-12-23T17:47:07Z",
   "produtos": [
     {
       "id": "1100319",
@@ -828,58 +828,6 @@
       ]
     },
     {
-      "id": "1177512",
-      "titulo": "Camiseta Essentials Masculina",
-      "url": "https://www.newbalance.com.br/camiseta-essentials-masculina-1177512/p",
-      "ref": "MT41502B_WT_1177512",
-      "tipo": "/Confecção/Camiseta/ ",
-      "tags": [],
-      "publicado": "2024-01-01T00:00:00Z",
-      "imagens": [
-        "https://newbrasil.vteximg.com.br/arquivos/ids/225700/MT41502B_WT.jpg?v=639204142825070000",
-        "https://newbrasil.vteximg.com.br/arquivos/ids/225701/MT41502B_WT.jpg?v=639204142864700000",
-        "https://newbrasil.vteximg.com.br/arquivos/ids/225702/MT41502B_WT.jpg?v=639204142895230000",
-        "https://newbrasil.vteximg.com.br/arquivos/ids/225703/MT41502B_WT.jpg?v=639204142925500000"
-      ],
-      "variantes": [
-        {
-          "t": "2GG",
-          "p": 129.99,
-          "c": 129.99,
-          "x": 129.99,
-          "a": true
-        },
-        {
-          "t": "G",
-          "p": 129.99,
-          "c": 129.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "GG",
-          "p": 129.99,
-          "c": 129.99,
-          "x": 129.99,
-          "a": true
-        },
-        {
-          "t": "M",
-          "p": 129.99,
-          "c": 129.99,
-          "x": 129.99,
-          "a": false
-        },
-        {
-          "t": "P",
-          "p": 129.99,
-          "c": 129.99,
-          "x": 129.99,
-          "a": true
-        }
-      ]
-    },
-    {
       "id": "1177520",
       "titulo": "Bermuda Essentials Masculina",
       "url": "https://www.newbalance.com.br/bermuda-essentials-masculina-1177520/p",
@@ -927,100 +875,6 @@
           "p": 139.99,
           "c": 219.99,
           "x": 139.99,
-          "a": true
-        }
-      ]
-    },
-    {
-      "id": "1180379",
-      "titulo": "Tênis New Balance Bb80 Unisex",
-      "url": "https://www.newbalance.com.br/tenis-new-balance-bb80-unisex-1180379/p",
-      "ref": "BB80_BB80CB1_1180379",
-      "tipo": "/Calçado/Tênis/ ",
-      "tags": [],
-      "publicado": "2024-03-01T00:00:00Z",
-      "imagens": [
-        "https://newbrasil.vteximg.com.br/arquivos/ids/177743/BB80_BB80CB1.jpg?v=638724914347430000",
-        "https://newbrasil.vteximg.com.br/arquivos/ids/177744/BB80_BB80CB1.jpg?v=638724914376600000",
-        "https://newbrasil.vteximg.com.br/arquivos/ids/177745/BB80_BB80CB1.jpg?v=638724914417630000",
-        "https://newbrasil.vteximg.com.br/arquivos/ids/177746/BB80_BB80CB1.jpg?v=638724914460700000"
-      ],
-      "variantes": [
-        {
-          "t": "38",
-          "p": 399.99,
-          "c": 399.99,
-          "x": 399.99,
-          "a": true
-        },
-        {
-          "t": "39",
-          "p": 399.99,
-          "c": 399.99,
-          "x": 399.99,
-          "a": true
-        },
-        {
-          "t": "40",
-          "p": 399.99,
-          "c": 399.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "41",
-          "p": 399.99,
-          "c": 399.99,
-          "x": 399.99,
-          "a": true
-        },
-        {
-          "t": "42",
-          "p": 399.99,
-          "c": 399.99,
-          "x": 399.99,
-          "a": true
-        },
-        {
-          "t": "43",
-          "p": 399.99,
-          "c": 399.99,
-          "x": 399.99,
-          "a": true
-        },
-        {
-          "t": "44",
-          "p": 399.99,
-          "c": 399.99,
-          "x": 399.99,
-          "a": true
-        },
-        {
-          "t": "34",
-          "p": 399.99,
-          "c": 399.99,
-          "x": 399.99,
-          "a": true
-        },
-        {
-          "t": "35",
-          "p": 399.99,
-          "c": 399.99,
-          "x": 399.99,
-          "a": true
-        },
-        {
-          "t": "36",
-          "p": 399.99,
-          "c": 399.99,
-          "x": 399.99,
-          "a": true
-        },
-        {
-          "t": "37",
-          "p": 399.99,
-          "c": 399.99,
-          "x": 399.99,
           "a": true
         }
       ]
@@ -1555,7 +1409,7 @@
           "t": "48",
           "p": 699.99,
           "c": 1199.99,
-          "x": null,
+          "x": 699.99,
           "a": false
         }
       ]
@@ -2111,8 +1965,8 @@
           "t": "36",
           "p": 499.99,
           "c": 499.99,
-          "x": 499.99,
-          "a": true
+          "x": null,
+          "a": false
         },
         {
           "t": "37",
@@ -2602,8 +2456,8 @@
           "t": "43",
           "p": 399.99,
           "c": 399.99,
-          "x": 399.99,
-          "a": true
+          "x": null,
+          "a": false
         },
         {
           "t": "44",
@@ -2771,6 +2625,58 @@
       ]
     },
     {
+      "id": "1282456",
+      "titulo": "Shorts Athletics Small Logo 5\" Masculino",
+      "url": "https://www.newbalance.com.br/shorts-athletics-small-logo-5--masculino-1282456/p",
+      "ref": "MS41511B_AHH_1282456",
+      "tipo": "/Confecção/Shorts/ ",
+      "tags": [],
+      "publicado": "2025-02-01T00:00:00Z",
+      "imagens": [
+        "https://newbrasil.vteximg.com.br/arquivos/ids/182380/MS41511B_AHH.jpg?v=638857676727200000",
+        "https://newbrasil.vteximg.com.br/arquivos/ids/182381/MS41511B_AHH.jpg?v=638857676727200000",
+        "https://newbrasil.vteximg.com.br/arquivos/ids/182382/MS41511B_AHH.jpg?v=638857676727200000",
+        "https://newbrasil.vteximg.com.br/arquivos/ids/182383/MS41511B_AHH.jpg?v=638857676727200000"
+      ],
+      "variantes": [
+        {
+          "t": "2GG",
+          "p": 269.99,
+          "c": 269.99,
+          "x": 269.99,
+          "a": true
+        },
+        {
+          "t": "G",
+          "p": 269.99,
+          "c": 269.99,
+          "x": 269.99,
+          "a": true
+        },
+        {
+          "t": "GG",
+          "p": 269.99,
+          "c": 269.99,
+          "x": 269.99,
+          "a": true
+        },
+        {
+          "t": "M",
+          "p": 269.99,
+          "c": 269.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "P",
+          "p": 269.99,
+          "c": 269.99,
+          "x": 269.99,
+          "a": true
+        }
+      ]
+    },
+    {
       "id": "1282457",
       "titulo": "Shorts Athletics Small Logo 5\" Masculino",
       "url": "https://www.newbalance.com.br/shorts-athletics-small-logo-5--masculino-1282457/p",
@@ -2803,8 +2709,8 @@
           "t": "GG",
           "p": 269.99,
           "c": 269.99,
-          "x": 269.99,
-          "a": true
+          "x": null,
+          "a": false
         },
         {
           "t": "M",
@@ -2974,58 +2880,6 @@
           "p": 129.99,
           "c": 129.99,
           "x": 129.99,
-          "a": true
-        }
-      ]
-    },
-    {
-      "id": "1283208",
-      "titulo": "Camiseta Athletics Logo Masculina",
-      "url": "https://www.newbalance.com.br/camiseta-athletics-logo-masculina-1283208/p",
-      "ref": "MT51500B_BK_1283208",
-      "tipo": "/Confecção/Camiseta/ ",
-      "tags": [],
-      "publicado": "2025-01-01T00:00:00Z",
-      "imagens": [
-        "https://newbrasil.vteximg.com.br/arquivos/ids/193399/MT51500B_BK.jpg?v=638967356050370000",
-        "https://newbrasil.vteximg.com.br/arquivos/ids/193400/MT51500B_BK.jpg?v=638967356050370000",
-        "https://newbrasil.vteximg.com.br/arquivos/ids/193401/MT51500B_BK.jpg?v=638967356050370000",
-        "https://newbrasil.vteximg.com.br/arquivos/ids/193402/MT51500B_BK.jpg?v=638967356050530000"
-      ],
-      "variantes": [
-        {
-          "t": "2GG",
-          "p": 139.99,
-          "c": 169.99,
-          "x": 139.99,
-          "a": true
-        },
-        {
-          "t": "G",
-          "p": 139.99,
-          "c": 169.99,
-          "x": 139.99,
-          "a": true
-        },
-        {
-          "t": "GG",
-          "p": 139.99,
-          "c": 169.99,
-          "x": 139.99,
-          "a": true
-        },
-        {
-          "t": "M",
-          "p": 139.99,
-          "c": 169.99,
-          "x": 139.99,
-          "a": true
-        },
-        {
-          "t": "P",
-          "p": 139.99,
-          "c": 169.99,
-          "x": 139.99,
           "a": true
         }
       ]
@@ -3353,7 +3207,7 @@
           "p": 799.99,
           "c": 999.99,
           "x": 799.99,
-          "a": false
+          "a": true
         },
         {
           "t": "48",
@@ -3477,8 +3331,8 @@
           "t": "38",
           "p": 899.99,
           "c": 899.99,
-          "x": null,
-          "a": false
+          "x": 899.99,
+          "a": true
         },
         {
           "t": "39",
@@ -3492,7 +3346,7 @@
           "p": 899.99,
           "c": 899.99,
           "x": 899.99,
-          "a": false
+          "a": true
         },
         {
           "t": "41",
@@ -3845,100 +3699,6 @@
       ]
     },
     {
-      "id": "1322259",
-      "titulo": "Tênis New Balance 574v2 Unisex",
-      "url": "https://www.newbalance.com.br/tenis-new-balance-574v2-unisex-1322259/p",
-      "ref": "U574_U574NFA_1322259",
-      "tipo": "/Calçado/Tênis/ ",
-      "tags": [],
-      "publicado": "2025-09-01T00:00:00Z",
-      "imagens": [
-        "https://newbrasil.vteximg.com.br/arquivos/ids/223678/U574_U574NFA.jpg?v=639201546976030000",
-        "https://newbrasil.vteximg.com.br/arquivos/ids/223679/U574_U574NFA.jpg?v=639201546976370000",
-        "https://newbrasil.vteximg.com.br/arquivos/ids/223680/U574_U574NFA.jpg?v=639201546976570000",
-        "https://newbrasil.vteximg.com.br/arquivos/ids/223681/U574_U574NFA.jpg?v=639201546976800000"
-      ],
-      "variantes": [
-        {
-          "t": "34",
-          "p": 599.99,
-          "c": 599.99,
-          "x": 599.99,
-          "a": true
-        },
-        {
-          "t": "35",
-          "p": 599.99,
-          "c": 599.99,
-          "x": 599.99,
-          "a": true
-        },
-        {
-          "t": "36",
-          "p": 599.99,
-          "c": 599.99,
-          "x": 599.99,
-          "a": true
-        },
-        {
-          "t": "37",
-          "p": 599.99,
-          "c": 599.99,
-          "x": 599.99,
-          "a": true
-        },
-        {
-          "t": "38",
-          "p": 599.99,
-          "c": 599.99,
-          "x": 599.99,
-          "a": true
-        },
-        {
-          "t": "39",
-          "p": 599.99,
-          "c": 599.99,
-          "x": 599.99,
-          "a": true
-        },
-        {
-          "t": "40",
-          "p": 599.99,
-          "c": 599.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "41",
-          "p": 599.99,
-          "c": 599.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "42",
-          "p": 599.99,
-          "c": 599.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "43",
-          "p": 599.99,
-          "c": 599.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "44",
-          "p": 599.99,
-          "c": 599.99,
-          "x": null,
-          "a": false
-        }
-      ]
-    },
-    {
       "id": "1323090",
       "titulo": "Tênis New Balance 373v2 Masculino",
       "url": "https://www.newbalance.com.br/tenis-new-balance-373v2-masculino-1323090/p",
@@ -4099,100 +3859,6 @@
       ]
     },
     {
-      "id": "1323547",
-      "titulo": "Tênis New Balance 370v1 Unisex",
-      "url": "https://www.newbalance.com.br/tenis-new-balance-370v1-unisex-1323547/p",
-      "ref": "370_U370BIT_1323547",
-      "tipo": "/Calçado/Tênis/ ",
-      "tags": [],
-      "publicado": "2025-07-01T00:00:00Z",
-      "imagens": [
-        "https://newbrasil.vteximg.com.br/arquivos/ids/189050/370_U370BIT.jpg?v=639282767460600000",
-        "https://newbrasil.vteximg.com.br/arquivos/ids/189051/370_U370BIT.jpg?v=639282767460670000",
-        "https://newbrasil.vteximg.com.br/arquivos/ids/189052/370_U370BIT.jpg?v=639282767460700000",
-        "https://newbrasil.vteximg.com.br/arquivos/ids/189053/370_U370BIT.jpg?v=639282767460770000"
-      ],
-      "variantes": [
-        {
-          "t": "34",
-          "p": 429.99,
-          "c": 499.99,
-          "x": 429.99,
-          "a": true
-        },
-        {
-          "t": "35",
-          "p": 429.99,
-          "c": 499.99,
-          "x": 429.99,
-          "a": true
-        },
-        {
-          "t": "36",
-          "p": 429.99,
-          "c": 499.99,
-          "x": 429.99,
-          "a": true
-        },
-        {
-          "t": "37",
-          "p": 429.99,
-          "c": 499.99,
-          "x": 429.99,
-          "a": true
-        },
-        {
-          "t": "38",
-          "p": 429.99,
-          "c": 499.99,
-          "x": 429.99,
-          "a": true
-        },
-        {
-          "t": "39",
-          "p": 429.99,
-          "c": 499.99,
-          "x": 429.99,
-          "a": true
-        },
-        {
-          "t": "40",
-          "p": 429.99,
-          "c": 499.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "41",
-          "p": 429.99,
-          "c": 499.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "42",
-          "p": 429.99,
-          "c": 499.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "43",
-          "p": 429.99,
-          "c": 499.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "44",
-          "p": 429.99,
-          "c": 499.99,
-          "x": 429.99,
-          "a": true
-        }
-      ]
-    },
-    {
       "id": "1323588",
       "titulo": "Tênis New Balance 480 Low Unisex",
       "url": "https://www.newbalance.com.br/tenis-new-balance-480-low-unisex-1323588/p",
@@ -4319,7 +3985,7 @@
           "t": "40",
           "p": 399.99,
           "c": 499.99,
-          "x": null,
+          "x": 399.99,
           "a": false
         },
         {
@@ -4882,8 +4548,8 @@
           "t": "44",
           "p": 699.99,
           "c": 699.99,
-          "x": 699.99,
-          "a": true
+          "x": null,
+          "a": false
         }
       ]
     },
@@ -4927,7 +4593,7 @@
           "t": "38",
           "p": 1299.99,
           "c": 1299.99,
-          "x": 1299.99,
+          "x": null,
           "a": false
         },
         {
@@ -5355,8 +5021,8 @@
           "t": "39",
           "p": 799.99,
           "c": 999.99,
-          "x": null,
-          "a": false
+          "x": 799.99,
+          "a": true
         },
         {
           "t": "40",
@@ -6678,8 +6344,8 @@
           "t": "38",
           "p": 749.99,
           "c": 749.99,
-          "x": 749.99,
-          "a": true
+          "x": null,
+          "a": false
         },
         {
           "t": "39",
@@ -10827,7 +10493,7 @@
           "p": 499.99,
           "c": 499.99,
           "x": 499.99,
-          "a": false
+          "a": true
         },
         {
           "t": "35",
@@ -11359,8 +11025,8 @@
           "t": "43",
           "p": 429.99,
           "c": 499.99,
-          "x": 429.99,
-          "a": true
+          "x": null,
+          "a": false
         },
         {
           "t": "44",
@@ -11930,100 +11596,6 @@
           "t": "44",
           "p": 549.99,
           "c": 549.99,
-          "x": null,
-          "a": false
-        }
-      ]
-    },
-    {
-      "id": "1350115",
-      "titulo": "Tênis New Balance Bb80 Unissex",
-      "url": "https://www.newbalance.com.br/tenis-new-balance-bb80-unissex-1350115/p",
-      "ref": "BB80_U0806CY_1350115",
-      "tipo": "/Calçado/Tênis/ ",
-      "tags": [],
-      "publicado": "2026-02-01T00:00:00Z",
-      "imagens": [
-        "https://newbrasil.vteximg.com.br/arquivos/ids/234741/BB80_U0806CY.jpg?v=639252506911630000",
-        "https://newbrasil.vteximg.com.br/arquivos/ids/234742/BB80_U0806CY.jpg?v=639252506953830000",
-        "https://newbrasil.vteximg.com.br/arquivos/ids/234743/BB80_U0806CY.jpg?v=639252506985370000",
-        "https://newbrasil.vteximg.com.br/arquivos/ids/234744/BB80_U0806CY.jpg?v=639252507027400000"
-      ],
-      "variantes": [
-        {
-          "t": "34",
-          "p": 399.99,
-          "c": 399.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "35",
-          "p": 399.99,
-          "c": 399.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "36",
-          "p": 399.99,
-          "c": 399.99,
-          "x": 399.99,
-          "a": true
-        },
-        {
-          "t": "37",
-          "p": 399.99,
-          "c": 399.99,
-          "x": 399.99,
-          "a": true
-        },
-        {
-          "t": "38",
-          "p": 399.99,
-          "c": 399.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "39",
-          "p": 399.99,
-          "c": 399.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "40",
-          "p": 399.99,
-          "c": 399.99,
-          "x": 399.99,
-          "a": true
-        },
-        {
-          "t": "41",
-          "p": 399.99,
-          "c": 399.99,
-          "x": 399.99,
-          "a": true
-        },
-        {
-          "t": "42",
-          "p": 399.99,
-          "c": 399.99,
-          "x": 399.99,
-          "a": true
-        },
-        {
-          "t": "43",
-          "p": 399.99,
-          "c": 399.99,
-          "x": 399.99,
-          "a": true
-        },
-        {
-          "t": "44",
-          "p": 399.99,
-          "c": 399.99,
           "x": null,
           "a": false
         }
@@ -13387,7 +12959,7 @@
           "p": 799.99,
           "c": 799.99,
           "x": 799.99,
-          "a": false
+          "a": true
         },
         {
           "t": "40",
@@ -13737,6 +13309,58 @@
           "p": 259.99,
           "c": 369.99,
           "x": 259.99,
+          "a": true
+        }
+      ]
+    },
+    {
+      "id": "1355715",
+      "titulo": "Casaco Essentials (Sem Felpa) Masculino",
+      "url": "https://www.newbalance.com.br/casaco-essentials--sem-felpa--masculino-1355715/p",
+      "ref": "MT41510B_AAV_1355715",
+      "tipo": "/Confecção/Casaco/ ",
+      "tags": [],
+      "publicado": "2026-03-01T00:00:00Z",
+      "imagens": [
+        "https://newbrasil.vteximg.com.br/arquivos/ids/215609/MT41510B_AAV.jpg?v=639148159009800000",
+        "https://newbrasil.vteximg.com.br/arquivos/ids/215610/MT41510B_AAV.jpg?v=639148159051000000",
+        "https://newbrasil.vteximg.com.br/arquivos/ids/215611/MT41510B_AAV.jpg?v=639148159090500000",
+        "https://newbrasil.vteximg.com.br/arquivos/ids/215612/MT41510B_AAV.jpg?v=639148159132600000"
+      ],
+      "variantes": [
+        {
+          "t": "2GG",
+          "p": 199.99,
+          "c": 329.99,
+          "x": 199.99,
+          "a": true
+        },
+        {
+          "t": "G",
+          "p": 199.99,
+          "c": 329.99,
+          "x": 199.99,
+          "a": true
+        },
+        {
+          "t": "GG",
+          "p": 199.99,
+          "c": 329.99,
+          "x": 199.99,
+          "a": true
+        },
+        {
+          "t": "M",
+          "p": 199.99,
+          "c": 329.99,
+          "x": 199.99,
+          "a": true
+        },
+        {
+          "t": "P",
+          "p": 199.99,
+          "c": 329.99,
+          "x": 199.99,
           "a": true
         }
       ]
@@ -14513,6 +14137,58 @@
           "p": 99.99,
           "c": 129.99,
           "x": 99.99,
+          "a": true
+        }
+      ]
+    },
+    {
+      "id": "1356251",
+      "titulo": "Camiseta Athletics Logo Masculina",
+      "url": "https://www.newbalance.com.br/camiseta-athletics-logo-masculina-1356251/p",
+      "ref": "MT51500_BK_1356251",
+      "tipo": "/Confecção/Camiseta/ ",
+      "tags": [],
+      "publicado": "2026-01-01T00:00:00Z",
+      "imagens": [
+        "https://newbrasil.vteximg.com.br/arquivos/ids/226114/MT51500_BK.jpg?v=639205122245100000",
+        "https://newbrasil.vteximg.com.br/arquivos/ids/226115/MT51500_BK.jpg?v=639205122286770000",
+        "https://newbrasil.vteximg.com.br/arquivos/ids/226116/MT51500_BK.jpg?v=639205122317470000",
+        "https://newbrasil.vteximg.com.br/arquivos/ids/226117/MT51500_BK.jpg?v=639205122405930000"
+      ],
+      "variantes": [
+        {
+          "t": "2GG",
+          "p": 189.99,
+          "c": 189.99,
+          "x": 189.99,
+          "a": true
+        },
+        {
+          "t": "G",
+          "p": 189.99,
+          "c": 189.99,
+          "x": 189.99,
+          "a": true
+        },
+        {
+          "t": "GG",
+          "p": 189.99,
+          "c": 189.99,
+          "x": 189.99,
+          "a": true
+        },
+        {
+          "t": "M",
+          "p": 189.99,
+          "c": 189.99,
+          "x": 189.99,
+          "a": true
+        },
+        {
+          "t": "P",
+          "p": 189.99,
+          "c": 189.99,
+          "x": 189.99,
           "a": true
         }
       ]
@@ -15494,7 +15170,7 @@
           "p": 749.99,
           "c": 749.99,
           "x": 749.99,
-          "a": true
+          "a": false
         },
         {
           "t": "39",
@@ -16381,6 +16057,129 @@
       ]
     },
     {
+      "id": "1362050",
+      "titulo": "Casaco Viagem Spfc 2026 Masculino",
+      "url": "https://www.newbalance.com.br/casaco-viagem-spfc-2026-masculino-1362050/p",
+      "ref": "MT831846_OFF_1362050",
+      "tipo": "/Confecção/Casaco/ ",
+      "tags": [],
+      "publicado": "2026-01-01T00:00:00Z",
+      "imagens": [
+        "https://newbrasil.vteximg.com.br/arquivos/ids/219011/MT831846_OFF.jpg?v=639166947698800000",
+        "https://newbrasil.vteximg.com.br/arquivos/ids/219012/MT831846_OFF.jpg?v=639166947729530000",
+        "https://newbrasil.vteximg.com.br/arquivos/ids/219013/MT831846_OFF.jpg?v=639166947771870000"
+      ],
+      "variantes": [
+        {
+          "t": "2GG",
+          "p": 189.99,
+          "c": 399.99,
+          "x": 189.99,
+          "a": true
+        },
+        {
+          "t": "3GG",
+          "p": 189.99,
+          "c": 399.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "G",
+          "p": 189.99,
+          "c": 399.99,
+          "x": 189.99,
+          "a": true
+        },
+        {
+          "t": "GG",
+          "p": 189.99,
+          "c": 399.99,
+          "x": 189.99,
+          "a": true
+        },
+        {
+          "t": "M",
+          "p": 189.99,
+          "c": 399.99,
+          "x": 189.99,
+          "a": true
+        },
+        {
+          "t": "P",
+          "p": 189.99,
+          "c": 399.99,
+          "x": 189.99,
+          "a": true
+        },
+        {
+          "t": "PP",
+          "p": 189.99,
+          "c": 399.99,
+          "x": null,
+          "a": false
+        }
+      ]
+    },
+    {
+      "id": "1363744",
+      "titulo": "Calção Treino Spfc 2026 Masculino",
+      "url": "https://www.newbalance.com.br/calcao-treino-spfc-2026-masculino-1363744/p",
+      "ref": "MS831814_BKG_1363744",
+      "tipo": "/Confecção/Calção/ ",
+      "tags": [],
+      "publicado": "2026-01-01T00:00:00Z",
+      "imagens": [
+        "https://newbrasil.vteximg.com.br/arquivos/ids/219429/MS831814_BKG.jpg?v=639173261793670000",
+        "https://newbrasil.vteximg.com.br/arquivos/ids/219430/MS831814_BKG.jpg?v=639173261834970000",
+        "https://newbrasil.vteximg.com.br/arquivos/ids/219431/MS831814_BKG.jpg?v=639173261874570000"
+      ],
+      "variantes": [
+        {
+          "t": "2GG",
+          "p": 119.99,
+          "c": 199.99,
+          "x": 119.99,
+          "a": true
+        },
+        {
+          "t": "3GG",
+          "p": 119.99,
+          "c": 199.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "G",
+          "p": 119.99,
+          "c": 199.99,
+          "x": 119.99,
+          "a": true
+        },
+        {
+          "t": "GG",
+          "p": 119.99,
+          "c": 199.99,
+          "x": 119.99,
+          "a": true
+        },
+        {
+          "t": "M",
+          "p": 119.99,
+          "c": 199.99,
+          "x": 119.99,
+          "a": true
+        },
+        {
+          "t": "P",
+          "p": 119.99,
+          "c": 199.99,
+          "x": 119.99,
+          "a": true
+        }
+      ]
+    },
+    {
       "id": "1364142",
       "titulo": "Jaqueta Pré Jogo Spfc 2026 Masculina",
       "url": "https://www.newbalance.com.br/jaqueta-pre-jogo-spfc-2026-masculina-1364142/p",
@@ -16566,8 +16365,8 @@
           "t": "35",
           "p": 749.99,
           "c": 749.99,
-          "x": 749.99,
-          "a": true
+          "x": null,
+          "a": false
         },
         {
           "t": "36",
@@ -16892,8 +16691,8 @@
           "t": "G",
           "p": 149.99,
           "c": 249.99,
-          "x": 149.99,
-          "a": true
+          "x": null,
+          "a": false
         },
         {
           "t": "GG",
@@ -18858,100 +18657,6 @@
       ]
     },
     {
-      "id": "1393369",
-      "titulo": "Tênis New Balance 471 Unisex",
-      "url": "https://www.newbalance.com.br/tenis-new-balance-471-unisex-1393369/p",
-      "ref": "U471V1_U4716IU_1393369",
-      "tipo": "/Calçado/Tênis/ ",
-      "tags": [],
-      "publicado": "2026-07-01T00:00:00Z",
-      "imagens": [
-        "https://newbrasil.vteximg.com.br/arquivos/ids/222093/U471V1_U4716IU.jpg?v=639282759167800000",
-        "https://newbrasil.vteximg.com.br/arquivos/ids/222094/U471V1_U4716IU.jpg?v=639282759167800000",
-        "https://newbrasil.vteximg.com.br/arquivos/ids/222095/U471V1_U4716IU.jpg?v=639282759167800000",
-        "https://newbrasil.vteximg.com.br/arquivos/ids/222096/U471V1_U4716IU.jpg?v=639282759167800000"
-      ],
-      "variantes": [
-        {
-          "t": "34",
-          "p": 499.99,
-          "c": 499.99,
-          "x": 499.99,
-          "a": false
-        },
-        {
-          "t": "35",
-          "p": 499.99,
-          "c": 499.99,
-          "x": 499.99,
-          "a": true
-        },
-        {
-          "t": "36",
-          "p": 499.99,
-          "c": 499.99,
-          "x": 499.99,
-          "a": true
-        },
-        {
-          "t": "37",
-          "p": 499.99,
-          "c": 499.99,
-          "x": 499.99,
-          "a": true
-        },
-        {
-          "t": "38",
-          "p": 499.99,
-          "c": 499.99,
-          "x": 499.99,
-          "a": true
-        },
-        {
-          "t": "39",
-          "p": 499.99,
-          "c": 499.99,
-          "x": 499.99,
-          "a": true
-        },
-        {
-          "t": "40",
-          "p": 499.99,
-          "c": 499.99,
-          "x": 499.99,
-          "a": true
-        },
-        {
-          "t": "41",
-          "p": 499.99,
-          "c": 499.99,
-          "x": 499.99,
-          "a": true
-        },
-        {
-          "t": "42",
-          "p": 499.99,
-          "c": 499.99,
-          "x": 499.99,
-          "a": true
-        },
-        {
-          "t": "43",
-          "p": 499.99,
-          "c": 499.99,
-          "x": 499.99,
-          "a": true
-        },
-        {
-          "t": "44",
-          "p": 499.99,
-          "c": 499.99,
-          "x": 499.99,
-          "a": true
-        }
-      ]
-    },
-    {
       "id": "1393379",
       "titulo": "Tênis New Balance 471 Unisex",
       "url": "https://www.newbalance.com.br/tenis-new-balance-471-unisex-1393379/p",
@@ -19223,100 +18928,6 @@
           "c": 499.99,
           "x": 499.99,
           "a": true
-        },
-        {
-          "t": "44",
-          "p": 499.99,
-          "c": 499.99,
-          "x": 499.99,
-          "a": true
-        }
-      ]
-    },
-    {
-      "id": "1393396",
-      "titulo": "Tênis New Balance 471 Unisex",
-      "url": "https://www.newbalance.com.br/tenis-new-balance-471-unisex-1393396/p",
-      "ref": "U471V1_U4712AW_1393396",
-      "tipo": "/Calçado/Tênis/ ",
-      "tags": [],
-      "publicado": "2026-08-01T00:00:00Z",
-      "imagens": [
-        "https://newbrasil.vteximg.com.br/arquivos/ids/228112/U471V1_U4712AW.jpg?v=639282758132130000",
-        "https://newbrasil.vteximg.com.br/arquivos/ids/228113/U471V1_U4712AW.jpg?v=639282758132130000",
-        "https://newbrasil.vteximg.com.br/arquivos/ids/228114/U471V1_U4712AW.jpg?v=639282758132130000",
-        "https://newbrasil.vteximg.com.br/arquivos/ids/228115/U471V1_U4712AW.jpg?v=639282758132130000"
-      ],
-      "variantes": [
-        {
-          "t": "34",
-          "p": 499.99,
-          "c": 499.99,
-          "x": 499.99,
-          "a": true
-        },
-        {
-          "t": "35",
-          "p": 499.99,
-          "c": 499.99,
-          "x": 499.99,
-          "a": true
-        },
-        {
-          "t": "36",
-          "p": 499.99,
-          "c": 499.99,
-          "x": 499.99,
-          "a": true
-        },
-        {
-          "t": "37",
-          "p": 499.99,
-          "c": 499.99,
-          "x": 499.99,
-          "a": true
-        },
-        {
-          "t": "38",
-          "p": 499.99,
-          "c": 499.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "39",
-          "p": 499.99,
-          "c": 499.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "40",
-          "p": 499.99,
-          "c": 499.99,
-          "x": 499.99,
-          "a": true
-        },
-        {
-          "t": "41",
-          "p": 499.99,
-          "c": 499.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "42",
-          "p": 499.99,
-          "c": 499.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "43",
-          "p": 499.99,
-          "c": 499.99,
-          "x": null,
-          "a": false
         },
         {
           "t": "44",
@@ -19955,8 +19566,8 @@
           "t": "39",
           "p": 429.99,
           "c": 499.99,
-          "x": 429.99,
-          "a": true
+          "x": null,
+          "a": false
         },
         {
           "t": "40",
@@ -21494,8 +21105,8 @@
           "t": "47",
           "p": 799.99,
           "c": 999.99,
-          "x": 799.99,
-          "a": true
+          "x": null,
+          "a": false
         },
         {
           "t": "48",
@@ -22513,22 +22124,22 @@
           "t": "46",
           "p": 899.99,
           "c": 1099.99,
-          "x": null,
-          "a": false
+          "x": 899.99,
+          "a": true
         },
         {
           "t": "47",
           "p": 899.99,
           "c": 1099.99,
-          "x": null,
-          "a": false
+          "x": 899.99,
+          "a": true
         },
         {
           "t": "48",
           "p": 899.99,
           "c": 1099.99,
-          "x": null,
-          "a": false
+          "x": 899.99,
+          "a": true
         }
       ]
     },
@@ -24150,8 +23761,8 @@
           "t": "47",
           "p": 1199.99,
           "c": 1199.99,
-          "x": 1199.99,
-          "a": true
+          "x": null,
+          "a": false
         },
         {
           "t": "48",
@@ -24728,100 +24339,6 @@
           "p": 799.99,
           "c": 799.99,
           "x": 799.99,
-          "a": true
-        }
-      ]
-    },
-    {
-      "id": "1395510",
-      "titulo": "Tênis New Balance 1000 Unissex",
-      "url": "https://www.newbalance.com.br/tenis-new-balance-1000-unissex-1395510/p",
-      "ref": "U1000_U10003DC_1395510",
-      "tipo": "/Calçado/Tênis/ ",
-      "tags": [],
-      "publicado": "2026-07-01T00:00:00Z",
-      "imagens": [
-        "https://newbrasil.vteximg.com.br/arquivos/ids/236257/U1000_U10003DC.jpg?v=639282866474670000",
-        "https://newbrasil.vteximg.com.br/arquivos/ids/236258/U1000_U10003DC.jpg?v=639282866474670000",
-        "https://newbrasil.vteximg.com.br/arquivos/ids/236259/U1000_U10003DC.jpg?v=639282866474830000",
-        "https://newbrasil.vteximg.com.br/arquivos/ids/236260/U1000_U10003DC.jpg?v=639282866474830000"
-      ],
-      "variantes": [
-        {
-          "t": "34",
-          "p": 999.99,
-          "c": 999.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "35",
-          "p": 999.99,
-          "c": 999.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "36",
-          "p": 999.99,
-          "c": 999.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "37",
-          "p": 999.99,
-          "c": 999.99,
-          "x": 999.99,
-          "a": true
-        },
-        {
-          "t": "38",
-          "p": 999.99,
-          "c": 999.99,
-          "x": 999.99,
-          "a": true
-        },
-        {
-          "t": "39",
-          "p": 999.99,
-          "c": 999.99,
-          "x": 999.99,
-          "a": true
-        },
-        {
-          "t": "40",
-          "p": 999.99,
-          "c": 999.99,
-          "x": 999.99,
-          "a": true
-        },
-        {
-          "t": "41",
-          "p": 999.99,
-          "c": 999.99,
-          "x": 999.99,
-          "a": true
-        },
-        {
-          "t": "42",
-          "p": 999.99,
-          "c": 999.99,
-          "x": 999.99,
-          "a": true
-        },
-        {
-          "t": "43",
-          "p": 999.99,
-          "c": 999.99,
-          "x": 999.99,
-          "a": true
-        },
-        {
-          "t": "44",
-          "p": 999.99,
-          "c": 999.99,
-          "x": 999.99,
           "a": true
         }
       ]
@@ -26005,100 +25522,6 @@
       ]
     },
     {
-      "id": "1395905",
-      "titulo": "Tênis New Balance 2010 Unisex",
-      "url": "https://www.newbalance.com.br/tenis-new-balance-2010-unisex-1395905/p",
-      "ref": "U2010_U20106OK_1395905",
-      "tipo": "/Calçado/Tênis/ ",
-      "tags": [],
-      "publicado": "2026-07-01T00:00:00Z",
-      "imagens": [
-        "https://newbrasil.vteximg.com.br/arquivos/ids/224577/U2010_U20106OK.jpg?v=639204207876800000",
-        "https://newbrasil.vteximg.com.br/arquivos/ids/224578/U2010_U20106OK.jpg?v=639204207876800000",
-        "https://newbrasil.vteximg.com.br/arquivos/ids/224579/U2010_U20106OK.jpg?v=639204207876800000",
-        "https://newbrasil.vteximg.com.br/arquivos/ids/224580/U2010_U20106OK.jpg?v=639204207876970000"
-      ],
-      "variantes": [
-        {
-          "t": "34",
-          "p": 999.99,
-          "c": 999.99,
-          "x": 999.99,
-          "a": true
-        },
-        {
-          "t": "35",
-          "p": 999.99,
-          "c": 999.99,
-          "x": 999.99,
-          "a": true
-        },
-        {
-          "t": "36",
-          "p": 999.99,
-          "c": 999.99,
-          "x": 999.99,
-          "a": true
-        },
-        {
-          "t": "37",
-          "p": 999.99,
-          "c": 999.99,
-          "x": 999.99,
-          "a": true
-        },
-        {
-          "t": "38",
-          "p": 999.99,
-          "c": 999.99,
-          "x": 999.99,
-          "a": true
-        },
-        {
-          "t": "39",
-          "p": 999.99,
-          "c": 999.99,
-          "x": 999.99,
-          "a": true
-        },
-        {
-          "t": "40",
-          "p": 999.99,
-          "c": 999.99,
-          "x": 999.99,
-          "a": true
-        },
-        {
-          "t": "41",
-          "p": 999.99,
-          "c": 999.99,
-          "x": 999.99,
-          "a": true
-        },
-        {
-          "t": "42",
-          "p": 999.99,
-          "c": 999.99,
-          "x": 999.99,
-          "a": true
-        },
-        {
-          "t": "43",
-          "p": 999.99,
-          "c": 999.99,
-          "x": 999.99,
-          "a": true
-        },
-        {
-          "t": "44",
-          "p": 999.99,
-          "c": 999.99,
-          "x": 999.99,
-          "a": true
-        }
-      ]
-    },
-    {
       "id": "1395938",
       "titulo": "Tênis New Balance 2010 Unisex",
       "url": "https://www.newbalance.com.br/tenis-new-balance-2010-unisex-1395938/p",
@@ -26693,192 +26116,6 @@
         },
         {
           "t": "39",
-          "p": 799.99,
-          "c": 799.99,
-          "x": 799.99,
-          "a": true
-        },
-        {
-          "t": "41",
-          "p": 799.99,
-          "c": 799.99,
-          "x": 799.99,
-          "a": true
-        },
-        {
-          "t": "42",
-          "p": 799.99,
-          "c": 799.99,
-          "x": 799.99,
-          "a": true
-        },
-        {
-          "t": "43",
-          "p": 799.99,
-          "c": 799.99,
-          "x": 799.99,
-          "a": true
-        },
-        {
-          "t": "44",
-          "p": 799.99,
-          "c": 799.99,
-          "x": 799.99,
-          "a": true
-        }
-      ]
-    },
-    {
-      "id": "1396086",
-      "titulo": "Tênis New Balance 204l Unissex",
-      "url": "https://www.newbalance.com.br/tenis-new-balance-204l-unissex-1396086/p",
-      "ref": "U204L_U204L1MR_1396086",
-      "tipo": "/Calçado/Tênis/ ",
-      "tags": [],
-      "publicado": "2026-10-01T00:00:00Z",
-      "imagens": [
-        "https://newbrasil.vteximg.com.br/arquivos/ids/240729/U204L_U204L1MR.jpg?v=639307133815130000",
-        "https://newbrasil.vteximg.com.br/arquivos/ids/240730/U204L_U204L1MR.jpg?v=639307133842330000"
-      ],
-      "variantes": [
-        {
-          "t": "34",
-          "p": 799.99,
-          "c": 799.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "35",
-          "p": 799.99,
-          "c": 799.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "36",
-          "p": 799.99,
-          "c": 799.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "37",
-          "p": 799.99,
-          "c": 799.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "38",
-          "p": 799.99,
-          "c": 799.99,
-          "x": 799.99,
-          "a": true
-        },
-        {
-          "t": "39",
-          "p": 799.99,
-          "c": 799.99,
-          "x": 799.99,
-          "a": true
-        },
-        {
-          "t": "40",
-          "p": 799.99,
-          "c": 799.99,
-          "x": 799.99,
-          "a": true
-        },
-        {
-          "t": "41",
-          "p": 799.99,
-          "c": 799.99,
-          "x": 799.99,
-          "a": true
-        },
-        {
-          "t": "42",
-          "p": 799.99,
-          "c": 799.99,
-          "x": 799.99,
-          "a": true
-        },
-        {
-          "t": "43",
-          "p": 799.99,
-          "c": 799.99,
-          "x": 799.99,
-          "a": true
-        },
-        {
-          "t": "44",
-          "p": 799.99,
-          "c": 799.99,
-          "x": 799.99,
-          "a": true
-        }
-      ]
-    },
-    {
-      "id": "1396088",
-      "titulo": "Tênis New Balance 204l Unissex",
-      "url": "https://www.newbalance.com.br/tenis-new-balance-204l-unissex-1396088/p",
-      "ref": "U204L_U204L8HR_1396088",
-      "tipo": "/Calçado/Tênis/ ",
-      "tags": [],
-      "publicado": "2026-10-01T00:00:00Z",
-      "imagens": [
-        "https://newbrasil.vteximg.com.br/arquivos/ids/238025/U204L_U204L8HR.jpg?v=639295725398130000",
-        "https://newbrasil.vteximg.com.br/arquivos/ids/238026/U204L_U204L8HR.jpg?v=639295725398300000",
-        "https://newbrasil.vteximg.com.br/arquivos/ids/238027/U204L_U204L8HR.jpg?v=639295725398300000",
-        "https://newbrasil.vteximg.com.br/arquivos/ids/238028/U204L_U204L8HR.jpg?v=639295725398300000"
-      ],
-      "variantes": [
-        {
-          "t": "34",
-          "p": 799.99,
-          "c": 799.99,
-          "x": 799.99,
-          "a": true
-        },
-        {
-          "t": "35",
-          "p": 799.99,
-          "c": 799.99,
-          "x": 799.99,
-          "a": true
-        },
-        {
-          "t": "36",
-          "p": 799.99,
-          "c": 799.99,
-          "x": 799.99,
-          "a": true
-        },
-        {
-          "t": "37",
-          "p": 799.99,
-          "c": 799.99,
-          "x": 799.99,
-          "a": true
-        },
-        {
-          "t": "38",
-          "p": 799.99,
-          "c": 799.99,
-          "x": 799.99,
-          "a": true
-        },
-        {
-          "t": "39",
-          "p": 799.99,
-          "c": 799.99,
-          "x": 799.99,
-          "a": true
-        },
-        {
-          "t": "40",
           "p": 799.99,
           "c": 799.99,
           "x": 799.99,
@@ -27552,100 +26789,6 @@
       ]
     },
     {
-      "id": "1396256",
-      "titulo": "Tênis New Balance 5030 Unissex",
-      "url": "https://www.newbalance.com.br/tenis-new-balance-5030-unissex-1396256/p",
-      "ref": "U5030_U50305E4_1396256",
-      "tipo": "/Calçado/Tênis/ ",
-      "tags": [],
-      "publicado": "2026-08-01T00:00:00Z",
-      "imagens": [
-        "https://newbrasil.vteximg.com.br/arquivos/ids/236263/U5030_U50305E4.jpg?v=639275151547100000",
-        "https://newbrasil.vteximg.com.br/arquivos/ids/236264/U5030_U50305E4.jpg?v=639275151590170000",
-        "https://newbrasil.vteximg.com.br/arquivos/ids/236265/U5030_U50305E4.jpg?v=639275151634500000",
-        "https://newbrasil.vteximg.com.br/arquivos/ids/236266/U5030_U50305E4.jpg?v=639275151660300000"
-      ],
-      "variantes": [
-        {
-          "t": "34",
-          "p": 849.99,
-          "c": 849.99,
-          "x": 849.99,
-          "a": true
-        },
-        {
-          "t": "35",
-          "p": 849.99,
-          "c": 849.99,
-          "x": 849.99,
-          "a": true
-        },
-        {
-          "t": "36",
-          "p": 849.99,
-          "c": 849.99,
-          "x": 849.99,
-          "a": true
-        },
-        {
-          "t": "37",
-          "p": 849.99,
-          "c": 849.99,
-          "x": 849.99,
-          "a": true
-        },
-        {
-          "t": "38",
-          "p": 849.99,
-          "c": 849.99,
-          "x": 849.99,
-          "a": true
-        },
-        {
-          "t": "39",
-          "p": 849.99,
-          "c": 849.99,
-          "x": 849.99,
-          "a": true
-        },
-        {
-          "t": "40",
-          "p": 849.99,
-          "c": 849.99,
-          "x": 849.99,
-          "a": true
-        },
-        {
-          "t": "41",
-          "p": 849.99,
-          "c": 849.99,
-          "x": 849.99,
-          "a": true
-        },
-        {
-          "t": "42",
-          "p": 849.99,
-          "c": 849.99,
-          "x": 849.99,
-          "a": true
-        },
-        {
-          "t": "43",
-          "p": 849.99,
-          "c": 849.99,
-          "x": 849.99,
-          "a": true
-        },
-        {
-          "t": "44",
-          "p": 849.99,
-          "c": 849.99,
-          "x": 849.99,
-          "a": true
-        }
-      ]
-    },
-    {
       "id": "1396275",
       "titulo": "Tênis New Balance Gator Unissex",
       "url": "https://www.newbalance.com.br/tenis-new-balance-gator-unissex-1396275/p",
@@ -28208,97 +27351,6 @@
       ]
     },
     {
-      "id": "1396306",
-      "titulo": "Tênis New Balance 750 Unissex",
-      "url": "https://www.newbalance.com.br/tenis-new-balance-750-unissex-1396306/p",
-      "ref": "U750_U750550_1396306",
-      "tipo": "/Calçado/Tênis/ ",
-      "tags": [],
-      "publicado": "2026-07-01T00:00:00Z",
-      "imagens": [
-        "https://newbrasil.vteximg.com.br/arquivos/ids/240695/U750_U750550.jpg?v=639306985047300000"
-      ],
-      "variantes": [
-        {
-          "t": "34",
-          "p": 749.99,
-          "c": 749.99,
-          "x": 749.99,
-          "a": true
-        },
-        {
-          "t": "35",
-          "p": 749.99,
-          "c": 749.99,
-          "x": 749.99,
-          "a": true
-        },
-        {
-          "t": "36",
-          "p": 749.99,
-          "c": 749.99,
-          "x": 749.99,
-          "a": true
-        },
-        {
-          "t": "37",
-          "p": 749.99,
-          "c": 749.99,
-          "x": 749.99,
-          "a": true
-        },
-        {
-          "t": "38",
-          "p": 749.99,
-          "c": 749.99,
-          "x": 749.99,
-          "a": true
-        },
-        {
-          "t": "39",
-          "p": 749.99,
-          "c": 749.99,
-          "x": 749.99,
-          "a": true
-        },
-        {
-          "t": "40",
-          "p": 749.99,
-          "c": 749.99,
-          "x": 749.99,
-          "a": true
-        },
-        {
-          "t": "41",
-          "p": 749.99,
-          "c": 749.99,
-          "x": 749.99,
-          "a": true
-        },
-        {
-          "t": "42",
-          "p": 749.99,
-          "c": 749.99,
-          "x": 749.99,
-          "a": true
-        },
-        {
-          "t": "43",
-          "p": 749.99,
-          "c": 749.99,
-          "x": 749.99,
-          "a": true
-        },
-        {
-          "t": "44",
-          "p": 749.99,
-          "c": 749.99,
-          "x": 749.99,
-          "a": true
-        }
-      ]
-    },
-    {
       "id": "1396310",
       "titulo": "Tênis New Balance 750 Unissex",
       "url": "https://www.newbalance.com.br/tenis-new-balance-750-unissex-1396310/p",
@@ -28505,8 +27557,8 @@
           "t": "37",
           "p": 749.99,
           "c": 749.99,
-          "x": null,
-          "a": false
+          "x": 749.99,
+          "a": true
         },
         {
           "t": "38",
@@ -28907,159 +27959,6 @@
           "p": 899.99,
           "c": 899.99,
           "x": 899.99,
-          "a": true
-        }
-      ]
-    },
-    {
-      "id": "1396365",
-      "titulo": "Tênis New Balance 880r Unissex",
-      "url": "https://www.newbalance.com.br/tenis-new-balance-880r-unissex-1396365/p",
-      "ref": "U880R_U880R3PC_1396365",
-      "tipo": "/Calçado/Tênis/ ",
-      "tags": [],
-      "publicado": "2026-09-01T00:00:00Z",
-      "imagens": [
-        "https://newbrasil.vteximg.com.br/arquivos/ids/235692/U880R_U880R3PC.jpg?v=639282856165230000",
-        "https://newbrasil.vteximg.com.br/arquivos/ids/235693/U880R_U880R3PC.jpg?v=639282856165230000",
-        "https://newbrasil.vteximg.com.br/arquivos/ids/235694/U880R_U880R3PC.jpg?v=639282856165230000",
-        "https://newbrasil.vteximg.com.br/arquivos/ids/235695/U880R_U880R3PC.jpg?v=639282856165400000"
-      ],
-      "variantes": [
-        {
-          "t": "34",
-          "p": 899.99,
-          "c": 899.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "35",
-          "p": 899.99,
-          "c": 899.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "36",
-          "p": 899.99,
-          "c": 899.99,
-          "x": 899.99,
-          "a": true
-        },
-        {
-          "t": "37",
-          "p": 899.99,
-          "c": 899.99,
-          "x": 899.99,
-          "a": true
-        },
-        {
-          "t": "38",
-          "p": 899.99,
-          "c": 899.99,
-          "x": 899.99,
-          "a": true
-        },
-        {
-          "t": "39",
-          "p": 899.99,
-          "c": 899.99,
-          "x": 899.99,
-          "a": true
-        },
-        {
-          "t": "40",
-          "p": 899.99,
-          "c": 899.99,
-          "x": 899.99,
-          "a": true
-        },
-        {
-          "t": "41",
-          "p": 899.99,
-          "c": 899.99,
-          "x": 899.99,
-          "a": true
-        },
-        {
-          "t": "42",
-          "p": 899.99,
-          "c": 899.99,
-          "x": 899.99,
-          "a": true
-        },
-        {
-          "t": "43",
-          "p": 899.99,
-          "c": 899.99,
-          "x": 899.99,
-          "a": true
-        },
-        {
-          "t": "44",
-          "p": 899.99,
-          "c": 899.99,
-          "x": 899.99,
-          "a": true
-        }
-      ]
-    },
-    {
-      "id": "1396366",
-      "titulo": "Tênis New Balance 603 Unissex",
-      "url": "https://www.newbalance.com.br/tenis-new-balance-603-unissex-1396366/p",
-      "ref": "U603_M6033WJ_1396366",
-      "tipo": "/Calçado/Tênis/ ",
-      "tags": [],
-      "publicado": "2026-08-01T00:00:00Z",
-      "imagens": [
-        "https://newbrasil.vteximg.com.br/arquivos/ids/231983/U603_M6033WJ.jpg?v=639240674183830000",
-        "https://newbrasil.vteximg.com.br/arquivos/ids/231984/U603_M6033WJ.jpg?v=639240674231230000",
-        "https://newbrasil.vteximg.com.br/arquivos/ids/231985/U603_M6033WJ.jpg?v=639240674267030000",
-        "https://newbrasil.vteximg.com.br/arquivos/ids/231986/U603_M6033WJ.jpg?v=639240674316400000"
-      ],
-      "variantes": [
-        {
-          "t": "38",
-          "p": 749.99,
-          "c": 749.99,
-          "x": 749.99,
-          "a": true
-        },
-        {
-          "t": "39",
-          "p": 749.99,
-          "c": 749.99,
-          "x": 749.99,
-          "a": true
-        },
-        {
-          "t": "40",
-          "p": 749.99,
-          "c": 749.99,
-          "x": 749.99,
-          "a": true
-        },
-        {
-          "t": "41",
-          "p": 749.99,
-          "c": 749.99,
-          "x": 749.99,
-          "a": true
-        },
-        {
-          "t": "42",
-          "p": 749.99,
-          "c": 749.99,
-          "x": 749.99,
-          "a": true
-        },
-        {
-          "t": "43",
-          "p": 749.99,
-          "c": 749.99,
-          "x": 749.99,
           "a": true
         }
       ]
@@ -29560,7 +28459,7 @@
           "t": "36",
           "p": 1299.99,
           "c": 1299.99,
-          "x": 1299.99,
+          "x": null,
           "a": false
         },
         {
@@ -30166,8 +29065,8 @@
           "t": "39",
           "p": 1299.99,
           "c": 1299.99,
-          "x": 1299.99,
-          "a": true
+          "x": null,
+          "a": false
         },
         {
           "t": "40",
@@ -30503,6 +29402,58 @@
           "p": 289.99,
           "c": 449.99,
           "x": 289.99,
+          "a": true
+        }
+      ]
+    },
+    {
+      "id": "1400311",
+      "titulo": "Shorts Sport Legacy 5\" Masculino",
+      "url": "https://www.newbalance.com.br/shorts-sport-legacy-5--masculino-1400311/p",
+      "ref": "MB6176MR_AA9_1400311",
+      "tipo": "/Confecção/Shorts/ ",
+      "tags": [],
+      "publicado": "2026-07-01T00:00:00Z",
+      "imagens": [
+        "https://newbrasil.vteximg.com.br/arquivos/ids/240625/MB6176MR_AA9.jpg?v=639306300288730000",
+        "https://newbrasil.vteximg.com.br/arquivos/ids/240626/MB6176MR_AA9.jpg?v=639306300316700000",
+        "https://newbrasil.vteximg.com.br/arquivos/ids/240627/MB6176MR_AA9.jpg?v=639306300358230000",
+        "https://newbrasil.vteximg.com.br/arquivos/ids/240628/MB6176MR_AA9.jpg?v=639306300386570000"
+      ],
+      "variantes": [
+        {
+          "t": "2GG",
+          "p": 449.99,
+          "c": 449.99,
+          "x": 449.99,
+          "a": true
+        },
+        {
+          "t": "G",
+          "p": 449.99,
+          "c": 449.99,
+          "x": 449.99,
+          "a": true
+        },
+        {
+          "t": "GG",
+          "p": 449.99,
+          "c": 449.99,
+          "x": 449.99,
+          "a": true
+        },
+        {
+          "t": "M",
+          "p": 449.99,
+          "c": 449.99,
+          "x": 449.99,
+          "a": true
+        },
+        {
+          "t": "P",
+          "p": 449.99,
+          "c": 449.99,
+          "x": 449.99,
           "a": true
         }
       ]
@@ -31398,8 +30349,8 @@
           "t": "P",
           "p": 249.99,
           "c": 389.99,
-          "x": 249.99,
-          "a": true
+          "x": null,
+          "a": false
         },
         {
           "t": "PP",
@@ -31458,6 +30409,43 @@
           "p": 389.99,
           "c": 389.99,
           "x": 389.99,
+          "a": true
+        }
+      ]
+    },
+    {
+      "id": "1403481",
+      "titulo": "Camiseta Trackside Masculina",
+      "url": "https://www.newbalance.com.br/camiseta-trackside-masculina-1403481/p",
+      "ref": "MT6279IZB_WT_1403481",
+      "tipo": "/Confecção/Camiseta/ ",
+      "tags": [],
+      "publicado": "2026-07-01T00:00:00Z",
+      "imagens": [
+        "https://newbrasil.vteximg.com.br/arquivos/ids/237193/MT6279IZB_WT.jpg?v=639280082898600000",
+        "https://newbrasil.vteximg.com.br/arquivos/ids/237194/MT6279IZB_WT.jpg?v=639280082958270000",
+        "https://newbrasil.vteximg.com.br/arquivos/ids/237195/MT6279IZB_WT.jpg?v=639280083010270000"
+      ],
+      "variantes": [
+        {
+          "t": "2GG",
+          "p": 179.99,
+          "c": 179.99,
+          "x": 179.99,
+          "a": true
+        },
+        {
+          "t": "GG",
+          "p": 179.99,
+          "c": 179.99,
+          "x": 179.99,
+          "a": true
+        },
+        {
+          "t": "M",
+          "p": 179.99,
+          "c": 179.99,
+          "x": 179.99,
           "a": true
         }
       ]
@@ -31735,6 +30723,58 @@
         "https://newbrasil.vteximg.com.br/arquivos/ids/236189/MS41511B_NOG.jpg?v=639275120048930000",
         "https://newbrasil.vteximg.com.br/arquivos/ids/236190/MS41511B_NOG.jpg?v=639275120089200000",
         "https://newbrasil.vteximg.com.br/arquivos/ids/236191/MS41511B_NOG.jpg?v=639275120121930000"
+      ],
+      "variantes": [
+        {
+          "t": "2GG",
+          "p": 279.99,
+          "c": 279.99,
+          "x": 279.99,
+          "a": true
+        },
+        {
+          "t": "G",
+          "p": 279.99,
+          "c": 279.99,
+          "x": 279.99,
+          "a": true
+        },
+        {
+          "t": "GG",
+          "p": 279.99,
+          "c": 279.99,
+          "x": 279.99,
+          "a": true
+        },
+        {
+          "t": "M",
+          "p": 279.99,
+          "c": 279.99,
+          "x": 279.99,
+          "a": true
+        },
+        {
+          "t": "P",
+          "p": 279.99,
+          "c": 279.99,
+          "x": 279.99,
+          "a": true
+        }
+      ]
+    },
+    {
+      "id": "1403728",
+      "titulo": "Shorts Athletics Small Logo 5\" Masculino",
+      "url": "https://www.newbalance.com.br/shorts-athletics-small-logo-5--masculino-1403728/p",
+      "ref": "MS41511B_AGA_1403728",
+      "tipo": "/Confecção/Shorts/ ",
+      "tags": [],
+      "publicado": "2026-09-01T00:00:00Z",
+      "imagens": [
+        "https://newbrasil.vteximg.com.br/arquivos/ids/236350/MS41511B_AGA.jpg?v=639275945679970000",
+        "https://newbrasil.vteximg.com.br/arquivos/ids/236351/MS41511B_AGA.jpg?v=639275945707800000",
+        "https://newbrasil.vteximg.com.br/arquivos/ids/236352/MS41511B_AGA.jpg?v=639275945755230000",
+        "https://newbrasil.vteximg.com.br/arquivos/ids/236353/MS41511B_AGA.jpg?v=639275945796200000"
       ],
       "variantes": [
         {
@@ -32174,6 +31214,58 @@
       ]
     },
     {
+      "id": "1404525",
+      "titulo": "Shorts Sport Essentials 7\" Masculino",
+      "url": "https://www.newbalance.com.br/shorts-sport-essentials-7--masculino-1404525/p",
+      "ref": "MS41232BR_BK_1404525",
+      "tipo": "/Confecção/Shorts/ ",
+      "tags": [],
+      "publicado": "2026-07-01T00:00:00Z",
+      "imagens": [
+        "https://newbrasil.vteximg.com.br/arquivos/ids/233675/MS41232BR_BK.jpg?v=639246956647800000",
+        "https://newbrasil.vteximg.com.br/arquivos/ids/233676/MS41232BR_BK.jpg?v=639246956680630000",
+        "https://newbrasil.vteximg.com.br/arquivos/ids/233677/MS41232BR_BK.jpg?v=639246956712230000",
+        "https://newbrasil.vteximg.com.br/arquivos/ids/233678/MS41232BR_BK.jpg?v=639246956755100000"
+      ],
+      "variantes": [
+        {
+          "t": "2GG",
+          "p": 119.99,
+          "c": 189.99,
+          "x": 119.99,
+          "a": true
+        },
+        {
+          "t": "G",
+          "p": 119.99,
+          "c": 189.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "GG",
+          "p": 119.99,
+          "c": 189.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "M",
+          "p": 119.99,
+          "c": 189.99,
+          "x": 119.99,
+          "a": true
+        },
+        {
+          "t": "P",
+          "p": 119.99,
+          "c": 189.99,
+          "x": 119.99,
+          "a": true
+        }
+      ]
+    },
+    {
       "id": "1404526",
       "titulo": "Shorts Sport Essentials 7\" Masculino",
       "url": "https://www.newbalance.com.br/shorts-sport-essentials-7--masculino-1404526/p",
@@ -32323,100 +31415,6 @@
           "c": 229.99,
           "x": 229.99,
           "a": true
-        }
-      ]
-    },
-    {
-      "id": "1404563",
-      "titulo": "Tênis New Balance 983 Unissex",
-      "url": "https://www.newbalance.com.br/tenis-new-balance-983-unissex-1404563/p",
-      "ref": "U983_U9835HT_1404563",
-      "tipo": "/Calçado/Tênis/ ",
-      "tags": [],
-      "publicado": "2026-09-01T00:00:00Z",
-      "imagens": [
-        "https://newbrasil.vteximg.com.br/arquivos/ids/235770/U983_U9835HT.jpg?v=639264545165430000",
-        "https://newbrasil.vteximg.com.br/arquivos/ids/235771/U983_U9835HT.jpg?v=639264545165500000",
-        "https://newbrasil.vteximg.com.br/arquivos/ids/235772/U983_U9835HT.jpg?v=639264545165500000",
-        "https://newbrasil.vteximg.com.br/arquivos/ids/235773/U983_U9835HT.jpg?v=639264545165530000"
-      ],
-      "variantes": [
-        {
-          "t": "34",
-          "p": 1199.99,
-          "c": 1199.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "35",
-          "p": 1199.99,
-          "c": 1199.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "36",
-          "p": 1199.99,
-          "c": 1199.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "37",
-          "p": 1199.99,
-          "c": 1199.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "38",
-          "p": 1199.99,
-          "c": 1199.99,
-          "x": 1199.99,
-          "a": false
-        },
-        {
-          "t": "39",
-          "p": 1199.99,
-          "c": 1199.99,
-          "x": 1199.99,
-          "a": false
-        },
-        {
-          "t": "40",
-          "p": 1199.99,
-          "c": 1199.99,
-          "x": 1199.99,
-          "a": true
-        },
-        {
-          "t": "41",
-          "p": 1199.99,
-          "c": 1199.99,
-          "x": 1199.99,
-          "a": true
-        },
-        {
-          "t": "42",
-          "p": 1199.99,
-          "c": 1199.99,
-          "x": 1199.99,
-          "a": true
-        },
-        {
-          "t": "43",
-          "p": 1199.99,
-          "c": 1199.99,
-          "x": 1199.99,
-          "a": true
-        },
-        {
-          "t": "44",
-          "p": 1199.99,
-          "c": 1199.99,
-          "x": 1199.99,
-          "a": false
         }
       ]
     },
@@ -32901,86 +31899,6 @@
       ]
     },
     {
-      "id": "1405476",
-      "titulo": "Tênis New Balance 993 Unissex",
-      "url": "https://www.newbalance.com.br/tenis-new-balance-993-unissex-1405476/p",
-      "ref": "U993_U993MO_1405476",
-      "tipo": "/Calçado/Tênis/ ",
-      "tags": [],
-      "publicado": "2026-07-27T00:00:00Z",
-      "imagens": [
-        "https://newbrasil.vteximg.com.br/arquivos/ids/237209/U993_U993MO.jpg?v=639281860743530000",
-        "https://newbrasil.vteximg.com.br/arquivos/ids/237210/U993_U993MO.jpg?v=639281860743700000",
-        "https://newbrasil.vteximg.com.br/arquivos/ids/237211/U993_U993MO.jpg?v=639281860743700000",
-        "https://newbrasil.vteximg.com.br/arquivos/ids/237212/U993_U993MO.jpg?v=639281860743700000"
-      ],
-      "variantes": [
-        {
-          "t": "38",
-          "p": 1899.99,
-          "c": 1899.99,
-          "x": 1899.99,
-          "a": true
-        },
-        {
-          "t": "39",
-          "p": 1899.99,
-          "c": 1899.99,
-          "x": 1899.99,
-          "a": true
-        },
-        {
-          "t": "40",
-          "p": 1899.99,
-          "c": 1899.99,
-          "x": 1899.99,
-          "a": true
-        },
-        {
-          "t": "41",
-          "p": 1899.99,
-          "c": 1899.99,
-          "x": 1899.99,
-          "a": true
-        },
-        {
-          "t": "42",
-          "p": 1899.99,
-          "c": 1899.99,
-          "x": 1899.99,
-          "a": true
-        },
-        {
-          "t": "43",
-          "p": 1899.99,
-          "c": 1899.99,
-          "x": 1899.99,
-          "a": true
-        },
-        {
-          "t": "44",
-          "p": 1899.99,
-          "c": 1899.99,
-          "x": 1899.99,
-          "a": true
-        },
-        {
-          "t": "36",
-          "p": 1899.99,
-          "c": 1899.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "37",
-          "p": 1899.99,
-          "c": 1899.99,
-          "x": null,
-          "a": false
-        }
-      ]
-    },
-    {
       "id": "1405477",
       "titulo": "Tênis New Balance 990v4 Unissex",
       "url": "https://www.newbalance.com.br/tenis-new-balance-990v4-unissex-1405477/p",
@@ -33050,131 +31968,6 @@
           "c": 1899.99,
           "x": 1899.99,
           "a": true
-        }
-      ]
-    },
-    {
-      "id": "1405479",
-      "titulo": "Tênis New Balance 990v4 Unissex",
-      "url": "https://www.newbalance.com.br/tenis-new-balance-990v4-unissex-1405479/p",
-      "ref": "U990V4_U990BR4_1405479",
-      "tipo": "/Calçado/Tênis/ ",
-      "tags": [],
-      "publicado": "2026-08-24T00:00:00Z",
-      "imagens": [
-        "https://newbrasil.vteximg.com.br/arquivos/ids/235447/U990V4_U990BR4.jpg?v=639258509160870000",
-        "https://newbrasil.vteximg.com.br/arquivos/ids/235448/U990V4_U990BR4.jpg?v=639258509160900000",
-        "https://newbrasil.vteximg.com.br/arquivos/ids/235449/U990V4_U990BR4.jpg?v=639258509160900000",
-        "https://newbrasil.vteximg.com.br/arquivos/ids/235450/U990V4_U990BR4.jpg?v=639258509160970000"
-      ],
-      "variantes": [
-        {
-          "t": "36",
-          "p": 1899.99,
-          "c": 1899.99,
-          "x": 1899.99,
-          "a": true
-        },
-        {
-          "t": "37",
-          "p": 1899.99,
-          "c": 1899.99,
-          "x": 1899.99,
-          "a": true
-        },
-        {
-          "t": "38",
-          "p": 1899.99,
-          "c": 1899.99,
-          "x": 1899.99,
-          "a": true
-        },
-        {
-          "t": "39",
-          "p": 1899.99,
-          "c": 1899.99,
-          "x": 1899.99,
-          "a": true
-        },
-        {
-          "t": "40",
-          "p": 1899.99,
-          "c": 1899.99,
-          "x": 1899.99,
-          "a": true
-        },
-        {
-          "t": "41",
-          "p": 1899.99,
-          "c": 1899.99,
-          "x": 1899.99,
-          "a": true
-        }
-      ]
-    },
-    {
-      "id": "1405507",
-      "titulo": "Tênis New Balance 991v2 Unissex",
-      "url": "https://www.newbalance.com.br/tenis-new-balance-991v2-unissex-1405507/p",
-      "ref": "U991V2_U991AC2_1405507",
-      "tipo": "/Calçado/Tênis/ ",
-      "tags": [],
-      "publicado": "2026-07-01T00:00:00Z",
-      "imagens": [
-        "https://newbrasil.vteximg.com.br/arquivos/ids/229838/U991V2_U991AC2.jpg?v=639228320629830000",
-        "https://newbrasil.vteximg.com.br/arquivos/ids/229840/U991V2_U991AC2.jpg?v=639228320629830000",
-        "https://newbrasil.vteximg.com.br/arquivos/ids/229842/U991V2_U991AC2.jpg?v=639228320630000000",
-        "https://newbrasil.vteximg.com.br/arquivos/ids/229844/U991V2_U991AC2.jpg?v=639228320630000000"
-      ],
-      "variantes": [
-        {
-          "t": "38",
-          "p": 2099.99,
-          "c": 2099.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "39",
-          "p": 2099.99,
-          "c": 2099.99,
-          "x": 2099.99,
-          "a": true
-        },
-        {
-          "t": "40",
-          "p": 2099.99,
-          "c": 2099.99,
-          "x": 2099.99,
-          "a": true
-        },
-        {
-          "t": "41",
-          "p": 2099.99,
-          "c": 2099.99,
-          "x": 2099.99,
-          "a": true
-        },
-        {
-          "t": "42",
-          "p": 2099.99,
-          "c": 2099.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "43",
-          "p": 2099.99,
-          "c": 2099.99,
-          "x": 2099.99,
-          "a": true
-        },
-        {
-          "t": "44",
-          "p": 2099.99,
-          "c": 2099.99,
-          "x": null,
-          "a": false
         }
       ]
     },
@@ -33254,7 +32047,7 @@
           "p": 749.99,
           "c": 749.99,
           "x": 749.99,
-          "a": true
+          "a": false
         },
         {
           "t": "43",
@@ -34007,204 +32800,6 @@
       ]
     },
     {
-      "id": "1418171",
-      "titulo": "Tênis New Balance 990v4 Unissex",
-      "url": "https://www.newbalance.com.br/tenis-new-balance-990v4-unissex-1418171/p",
-      "ref": "U990V4_U990GE4_1418171",
-      "tipo": "/Calçado/Tênis/ ",
-      "tags": [],
-      "publicado": "2026-07-01T00:00:00Z",
-      "imagens": [
-        "https://newbrasil.vteximg.com.br/arquivos/ids/240221/U990V4_U990GE4.jpg?v=639288794441430000",
-        "https://newbrasil.vteximg.com.br/arquivos/ids/240222/U990V4_U990GE4.jpg?v=639288794441600000",
-        "https://newbrasil.vteximg.com.br/arquivos/ids/240223/U990V4_U990GE4.jpg?v=639288794441600000",
-        "https://newbrasil.vteximg.com.br/arquivos/ids/240224/U990V4_U990GE4.jpg?v=639288794441770000"
-      ],
-      "variantes": [
-        {
-          "t": "38",
-          "p": 1899.99,
-          "c": 1899.99,
-          "x": 1899.99,
-          "a": true
-        },
-        {
-          "t": "39",
-          "p": 1899.99,
-          "c": 1899.99,
-          "x": 1899.99,
-          "a": true
-        },
-        {
-          "t": "40",
-          "p": 1899.99,
-          "c": 1899.99,
-          "x": 1899.99,
-          "a": true
-        },
-        {
-          "t": "41",
-          "p": 1899.99,
-          "c": 1899.99,
-          "x": 1899.99,
-          "a": true
-        },
-        {
-          "t": "42",
-          "p": 1899.99,
-          "c": 1899.99,
-          "x": 1899.99,
-          "a": true
-        },
-        {
-          "t": "43",
-          "p": 1899.99,
-          "c": 1899.99,
-          "x": 1899.99,
-          "a": true
-        },
-        {
-          "t": "44",
-          "p": 1899.99,
-          "c": 1899.99,
-          "x": 1899.99,
-          "a": true
-        }
-      ]
-    },
-    {
-      "id": "1418220",
-      "titulo": "Tênis New Balance 992 Unissex",
-      "url": "https://www.newbalance.com.br/tenis-new-balance-992-unissex-1418220/p",
-      "ref": "U992_U992PK_1418220",
-      "tipo": "/Calçado/Tênis/ ",
-      "tags": [],
-      "publicado": "2026-07-01T00:00:00Z",
-      "imagens": [
-        "https://newbrasil.vteximg.com.br/arquivos/ids/234942/U992_U992PK.jpg?v=639253319436100000",
-        "https://newbrasil.vteximg.com.br/arquivos/ids/234943/U992_U992PK.jpg?v=639253319436100000",
-        "https://newbrasil.vteximg.com.br/arquivos/ids/234944/U992_U992PK.jpg?v=639253319436100000",
-        "https://newbrasil.vteximg.com.br/arquivos/ids/234945/U992_U992PK.jpg?v=639253319436230000"
-      ],
-      "variantes": [
-        {
-          "t": "38",
-          "p": 1899.99,
-          "c": 1899.99,
-          "x": 1899.99,
-          "a": true
-        },
-        {
-          "t": "39",
-          "p": 1899.99,
-          "c": 1899.99,
-          "x": 1899.99,
-          "a": true
-        },
-        {
-          "t": "40",
-          "p": 1899.99,
-          "c": 1899.99,
-          "x": 1899.99,
-          "a": true
-        },
-        {
-          "t": "41",
-          "p": 1899.99,
-          "c": 1899.99,
-          "x": 1899.99,
-          "a": true
-        },
-        {
-          "t": "42",
-          "p": 1899.99,
-          "c": 1899.99,
-          "x": 1899.99,
-          "a": true
-        },
-        {
-          "t": "43",
-          "p": 1899.99,
-          "c": 1899.99,
-          "x": 1899.99,
-          "a": true
-        },
-        {
-          "t": "44",
-          "p": 1899.99,
-          "c": 1899.99,
-          "x": 1899.99,
-          "a": true
-        }
-      ]
-    },
-    {
-      "id": "1420758",
-      "titulo": "Tênis New Balance 991v2 Unissex",
-      "url": "https://www.newbalance.com.br/tenis-new-balance-991v2-unissex-1420758/p",
-      "ref": "U991V2_U991RS2_1420758",
-      "tipo": "/Calçado/Tênis/ ",
-      "tags": [],
-      "publicado": "2026-07-01T00:00:00Z",
-      "imagens": [
-        "https://newbrasil.vteximg.com.br/arquivos/ids/236467/U991V2_U991RS2.jpg?v=639276695018270000",
-        "https://newbrasil.vteximg.com.br/arquivos/ids/236468/U991V2_U991RS2.jpg?v=639276695018430000",
-        "https://newbrasil.vteximg.com.br/arquivos/ids/236469/U991V2_U991RS2.jpg?v=639276695018430000",
-        "https://newbrasil.vteximg.com.br/arquivos/ids/236470/U991V2_U991RS2.jpg?v=639276695018430000"
-      ],
-      "variantes": [
-        {
-          "t": "38",
-          "p": 2099.99,
-          "c": 2099.99,
-          "x": 2099.99,
-          "a": true
-        },
-        {
-          "t": "39",
-          "p": 2099.99,
-          "c": 2099.99,
-          "x": 2099.99,
-          "a": true
-        },
-        {
-          "t": "40",
-          "p": 2099.99,
-          "c": 2099.99,
-          "x": 2099.99,
-          "a": true
-        },
-        {
-          "t": "41",
-          "p": 2099.99,
-          "c": 2099.99,
-          "x": 2099.99,
-          "a": true
-        },
-        {
-          "t": "42",
-          "p": 2099.99,
-          "c": 2099.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "43",
-          "p": 2099.99,
-          "c": 2099.99,
-          "x": 2099.99,
-          "a": true
-        },
-        {
-          "t": "44",
-          "p": 2099.99,
-          "c": 2099.99,
-          "x": 2099.99,
-          "a": true
-        }
-      ]
-    },
-    {
       "id": "1420760",
       "titulo": "Tênis New Balance 991v2 Unissex",
       "url": "https://www.newbalance.com.br/tenis-new-balance-991v2-unissex-1420760/p",
@@ -34331,72 +32926,6 @@
           "t": "44",
           "p": 1899.99,
           "c": 1899.99,
-          "x": null,
-          "a": false
-        }
-      ]
-    },
-    {
-      "id": "1424725",
-      "titulo": "Tênis New Balance 991v2 Unissex",
-      "url": "https://www.newbalance.com.br/tenis-new-balance-991v2-unissex-1424725/p",
-      "ref": "U991V2_U991BW2_1424725",
-      "tipo": "/Calçado/Tênis/ ",
-      "tags": [],
-      "publicado": "2026-07-01T00:00:00Z",
-      "imagens": [
-        "https://newbrasil.vteximg.com.br/arquivos/ids/241807/U991V2_U991BW2.jpg?v=639331948442270000",
-        "https://newbrasil.vteximg.com.br/arquivos/ids/241808/U991V2_U991BW2.jpg?v=639331948442300000",
-        "https://newbrasil.vteximg.com.br/arquivos/ids/241809/U991V2_U991BW2.jpg?v=639331948442330000",
-        "https://newbrasil.vteximg.com.br/arquivos/ids/241810/U991V2_U991BW2.jpg?v=639331948442400000"
-      ],
-      "variantes": [
-        {
-          "t": "38",
-          "p": 2099.99,
-          "c": 2099.99,
-          "x": 2099.99,
-          "a": true
-        },
-        {
-          "t": "39",
-          "p": 2099.99,
-          "c": 2099.99,
-          "x": 2099.99,
-          "a": true
-        },
-        {
-          "t": "40",
-          "p": 2099.99,
-          "c": 2099.99,
-          "x": 2099.99,
-          "a": true
-        },
-        {
-          "t": "41",
-          "p": 2099.99,
-          "c": 2099.99,
-          "x": 2099.99,
-          "a": true
-        },
-        {
-          "t": "42",
-          "p": 2099.99,
-          "c": 2099.99,
-          "x": 2099.99,
-          "a": true
-        },
-        {
-          "t": "43",
-          "p": 2099.99,
-          "c": 2099.99,
-          "x": 2099.99,
-          "a": true
-        },
-        {
-          "t": "44",
-          "p": 2099.99,
-          "c": 2099.99,
           "x": null,
           "a": false
         }

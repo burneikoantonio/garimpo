@@ -2,7 +2,7 @@
   "marca": "Vans",
   "loja": "Authentic Feet",
   "site": "www.authenticfeet.com.br",
-  "atualizado": "2026-12-23T01:10:29Z",
+  "atualizado": "2026-12-23T17:55:33Z",
   "produtos": [
     {
       "id": "38683",
@@ -194,8 +194,8 @@
           "t": "43",
           "p": 299.99,
           "c": 299.99,
-          "x": null,
-          "a": false
+          "x": 284.99,
+          "a": true
         },
         {
           "t": "44",
@@ -5388,6 +5388,51 @@
       ]
     },
     {
+      "id": "50275",
+      "titulo": "Tênis Vans Ultrarange Exo",
+      "url": "https://www.authenticfeet.com.br/tenis-vans-ultrarange-exo-u1kbg-g-700/p",
+      "ref": "U1KBG-G-700",
+      "tipo": "/Tênis/Masculino/Vans/ Tênis",
+      "tags": [],
+      "publicado": "2023-06-27T00:00:00Z",
+      "imagens": [
+        "https://authenticfeet.vteximg.com.br/arquivos/ids/389238/U1KBG-G-700-1.jpg?v=638343613642500000",
+        "https://authenticfeet.vteximg.com.br/arquivos/ids/389412/U1KBG-G-700-2.jpg?v=638343614537770000",
+        "https://authenticfeet.vteximg.com.br/arquivos/ids/389586/U1KBG-G-700-3.jpg?v=638343615441400000",
+        "https://authenticfeet.vteximg.com.br/arquivos/ids/389760/U1KBG-G-700-4.jpg?v=638343616289430000"
+      ],
+      "variantes": [
+        {
+          "t": "42",
+          "p": 249.99,
+          "c": 649.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "41",
+          "p": 249.99,
+          "c": 649.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "40",
+          "p": 249.99,
+          "c": 649.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "39",
+          "p": 249.99,
+          "c": 649.99,
+          "x": null,
+          "a": false
+        }
+      ]
+    },
+    {
       "id": "50276",
       "titulo": "Tênis Vans Cruze Too Cc",
       "url": "https://www.authenticfeet.com.br/tenis-vans-cruze-too-cc-kr5bh-a-001/p",
@@ -6071,15 +6116,15 @@
           "t": "36",
           "p": 499.99,
           "c": 499.99,
-          "x": null,
-          "a": false
+          "x": 474.99,
+          "a": true
         },
         {
           "t": "37",
           "p": 499.99,
           "c": 499.99,
-          "x": null,
-          "a": false
+          "x": 474.99,
+          "a": true
         },
         {
           "t": "44",
@@ -9233,86 +9278,6 @@
           "t": "45",
           "p": 319.99,
           "c": 799.99,
-          "x": null,
-          "a": false
-        }
-      ]
-    },
-    {
-      "id": "55152",
-      "titulo": "Tênis Vans Knu Stack Unissex",
-      "url": "https://www.authenticfeet.com.br/tenis-vans-ua-knu-stack-unissex-cp6cy-i-600/p",
-      "ref": "CP6CY-I-600",
-      "tipo": "/Tênis/Masculino/Vans/ Tênis",
-      "tags": [],
-      "publicado": "2024-06-25T00:00:00Z",
-      "imagens": [
-        "https://authenticfeet.vteximg.com.br/arquivos/ids/439593/CP6CY-I-600-1.jpg?v=638568305460230000",
-        "https://authenticfeet.vteximg.com.br/arquivos/ids/439594/CP6CY-I-600-2.jpg?v=638568305573000000",
-        "https://authenticfeet.vteximg.com.br/arquivos/ids/439595/CP6CY-I-600-3.jpg?v=638568305658600000",
-        "https://authenticfeet.vteximg.com.br/arquivos/ids/439596/CP6CY-I-600-4.jpg?v=638568305782930000"
-      ],
-      "variantes": [
-        {
-          "t": "34",
-          "p": 399.99,
-          "c": 749.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "35",
-          "p": 399.99,
-          "c": 749.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "36",
-          "p": 399.99,
-          "c": 749.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "37",
-          "p": 399.99,
-          "c": 749.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "38",
-          "p": 399.99,
-          "c": 749.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "39",
-          "p": 399.99,
-          "c": 749.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "42",
-          "p": 399.99,
-          "c": 749.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "41",
-          "p": 399.99,
-          "c": 749.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "40",
-          "p": 399.99,
-          "c": 749.99,
           "x": null,
           "a": false
         }
@@ -13364,8 +13329,8 @@
           "t": "40",
           "p": 449.99,
           "c": 699.99,
-          "x": null,
-          "a": false
+          "x": 449.99,
+          "a": true
         },
         {
           "t": "Tênis Vans Ultrarange 2.0 Rw Unissex",
@@ -13621,8 +13586,8 @@
           "t": "37",
           "p": 219.99,
           "c": 449.99,
-          "x": 219.99,
-          "a": true
+          "x": null,
+          "a": false
         },
         {
           "t": "38",
@@ -13823,100 +13788,6 @@
           "c": 749.99,
           "x": null,
           "a": false
-        }
-      ]
-    },
-    {
-      "id": "64870",
-      "titulo": "Tênis Vans Ua Ultrarange Neo 2.0 Unissex",
-      "url": "https://www.authenticfeet.com.br/tenis-vans-ua-ultrarange-neo-2-0-unissex-ej8ba-2-001/p",
-      "ref": "EJ8BA-2-001",
-      "tipo": "/Tênis/Masculino/Vans/ Tênis",
-      "tags": [],
-      "publicado": "2026-01-19T00:00:00Z",
-      "imagens": [
-        "https://authenticfeet.vteximg.com.br/arquivos/ids/640826/EJ8BA-2-001-1-AF-800x1000.jpg?v=639312423750570000",
-        "https://authenticfeet.vteximg.com.br/arquivos/ids/640827/EJ8BA-2-001-2-AF-800x1000.jpg?v=639312423750670000",
-        "https://authenticfeet.vteximg.com.br/arquivos/ids/640828/EJ8BA-2-001-3-AF-800x1000.jpg?v=639312423750730000",
-        "https://authenticfeet.vteximg.com.br/arquivos/ids/640829/EJ8BA-2-001-4-AF-800x1000.jpg?v=639312423750800000"
-      ],
-      "variantes": [
-        {
-          "t": "34",
-          "p": 899.99,
-          "c": 899.99,
-          "x": 854.99,
-          "a": true
-        },
-        {
-          "t": "35",
-          "p": 899.99,
-          "c": 899.99,
-          "x": 854.99,
-          "a": true
-        },
-        {
-          "t": "36",
-          "p": 899.99,
-          "c": 899.99,
-          "x": 854.99,
-          "a": true
-        },
-        {
-          "t": "37",
-          "p": 899.99,
-          "c": 899.99,
-          "x": 854.99,
-          "a": true
-        },
-        {
-          "t": "38",
-          "p": 899.99,
-          "c": 899.99,
-          "x": 854.99,
-          "a": true
-        },
-        {
-          "t": "39",
-          "p": 899.99,
-          "c": 899.99,
-          "x": 854.99,
-          "a": true
-        },
-        {
-          "t": "40",
-          "p": 899.99,
-          "c": 899.99,
-          "x": 854.99,
-          "a": true
-        },
-        {
-          "t": "41",
-          "p": 899.99,
-          "c": 899.99,
-          "x": 854.99,
-          "a": true
-        },
-        {
-          "t": "42",
-          "p": 899.99,
-          "c": 899.99,
-          "x": 854.99,
-          "a": true
-        },
-        {
-          "t": "43",
-          "p": 899.99,
-          "c": 899.99,
-          "x": 854.99,
-          "a": true
-        },
-        {
-          "t": "44",
-          "p": 899.99,
-          "c": 899.99,
-          "x": 854.99,
-          "a": true
         }
       ]
     },
@@ -14411,8 +14282,8 @@
           "t": "42",
           "p": 749.99,
           "c": 749.99,
-          "x": null,
-          "a": false
+          "x": 712.49,
+          "a": true
         }
       ]
     },
