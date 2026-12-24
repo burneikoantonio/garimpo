@@ -2,7 +2,7 @@
   "marca": "New Balance",
   "loja": "Authentic Feet",
   "site": "www.authenticfeet.com.br",
-  "atualizado": "2026-12-23T17:49:27Z",
+  "atualizado": "2026-12-24T01:11:18Z",
   "produtos": [
     {
       "id": "48380",
@@ -214,8 +214,8 @@
           "t": "34",
           "p": 599.99,
           "c": 599.99,
-          "x": 569.99,
-          "a": true
+          "x": null,
+          "a": false
         },
         {
           "t": "35",
@@ -945,6 +945,50 @@
           "c": 1299.99,
           "x": 1234.99,
           "a": true
+        }
+      ]
+    },
+    {
+      "id": "53526",
+      "titulo": "Camiseta New Balance Baseball Masculina",
+      "url": "https://www.authenticfeet.com.br/camiseta-new-balance-baseball-masculinacamiseta-new-balance-baseball-m-m4157-7-100/p",
+      "ref": "M4157-7-100",
+      "tipo": "/Roupas/Masculino/Camisetas/ Camisetas",
+      "tags": [],
+      "publicado": "2023-12-07T00:00:00Z",
+      "imagens": [
+        "https://authenticfeet.vteximg.com.br/arquivos/ids/458655/M4157-7-100-1-AF-800x1000.jpg?v=638587228082000000",
+        "https://authenticfeet.vteximg.com.br/arquivos/ids/460268/M4157-7-100-2-AF-800x1000.jpg?v=638587253066900000",
+        "https://authenticfeet.vteximg.com.br/arquivos/ids/461725/M4157-7-100-3-AF-800x1000.jpg?v=638587260572330000"
+      ],
+      "variantes": [
+        {
+          "t": "P",
+          "p": 250.0,
+          "c": 250.0,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "M",
+          "p": 250.0,
+          "c": 250.0,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "G",
+          "p": 250.0,
+          "c": 250.0,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "GG",
+          "p": 250.0,
+          "c": 250.0,
+          "x": null,
+          "a": false
         }
       ]
     },
@@ -7016,8 +7060,8 @@
           "t": "38",
           "p": 599.99,
           "c": 999.99,
-          "x": null,
-          "a": false
+          "x": 599.99,
+          "a": true
         },
         {
           "t": "39",
@@ -7056,7 +7100,7 @@
         },
         {
           "t": "44",
-          "p": 599.99,
+          "p": 499.99,
           "c": 999.99,
           "x": null,
           "a": false
@@ -9542,7 +9586,7 @@
         },
         {
           "t": "38",
-          "p": 399.99,
+          "p": 599.99,
           "c": 799.99,
           "x": null,
           "a": false
@@ -11604,8 +11648,8 @@
           "t": "41",
           "p": 799.99,
           "c": 1099.99,
-          "x": 799.99,
-          "a": true
+          "x": null,
+          "a": false
         },
         {
           "t": "42",
@@ -12199,8 +12243,8 @@
           "t": "37",
           "p": 1299.99,
           "c": 1299.99,
-          "x": null,
-          "a": false
+          "x": 1234.99,
+          "a": true
         },
         {
           "t": "38",
@@ -13172,8 +13216,8 @@
           "t": "35",
           "p": 1299.99,
           "c": 1299.99,
-          "x": null,
-          "a": false
+          "x": 1234.99,
+          "a": true
         },
         {
           "t": "36",
@@ -14438,7 +14482,7 @@
           "p": 229.99,
           "c": 229.99,
           "x": 218.49,
-          "a": true
+          "a": false
         },
         {
           "t": "Camiseta New Balance Grab A Bite Boston Masculina",
