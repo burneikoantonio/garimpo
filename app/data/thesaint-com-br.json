@@ -2,7 +2,7 @@
   "marca": "THESAINT",
   "loja": "Site THESAINT",
   "site": "thesaint.com.br",
-  "atualizado": "2026-12-23T18:00:11Z",
+  "atualizado": "2026-12-24T17:47:38Z",
   "produtos": [
     {
       "id": "10183349240099",
@@ -58,7 +58,7 @@
           "t": "M / BLACK",
           "p": 748.00,
           "c": 0,
-          "a": true
+          "a": false
         },
         {
           "t": "G / BLACK",
@@ -2501,7 +2501,7 @@
           "t": "M / PRETO",
           "p": 160.80,
           "c": 268.00,
-          "a": true
+          "a": false
         },
         {
           "t": "G / PRETO",
@@ -3440,7 +3440,7 @@
           "t": "39 / CINZA",
           "p": 219.90,
           "c": 0,
-          "a": true
+          "a": false
         },
         {
           "t": "40 / CINZA",
@@ -3632,70 +3632,6 @@
           "t": "44 / BEIGE",
           "p": 219.90,
           "c": 0,
-          "a": true
-        }
-      ]
-    },
-    {
-      "id": "10183435125027",
-      "titulo": "T-SHIRT WIDE BOXY SPIRAL HOLE",
-      "url": "https://thesaint.com.br/products/t-shirt-wide-boxy-spiral-hole",
-      "ref": "",
-      "tipo": "CAMISETA",
-      "tags": [
-        "camiseta boxy",
-        "camiseta masculina",
-        "essential",
-        "moda urbana",
-        "outlet",
-        "outlet_tshirts_e_regatas",
-        "preta",
-        "sale",
-        "streetwear",
-        "THESAINT"
-      ],
-      "publicado": "2026-12-01T12:15:45-03:00",
-      "imagens": [
-        "https://cdn.shopify.com/s/files/1/0959/2016/1059/files/thesaint-14-02-01-692-002-01-6520269aed10.jpg?v=1796769812",
-        "https://cdn.shopify.com/s/files/1/0959/2016/1059/files/thesaint-14-02-01-692-002-02-c8fe6d7f187b.jpg?v=1796769812",
-        "https://cdn.shopify.com/s/files/1/0959/2016/1059/files/thesaint-14-02-01-692-002-03-6cc4b6e74ac1.jpg?v=1796769812",
-        "https://cdn.shopify.com/s/files/1/0959/2016/1059/files/thesaint-14-02-01-692-002-04-66ab84cac11d.jpg?v=1796769812"
-      ],
-      "variantes": [
-        {
-          "t": "PP / PRETO",
-          "p": 134.00,
-          "c": 268.00,
-          "a": false
-        },
-        {
-          "t": "P / PRETO",
-          "p": 134.00,
-          "c": 268.00,
-          "a": false
-        },
-        {
-          "t": "M / PRETO",
-          "p": 134.00,
-          "c": 268.00,
-          "a": false
-        },
-        {
-          "t": "G / PRETO",
-          "p": 134.00,
-          "c": 268.00,
-          "a": false
-        },
-        {
-          "t": "GG / PRETO",
-          "p": 134.00,
-          "c": 268.00,
-          "a": false
-        },
-        {
-          "t": "XGG / PRETO",
-          "p": 134.00,
-          "c": 268.00,
           "a": true
         }
       ]
@@ -4331,7 +4267,7 @@
           "t": "XGG / BLACK",
           "p": 368.00,
           "c": 0,
-          "a": true
+          "a": false
         }
       ]
     },
@@ -14785,6 +14721,70 @@
           "t": "XGG / OFF WHITE",
           "p": 91.20,
           "c": 228.00,
+          "a": true
+        }
+      ]
+    },
+    {
+      "id": "10183407272227",
+      "titulo": "T-SHIRT BOXY SAINT SPORTS - OFF WHITE",
+      "url": "https://thesaint.com.br/products/t-shirt-boxy-saint-sports-off-white",
+      "ref": "",
+      "tipo": "CAMISETA",
+      "tags": [
+        "boxy",
+        "Camisa oversized",
+        "Estilo autêntico",
+        "Moda streetwear",
+        "Off White",
+        "outlet",
+        "outlet_tshirts_e_regatas",
+        "Saint Sports",
+        "T-Shirt Boxy",
+        "THESAINT"
+      ],
+      "publicado": "2026-10-14T14:17:48-03:00",
+      "imagens": [
+        "https://cdn.shopify.com/s/files/1/0959/2016/1059/files/product_image_1_4722dfd7-32eb-48d0-9199-a24b6c53841f.jpg?v=1796733277",
+        "https://cdn.shopify.com/s/files/1/0959/2016/1059/files/product_image_2_729b50f7-b71f-4432-a7c9-fd39cff55718.jpg?v=1796733277",
+        "https://cdn.shopify.com/s/files/1/0959/2016/1059/files/product_image_3_044415e5-a78d-4309-8095-f3f0c891f8c8.jpg?v=1796733277",
+        "https://cdn.shopify.com/s/files/1/0959/2016/1059/files/product_image_4_e5130f7b-ef5d-40c8-ae13-f055c97a4670.jpg?v=1796733278"
+      ],
+      "variantes": [
+        {
+          "t": "PP / OFF WHITE",
+          "p": 188.00,
+          "c": 368.00,
+          "a": false
+        },
+        {
+          "t": "P / OFF WHITE",
+          "p": 188.00,
+          "c": 368.00,
+          "a": false
+        },
+        {
+          "t": "M / OFF WHITE",
+          "p": 188.00,
+          "c": 368.00,
+          "a": false
+        },
+        {
+          "t": "G / OFF WHITE",
+          "p": 188.00,
+          "c": 368.00,
+          "a": false
+        },
+        {
+          "t": "GG / OFF WHITE",
+          "p": 188.00,
+          "c": 368.00,
+          "a": false
+        },
+        {
+          "t": "XGG / OFF WHITE",
+          "p": 188.00,
+          "c": 368.00,
           "a": true
         }
       ]

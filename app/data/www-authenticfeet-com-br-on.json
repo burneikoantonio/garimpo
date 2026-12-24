@@ -2,7 +2,7 @@
   "marca": "On",
   "loja": "Authentic Feet",
   "site": "www.authenticfeet.com.br",
-  "atualizado": "2026-12-24T01:17:00Z",
+  "atualizado": "2026-12-24T17:44:13Z",
   "produtos": [
     {
       "id": "52077",
@@ -222,7 +222,14 @@
           "p": 1299.99,
           "c": 1299.99,
           "x": 1299.99,
-          "a": false
+          "a": true
+        },
+        {
+          "t": "Tênis On Cloudtilt Masculino",
+          "p": 1299.99,
+          "c": 1299.99,
+          "x": 1299.99,
+          "a": true
         },
         {
           "t": "Tênis On Cloudtilt Masculino",
@@ -235,22 +242,15 @@
           "t": "Tênis On Cloudtilt Masculino",
           "p": 1299.99,
           "c": 1299.99,
-          "x": null,
-          "a": false
+          "x": 1299.99,
+          "a": true
         },
         {
           "t": "Tênis On Cloudtilt Masculino",
           "p": 1299.99,
           "c": 1299.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "Tênis On Cloudtilt Masculino",
-          "p": 1299.99,
-          "c": 1299.99,
-          "x": null,
-          "a": false
+          "x": 1299.99,
+          "a": true
         },
         {
           "t": "Tênis On Cloudtilt Masculino",
@@ -1761,8 +1761,8 @@
           "t": "39",
           "p": 779.99,
           "c": 1299.99,
-          "x": 779.99,
-          "a": true
+          "x": null,
+          "a": false
         },
         {
           "t": "40",
@@ -3987,8 +3987,8 @@
           "t": "44 a 47",
           "p": 149.99,
           "c": 149.99,
-          "x": 149.99,
-          "a": true
+          "x": null,
+          "a": false
         }
       ]
     },
@@ -4032,7 +4032,7 @@
           "p": 149.99,
           "c": 149.99,
           "x": 149.99,
-          "a": true
+          "a": false
         }
       ]
     },

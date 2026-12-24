@@ -2,7 +2,7 @@
   "marca": "Nike",
   "loja": "Overboard",
   "site": "www.overboard.com.br",
-  "atualizado": "2026-12-24T01:14:20Z",
+  "atualizado": "2026-12-24T17:41:14Z",
   "produtos": [
     {
       "id": "10020",
@@ -58,8 +58,8 @@
           "t": "2X",
           "p": 139.99,
           "c": 139.99,
-          "x": 139.99,
-          "a": true
+          "x": null,
+          "a": false
         }
       ]
     },
@@ -417,58 +417,6 @@
           "t": "XG",
           "p": 79.9,
           "c": 199.99,
-          "x": null,
-          "a": false
-        }
-      ]
-    },
-    {
-      "id": "11074",
-      "titulo": "Polo Masculina Nike Estampada Floral",
-      "url": "https://www.overboard.com.br/polo-masculina-nike-estampada-floral-0307235000/p",
-      "ref": "0307235000",
-      "tipo": "/Masculino/Camisas/Manga Curta/ ",
-      "tags": [],
-      "publicado": "2022-04-26T03:00:00Z",
-      "imagens": [
-        "https://overboard.vteximg.com.br/arquivos/ids/347179/dm0169-010.jpg?v=637865116900870000",
-        "https://overboard.vteximg.com.br/arquivos/ids/347378/dm0169-010_1.jpg?v=637866864765430000",
-        "https://overboard.vteximg.com.br/arquivos/ids/347379/dm0169-010_2.jpg?v=637866865542330000",
-        "https://overboard.vteximg.com.br/arquivos/ids/347380/dm0169-010_3.jpg?v=637866865710500000"
-      ],
-      "variantes": [
-        {
-          "t": "P",
-          "p": 109.99,
-          "c": 349.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "M",
-          "p": 109.99,
-          "c": 349.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "G",
-          "p": 109.99,
-          "c": 349.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "GG",
-          "p": 109.99,
-          "c": 349.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "XG",
-          "p": 109.99,
-          "c": 349.99,
           "x": null,
           "a": false
         }
@@ -6599,58 +6547,6 @@
           "t": "43",
           "p": 299.99,
           "c": 899.9,
-          "x": null,
-          "a": false
-        }
-      ]
-    },
-    {
-      "id": "14714",
-      "titulo": "Camiseta Masculina Nike Sportswear JDI Malachite",
-      "url": "https://www.overboard.com.br/camiseta-masculina-nike-sportswear-jdi-malachite-0307401002/p",
-      "ref": "0307401002",
-      "tipo": "/Masculino/Camisetas/Manga Curta/ ",
-      "tags": [],
-      "publicado": "2024-03-14T00:00:00Z",
-      "imagens": [
-        "https://overboard.vteximg.com.br/arquivos/ids/372614/Camiseta-Masculina-Nike-Sportswear-JDI-Malachite-VERDE-AR5006-365-0.jpg?v=638458641687470000",
-        "https://overboard.vteximg.com.br/arquivos/ids/372615/Camiseta-Masculina-Nike-Sportswear-JDI-Malachite-VERDE-AR5006-365-1.jpg?v=638458641790330000",
-        "https://overboard.vteximg.com.br/arquivos/ids/372616/Camiseta-Masculina-Nike-Sportswear-JDI-Malachite-VERDE-AR5006-365-2.jpg?v=638458641879270000",
-        "https://overboard.vteximg.com.br/arquivos/ids/372617/Camiseta-Masculina-Nike-Sportswear-JDI-Malachite-VERDE-AR5006-365-3.jpg?v=638458641969600000"
-      ],
-      "variantes": [
-        {
-          "t": "P",
-          "p": 139.99,
-          "c": 139.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "M",
-          "p": 139.99,
-          "c": 139.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "G",
-          "p": 139.99,
-          "c": 139.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "GG",
-          "p": 139.99,
-          "c": 139.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "2G",
-          "p": 139.99,
-          "c": 139.99,
           "x": null,
           "a": false
         }
@@ -13009,8 +12905,8 @@
           "t": "M",
           "p": 139.99,
           "c": 139.99,
-          "x": 139.99,
-          "a": true
+          "x": null,
+          "a": false
         },
         {
           "t": "G",
