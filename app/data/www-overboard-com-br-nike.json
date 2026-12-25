@@ -2,7 +2,7 @@
   "marca": "Nike",
   "loja": "Overboard",
   "site": "www.overboard.com.br",
-  "atualizado": "2026-12-24T17:41:14Z",
+  "atualizado": "2026-12-25T01:12:01Z",
   "produtos": [
     {
       "id": "10020",
@@ -417,6 +417,58 @@
           "t": "XG",
           "p": 79.9,
           "c": 199.99,
+          "x": null,
+          "a": false
+        }
+      ]
+    },
+    {
+      "id": "11074",
+      "titulo": "Polo Masculina Nike Estampada Floral",
+      "url": "https://www.overboard.com.br/polo-masculina-nike-estampada-floral-0307235000/p",
+      "ref": "0307235000",
+      "tipo": "/Masculino/Camisas/Manga Curta/ ",
+      "tags": [],
+      "publicado": "2022-04-26T03:00:00Z",
+      "imagens": [
+        "https://overboard.vteximg.com.br/arquivos/ids/347179/dm0169-010.jpg?v=637865116900870000",
+        "https://overboard.vteximg.com.br/arquivos/ids/347378/dm0169-010_1.jpg?v=637866864765430000",
+        "https://overboard.vteximg.com.br/arquivos/ids/347379/dm0169-010_2.jpg?v=637866865542330000",
+        "https://overboard.vteximg.com.br/arquivos/ids/347380/dm0169-010_3.jpg?v=637866865710500000"
+      ],
+      "variantes": [
+        {
+          "t": "P",
+          "p": 109.99,
+          "c": 349.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "M",
+          "p": 109.99,
+          "c": 349.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "G",
+          "p": 109.99,
+          "c": 349.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "GG",
+          "p": 109.99,
+          "c": 349.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "XG",
+          "p": 109.99,
+          "c": 349.99,
           "x": null,
           "a": false
         }
@@ -12301,57 +12353,6 @@
           "t": "GG",
           "p": 299.99,
           "c": 299.99,
-          "x": null,
-          "a": false
-        }
-      ]
-    },
-    {
-      "id": "16912",
-      "titulo": "Camiseta Masculina Nike Dri-FIT Icon",
-      "url": "https://www.overboard.com.br/camiseta-masculina-nike-drifit-icon-0302609003/p",
-      "ref": "0302609003",
-      "tipo": "/Masculino/Camisetas/Manga Curta/ ",
-      "tags": [],
-      "publicado": "2025-12-16T03:00:00Z",
-      "imagens": [
-        "https://overboard.vteximg.com.br/arquivos/ids/404613/Camiseta-Masculina-Nike-Dri-FIT-Icon-BRANCO-HV1772-100---1-.jpg?v=639015130808900000",
-        "https://overboard.vteximg.com.br/arquivos/ids/404614/Camiseta-Masculina-Nike-Dri-FIT-Icon-BRANCO-HV1772-100---2-.jpg?v=639015130809200000",
-        "https://overboard.vteximg.com.br/arquivos/ids/404615/Camiseta-Masculina-Nike-Dri-FIT-Icon-BRANCO-HV1772-100---3-.jpg?v=639015130809200000"
-      ],
-      "variantes": [
-        {
-          "t": "P",
-          "p": 229.99,
-          "c": 229.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "M",
-          "p": 229.99,
-          "c": 229.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "G",
-          "p": 229.99,
-          "c": 229.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "GG",
-          "p": 229.99,
-          "c": 229.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "2G",
-          "p": 229.99,
-          "c": 229.99,
           "x": null,
           "a": false
         }
