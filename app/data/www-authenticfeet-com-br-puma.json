@@ -2,7 +2,7 @@
   "marca": "Puma",
   "loja": "Authentic Feet",
   "site": "www.authenticfeet.com.br",
-  "atualizado": "2026-12-27T00:32:38Z",
+  "atualizado": "2026-12-27T17:28:48Z",
   "produtos": [
     {
       "id": "28661",
@@ -577,7 +577,7 @@
           "t": "41",
           "p": 329.99,
           "c": 499.99,
-          "x": 329.99,
+          "x": null,
           "a": false
         },
         {
@@ -1462,15 +1462,15 @@
         },
         {
           "t": "G",
-          "p": 150.0,
-          "c": 150.0,
+          "p": 79.99,
+          "c": 149.99,
           "x": null,
           "a": false
         },
         {
           "t": "GG",
-          "p": 79.99,
-          "c": 149.99,
+          "p": 150.0,
+          "c": 150.0,
           "x": null,
           "a": false
         }
@@ -1602,8 +1602,8 @@
         },
         {
           "t": "GG",
-          "p": 129.99,
-          "c": 269.99,
+          "p": 270.0,
+          "c": 270.0,
           "x": null,
           "a": false
         },
@@ -1844,8 +1844,8 @@
         },
         {
           "t": "G",
-          "p": 69.99,
-          "c": 149.99,
+          "p": 150.0,
+          "c": 150.0,
           "x": null,
           "a": false
         },
@@ -3858,8 +3858,8 @@
       "variantes": [
         {
           "t": "37",
-          "p": 550.0,
-          "c": 550.0,
+          "p": 269.99,
+          "c": 549.99,
           "x": null,
           "a": false
         },
@@ -3879,8 +3879,8 @@
         },
         {
           "t": "40",
-          "p": 550.0,
-          "c": 550.0,
+          "p": 269.99,
+          "c": 549.99,
           "x": null,
           "a": false
         },
@@ -5739,6 +5739,107 @@
           "c": 599.99,
           "x": null,
           "a": false
+        }
+      ]
+    },
+    {
+      "id": "48183",
+      "titulo": "Tênis Puma RS-X Mix Unissex",
+      "url": "https://www.authenticfeet.com.br/tenis-puma-rs-x-mix-unissex-39430-2-003/p",
+      "ref": "39430-2-003",
+      "tipo": "/Tênis/Masculino/Puma/ Tênis",
+      "tags": [],
+      "publicado": "2022-11-17T00:00:00Z",
+      "imagens": [
+        "https://authenticfeet.vteximg.com.br/arquivos/ids/483737/39430-2-003-1-AF-800x1000.jpg?v=638646884909830000",
+        "https://authenticfeet.vteximg.com.br/arquivos/ids/483738/39430-2-003-2-AF-800x1000.jpg?v=638646884996230000",
+        "https://authenticfeet.vteximg.com.br/arquivos/ids/483739/39430-2-003-3-AF-800x1000.jpg?v=638646885099770000",
+        "https://authenticfeet.vteximg.com.br/arquivos/ids/483740/39430-2-003-4-AF-800x1000.jpg?v=638646885222330000"
+      ],
+      "variantes": [
+        {
+          "t": "34",
+          "p": 649.99,
+          "c": 649.99,
+          "x": 617.49,
+          "a": true
+        },
+        {
+          "t": "35",
+          "p": 649.99,
+          "c": 649.99,
+          "x": 617.49,
+          "a": true
+        },
+        {
+          "t": "36",
+          "p": 649.99,
+          "c": 649.99,
+          "x": 617.49,
+          "a": true
+        },
+        {
+          "t": "37",
+          "p": 649.99,
+          "c": 649.99,
+          "x": 617.49,
+          "a": true
+        },
+        {
+          "t": "38",
+          "p": 649.99,
+          "c": 649.99,
+          "x": 617.49,
+          "a": true
+        },
+        {
+          "t": "39",
+          "p": 649.99,
+          "c": 649.99,
+          "x": 617.49,
+          "a": true
+        },
+        {
+          "t": "40",
+          "p": 649.99,
+          "c": 649.99,
+          "x": 617.49,
+          "a": true
+        },
+        {
+          "t": "41",
+          "p": 649.99,
+          "c": 649.99,
+          "x": 617.49,
+          "a": true
+        },
+        {
+          "t": "42",
+          "p": 649.99,
+          "c": 649.99,
+          "x": 617.49,
+          "a": true
+        },
+        {
+          "t": "43",
+          "p": 649.99,
+          "c": 649.99,
+          "x": 617.49,
+          "a": true
+        },
+        {
+          "t": "44",
+          "p": 649.99,
+          "c": 649.99,
+          "x": 617.49,
+          "a": true
+        },
+        {
+          "t": "45",
+          "p": 649.99,
+          "c": 649.99,
+          "x": 617.49,
+          "a": true
         }
       ]
     },
@@ -17235,7 +17336,7 @@
         },
         {
           "t": "38",
-          "p": 499.99,
+          "p": 299.99,
           "c": 749.99,
           "x": null,
           "a": false
@@ -18198,14 +18299,14 @@
         },
         {
           "t": "36",
-          "p": 449.99,
+          "p": 349.99,
           "c": 599.99,
           "x": null,
           "a": false
         },
         {
           "t": "37",
-          "p": 349.99,
+          "p": 449.99,
           "c": 599.99,
           "x": null,
           "a": false
@@ -20258,6 +20359,121 @@
       ]
     },
     {
+      "id": "64917",
+      "titulo": "Tênis Puma RS Surge Unissex",
+      "url": "https://www.authenticfeet.com.br/tenis-puma-rs-surge-unissex-40917-7-002/p",
+      "ref": "40917-7-002",
+      "tipo": "/Tênis/Masculino/Puma/ Tênis",
+      "tags": [],
+      "publicado": "2026-01-23T00:00:00Z",
+      "imagens": [
+        "https://authenticfeet.vteximg.com.br/arquivos/ids/557701/40917-7-002-1-800x1000.jpg?v=639178178092970000",
+        "https://authenticfeet.vteximg.com.br/arquivos/ids/557702/40917-7-002-2-800x1000.jpg?v=639178178093130000",
+        "https://authenticfeet.vteximg.com.br/arquivos/ids/557703/40917-7-002-3-800x1000.jpg?v=639178178093300000",
+        "https://authenticfeet.vteximg.com.br/arquivos/ids/557704/40917-7-002-4-800x1000.jpg?v=639178178093300000"
+      ],
+      "variantes": [
+        {
+          "t": "34",
+          "p": 799.99,
+          "c": 799.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "35",
+          "p": 799.99,
+          "c": 799.99,
+          "x": 759.99,
+          "a": true
+        },
+        {
+          "t": "36",
+          "p": 799.99,
+          "c": 799.99,
+          "x": 759.99,
+          "a": true
+        },
+        {
+          "t": "37",
+          "p": 799.99,
+          "c": 799.99,
+          "x": 759.99,
+          "a": true
+        },
+        {
+          "t": "38",
+          "p": 799.99,
+          "c": 799.99,
+          "x": 759.99,
+          "a": true
+        },
+        {
+          "t": "39",
+          "p": 799.99,
+          "c": 799.99,
+          "x": 759.99,
+          "a": true
+        },
+        {
+          "t": "40",
+          "p": 799.99,
+          "c": 799.99,
+          "x": 759.99,
+          "a": true
+        },
+        {
+          "t": "41",
+          "p": 799.99,
+          "c": 799.99,
+          "x": 759.99,
+          "a": true
+        },
+        {
+          "t": "42",
+          "p": 799.99,
+          "c": 799.99,
+          "x": 759.99,
+          "a": true
+        },
+        {
+          "t": "43",
+          "p": 799.99,
+          "c": 799.99,
+          "x": 759.99,
+          "a": true
+        },
+        {
+          "t": "44",
+          "p": 799.99,
+          "c": 799.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "45",
+          "p": 799.99,
+          "c": 799.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "46",
+          "p": 799.99,
+          "c": 799.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "47",
+          "p": 799.99,
+          "c": 799.99,
+          "x": null,
+          "a": false
+        }
+      ]
+    },
+    {
       "id": "64918",
       "titulo": "Tênis Puma RS Surge Unissex",
       "url": "https://www.authenticfeet.com.br/tenis-puma-rs-surge-unissex-40917-7-016/p",
@@ -20351,7 +20567,7 @@
         },
         {
           "t": "45",
-          "p": 599.99,
+          "p": 399.99,
           "c": 799.99,
           "x": null,
           "a": false
@@ -21830,6 +22046,330 @@
           "t": "Tênis Puma Suede Classic Unissex",
           "p": 549.99,
           "c": 549.99,
+          "x": null,
+          "a": false
+        }
+      ]
+    },
+    {
+      "id": "68386",
+      "titulo": "Tênis Puma Milenio Tech 2000 Unissex",
+      "url": "https://www.authenticfeet.com.br/tenis-puma-milenio-tech-2000-unissex-40500-9-002/p",
+      "ref": "40500-9-002",
+      "tipo": "/Tênis/Masculino/Puma/ Tênis",
+      "tags": [],
+      "publicado": "2026-12-23T11:56:00Z",
+      "imagens": [
+        "https://authenticfeet.vteximg.com.br/arquivos/ids/650015/40500-9-002-1-800x1000.jpg?v=639336345590900000",
+        "https://authenticfeet.vteximg.com.br/arquivos/ids/650016/40500-9-002-2-800x1000.jpg?v=639336345591000000",
+        "https://authenticfeet.vteximg.com.br/arquivos/ids/650017/40500-9-002-3-800x1000.jpg?v=639336345591070000",
+        "https://authenticfeet.vteximg.com.br/arquivos/ids/650018/40500-9-002-4-800x1000.jpg?v=639336345591100000"
+      ],
+      "variantes": [
+        {
+          "t": "Tênis Puma Milenio Tech 2000 Unissex",
+          "p": 699.99,
+          "c": 699.99,
+          "x": 664.99,
+          "a": true
+        },
+        {
+          "t": "Tênis Puma Milenio Tech 2000 Unissex",
+          "p": 699.99,
+          "c": 699.99,
+          "x": 664.99,
+          "a": true
+        },
+        {
+          "t": "Tênis Puma Milenio Tech 2000 Unissex",
+          "p": 699.99,
+          "c": 699.99,
+          "x": 664.99,
+          "a": true
+        },
+        {
+          "t": "Tênis Puma Milenio Tech 2000 Unissex",
+          "p": 699.99,
+          "c": 699.99,
+          "x": 664.99,
+          "a": true
+        },
+        {
+          "t": "Tênis Puma Milenio Tech 2000 Unissex",
+          "p": 699.99,
+          "c": 699.99,
+          "x": 664.99,
+          "a": true
+        },
+        {
+          "t": "Tênis Puma Milenio Tech 2000 Unissex",
+          "p": 699.99,
+          "c": 699.99,
+          "x": 664.99,
+          "a": true
+        },
+        {
+          "t": "Tênis Puma Milenio Tech 2000 Unissex",
+          "p": 699.99,
+          "c": 699.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "Tênis Puma Milenio Tech 2000 Unissex",
+          "p": 699.99,
+          "c": 699.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "Tênis Puma Milenio Tech 2000 Unissex",
+          "p": 699.99,
+          "c": 699.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "Tênis Puma Milenio Tech 2000 Unissex",
+          "p": 699.99,
+          "c": 699.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "Tênis Puma Milenio Tech 2000 Unissex",
+          "p": 699.99,
+          "c": 699.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "Tênis Puma Milenio Tech 2000 Unissex",
+          "p": 699.99,
+          "c": 699.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "Tênis Puma Milenio Tech 2000 Unissex",
+          "p": 699.99,
+          "c": 699.99,
+          "x": null,
+          "a": false
+        }
+      ]
+    },
+    {
+      "id": "68387",
+      "titulo": "Tênis Puma Milenio Tech 2000 Unissex",
+      "url": "https://www.authenticfeet.com.br/tenis-puma-milenio-tech-2000-unissex-40500-9-011/p",
+      "ref": "40500-9-011",
+      "tipo": "/Tênis/Masculino/Puma/ Tênis",
+      "tags": [],
+      "publicado": "2026-12-23T12:16:00Z",
+      "imagens": [
+        "https://authenticfeet.vteximg.com.br/arquivos/ids/650093/40500-9-011-1-800x1000.jpg?v=639336357503070000",
+        "https://authenticfeet.vteximg.com.br/arquivos/ids/650094/40500-9-011-2-800x1000.jpg?v=639336357503100000",
+        "https://authenticfeet.vteximg.com.br/arquivos/ids/650095/40500-9-011-3-800x1000.jpg?v=639336357503170000",
+        "https://authenticfeet.vteximg.com.br/arquivos/ids/650096/40500-9-011-4-800x1000.jpg?v=639336357503230000"
+      ],
+      "variantes": [
+        {
+          "t": "Tênis Puma Milenio Tech 2000 Unissex",
+          "p": 699.99,
+          "c": 699.99,
+          "x": 664.99,
+          "a": true
+        },
+        {
+          "t": "Tênis Puma Milenio Tech 2000 Unissex",
+          "p": 699.99,
+          "c": 699.99,
+          "x": 664.99,
+          "a": true
+        },
+        {
+          "t": "Tênis Puma Milenio Tech 2000 Unissex",
+          "p": 699.99,
+          "c": 699.99,
+          "x": 664.99,
+          "a": true
+        },
+        {
+          "t": "Tênis Puma Milenio Tech 2000 Unissex",
+          "p": 699.99,
+          "c": 699.99,
+          "x": 664.99,
+          "a": true
+        },
+        {
+          "t": "Tênis Puma Milenio Tech 2000 Unissex",
+          "p": 699.99,
+          "c": 699.99,
+          "x": 664.99,
+          "a": true
+        },
+        {
+          "t": "Tênis Puma Milenio Tech 2000 Unissex",
+          "p": 699.99,
+          "c": 699.99,
+          "x": 664.99,
+          "a": true
+        },
+        {
+          "t": "Tênis Puma Milenio Tech 2000 Unissex",
+          "p": 699.99,
+          "c": 699.99,
+          "x": 664.99,
+          "a": true
+        },
+        {
+          "t": "Tênis Puma Milenio Tech 2000 Unissex",
+          "p": 699.99,
+          "c": 699.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "Tênis Puma Milenio Tech 2000 Unissex",
+          "p": 699.99,
+          "c": 699.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "Tênis Puma Milenio Tech 2000 Unissex",
+          "p": 699.99,
+          "c": 699.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "Tênis Puma Milenio Tech 2000 Unissex",
+          "p": 699.99,
+          "c": 699.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "Tênis Puma Milenio Tech 2000 Unissex",
+          "p": 699.99,
+          "c": 699.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "Tênis Puma Milenio Tech 2000 Unissex",
+          "p": 699.99,
+          "c": 699.99,
+          "x": null,
+          "a": false
+        }
+      ]
+    },
+    {
+      "id": "68389",
+      "titulo": "Tênis Puma Milenio Tech TL Unissex",
+      "url": "https://www.authenticfeet.com.br/tenis-puma-milenio-tech-tl-unissex-40679-1-010/p",
+      "ref": "40679-1-010",
+      "tipo": "/Tênis/Masculino/Puma/ Tênis",
+      "tags": [],
+      "publicado": "2026-12-23T14:02:00Z",
+      "imagens": [
+        "https://authenticfeet.vteximg.com.br/arquivos/ids/650239/40679-1-010-1-800x1000.jpg?v=639336421435100000",
+        "https://authenticfeet.vteximg.com.br/arquivos/ids/650240/40679-1-010-2-800x1000.jpg?v=639336421435170000",
+        "https://authenticfeet.vteximg.com.br/arquivos/ids/650241/40679-1-010-3-800x1000.jpg?v=639336421435200000",
+        "https://authenticfeet.vteximg.com.br/arquivos/ids/650242/40679-1-010-4-800x1000.jpg?v=639336421435270000"
+      ],
+      "variantes": [
+        {
+          "t": "Tênis Puma Milenio Tech TL Unissex",
+          "p": 499.99,
+          "c": 499.99,
+          "x": 474.99,
+          "a": true
+        },
+        {
+          "t": "Tênis Puma Milenio Tech TL Unissex",
+          "p": 499.99,
+          "c": 499.99,
+          "x": 474.99,
+          "a": true
+        },
+        {
+          "t": "Tênis Puma Milenio Tech TL Unissex",
+          "p": 499.99,
+          "c": 499.99,
+          "x": 474.99,
+          "a": true
+        },
+        {
+          "t": "Tênis Puma Milenio Tech TL Unissex",
+          "p": 499.99,
+          "c": 499.99,
+          "x": 474.99,
+          "a": true
+        },
+        {
+          "t": "Tênis Puma Milenio Tech TL Unissex",
+          "p": 499.99,
+          "c": 499.99,
+          "x": 474.99,
+          "a": true
+        },
+        {
+          "t": "Tênis Puma Milenio Tech TL Unissex",
+          "p": 499.99,
+          "c": 499.99,
+          "x": 474.99,
+          "a": true
+        },
+        {
+          "t": "Tênis Puma Milenio Tech TL Unissex",
+          "p": 499.99,
+          "c": 499.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "Tênis Puma Milenio Tech TL Unissex",
+          "p": 499.99,
+          "c": 499.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "Tênis Puma Milenio Tech TL Unissex",
+          "p": 499.99,
+          "c": 499.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "Tênis Puma Milenio Tech TL Unissex",
+          "p": 499.99,
+          "c": 499.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "Tênis Puma Milenio Tech TL Unissex",
+          "p": 499.99,
+          "c": 499.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "Tênis Puma Milenio Tech TL Unissex",
+          "p": 499.99,
+          "c": 499.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "Tênis Puma Milenio Tech TL Unissex",
+          "p": 499.99,
+          "c": 499.99,
           "x": null,
           "a": false
         }
