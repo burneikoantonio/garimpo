@@ -2,7 +2,7 @@
   "marca": "Levi's",
   "loja": "Site Levi's",
   "site": "www.levi.com.br",
-  "atualizado": "2026-12-28T00:36:22Z",
+  "atualizado": "2026-12-28T21:24:05Z",
   "produtos": [
     {
       "id": "10121",
@@ -865,8 +865,8 @@
           "t": "M USA | M BR",
           "p": 199.95,
           "c": 399.9,
-          "x": null,
-          "a": false
+          "x": 199.95,
+          "a": true
         },
         {
           "t": "S USA | P BR",
@@ -3760,8 +3760,8 @@
           "t": "28X32 USA | 36 BR",
           "p": 449.9,
           "c": 449.9,
-          "x": 449.9,
-          "a": true
+          "x": null,
+          "a": false
         },
         {
           "t": "30X32 USA | 38 BR",

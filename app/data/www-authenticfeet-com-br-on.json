@@ -2,7 +2,7 @@
   "marca": "On",
   "loja": "Authentic Feet",
   "site": "www.authenticfeet.com.br",
-  "atualizado": "2026-12-28T00:46:15Z",
+  "atualizado": "2026-12-28T21:32:39Z",
   "produtos": [
     {
       "id": "52077",
@@ -2300,6 +2300,13 @@
       ],
       "variantes": [
         {
+          "t": "39",
+          "p": 1299.99,
+          "c": 1299.99,
+          "x": 1299.99,
+          "a": true
+        },
+        {
           "t": "41",
           "p": 1299.99,
           "c": 1299.99,
@@ -4245,8 +4252,8 @@
           "t": "43",
           "p": 1099.99,
           "c": 1099.99,
-          "x": 1099.99,
-          "a": true
+          "x": null,
+          "a": false
         },
         {
           "t": "44",
@@ -4660,6 +4667,13 @@
           "c": 1299.99,
           "x": 1299.99,
           "a": true
+        },
+        {
+          "t": "44",
+          "p": 1299.99,
+          "c": 1299.99,
+          "x": 1299.99,
+          "a": true
         }
       ]
     },
@@ -4689,13 +4703,6 @@
           "t": "Tênis On Cloudrunner 3 Masculino",
           "p": 999.99,
           "c": 999.99,
-          "x": null,
-          "a": false
-        },
-        {
-          "t": "Tênis On Cloudrunner 3 Masculino",
-          "p": 999.99,
-          "c": 999.99,
           "x": 999.99,
           "a": true
         },
@@ -4718,7 +4725,14 @@
           "p": 999.99,
           "c": 999.99,
           "x": 999.99,
-          "a": false
+          "a": true
+        },
+        {
+          "t": "Tênis On Cloudrunner 3 Masculino",
+          "p": 999.99,
+          "c": 999.99,
+          "x": 999.99,
+          "a": true
         }
       ]
     },
@@ -4748,8 +4762,8 @@
           "t": "Tênis On Cloudrunner 3 Masculino",
           "p": 999.99,
           "c": 999.99,
-          "x": null,
-          "a": false
+          "x": 999.99,
+          "a": true
         },
         {
           "t": "Tênis On Cloudrunner 3 Masculino",

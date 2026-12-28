@@ -2,7 +2,7 @@
   "marca": "Stüssy",
   "loja": "Site Stüssy",
   "site": "www.stussy.com",
-  "atualizado": "2026-12-24T17:44:32Z",
+  "atualizado": "2026-12-28T21:33:04Z",
   "intl": {
     "moeda": "USD",
     "frete": 20,
@@ -286,7 +286,7 @@
           "t": "Navy / 71/4",
           "p": 55.00,
           "c": 0,
-          "a": true
+          "a": false
         },
         {
           "t": "Navy / 73/8",
@@ -692,7 +692,7 @@
           "t": "Black / S/M",
           "p": 80.00,
           "c": 0,
-          "a": true
+          "a": false
         },
         {
           "t": "Black / L/XL",
@@ -4206,7 +4206,7 @@
           "t": "Ash Heather / S",
           "p": 120.00,
           "c": 0,
-          "a": true
+          "a": false
         },
         {
           "t": "Ash Heather / M",
@@ -4461,7 +4461,7 @@
           "t": "Gold / XXL",
           "p": 120.00,
           "c": 0,
-          "a": true
+          "a": false
         }
       ]
     },
@@ -4869,13 +4869,13 @@
           "t": "Black / S",
           "p": 130.00,
           "c": 0,
-          "a": true
+          "a": false
         },
         {
           "t": "Black / M",
           "p": 130.00,
           "c": 0,
-          "a": true
+          "a": false
         },
         {
           "t": "Black / L",
@@ -5077,7 +5077,7 @@
           "t": "PINK / S",
           "p": 130.00,
           "c": 0,
-          "a": true
+          "a": false
         },
         {
           "t": "PINK / M",
@@ -5095,7 +5095,7 @@
           "t": "PINK / XL",
           "p": 130.00,
           "c": 0,
-          "a": true
+          "a": false
         },
         {
           "t": "PINK / XXL",
@@ -5375,7 +5375,7 @@
           "t": "Black / S",
           "p": 55.00,
           "c": 0,
-          "a": true
+          "a": false
         },
         {
           "t": "Black / M",
@@ -5399,7 +5399,7 @@
           "t": "Black / XXL",
           "p": 55.00,
           "c": 0,
-          "a": true
+          "a": false
         }
       ]
     },
@@ -5468,7 +5468,7 @@
           "t": "Navy / L",
           "p": 55.00,
           "c": 0,
-          "a": true
+          "a": false
         },
         {
           "t": "Navy / XL",
@@ -8017,7 +8017,7 @@
           "t": "Navy / M",
           "p": 150.00,
           "c": 0,
-          "a": true
+          "a": false
         },
         {
           "t": "Navy / L",
@@ -8301,7 +8301,7 @@
           "t": "Black / ONE SIZE",
           "p": 30.00,
           "c": 0,
-          "a": true
+          "a": false
         }
       ]
     },
@@ -8988,7 +8988,7 @@
           "t": "Indigo Stone Wash / 32",
           "p": 160.00,
           "c": 0,
-          "a": true
+          "a": false
         },
         {
           "t": "Indigo Stone Wash / 34",
@@ -10426,6 +10426,12 @@
       ],
       "variantes": [
         {
+          "t": "Black / XS",
+          "p": 38.00,
+          "c": 0,
+          "a": false
+        },
+        {
           "t": "Black / S",
           "p": 38.00,
           "c": 0,
@@ -11487,13 +11493,13 @@
           "t": "Black / M",
           "p": 150.00,
           "c": 0,
-          "a": true
+          "a": false
         },
         {
           "t": "Black / L",
           "p": 150.00,
           "c": 0,
-          "a": true
+          "a": false
         },
         {
           "t": "Black / XL",
@@ -11543,7 +11549,7 @@
           "t": "Navy / M",
           "p": 150.00,
           "c": 0,
-          "a": false
+          "a": true
         },
         {
           "t": "Navy / L",
@@ -12825,7 +12831,7 @@
           "t": "Bone / 34",
           "p": 155.00,
           "c": 0,
-          "a": true
+          "a": false
         },
         {
           "t": "Bone / 36",
@@ -13592,7 +13598,7 @@
           "t": "BLACK / S",
           "p": 120.00,
           "c": 0,
-          "a": true
+          "a": false
         },
         {
           "t": "BLACK / M",
@@ -15245,7 +15251,7 @@
           "t": "Bone / S",
           "p": 295.00,
           "c": 0,
-          "a": true
+          "a": false
         },
         {
           "t": "Bone / M",
@@ -15269,7 +15275,7 @@
           "t": "Bone / XXL",
           "p": 295.00,
           "c": 0,
-          "a": true
+          "a": false
         }
       ]
     },
@@ -16007,7 +16013,7 @@
           "t": "Gold / L",
           "p": 160.00,
           "c": 0,
-          "a": true
+          "a": false
         },
         {
           "t": "Gold / XL",
@@ -16481,7 +16487,7 @@
           "t": "White / M",
           "p": 45.00,
           "c": 0,
-          "a": true
+          "a": false
         },
         {
           "t": "White / L",
@@ -16840,7 +16846,7 @@
           "t": "Navy / XL",
           "p": 45.00,
           "c": 0,
-          "a": true
+          "a": false
         },
         {
           "t": "Navy / XXL",
@@ -17243,7 +17249,7 @@
           "t": "Black / L",
           "p": 160.00,
           "c": 0,
-          "a": true
+          "a": false
         },
         {
           "t": "Black / XL",
@@ -17898,7 +17904,7 @@
           "t": "Faded Black / L",
           "p": 55.00,
           "c": 0,
-          "a": true
+          "a": false
         },
         {
           "t": "Faded Black / XL",
@@ -18003,7 +18009,7 @@
           "t": "Palm / S",
           "p": 55.00,
           "c": 0,
-          "a": true
+          "a": false
         },
         {
           "t": "Palm / M",
@@ -18437,7 +18443,7 @@
           "t": "WASHED OLIVE / XS",
           "p": 150.00,
           "c": 0,
-          "a": true
+          "a": false
         },
         {
           "t": "WASHED OLIVE / S",
@@ -18877,7 +18883,7 @@
           "t": "Grey Heather / L",
           "p": 130.00,
           "c": 0,
-          "a": true
+          "a": false
         },
         {
           "t": "Grey Heather / XL",
@@ -19071,7 +19077,7 @@
           "t": "Grey Heather / XXL",
           "p": 110.00,
           "c": 0,
-          "a": true
+          "a": false
         }
       ]
     },
@@ -19234,7 +19240,7 @@
           "t": "Brown / M",
           "p": 140.00,
           "c": 0,
-          "a": true
+          "a": false
         },
         {
           "t": "Brown / L",
@@ -19621,7 +19627,7 @@
           "t": "Red / XS",
           "p": 295.00,
           "c": 0,
-          "a": true
+          "a": false
         },
         {
           "t": "Red / S",
@@ -20019,7 +20025,7 @@
           "t": "Faded Black / L",
           "p": 50.00,
           "c": 0,
-          "a": true
+          "a": false
         },
         {
           "t": "Faded Black / XL",
@@ -20100,7 +20106,7 @@
           "t": "White / XL",
           "p": 50.00,
           "c": 0,
-          "a": true
+          "a": false
         },
         {
           "t": "White / XXL",
@@ -22809,7 +22815,7 @@
           "t": "Black / ONE SIZE",
           "p": 55.00,
           "c": 0,
-          "a": true
+          "a": false
         }
       ]
     },
@@ -23102,7 +23108,7 @@
           "t": "Vintage Black / XS",
           "p": 60.00,
           "c": 0,
-          "a": true
+          "a": false
         },
         {
           "t": "Vintage Black / S",
@@ -23188,7 +23194,7 @@
           "t": "Vintage Navy / L",
           "p": 60.00,
           "c": 0,
-          "a": true
+          "a": false
         },
         {
           "t": "Vintage Navy / XL",
@@ -23237,13 +23243,13 @@
           "t": "White / S",
           "p": 60.00,
           "c": 0,
-          "a": true
+          "a": false
         },
         {
           "t": "White / M",
           "p": 60.00,
           "c": 0,
-          "a": true
+          "a": false
         },
         {
           "t": "White / L",
@@ -23648,7 +23654,7 @@
           "t": "Sport Blue / S",
           "p": 50.00,
           "c": 0,
-          "a": true
+          "a": false
         },
         {
           "t": "Sport Blue / M",
@@ -24901,7 +24907,7 @@
           "t": "Black / M",
           "p": 90.00,
           "c": 0,
-          "a": true
+          "a": false
         },
         {
           "t": "Black / L",
@@ -26454,7 +26460,7 @@
           "t": "Khaki / XS",
           "p": 245.00,
           "c": 0,
-          "a": true
+          "a": false
         },
         {
           "t": "Khaki / S",
@@ -26612,7 +26618,7 @@
           "t": "Orange / L",
           "p": 245.00,
           "c": 0,
-          "a": true
+          "a": false
         },
         {
           "t": "Orange / XL",
@@ -26782,7 +26788,7 @@
           "t": "Lime / XS",
           "p": 245.00,
           "c": 0,
-          "a": true
+          "a": false
         },
         {
           "t": "Lime / S",
@@ -27287,7 +27293,7 @@
           "t": "Black / M",
           "p": 295.00,
           "c": 0,
-          "a": true
+          "a": false
         },
         {
           "t": "Black / L",
@@ -28203,7 +28209,7 @@
           "t": "Indigo Stone Wash / 34",
           "p": 160.00,
           "c": 0,
-          "a": true
+          "a": false
         },
         {
           "t": "Indigo Stone Wash / 36",
@@ -28348,7 +28354,7 @@
           "t": "Python / 38",
           "p": 165.00,
           "c": 0,
-          "a": true
+          "a": false
         }
       ]
     },
@@ -28547,7 +28553,7 @@
           "t": "Light Wash Indigo / 36",
           "p": 160.00,
           "c": 0,
-          "a": true
+          "a": false
         },
         {
           "t": "Light Wash Indigo / 38",
@@ -29447,7 +29453,7 @@
           "t": "BLACK / 42",
           "p": 590.00,
           "c": 0,
-          "a": true
+          "a": false
         },
         {
           "t": "BLACK / 43",
@@ -29955,7 +29961,7 @@
           "t": "Grey Stripe / S",
           "p": 160.00,
           "c": 0,
-          "a": true
+          "a": false
         },
         {
           "t": "Grey Stripe / M",
@@ -31558,7 +31564,7 @@
           "t": "Pink Palaka / L",
           "p": 150.00,
           "c": 0,
-          "a": true
+          "a": false
         },
         {
           "t": "Pink Palaka / XL",
@@ -32583,7 +32589,7 @@
           "t": "Woodland Camo / XL",
           "p": 245.00,
           "c": 0,
-          "a": true
+          "a": false
         },
         {
           "t": "Woodland Camo / XXL",
@@ -33588,7 +33594,7 @@
           "t": "Navy / S",
           "p": 145.00,
           "c": 0,
-          "a": true
+          "a": false
         },
         {
           "t": "Navy / M",
@@ -33667,7 +33673,7 @@
           "t": "Olive / XL",
           "p": 145.00,
           "c": 0,
-          "a": true
+          "a": false
         },
         {
           "t": "Olive / XXL",
@@ -34986,7 +34992,7 @@
           "t": "Faded Black / M",
           "p": 45.00,
           "c": 0,
-          "a": true
+          "a": false
         },
         {
           "t": "Faded Black / L",
@@ -35047,7 +35053,7 @@
           "t": "Marigold / M",
           "p": 45.00,
           "c": 0,
-          "a": true
+          "a": false
         },
         {
           "t": "Marigold / L",
@@ -35059,7 +35065,7 @@
           "t": "Marigold / XL",
           "p": 45.00,
           "c": 0,
-          "a": true
+          "a": false
         },
         {
           "t": "Marigold / XXL",
@@ -35120,7 +35126,7 @@
           "t": "Midnight / XL",
           "p": 45.00,
           "c": 0,
-          "a": true
+          "a": false
         },
         {
           "t": "Midnight / XXL",
@@ -35895,7 +35901,7 @@
           "t": "Ash Heather / XXL",
           "p": 125.00,
           "c": 0,
-          "a": true
+          "a": false
         }
       ]
     },
@@ -36062,7 +36068,7 @@
           "t": "ASH HEATHER / XL",
           "p": 135.00,
           "c": 0,
-          "a": true
+          "a": false
         },
         {
           "t": "ASH HEATHER / XXL",
@@ -36968,7 +36974,7 @@
           "t": "Raw Black Contrast Stitch / 38",
           "p": 160.00,
           "c": 0,
-          "a": true
+          "a": false
         }
       ]
     },
@@ -37172,7 +37178,7 @@
           "t": "Sand / 38",
           "p": 160.00,
           "c": 0,
-          "a": true
+          "a": false
         }
       ]
     },
@@ -37545,7 +37551,7 @@
           "t": "Black / XL",
           "p": 125.00,
           "c": 0,
-          "a": true
+          "a": false
         },
         {
           "t": "Black / XXL",
@@ -37979,7 +37985,7 @@
           "t": "Black / US 6",
           "p": 230.00,
           "c": 0,
-          "a": true
+          "a": false
         },
         {
           "t": "Black / US 7",
@@ -38219,7 +38225,7 @@
           "t": "Desert Brown / US 11",
           "p": 230.00,
           "c": 0,
-          "a": true
+          "a": false
         },
         {
           "t": "Desert Brown / US 12",
@@ -39429,6 +39435,12 @@
       ],
       "variantes": [
         {
+          "t": "Multi / XS",
+          "p": 38.00,
+          "c": 0,
+          "a": false
+        },
+        {
           "t": "Multi / S",
           "p": 38.00,
           "c": 0,
@@ -39859,7 +39871,7 @@
           "t": "Olive / ONE SIZE",
           "p": 50.00,
           "c": 0,
-          "a": true
+          "a": false
         }
       ]
     },
@@ -40474,19 +40486,19 @@
           "t": "Faded Black / M",
           "p": 45.00,
           "c": 0,
-          "a": true
+          "a": false
         },
         {
           "t": "Faded Black / L",
           "p": 45.00,
           "c": 0,
-          "a": true
+          "a": false
         },
         {
           "t": "Faded Black / XL",
           "p": 45.00,
           "c": 0,
-          "a": true
+          "a": false
         },
         {
           "t": "Faded Black / XXL",
@@ -40780,7 +40792,7 @@
           "t": "Black / XL",
           "p": 160.00,
           "c": 0,
-          "a": true
+          "a": false
         },
         {
           "t": "Black / XXL",
@@ -40880,7 +40892,7 @@
           "t": "Black / XS",
           "p": 325.00,
           "c": 0,
-          "a": true
+          "a": false
         },
         {
           "t": "Black / S",
@@ -42432,7 +42444,7 @@
           "t": "Charcoal / L",
           "p": 245.00,
           "c": 0,
-          "a": true
+          "a": false
         },
         {
           "t": "Charcoal / XL",
@@ -43242,7 +43254,7 @@
           "t": "Brown / L",
           "p": 185.00,
           "c": 0,
-          "a": true
+          "a": false
         },
         {
           "t": "Brown / XL",
