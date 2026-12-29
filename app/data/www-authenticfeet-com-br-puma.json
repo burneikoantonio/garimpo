@@ -2,7 +2,7 @@
   "marca": "Puma",
   "loja": "Authentic Feet",
   "site": "www.authenticfeet.com.br",
-  "atualizado": "2026-12-28T21:31:33Z",
+  "atualizado": "2026-12-29T18:41:20Z",
   "produtos": [
     {
       "id": "28661",
@@ -577,7 +577,7 @@
           "t": "41",
           "p": 329.99,
           "c": 499.99,
-          "x": null,
+          "x": 329.99,
           "a": false
         },
         {
@@ -1581,8 +1581,8 @@
       "variantes": [
         {
           "t": "P",
-          "p": 270.0,
-          "c": 270.0,
+          "p": 129.99,
+          "c": 269.99,
           "x": null,
           "a": false
         },
@@ -1595,8 +1595,8 @@
         },
         {
           "t": "G",
-          "p": 129.99,
-          "c": 269.99,
+          "p": 270.0,
+          "c": 270.0,
           "x": null,
           "a": false
         },
@@ -1830,15 +1830,15 @@
       "variantes": [
         {
           "t": "P",
-          "p": 150.0,
-          "c": 150.0,
+          "p": 69.99,
+          "c": 149.99,
           "x": null,
           "a": false
         },
         {
           "t": "M",
-          "p": 69.99,
-          "c": 149.99,
+          "p": 150.0,
+          "c": 150.0,
           "x": null,
           "a": false
         },
@@ -3385,8 +3385,8 @@
         },
         {
           "t": "40",
-          "p": 199.99,
-          "c": 429.99,
+          "p": 430.0,
+          "c": 430.0,
           "x": null,
           "a": false
         },
@@ -3406,8 +3406,8 @@
         },
         {
           "t": "43",
-          "p": 199.99,
-          "c": 429.99,
+          "p": 430.0,
+          "c": 430.0,
           "x": null,
           "a": false
         },
@@ -3420,8 +3420,8 @@
         },
         {
           "t": "45",
-          "p": 199.99,
-          "c": 429.99,
+          "p": 430.0,
+          "c": 430.0,
           "x": null,
           "a": false
         },
@@ -3677,8 +3677,8 @@
         },
         {
           "t": "38",
-          "p": 550.0,
-          "c": 550.0,
+          "p": 269.99,
+          "c": 549.99,
           "x": null,
           "a": false
         },
@@ -5014,8 +5014,8 @@
       "variantes": [
         {
           "t": "PP",
-          "p": 170.0,
-          "c": 170.0,
+          "p": 79.99,
+          "c": 169.99,
           "x": null,
           "a": false
         },
@@ -5035,8 +5035,8 @@
         },
         {
           "t": "G",
-          "p": 79.99,
-          "c": 169.99,
+          "p": 170.0,
+          "c": 170.0,
           "x": null,
           "a": false
         },
@@ -7879,8 +7879,8 @@
           "t": "35",
           "p": 299.99,
           "c": 599.99,
-          "x": 299.99,
-          "a": true
+          "x": null,
+          "a": false
         },
         {
           "t": "34",
@@ -12726,8 +12726,8 @@
           "t": "38",
           "p": 349.99,
           "c": 699.99,
-          "x": 349.99,
-          "a": true
+          "x": null,
+          "a": false
         },
         {
           "t": "39",
@@ -13597,8 +13597,8 @@
           "t": "36",
           "p": 349.99,
           "c": 599.99,
-          "x": null,
-          "a": false
+          "x": 349.99,
+          "a": true
         },
         {
           "t": "37",
@@ -14325,8 +14325,8 @@
           "t": "40",
           "p": 389.99,
           "c": 599.99,
-          "x": 389.99,
-          "a": true
+          "x": null,
+          "a": false
         },
         {
           "t": "41",
@@ -15046,8 +15046,8 @@
           "t": "41",
           "p": 239.99,
           "c": 399.99,
-          "x": null,
-          "a": false
+          "x": 239.99,
+          "a": true
         },
         {
           "t": "42",
@@ -18097,7 +18097,7 @@
       "variantes": [
         {
           "t": "34",
-          "p": 449.99,
+          "p": 349.99,
           "c": 599.99,
           "x": null,
           "a": false
@@ -19588,7 +19588,7 @@
         },
         {
           "t": "35",
-          "p": 369.99,
+          "p": 499.99,
           "c": 749.99,
           "x": null,
           "a": false
@@ -19698,8 +19698,8 @@
           "t": "36",
           "p": 349.99,
           "c": 699.99,
-          "x": null,
-          "a": false
+          "x": 349.99,
+          "a": true
         },
         {
           "t": "37",
@@ -19712,8 +19712,8 @@
           "t": "38",
           "p": 349.99,
           "c": 699.99,
-          "x": null,
-          "a": false
+          "x": 349.99,
+          "a": true
         },
         {
           "t": "39",
@@ -20841,6 +20841,337 @@
           "t": "45",
           "p": 549.99,
           "c": 549.99,
+          "x": null,
+          "a": false
+        }
+      ]
+    },
+    {
+      "id": "66323",
+      "titulo": "Tênis Puma Suede Forever Unissex",
+      "url": "https://www.authenticfeet.com.br/tenis-puma-suede-forever-unissex-40462-7-004/p",
+      "ref": "40462-7-004",
+      "tipo": "/Tênis/Feminino/Puma/ Tênis",
+      "tags": [],
+      "publicado": "2026-06-23T00:00:00Z",
+      "imagens": [
+        "https://authenticfeet.vteximg.com.br/arquivos/ids/650905/40462-7-004-1-800x1000.jpg?v=639341642108930000",
+        "https://authenticfeet.vteximg.com.br/arquivos/ids/650906/40462-7-004-2-800x1000.jpg?v=639341642109270000",
+        "https://authenticfeet.vteximg.com.br/arquivos/ids/650907/40462-7-004-3-800x1000.jpg?v=639341642109600000",
+        "https://authenticfeet.vteximg.com.br/arquivos/ids/650908/40462-7-004-4-800x1000.jpg?v=639341642109870000"
+      ],
+      "variantes": [
+        {
+          "t": "34",
+          "p": 599.99,
+          "c": 599.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "35",
+          "p": 599.99,
+          "c": 599.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "36",
+          "p": 599.99,
+          "c": 599.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "37",
+          "p": 599.99,
+          "c": 599.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "38",
+          "p": 599.99,
+          "c": 599.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "39",
+          "p": 599.99,
+          "c": 599.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "40",
+          "p": 599.99,
+          "c": 599.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "41",
+          "p": 599.99,
+          "c": 599.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "42",
+          "p": 599.99,
+          "c": 599.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "43",
+          "p": 599.99,
+          "c": 599.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "44",
+          "p": 599.99,
+          "c": 599.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "45",
+          "p": 599.99,
+          "c": 599.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "46",
+          "p": 599.99,
+          "c": 599.99,
+          "x": null,
+          "a": false
+        }
+      ]
+    },
+    {
+      "id": "66324",
+      "titulo": "Tênis Puma Suede Forever Unissex",
+      "url": "https://www.authenticfeet.com.br/tenis-puma-suede-forever-unissex-40462-7-005/p",
+      "ref": "40462-7-005",
+      "tipo": "/Tênis/Feminino/Puma/ Tênis",
+      "tags": [],
+      "publicado": "2026-06-23T00:00:00Z",
+      "imagens": [
+        "https://authenticfeet.vteximg.com.br/arquivos/ids/650983/40462-7-005-1-800x1000.jpg?v=639341643244570000",
+        "https://authenticfeet.vteximg.com.br/arquivos/ids/650984/40462-7-005-2-800x1000.jpg?v=639341643244630000",
+        "https://authenticfeet.vteximg.com.br/arquivos/ids/650985/40462-7-005-3-800x1000.jpg?v=639341643244700000",
+        "https://authenticfeet.vteximg.com.br/arquivos/ids/650986/40462-7-005-4-800x1000.jpg?v=639341643244730000"
+      ],
+      "variantes": [
+        {
+          "t": "34",
+          "p": 599.99,
+          "c": 599.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "35",
+          "p": 599.99,
+          "c": 599.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "36",
+          "p": 599.99,
+          "c": 599.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "37",
+          "p": 599.99,
+          "c": 599.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "38",
+          "p": 599.99,
+          "c": 599.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "39",
+          "p": 599.99,
+          "c": 599.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "40",
+          "p": 599.99,
+          "c": 599.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "41",
+          "p": 599.99,
+          "c": 599.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "42",
+          "p": 599.99,
+          "c": 599.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "43",
+          "p": 599.99,
+          "c": 599.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "44",
+          "p": 599.99,
+          "c": 599.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "45",
+          "p": 599.99,
+          "c": 599.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "46",
+          "p": 599.99,
+          "c": 599.99,
+          "x": null,
+          "a": false
+        }
+      ]
+    },
+    {
+      "id": "66332",
+      "titulo": "Tênis Puma Shuffle Downtown Masculino",
+      "url": "https://www.authenticfeet.com.br/tenis-puma-shuffle-downtown-feminino-40259-6-006/p",
+      "ref": "40259-6-006",
+      "tipo": "/Tênis/Feminino/Puma/ Tênis",
+      "tags": [],
+      "publicado": "2025-06-24T00:00:00Z",
+      "imagens": [
+        "https://authenticfeet.vteximg.com.br/arquivos/ids/650731/40259-6-006-1-800x1000.jpg?v=639341638813670000",
+        "https://authenticfeet.vteximg.com.br/arquivos/ids/650732/40259-6-006-2-800x1000.jpg?v=639341638813730000",
+        "https://authenticfeet.vteximg.com.br/arquivos/ids/650733/40259-6-006-3-800x1000.jpg?v=639341638813800000",
+        "https://authenticfeet.vteximg.com.br/arquivos/ids/650734/40259-6-006-4-800x1000.jpg?v=639341638813830000"
+      ],
+      "variantes": [
+        {
+          "t": "34",
+          "p": 349.99,
+          "c": 349.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "35",
+          "p": 349.99,
+          "c": 349.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "36",
+          "p": 349.99,
+          "c": 349.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "37",
+          "p": 349.99,
+          "c": 349.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "38",
+          "p": 349.99,
+          "c": 349.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "38.5",
+          "p": 349.99,
+          "c": 349.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "39",
+          "p": 349.99,
+          "c": 349.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "40",
+          "p": 349.99,
+          "c": 349.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "41",
+          "p": 349.99,
+          "c": 349.99,
+          "x": 332.49,
+          "a": true
+        },
+        {
+          "t": "42",
+          "p": 349.99,
+          "c": 349.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "42.5",
+          "p": 349.99,
+          "c": 349.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "43",
+          "p": 349.99,
+          "c": 349.99,
+          "x": 332.49,
+          "a": true
+        },
+        {
+          "t": "45",
+          "p": 349.99,
+          "c": 349.99,
+          "x": null,
+          "a": false
+        },
+        {
+          "t": "46",
+          "p": 349.99,
+          "c": 349.99,
           "x": null,
           "a": false
         }
