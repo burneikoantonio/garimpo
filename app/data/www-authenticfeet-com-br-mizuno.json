@@ -2,7 +2,7 @@
   "marca": "Mizuno",
   "loja": "Authentic Feet",
   "site": "www.authenticfeet.com.br",
-  "atualizado": "2026-12-31T01:43:43Z",
+  "atualizado": "2026-12-31T18:33:59Z",
   "produtos": [
     {
       "id": "52310",
@@ -568,8 +568,8 @@
           "t": "41 a 42",
           "p": 69.99,
           "c": 179.99,
-          "x": null,
-          "a": false
+          "x": 69.99,
+          "a": true
         },
         {
           "t": "43 a 44",
@@ -2700,8 +2700,8 @@
           "t": "38",
           "p": 1499.99,
           "c": 1999.99,
-          "x": 1499.99,
-          "a": true
+          "x": null,
+          "a": false
         },
         {
           "t": "39",
